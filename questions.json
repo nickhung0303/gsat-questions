@@ -285585,5 +285585,401 @@
       "33"
     ],
     "explanation": "法向量 $\\overrightarrow{PQ} = (2, 4, 2) \\parallel (1, 2, 1)$，過中點 $(3, 3, 4)$：$x + 2y + z = 3 + 6 + 4 = 13$。"
+  },
+  {
+    "id": "87-gsat-math-01",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "points": 5,
+    "question": "1. 當 $x$ 介於 0 與 $2\\pi$ 之間，直線 $y = 1 - x$ 與函數 $y = \\tan x$ 的圖形，共有幾個交點？",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answerIndex": 3,
+    "explanation": "$\\tan x$ 在 $(0, 2\\pi)$ 分成三段：$(0, \\frac{\\pi}{2})$、$(\\frac{\\pi}{2}, \\frac{3\\pi}{2})$、$(\\frac{3\\pi}{2}, 2\\pi)$，每段都遞增；直線遞減。\n第一段 $\\tan x$ 由 0 增到 $+\\infty$，直線由 1 降到約 $-0.57$，交一次；第二段 $\\tan x$ 由 $-\\infty$ 到 $+\\infty$，交一次；第三段 $\\tan x$ 由 $-\\infty$ 增到 0，直線約在 $-3.7$ 到 $-5.3$ 之間，也交一次。共 3 個交點。\n\n故選 (D)"
+  },
+  {
+    "id": "87-gsat-math-02",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "points": 5,
+    "question": "2. 設 $1 - i$ 為 $x^2 + ax + 3 - i = 0$ 的一根，則 $a$ 的值為何？",
+    "options": [
+      "−3",
+      "−2",
+      "$-1 - i$",
+      "2",
+      "3"
+    ],
+    "answerIndex": 0,
+    "explanation": "代入：$(1 - i)^2 + a(1 - i) + 3 - i = -2i + a - ai + 3 - i = (a + 3) - (a + 3)i = 0$，所以 $a = -3$。\n\n故選 (A)"
+  },
+  {
+    "id": "87-gsat-math-03",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "points": 5,
+    "question": "3. 設事件 A 發生的機率為 $\\dfrac12$，事件 B 發生的機率為 $\\dfrac13$。若以 $p$ 表事件 A 或事件 B 發生的機率，則",
+    "options": [
+      "$p \\le \\dfrac16$",
+      "$\\dfrac16 < p \\le \\dfrac13$",
+      "$\\dfrac13 < p < \\dfrac12$",
+      "$\\dfrac12 \\le p \\le \\dfrac56$",
+      "$p > \\dfrac56$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$P(A \\cup B) \\ge \\max\\{P(A), P(B)\\} = \\dfrac12$（B 包含於 A 時取等號），$P(A \\cup B) \\le P(A) + P(B) = \\dfrac56$（A、B 互斥時取等號）。\n\n故選 (D)"
+  },
+  {
+    "id": "87-gsat-math-04",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "points": 5,
+    "question": "4. 如圖(一)，ABCDEF 為一正六邊形。那麼下列向量內積中，何者最大？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/87-gsat-math-04.png\" alt=\"圖(一) 正六邊形 ABCDEF，A、B 在下方，依逆時針排列\" style=\"width:100%;max-width:180px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "$\\overrightarrow{AB} \\cdot \\overrightarrow{AB}$",
+      "$\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$",
+      "$\\overrightarrow{AB} \\cdot \\overrightarrow{AD}$",
+      "$\\overrightarrow{AB} \\cdot \\overrightarrow{AE}$",
+      "$\\overrightarrow{AB} \\cdot \\overrightarrow{AF}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "設邊長 1。$\\overrightarrow{AB} \\cdot \\overrightarrow{AX}$ 等於 $\\overrightarrow{AX}$ 在 $\\overrightarrow{AB}$ 方向的投影長。\nB 的投影為 1；C 為 $1 + \\dfrac12 = \\dfrac32$；D 為 1；E 為 0；F 為 $-\\dfrac12$。最大是 $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\dfrac32$。\n\n故選 (B)"
+  },
+  {
+    "id": "87-gsat-math-05",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "5. 已知「偶數的平方是 4 的倍數；奇數的平方除以 4 餘數為 1」。考慮五個數：513, 226, 216, 154, 145，試問下列何者可以和上述五數中的某一數相加成為完全平方數？",
+    "options": [
+      "513",
+      "226",
+      "216",
+      "154",
+      "145"
+    ],
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "完全平方數除以 4 餘 0 或 1。226、154 除以 4 都餘 2，要配上餘 2 或 3 的數：226 + 226、226 + 154、154 + 154 分別是 452、380、308，都不是平方數，所以 226、154 不行。\n$513 + 216 = 729 = 27^2$，$145 + 216 = 361 = 19^2$，所以 513、216、145 都可以。\n\n故選 (A)(C)(E)"
+  },
+  {
+    "id": "87-gsat-math-06",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "6. 設不共點的三直線之方程式分別為 $ax - 4y = 1$，$(a + 1)x + 3y = 2$，$x - 2y = 3$，其中 $a$ 為實數。試問 $a$ 為何值時，上述三直線會圍出一個直角三角形？",
+    "options": [
+      "−8",
+      "−4",
+      "1",
+      "3",
+      "5"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation": "三線斜率分別為 $\\dfrac{a}{4}$、$-\\dfrac{a + 1}{3}$、$\\dfrac12$。\n第一、三線垂直：$\\dfrac{a}{4} \\cdot \\dfrac12 = -1$，$a = -8$。\n第二、三線垂直：$-\\dfrac{a + 1}{3} \\cdot \\dfrac12 = -1$，$a = 5$。\n第一、二線垂直：$\\dfrac{a}{4} \\cdot \\left(-\\dfrac{a + 1}{3}\\right) = -1$，$a^2 + a - 12 = 0$，$a = 3$ 或 $-4$。\n逐一檢查這四個值，三線都不平行也不共點，都能圍出直角三角形。\n\n故選 (A)(B)(D)(E)"
+  },
+  {
+    "id": "87-gsat-math-07",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "7. 下列敘述何者為真？",
+    "options": [
+      "$\\sin 50^\\circ < \\cos 50^\\circ$",
+      "$\\tan 50^\\circ < \\cot 50^\\circ$",
+      "$\\tan 50^\\circ < \\sec 50^\\circ$",
+      "$\\sin 230^\\circ < \\cos 230^\\circ$",
+      "$\\tan 230^\\circ < \\cot 230^\\circ$"
+    ],
+    "answerIndices": [
+      2,
+      3
+    ],
+    "explanation": "$50^\\circ > 45^\\circ$，所以 $\\sin 50^\\circ > \\cos 50^\\circ$、$\\tan 50^\\circ > 1 > \\cot 50^\\circ$，(A)(B) 錯。\n$\\tan 50^\\circ = \\dfrac{\\sin 50^\\circ}{\\cos 50^\\circ} < \\dfrac{1}{\\cos 50^\\circ} = \\sec 50^\\circ$，(C) 對。\n$\\sin 230^\\circ = -\\sin 50^\\circ$，$\\cos 230^\\circ = -\\cos 50^\\circ$，因 $\\sin 50^\\circ > \\cos 50^\\circ$，得 $\\sin 230^\\circ < \\cos 230^\\circ$，(D) 對。\n$\\tan 230^\\circ = \\tan 50^\\circ > \\cot 50^\\circ = \\cot 230^\\circ$，(E) 錯。\n\n故選 (C)(D)"
+  },
+  {
+    "id": "87-gsat-math-08",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "8. 在空間中，下列那些點可與 $A(1, 2, 3)$，$B(2, 5, 3)$，$C(2, 6, 4)$ 三點構成一平行四邊形？",
+    "options": [
+      "$(-1, -5, -2)$",
+      "$(1, 1, 2)$",
+      "$(1, 3, 4)$",
+      "$(3, 7, 6)$",
+      "$(3, 9, 4)$"
+    ],
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "第四個頂點 D 有三種可能：\n$A + B - C = (1, 1, 2)$；$A + C - B = (1, 3, 4)$；$B + C - A = (3, 9, 4)$。\n\n故選 (B)(C)(E)"
+  },
+  {
+    "id": "87-gsat-math-09",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "9. 設 $a$ 與 $b$ 均為實數，且二次函數 $f(x) = a(x - 1)^2 + b$ 滿足 $f(4) > 0$，$f(5) < 0$。試問下列何者為真？",
+    "options": [
+      "$f(0) > 0$",
+      "$f(-1) > 0$",
+      "$f(-2) > 0$",
+      "$f(-3) > 0$",
+      "$f(-4) > 0$"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "$f(4) = 9a + b > 0$，$f(5) = 16a + b < 0$，相減得 $7a < 0$，開口向下，對稱軸 $x = 1$。\n函數值隨 $|x - 1|$ 增大而減小。$|x - 1| \\le 3$ 時 $f(x) \\ge f(4) > 0$；$|x - 1| \\ge 4$ 時 $f(x) \\le f(5) < 0$。\n$x = 0, -1, -2$ 時 $|x - 1| = 1, 2, 3$，函數值為正；$x = -3, -4$ 時 $|x - 1| = 4, 5$，函數值為負。\n\n故選 (A)(B)(C)"
+  },
+  {
+    "id": "87-gsat-math-10",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "10. 圖(二)為某池塘中布袋蓮蔓延的面積與時間的關係圖。假設其關係為指數函數，試問下列敘述何者為真？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/87-gsat-math-10.png\" alt=\"圖(二) 布袋蓮面積（m²）對時間（月）的指數曲線，0、1、2、3、4 月時面積分別為 1、2、4、8、16\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "此指數函數的底數為 2。",
+      "在第 5 個月時，布袋蓮的面積就會超過 $30\\text{ m}^2$。",
+      "布袋蓮從 $4\\text{ m}^2$ 蔓延到 $12\\text{ m}^2$，只需 1.5 個月。",
+      "設布袋蓮蔓延到 $2\\text{ m}^2$、$3\\text{ m}^2$、$6\\text{ m}^2$ 所需的時間分別為 $t_1$、$t_2$、$t_3$，則 $t_1 + t_2 = t_3$。",
+      "布袋蓮在第 1 到第 3 個月之間的蔓延平均速度等於在第 2 到第 4 個月之間的蔓延平均速度。"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "由圖，面積 $y = 2^t$。\n(A) 對。(B) $2^5 = 32 > 30$，對。(C) $2^t$ 由 4 到 12，所需時間 $\\log_2 12 - 2 = \\log_2 3 \\approx 1.585$，不是 1.5，錯。\n(D) $t_1 = 1$，$t_2 = \\log_2 3$，$t_3 = \\log_2 6 = 1 + \\log_2 3$，對。\n(E) 第 1 到 3 月平均速度 $\\dfrac{8 - 2}{2} = 3$，第 2 到 4 月為 $\\dfrac{16 - 4}{2} = 6$，錯。\n\n故選 (A)(B)(D)"
+  },
+  {
+    "id": "87-gsat-math-A",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "A. 在三位數中，百位數與個位數之差的絕對值為 2 的數，共有 ⑪⑫⑬ 個。",
+    "blanks": [
+      "1",
+      "5",
+      "0"
+    ],
+    "blankLabels": [
+      "11",
+      "12",
+      "13"
+    ],
+    "explanation": "數 (百位, 個位) 的組合：百位 1 只能配 3；百位 2 到 7 各配 2 個（±2）；百位 8 配 6；百位 9 配 7。共 $1 + 6 \\times 2 + 1 + 1 = 15$ 種，十位任意 10 種，共 $15 \\times 10 = 150$ 個。"
+  },
+  {
+    "id": "87-gsat-math-B",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "B. 設 $a$ 與 $b$ 均為實數。若 $\\dfrac{a}{2^1} + \\dfrac{b}{2^2} + \\dfrac{a}{2^3} + \\dfrac{b}{2^4} + \\cdots + \\dfrac{a}{2^{2n-1}} + \\dfrac{b}{2^{2n}} + \\cdots = 3$，則 $2a + b =$ ⑭。",
+    "blanks": [
+      "9"
+    ],
+    "blankLabels": [
+      "14"
+    ],
+    "explanation": "$a\\left(\\dfrac12 + \\dfrac18 + \\cdots\\right) = a \\cdot \\dfrac{1/2}{1 - 1/4} = \\dfrac{2a}{3}$，$b\\left(\\dfrac14 + \\dfrac1{16} + \\cdots\\right) = \\dfrac{b}{3}$。\n$\\dfrac{2a + b}{3} = 3$，所以 $2a + b = 9$。"
+  },
+  {
+    "id": "87-gsat-math-C",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "C. 某公司有甲、乙、丙三條生產線，現欲生產三萬個產品，如果甲、乙、丙三條生產線同時開動，則需 10 小時；如果只開動乙、丙兩條生產線，則需 15 小時；如果只開動甲生產線 15 小時，則需再開動丙生產線 30 小時，才能完成所有產品。問如果只開動乙生產線，則需 ⑮⑯ 小時才能生產三萬個產品。",
+    "blanks": [
+      "2",
+      "0"
+    ],
+    "blankLabels": [
+      "15",
+      "16"
+    ],
+    "explanation": "設甲、乙、丙每小時完成全部工作的 $a$、$b$、$c$。\n$a + b + c = \\dfrac1{10}$，$b + c = \\dfrac1{15}$，得 $a = \\dfrac1{30}$。\n$15a + 30c = 1$，$\\dfrac12 + 30c = 1$，$c = \\dfrac1{60}$，所以 $b = \\dfrac1{15} - \\dfrac1{60} = \\dfrac1{20}$，只開乙需 20 小時。"
+  },
+  {
+    "id": "87-gsat-math-D",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "D. 長方體中，互為歪斜線的稜線共有 ⑰⑱ 對。",
+    "blanks": [
+      "2",
+      "4"
+    ],
+    "blankLabels": [
+      "17",
+      "18"
+    ],
+    "explanation": "長方體有 12 條稜。任一條稜與 3 條平行、4 條相交，其餘 4 條與它歪斜。每對算了兩次，共 $\\dfrac{12 \\times 4}{2} = 24$ 對。"
+  },
+  {
+    "id": "87-gsat-math-E",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "E. 在圖(三)中，ABC 是邊長為 8 的正三角形撞球檯，線段 $\\overline{BP} = \\sqrt2$。今由 P 點將一粒球以平行 BA 方向射出，最後又回到 P 點。球所走的路徑，如圖箭號所示。則此路徑的長度為 ⑲⑳。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/87-gsat-math-E.png\" alt=\"圖(三) 正三角形撞球檯 ABC，P 在 BC 上靠近 B，球的路徑由六段分別平行三邊的線段組成\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "blanks": [
+      "2",
+      "4"
+    ],
+    "blankLabels": [
+      "19",
+      "20"
+    ],
+    "explanation": "設 $\\overline{BP} = x$，邊長 $s = 8$。路徑的每一段都平行於某一邊，且每一段都和一個角落切出一個小正三角形，所以每段長等於那個小正三角形的邊長。\n依序六段的長度為 $s - x$、$x$、$s - x$、$x$、$s - x$、$x$，總長 $3s = 24$，與 $x$ 無關。"
+  },
+  {
+    "id": "87-gsat-math-F",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "F. 在等比數列 $\\langle a_n \\rangle$ 中，$a_1 = 1$，$a_4 = 2 - \\sqrt5$，$a_{n+2} = a_{n+1} + a_n$，$n \\ge 1$，則 $\\langle a_n \\rangle$ 的公比 $= \\dfrac{㉑\\ ㉒\\sqrt5}{㉓}$（㉒ 填正負號）。",
+    "blanks": [
+      "1",
+      "-",
+      "2"
+    ],
+    "blankLabels": [
+      "21",
+      "22",
+      "23"
+    ],
+    "explanation": "公比 $r$ 滿足 $r^2 = r + 1$，$r = \\dfrac{1 \\pm \\sqrt5}{2}$。\n$a_4 = r^3 = r \\cdot r^2 = r^2 + r = 2r + 1 = 2 - \\sqrt5$，所以 $r = \\dfrac{1 - \\sqrt5}{2}$。"
+  },
+  {
+    "id": "87-gsat-math-G",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "G. 如圖(四)，A、B 分別位於一河口的兩岸邊。某人在通往 A 點的筆直公路上，距離 A 點 50 公尺的 C 點與距離 A 點 200 公尺的 D 點，分別測得 $\\angle ACB = 60^\\circ$，$\\angle ADB = 30^\\circ$，則 A 與 B 的距離為 ㉔㉕$\\sqrt{㉖}$ 公尺。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/87-gsat-math-G.png\" alt=\"圖(四) 河口兩岸的 A、B，公路上依序為 A、C、D，∠ACB = 60°，∠ADB = 30°\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "blanks": [
+      "5",
+      "0",
+      "7"
+    ],
+    "blankLabels": [
+      "24",
+      "25",
+      "26"
+    ],
+    "explanation": "$\\overline{CD} = 150$。$\\angle BCD = 180^\\circ - 60^\\circ = 120^\\circ$，$\\angle BDC = 30^\\circ$，所以 $\\angle CBD = 30^\\circ$，$\\overline{BC} = \\overline{CD} = 150$。\n$\\triangle ABC$ 中由餘弦定理：$\\overline{AB}^2 = 50^2 + 150^2 - 2 \\cdot 50 \\cdot 150 \\cos 60^\\circ = 17500$，$\\overline{AB} = 50\\sqrt7$。"
+  },
+  {
+    "id": "87-gsat-math-H",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "H. 設 $f(x)$ 為一多項式。若 $(x + 1)f(x)$ 除以 $x^2 + x + 1$ 的餘式為 $5x + 3$，則 $f(x)$ 除以 $x^2 + x + 1$ 的餘式為 ㉗$x$ + ㉘。",
+    "blanks": [
+      "2",
+      "5"
+    ],
+    "blankLabels": [
+      "27",
+      "28"
+    ],
+    "explanation": "設 $f(x)$ 除以 $x^2 + x + 1$ 的餘式為 $px + q$。\n$(x + 1)(px + q) = px^2 + (p + q)x + q$，以 $x^2 \\equiv -x - 1$ 代入得 $qx + (q - p)$。\n所以 $q = 5$，$q - p = 3$，$p = 2$，餘式為 $2x + 5$。"
+  },
+  {
+    "id": "87-gsat-math-I",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "I. 在圖(五)中，圓 $O$ 的半徑為 6，$F$ 的坐標為 $(4, 0)$，$Q$ 在圓 $O$ 上，$P$ 為 $\\overline{FQ}$ 的中垂線與 $\\overline{OQ}$ 的交點。當 $Q$ 在圓 $O$ 上移動時，動點 $P$ 的軌跡方程式為 $\\dfrac{(x - ㉙)^2}{㉛} + \\dfrac{(y - ㉚)^2}{㉜} = 1$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/87-gsat-math-I.png\" alt=\"圖(五) 以原點 O 為圓心、半徑 6 的圓，F(4, 0)，Q 在圓上，P 在 OQ 上且在 FQ 的中垂線上\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "blanks": [
+      "2",
+      "0",
+      "9",
+      "5"
+    ],
+    "blankLabels": [
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "explanation": "P 在 $\\overline{FQ}$ 的中垂線上，$\\overline{PF} = \\overline{PQ}$；P 又在 $\\overline{OQ}$ 上，所以 $\\overline{PO} + \\overline{PF} = \\overline{OQ} = 6$。\n軌跡是以 $O$、$F$ 為焦點的橢圓：中心 $(2, 0)$，$a = 3$，$c = 2$，$b^2 = 5$，方程式 $\\dfrac{(x - 2)^2}{9} + \\dfrac{(y - 0)^2}{5} = 1$。"
+  },
+  {
+    "id": "87-gsat-math-J",
+    "examType": "學測",
+    "year": 87,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "J. 下表所列為各項主要食品的平均消費價格，以及民國 70 年維持一家四口所需各項食品的平均需要量。若以拉氏指數來衡量，那麼民國 76 年主要食品的費用比民國 70 年高出的百分率為 ㉝㉞㉟%。（小數點以下四捨五入）",
+    "svg": "<svg viewBox=\"0 0 394 218\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:472.79999999999995px;height:auto;display:block;\"><rect x=\"2\" y=\"4\" width=\"90\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"47\" y=\"23.666666666666668\" fill=\"#ffeb3b\" font-size=\"14\" text-anchor=\"middle\">項目</text><rect x=\"92\" y=\"4\" width=\"90\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"137\" y=\"23.666666666666668\" fill=\"#ffeb3b\" font-size=\"14\" text-anchor=\"middle\">70 年價格</text><rect x=\"182\" y=\"4\" width=\"90\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"227\" y=\"23.666666666666668\" fill=\"#ffeb3b\" font-size=\"14\" text-anchor=\"middle\">76 年價格</text><rect x=\"272\" y=\"4\" width=\"120\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"332\" y=\"23.666666666666668\" fill=\"#ffeb3b\" font-size=\"14\" text-anchor=\"middle\">70 年平均用量</text><rect x=\"2\" y=\"34\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"47\" y=\"53.666666666666664\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">蓬萊米</text><rect x=\"92\" y=\"34\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"137\" y=\"53.666666666666664\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">7.6</text><rect x=\"182\" y=\"34\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"227\" y=\"53.666666666666664\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">16.0</text><rect x=\"272\" y=\"34\" width=\"120\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"332\" y=\"53.666666666666664\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">45.0</text><rect x=\"2\" y=\"64\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"47\" y=\"83.66666666666667\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">豬肉</text><rect x=\"92\" y=\"64\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"137\" y=\"83.66666666666667\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">49.0</text><rect x=\"182\" y=\"64\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"227\" y=\"83.66666666666667\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">97.0</text><rect x=\"272\" y=\"64\" width=\"120\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"332\" y=\"83.66666666666667\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">5.0</text><rect x=\"2\" y=\"94\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"47\" y=\"113.66666666666667\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">虱目魚</text><rect x=\"92\" y=\"94\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"137\" y=\"113.66666666666667\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">36.0</text><rect x=\"182\" y=\"94\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"227\" y=\"113.66666666666667\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">74.0</text><rect x=\"272\" y=\"94\" width=\"120\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"332\" y=\"113.66666666666667\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">0.5</text><rect x=\"2\" y=\"124\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"47\" y=\"143.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">包心白菜</text><rect x=\"92\" y=\"124\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"137\" y=\"143.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">5.6</text><rect x=\"182\" y=\"124\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"227\" y=\"143.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">15.0</text><rect x=\"272\" y=\"124\" width=\"120\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"332\" y=\"143.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">4.0</text><rect x=\"2\" y=\"154\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"47\" y=\"173.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">香蕉</text><rect x=\"92\" y=\"154\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"137\" y=\"173.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">4.7</text><rect x=\"182\" y=\"154\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"227\" y=\"173.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">13.0</text><rect x=\"272\" y=\"154\" width=\"120\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"332\" y=\"173.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">3.0</text><rect x=\"2\" y=\"184\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"47\" y=\"203.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">花生油</text><rect x=\"92\" y=\"184\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"137\" y=\"203.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">25.0</text><rect x=\"182\" y=\"184\" width=\"90\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"227\" y=\"203.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">54.0</text><rect x=\"272\" y=\"184\" width=\"120\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"332\" y=\"203.66666666666666\" fill=\"#ffffff\" font-size=\"14\" text-anchor=\"middle\">0.8</text></svg>",
+    "blanks": [
+      "1",
+      "0",
+      "9"
+    ],
+    "blankLabels": [
+      "33",
+      "34",
+      "35"
+    ],
+    "explanation": "拉氏指數以基期（70 年）用量為權數。\n70 年費用：$7.6 \\times 45 + 49 \\times 5 + 36 \\times 0.5 + 5.6 \\times 4 + 4.7 \\times 3 + 25 \\times 0.8 = 661.5$。\n76 年費用：$16 \\times 45 + 97 \\times 5 + 74 \\times 0.5 + 15 \\times 4 + 13 \\times 3 + 54 \\times 0.8 = 1384.2$。\n$\\dfrac{1384.2}{661.5} \\approx 2.0925$，高出約 $109.25\\%$，四捨五入為 109%。"
   }
 ]
