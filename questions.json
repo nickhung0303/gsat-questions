@@ -287098,5 +287098,384 @@
       "R 的 z 坐標"
     ],
     "explanation": "入射方向 $\\overrightarrow{PO} = (-1, -2, -1)$，在 $xy$ 平面反射後 $z$ 分量變號：$(-1, -2, 1)$。\n$\\overline{OR} = 2\\overline{PO}$，$R = 2(-1, -2, 1) = (-2, -4, 2)$。"
+  },
+  {
+    "id": "83-gsat-math-01",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "points": 5,
+    "question": "1. 設 $a = \\sqrt{7 + \\sqrt{47}}$，則 $a$ 在那兩個連續整數之間？",
+    "options": [
+      "0 與 1",
+      "1 與 2",
+      "2 與 3",
+      "3 與 4",
+      "4 與 5"
+    ],
+    "answerIndex": 3,
+    "explanation": "$6 < \\sqrt{47} < 7$，所以 $13 < 7 + \\sqrt{47} < 14$，$\\sqrt{9} < \\sqrt{13} < a < \\sqrt{14} < \\sqrt{16}$，即 $3 < a < 4$。\n\n故選 (D)"
+  },
+  {
+    "id": "83-gsat-math-02",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "points": 5,
+    "question": "2. 設直線 L 的方程式為 $\\dfrac{x - 2}{3} = \\dfrac{y + 1}{-1} = \\dfrac{z - 1}{2}$，則下列那一個平面與 L 平行？",
+    "options": [
+      "$2x - y + z = 1$",
+      "$x + y - z = 2$",
+      "$3x - y + 2z = 1$",
+      "$3x + 2y + z = 2$",
+      "$x - 3y + z = 1$"
+    ],
+    "answerIndex": 1,
+    "explanation": "L 的方向向量 $(3, -1, 2)$，平面與 L 平行需法向量與它垂直，且 L 上的點 $(2, -1, 1)$ 不在平面上。\n(A) $6 + 1 + 2 = 9$；(B) $3 - 1 - 2 = 0$；(C) $9 + 1 + 4 = 14$；(D) $9 - 2 + 2 = 9$；(E) $3 + 3 + 2 = 8$。\n只有 (B) 的法向量垂直；$(2, -1, 1)$ 代入 (B) 得 $2 - 1 - 1 = 0 \\ne 2$，L 不在平面上，確實平行。\n\n故選 (B)"
+  },
+  {
+    "id": "83-gsat-math-03",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "points": 5,
+    "question": "3. 同時擲兩枚均勻的硬幣，連續擲兩次，問至少有一次出現一正面一反面的機率為多少？",
+    "options": [
+      "0",
+      "$\\dfrac14$",
+      "$\\dfrac12$",
+      "$\\dfrac34$",
+      "1"
+    ],
+    "answerIndex": 3,
+    "explanation": "擲一次兩枚硬幣，出現一正一反的機率為 $\\dfrac24 = \\dfrac12$。兩次都不是一正一反的機率 $\\dfrac14$，所求 $1 - \\dfrac14 = \\dfrac34$。\n\n故選 (D)"
+  },
+  {
+    "id": "83-gsat-math-04",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "points": 5,
+    "question": "4. 設圖 1 中，A、B、C 三點共線，D、E、F 三點共線。利用這六點的 3 個點作頂點所形成的三角形共有多少個？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/83-gsat-math-04.png\" alt=\"圖1 兩條平行線，上線有 A、B、C 三點，下線有 D、E、F 三點\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "9",
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "answerIndex": 3,
+    "explanation": "任取 3 點有 $C^6_3 = 20$ 種，扣掉三點共線的 ABC、DEF 兩種，共 18 個三角形。\n\n故選 (D)"
+  },
+  {
+    "id": "83-gsat-math-05",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "points": 5,
+    "question": "5. 甲、乙、丙三位同學參加推薦甄選學科能力測驗，五科的成績如表一所示。設 S甲、S乙、S丙 分別代表甲、乙、丙三位同學五科成績的標準差。請仔細觀察表中數據，判斷下列那一選項表示 S甲、S乙、S丙 的大小關係？",
+    "svg": "<svg viewBox=\"0 0 344 128\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:412.8px;height:auto;display:block;\"><rect x=\"2\" y=\"4\" width=\"60\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"32\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">學生</text><rect x=\"62\" y=\"4\" width=\"56\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"90\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">社會</text><rect x=\"118\" y=\"4\" width=\"56\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"146\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">國文</text><rect x=\"174\" y=\"4\" width=\"56\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"202\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">自然</text><rect x=\"230\" y=\"4\" width=\"56\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"258\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">英文</text><rect x=\"286\" y=\"4\" width=\"56\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"314\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">數學</text><rect x=\"2\" y=\"34\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"32\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">甲</text><rect x=\"62\" y=\"34\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"90\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">100</text><rect x=\"118\" y=\"34\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"146\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">70</text><rect x=\"174\" y=\"34\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"202\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">80</text><rect x=\"230\" y=\"34\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"258\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">60</text><rect x=\"286\" y=\"34\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"314\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">50</text><rect x=\"2\" y=\"64\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"32\" y=\"84\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">乙</text><rect x=\"62\" y=\"64\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"90\" y=\"84\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">90</text><rect x=\"118\" y=\"64\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"146\" y=\"84\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">60</text><rect x=\"174\" y=\"64\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"202\" y=\"84\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">70</text><rect x=\"230\" y=\"64\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"258\" y=\"84\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">50</text><rect x=\"286\" y=\"64\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"314\" y=\"84\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">40</text><rect x=\"2\" y=\"94\" width=\"60\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"32\" y=\"114\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">丙</text><rect x=\"62\" y=\"94\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"90\" y=\"114\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">80</text><rect x=\"118\" y=\"94\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"146\" y=\"114\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">56</text><rect x=\"174\" y=\"94\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"202\" y=\"114\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">64</text><rect x=\"230\" y=\"94\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"258\" y=\"114\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">48</text><rect x=\"286\" y=\"94\" width=\"56\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"314\" y=\"114\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">40</text></svg>",
+    "options": [
+      "S甲 > S丙 > S乙",
+      "S丙 > S甲 = S乙",
+      "S甲 > S丙 = S乙",
+      "S乙 > S甲 = S丙",
+      "S甲 = S乙 > S丙"
+    ],
+    "answerIndex": 4,
+    "explanation": "乙的每科都比甲少 10 分，平移不改變標準差，S乙 = S甲。\n丙的每科都是甲的 0.8 倍，標準差也變成 0.8 倍，S丙 = 0.8 S甲 < S甲。\n\n故選 (E)"
+  },
+  {
+    "id": "83-gsat-math-06",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "points": 5,
+    "question": "6. 若 $x = \\dfrac{\\sqrt[3]{88.3}}{\\sqrt{2.56}}$，則下列那一個敘述是正確的？（可用查表法）",
+    "options": [
+      "$2.8 < x < 2.9$",
+      "$2.7 < x < 2.8$",
+      "$2.6 < x < 2.7$",
+      "$2.5 < x < 2.6$",
+      "$2.4 < x < 2.5$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\sqrt{2.56} = 1.6$。$\\log 88.3 \\approx 1.9460$，$\\log \\sqrt[3]{88.3} \\approx 0.6487$，$\\sqrt[3]{88.3} \\approx 4.45$（驗算 $4.45^3 \\approx 88.1$）。\n$x \\approx \\dfrac{4.45}{1.6} \\approx 2.78$。\n\n故選 (B)"
+  },
+  {
+    "id": "83-gsat-math-07",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "points": 5,
+    "question": "7. 武林高手上官琴魔，幸獲至寶「斷腸一弦琴」。如圖 2 實線部分，琴身為一圓弧，琴弦 $\\overline{AB}$ 長為 1.6 尺。今欲增其威力，需加一長為 1.2 尺的平行琴弦，乃在 P 及 Q 點鑽孔，加裝琴弦 $\\overline{PQ}$。若知圓心在 O 點，半徑為 1 尺，敢問少(女)俠 $\\angle AOP$ 大小若干？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/83-gsat-math-07.png\" alt=\"圖2 以 O 為圓心、半徑 1 的圓弧，弦 AB 與弦 PQ 互相平行，PQ 較短、較靠近圓弧\" style=\"width:100%;max-width:180px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "$13^\\circ < \\angle AOP \\le 14^\\circ$",
+      "$14^\\circ < \\angle AOP \\le 15^\\circ$",
+      "$15^\\circ < \\angle AOP \\le 16^\\circ$",
+      "$16^\\circ < \\angle AOP \\le 17^\\circ$",
+      "$17^\\circ < \\angle AOP \\le 18^\\circ$"
+    ],
+    "answerIndex": 3,
+    "explanation": "弦 $\\overline{AB}$ 半長 0.8，弦心距 0.6；弦 $\\overline{PQ}$ 半長 0.6，弦心距 0.8。\n以 O 為原點、弦為鉛直方向，$A = (0.6, -0.8)$，$P = (0.8, -0.6)$。\n$\\cos\\angle AOP = 0.6 \\times 0.8 + 0.8 \\times 0.6 = 0.96$，$\\angle AOP \\approx 16.26^\\circ$（也可看成 $53.13^\\circ - 36.87^\\circ$）。\n\n故選 (D)"
+  },
+  {
+    "id": "83-gsat-math-08",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "8. 若函數 $f(x) = ax^2 + bx + c$ 的圖形如圖 3，則下列各數那些為負數？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/83-gsat-math-08.png\" alt=\"圖3 開口向上的拋物線，與 x 軸交於 (−2, 0) 與 (1/2, 0)\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "$b^2 - 4ac$",
+      "$a - b + c$"
+    ],
+    "answerIndices": [
+      2,
+      4
+    ],
+    "explanation": "開口向上，$a > 0$。兩根 $-2$、$\\dfrac12$，頂點 $x = -\\dfrac{b}{2a} = -\\dfrac34 < 0$，所以 $b > 0$。\n$c = f(0)$，0 在兩根之間，$c < 0$。兩相異實根，$b^2 - 4ac > 0$。\n$a - b + c = f(-1)$，$-1$ 在兩根之間，為負。\n\n故選 (C)(E)"
+  },
+  {
+    "id": "83-gsat-math-09",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "9. 下列有關空間的敘述，那些是正確的？",
+    "options": [
+      "過已知直線外一點，「恰有」一平面與此直線垂直",
+      "過已知直線外一點，「恰有」一平面與此直線平行",
+      "過已知平面外一點，「恰有」一直線與此平面平行",
+      "過已知平面外一點，「恰有」一平面與此平面垂直",
+      "過已知平面外一點，「恰有」一平面與此平面平行"
+    ],
+    "answerIndices": [
+      0,
+      4
+    ],
+    "explanation": "(A) 以直線方向為法向量、過該點，平面唯一，對。\n(B) 過該點且與直線平行的平面有無限多個（繞著過該點的平行線旋轉），錯。\n(C) 過該點、與平面平行的直線有無限多條（都在過該點的平行平面上），錯。\n(D) 過該點、與平面垂直的平面有無限多個（都含過該點的垂線），錯。\n(E) 過該點、與平面平行的平面唯一，對。\n\n故選 (A)(E)"
+  },
+  {
+    "id": "83-gsat-math-10",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "10. 下列那些方程式的部分圖形「不可能」出現在圖 4 中？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/83-gsat-math-10.png\" alt=\"圖4 多條曲線：一條通過 (0, 1) 的遞減指數曲線；一條以 y 軸為漸近線、通過 (1, 0) 的遞增對數曲線；一條頂點在 y 軸左側、開口向下的拋物線；一條夾在兩條鉛直線（約 x = ±1.57）之間、由下往上的遞增曲線\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "$y = \\left(\\dfrac12\\right)^x$",
+      "$y = \\log_2 x$",
+      "$y = \\cot x$",
+      "$5x^2 + 4x - 6y - 3 = 0$",
+      "$x^2 - y^2 + 4x - 6y - 10 = 0$"
+    ],
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "圖中有：過 $(0, 1)$ 的遞減曲線，即 $y = \\left(\\dfrac12\\right)^x$；以 $y$ 軸為漸近線、過 $(1, 0)$ 的遞增曲線，即 $y = \\log_2 x$；夾在兩條鉛直線（約 $x = \\pm\\dfrac{\\pi}{2}$）之間的遞增曲線，形狀像 $y = \\tan x$；以及一條開口向下的拋物線。\n(C) $y = \\cot x$ 在每一段都遞減，且在 $x = 0$ 有漸近線，圖中沒有。\n(D) $y = \\dfrac{5x^2 + 4x - 3}{6}$ 開口向上，圖中的拋物線開口向下，沒有。\n(E) 配方為 $(x + 2)^2 - (y + 3)^2 = 5$，是中心 $(-2, -3)$、漸近線斜率 $\\pm1$ 的雙曲線，圖中沒有。\n\n故選 (C)(D)(E)"
+  },
+  {
+    "id": "83-gsat-math-A",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "填充 1. 函數 $y = 4^x$ 與 $y = 2^{3x+2}$ 的圖形之交點坐標為 (A)。（分數請寫成 a/b）",
+    "blanks": [
+      "-2",
+      "1/16"
+    ],
+    "blankLabels": [
+      "x 坐標",
+      "y 坐標"
+    ],
+    "explanation": "$4^x = 2^{2x} = 2^{3x+2}$，$2x = 3x + 2$，$x = -2$，$y = 4^{-2} = \\dfrac{1}{16}$。交點 $\\left(-2, \\dfrac{1}{16}\\right)$。"
+  },
+  {
+    "id": "83-gsat-math-B",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "填充 2. 一皮球自離地面 10 公尺高處落下。首次反彈高度為 $\\dfrac{10}{3}$ 公尺，此後每次反彈高度為其前次反彈高度的 $\\dfrac13$，則此球到完全靜止前，所經過路徑的總長度為 (B) 公尺。",
+    "blanks": [
+      "20"
+    ],
+    "blankLabels": [
+      "總長度"
+    ],
+    "explanation": "第一次落下 10 公尺；之後每次反彈都上去再下來：$2\\left(\\dfrac{10}{3} + \\dfrac{10}{9} + \\cdots\\right) = 2 \\cdot \\dfrac{10/3}{1 - 1/3} = 10$。\n總長 $10 + 10 = 20$ 公尺。"
+  },
+  {
+    "id": "83-gsat-math-C",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "填充 3. 平面上四點 $A(-1, 2)$，$B(4, 2)$，$C(2, -1)$ 和 $O(0, 0)$。過 B 點作直線 OC 的平行線交直線 OA 於 D 點，則 D 點的坐標為 (C)。（分數請寫成 a/b）",
+    "blanks": [
+      "-8/3",
+      "16/3"
+    ],
+    "blankLabels": [
+      "x 坐標",
+      "y 坐標"
+    ],
+    "explanation": "直線 OA：$(x, y) = s(-1, 2)$；過 B 平行 OC：$(x, y) = (4, 2) + t(2, -1)$。\n$4 + 2t = -s$，$2 - t = 2s$，消去 $s$：$2 - t = -8 - 4t$，$t = -\\dfrac{10}{3}$。\n$D = \\left(4 - \\dfrac{20}{3}, 2 + \\dfrac{10}{3}\\right) = \\left(-\\dfrac83, \\dfrac{16}{3}\\right)$。"
+  },
+  {
+    "id": "83-gsat-math-D",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "填充 4. 已知 $A(1, 2)$ 與 $B(3, 4)$ 為兩定點，$P(x, y)$ 為直線 $x + 2y = 3$ 上一點。問 $\\overline{PA} = \\overline{PB}$ 時，P 的坐標為 (D)。",
+    "blanks": [
+      "7",
+      "-2"
+    ],
+    "blankLabels": [
+      "x 坐標",
+      "y 坐標"
+    ],
+    "explanation": "P 在 $\\overline{AB}$ 的中垂線上：過中點 $(2, 3)$、法向量 $(1, 1)$，即 $x + y = 5$。\n與 $x + 2y = 3$ 聯立：$y = -2$，$x = 7$。P 為 $(7, -2)$。"
+  },
+  {
+    "id": "83-gsat-math-E",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "填充 5. 若直線 $L: y = mx + 3$ 與圓 $x^2 + y^2 + 2x = 3$ 相切，則 $m =$ (E)。",
+    "selfGrade": true,
+    "blanks": [
+      "$-1 \\pm \\dfrac23\\sqrt6$"
+    ],
+    "blankLabels": [
+      "m"
+    ],
+    "explanation": "圓：$(x + 1)^2 + y^2 = 4$，圓心 $(-1, 0)$，半徑 2。\n圓心到 $mx - y + 3 = 0$ 的距離 $\\dfrac{|3 - m|}{\\sqrt{m^2 + 1}} = 2$，$(3 - m)^2 = 4(m^2 + 1)$，$3m^2 + 6m - 5 = 0$。\n$m = \\dfrac{-6 \\pm \\sqrt{96}}{6} = -1 \\pm \\dfrac{2\\sqrt6}{3}$。"
+  },
+  {
+    "id": "83-gsat-math-F",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "填充 6. 平面 $E: x + 3y + z = 1$ 與球面 $x^2 + y^2 + z^2 + 2x - 4y - 11 = 0$ 相交成一個圓。則此圓的面積為 (F)。",
+    "selfGrade": true,
+    "blanks": [
+      "$\\dfrac{160\\pi}{11}$"
+    ],
+    "blankLabels": [
+      "面積"
+    ],
+    "explanation": "球面：$(x + 1)^2 + (y - 2)^2 + z^2 = 16$，球心 $(-1, 2, 0)$，半徑 4。\n球心到 E 的距離 $\\dfrac{|-1 + 6 + 0 - 1|}{\\sqrt{11}} = \\dfrac{4}{\\sqrt{11}}$。\n截圓半徑平方 $16 - \\dfrac{16}{11} = \\dfrac{160}{11}$，面積 $\\dfrac{160\\pi}{11}$。"
+  },
+  {
+    "id": "83-gsat-math-G",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "填充 7. 設 L 為 $x - y + z = 1$ 與 $x + y - z = 1$ 兩平面的交線，則直線 L 上與點 $(1, 2, 3)$ 距離最近之點的坐標為 (G)。（分數請寫成 a/b）",
+    "blanks": [
+      "1",
+      "5/2",
+      "5/2"
+    ],
+    "blankLabels": [
+      "x 坐標",
+      "y 坐標",
+      "z 坐標"
+    ],
+    "acceptedBlanks": [
+      [
+        "1"
+      ],
+      [
+        "5/2",
+        "2.5"
+      ],
+      [
+        "5/2",
+        "2.5"
+      ]
+    ],
+    "explanation": "兩式相加得 $x = 1$，代回得 $y = z$。L：$(1, t, t)$。\n距離平方 $(t - 2)^2 + (t - 3)^2$ 在 $t = \\dfrac52$ 最小，最近點 $\\left(1, \\dfrac52, \\dfrac52\\right)$。"
+  },
+  {
+    "id": "83-gsat-math-H",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "填充 8. 每次用 20 根相同的火柴棒圍成一個三角形，共可圍成 (H) 種不全等的三角形。",
+    "blanks": [
+      "8"
+    ],
+    "blankLabels": [
+      "種數"
+    ],
+    "explanation": "設三邊 $a \\le b \\le c$，$a + b + c = 20$，$a + b > c$，所以 $c < 10$；又 $c \\ge \\dfrac{20}{3}$，$c = 7, 8, 9$。\n$c = 9$：$(2, 9), (3, 8), (4, 7), (5, 6)$ 共 4 種；$c = 8$：$(4, 8), (5, 7), (6, 6)$ 共 3 種；$c = 7$：$(6, 7)$ 1 種。共 8 種。"
+  },
+  {
+    "id": "83-gsat-math-I",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "填充 9. 若 $\\dfrac{3\\pi}{2} < \\theta < 2\\pi$ 且 $\\sin\\theta + \\cos\\theta = \\dfrac15$，則 $\\cos\\theta =$ (I)。（分數請寫成 a/b）",
+    "blanks": [
+      "4/5"
+    ],
+    "blankLabels": [
+      "cos θ"
+    ],
+    "acceptedBlanks": [
+      [
+        "4/5",
+        "0.8"
+      ]
+    ],
+    "explanation": "平方：$1 + 2\\sin\\theta\\cos\\theta = \\dfrac{1}{25}$，$\\sin\\theta\\cos\\theta = -\\dfrac{12}{25}$。$\\sin\\theta$、$\\cos\\theta$ 是 $t^2 - \\dfrac15 t - \\dfrac{12}{25} = 0$ 的兩根：$\\dfrac45$、$-\\dfrac35$。\n第四象限 $\\cos\\theta > 0$，所以 $\\cos\\theta = \\dfrac45$。"
+  },
+  {
+    "id": "83-gsat-math-J",
+    "examType": "學測",
+    "year": 83,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "填充 10. 已知 $p$ 為常數，若 $x^2 + px + 6$ 與 $x^3 + px + 6$ 的最低公倍式為四次式，則 $p =$ (J)。",
+    "blanks": [
+      "-7"
+    ],
+    "blankLabels": [
+      "p"
+    ],
+    "explanation": "兩式次數和為 5，最低公倍式為四次，表示最高公因式為一次，即有公共根 $r$。\n兩式相減：$r^3 - r^2 = 0$，$r = 0$ 或 1。$r = 0$ 代入得 $6 = 0$，不合；$r = 1$：$1 + p + 6 = 0$，$p = -7$。"
   }
 ]
