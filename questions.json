@@ -286349,5 +286349,389 @@
       "28"
     ],
     "explanation": "三個 $n$：1 種；恰兩個：$3 \\times 5 = 15$ 種；恰一個：$3 \\times 25 = 75$ 種；沒有：$125$ 種（共 216）。\n期望值 $= \\dfrac{3 \\cdot 1 + 2 \\cdot 15 + 1 \\cdot 75 - 125}{216} = -\\dfrac{17}{216}$ 元。"
+  },
+  {
+    "id": "85-gsat-math-01",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "points": 5,
+    "question": "1. $(40)^{255}$ 除以 13 的餘數為",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answerIndex": 0,
+    "explanation": "$40 = 3 \\times 13 + 1$，$40 \\equiv 1 \\pmod{13}$，所以 $40^{255} \\equiv 1^{255} = 1$。\n\n故選 (A)"
+  },
+  {
+    "id": "85-gsat-math-02",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "points": 5,
+    "question": "2. 坐標平面上點 $A(1, 2)$ 到直線 $L$ 的垂足是 $D(3, 2)$。問 $A$ 對於 $L$ 的對稱點是下列那一點？",
+    "options": [
+      "$(-2, 0)$",
+      "$(-1, 2)$",
+      "$(2, 0)$",
+      "$(2, 2)$",
+      "$(5, 2)$"
+    ],
+    "answerIndex": 4,
+    "explanation": "垂足 $D$ 是 $A$ 與對稱點 $A'$ 的中點：$A' = 2D - A = (6 - 1, 4 - 2) = (5, 2)$。\n\n故選 (E)"
+  },
+  {
+    "id": "85-gsat-math-03",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "points": 5,
+    "question": "3. 已知直線 $L_1$，$L_2$ 交於 $(1, 0, -1)$，且相互垂直，其中 $L_1: \\begin{cases} x = 1 + t \\\\ y = t \\\\ z = -1 \\end{cases}$，$t \\in \\mathbb{R}$；$L_2: \\begin{cases} x = 1 + t \\\\ y = -t \\\\ z = -1 - t \\end{cases}$，$t \\in \\mathbb{R}$。若以 $L_1$ 為軸將 $L_2$ 旋轉一圈得一平面，則此平面的方程式為何？",
+    "options": [
+      "$x = 1$",
+      "$y = 0$",
+      "$x + y - 1 = 0$",
+      "$x - y - z = 2$",
+      "$x + y - 3 = 0$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$L_2$ 垂直 $L_1$ 且交於 $(1, 0, -1)$，繞 $L_1$ 旋轉掃出的是過 $(1, 0, -1)$、以 $L_1$ 方向 $(1, 1, 0)$ 為法向量的平面：\n$(x - 1) + (y - 0) = 0$，即 $x + y - 1 = 0$。\n\n故選 (C)"
+  },
+  {
+    "id": "85-gsat-math-04",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "points": 5,
+    "question": "4. 設 $f(x)$ 為實係數三次多項式，且 $f(i) = 0$（$i = \\sqrt{-1}$），則函數 $y = f(x)$ 的圖形與 $X$ 軸有幾個交點？",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "因 $f(x)$ 的不同而異"
+    ],
+    "answerIndex": 1,
+    "explanation": "實係數多項式的虛根成對出現，$i$、$-i$ 都是根，剩下的第三個根必為實數。所以恰有一個實根，圖形與 $X$ 軸交於一點。\n\n故選 (B)"
+  },
+  {
+    "id": "85-gsat-math-05",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "points": 5,
+    "question": "5. 坐標平面上有一橢圓，已知其長軸平行 $Y$ 軸，短軸的一個頂點為 $(0, 4)$，且其中一焦點為 $(4, 0)$。問此橢圓長軸的長度為何？",
+    "options": [
+      "2",
+      "$2\\sqrt2$",
+      "6",
+      "$6\\sqrt2$",
+      "$8\\sqrt2$"
+    ],
+    "answerIndex": 4,
+    "explanation": "長軸鉛直，焦點在長軸上，所以中心的 $x$ 坐標為 4；短軸水平，短軸頂點與中心同高，所以中心的 $y$ 坐標為 4。中心 $(4, 4)$。\n$b = 4$（中心到短軸頂點），$c = 4$（中心到焦點），$a = \\sqrt{b^2 + c^2} = 4\\sqrt2$，長軸長 $8\\sqrt2$。\n\n故選 (E)"
+  },
+  {
+    "id": "85-gsat-math-06",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "points": 5,
+    "question": "6. 已知拋物線 $\\Gamma$ 的方程式為 $y = (x + 1)^2 + 1$，且直線 $y = 2x + 2$ 與 $\\Gamma$ 相切。設 $L$ 為斜率等於 2 的直線，若 $L$ 與 $\\Gamma$ 有兩個交點，則 $L$ 上任一點 P 的坐標 $(x, y)$ 滿足下列那個關係式？（參考圖 1）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/85-gsat-math-06.png\" alt=\"圖1 開口向上的拋物線 Γ 與切線 y = 2x + 2\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "$y > (x + 1)^2 + 1$",
+      "$y < (x + 1)^2 + 1$",
+      "$y = (x + 1)^2 + 1$",
+      "$y > 2x + 2$",
+      "$y < 2x + 2$"
+    ],
+    "answerIndex": 3,
+    "explanation": "斜率 2 的直線 $y = 2x + k$ 與 $\\Gamma$ 聯立：$x^2 + 2x + 2 = 2x + k$，$x^2 = k - 2$。有兩交點需 $k > 2$，即 $L$ 在切線上方，$L$ 上每一點都滿足 $y > 2x + 2$。\n(A)(B)(C) 只對 $L$ 的部分點成立。\n\n故選 (D)"
+  },
+  {
+    "id": "85-gsat-math-07",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "points": 5,
+    "question": "7. 已知下列五個圖形中有一個是 $y = -x(\\cos x)$ 的部分圖形，判斷那一個選項是該圖形？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/85-gsat-math-07.png\" alt=\"五個選項圖形：(A) 過原點遞增、左有極小右有極大；(B) 過原點遞減、左有極大右有極小；(C) 不是函數圖形的 S 形曲線；(D) 對稱於 y 軸、原點兩側各有一個向上的峰；(E) 對稱於 y 軸、原點兩側各有一個向下的谷\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "圖 (A)",
+      "圖 (B)",
+      "圖 (C)",
+      "圖 (D)",
+      "圖 (E)"
+    ],
+    "answerIndex": 1,
+    "explanation": "$-x\\cos x$ 是奇函數，圖形對稱於原點，排除 (D)(E)；(C) 不是函數圖形。\n$x$ 很小時 $-x\\cos x \\approx -x$，圖形以遞減的方式通過原點：$x$ 稍大於 0 時函數值為負，稍小於 0 時為正。符合 (B)。\n\n故選 (B)"
+  },
+  {
+    "id": "85-gsat-math-08",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "points": 5,
+    "question": "8. 設想地球是個圓球體，已知沿著赤道，經度 10 度間的距離是 1113 公里，那麼沿北緯 $20^\\circ$ 線，經度 10 度間的距離最接近下面那個數值？（參考圖 2）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/85-gsat-math-08.png\" alt=\"圖2 地球儀：赤道上 A、B 兩點弧長 1113 公里，北緯 20 度線上 C、D 兩點與 A、B 同經度，求 CD 弧長\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "1019",
+      "1027",
+      "1035",
+      "1046",
+      "1054"
+    ],
+    "answerIndex": 3,
+    "explanation": "北緯 $20^\\circ$ 的緯線圓半徑是赤道半徑的 $\\cos 20^\\circ$ 倍，同樣 $10^\\circ$ 經度差的弧長也是 $\\cos 20^\\circ$ 倍。\n$1113 \\times \\cos 20^\\circ \\approx 1113 \\times 0.9397 \\approx 1045.9$，最接近 1046。\n\n故選 (D)"
+  },
+  {
+    "id": "85-gsat-math-09",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "9. 設 $y = f(x)$ 及 $y = g(x)$ 的圖形都是拋物線，一個開口向上，一個開口向下，則 $y = f(x) + g(x)$ 的圖形可能出現下列那些情形？",
+    "options": [
+      "兩條拋物線",
+      "一條拋物線",
+      "一條直線",
+      "橢圓",
+      "雙曲線"
+    ],
+    "answerIndices": [
+      1,
+      2
+    ],
+    "explanation": "設 $f(x) = ax^2 + \\cdots$（$a > 0$），$g(x) = bx^2 + \\cdots$（$b < 0$）。$f + g$ 仍是 $x$ 的多項式，次數至多 2：\n$a + b \\ne 0$ 時是一條拋物線；$a + b = 0$ 時是一次或常數函數，圖形是一條直線。函數圖形不可能是兩條拋物線、橢圓或雙曲線。\n\n故選 (B)(C)"
+  },
+  {
+    "id": "85-gsat-math-10",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "10. 圖 3 為某年級國文、英文、歷史三科成績分佈情形的直方圖。根據該圖，下列那些推論是合理的？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/85-gsat-math-10.png\" alt=\"圖3 三科成績直方圖：國文集中在 60 到 90 分；英文從 0 到 100 分散布很廣、偏高分；歷史集中在 20 到 50 分\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "歷史的平均分數比國文的平均分數低",
+      "歷史的平均分數最低",
+      "英文的標準差比國文的標準差小",
+      "英文的標準差最大",
+      "「國文與歷史之相關係數」比「國文與英文之相關係數」高"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "歷史集中在 30 到 40 分附近，國文集中在 70 到 80 分附近，英文分散但多在 50 分以上，所以歷史平均最低，(A)(B) 合理。\n英文分布最分散，標準差最大，(C) 錯、(D) 合理。\n直方圖只看得到各科自己的分布，看不出學生在兩科成績之間的對應，無法判斷相關係數，(E) 不合理。\n\n故選 (A)(B)(D)"
+  },
+  {
+    "id": "85-gsat-math-11",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "11. 某品牌之燈泡由 $A$ 廠及 $B$ 廠各生產 $30\\%$ 及 $70\\%$。$A$ 廠生產的產品中有 $1\\%$ 瑕疵品；$B$ 廠生產的產品中有 $5\\%$ 瑕疵品。某日退貨部門回收一件瑕疵品，則下列敘述那些是正確的？",
+    "options": [
+      "猜此瑕疵品是由 $A$ 廠製造的，猜對的機率較大",
+      "猜此瑕疵品是由 $B$ 廠製造的，猜對的機率較大",
+      "此瑕疵品由 $A$ 廠製造的機率為 $3/38$",
+      "此瑕疵品由 $A$ 廠製造的機率為 $30/10000$",
+      "此瑕疵品由 $B$ 廠製造的機率為 $350/10000$"
+    ],
+    "answerIndices": [
+      1,
+      2
+    ],
+    "explanation": "瑕疵且來自 A：$0.3 \\times 0.01 = 0.003$；瑕疵且來自 B：$0.7 \\times 0.05 = 0.035$。\n由貝氏定理，$P(A \\mid \\text{瑕疵}) = \\dfrac{0.003}{0.038} = \\dfrac{3}{38}$，$P(B \\mid \\text{瑕疵}) = \\dfrac{35}{38}$。猜 B 較可能猜對。\n(D)(E) 是「瑕疵且來自某廠」的機率，不是條件機率。\n\n故選 (B)(C)"
+  },
+  {
+    "id": "85-gsat-math-12",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "12. 設 $a > b > 1000$。令 $p = \\sqrt{\\log_7 a \\cdot \\log_7 b}$，$q = \\dfrac12(\\log_7 a + \\log_7 b)$，$r = \\log_7\\left(\\dfrac{a + b}{2}\\right)$，則下列敘述何者正確？",
+    "options": [
+      "$q = \\log_7\\sqrt{ab}$",
+      "$q > r$",
+      "$r < p < q$",
+      "$p < q < r$",
+      "$q < p < r$"
+    ],
+    "answerIndices": [
+      0,
+      3
+    ],
+    "explanation": "$q = \\dfrac12 \\log_7 (ab) = \\log_7 \\sqrt{ab}$，(A) 對。\n$\\log_7 a$、$\\log_7 b$ 是相異正數，算幾不等式得 $p < q$。\n$a \\ne b$ 時 $\\dfrac{a + b}{2} > \\sqrt{ab}$，$\\log_7$ 遞增，所以 $r > q$。因此 $p < q < r$。\n\n故選 (A)(D)"
+  },
+  {
+    "id": "85-gsat-math-13",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "13. 設 $y = f(x)$ 的圖形是兩條半線，其原點附近的部分圖形如圖 4。令 $h(x) = f(x) - f(x - 6)$，則 $h(x)$ 有下列那些性質？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/85-gsat-math-13.png\" alt=\"圖4 y = f(x) 由原點出發的兩條半線，分別通過 (−1, 1) 與 (2, 1)\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "有最小值 $-6$",
+      "有最小值 $-3$",
+      "有最小值 0",
+      "有最大值 3",
+      "有最大值 6"
+    ],
+    "answerIndices": [
+      0,
+      3
+    ],
+    "explanation": "$f(x) = -x$（$x \\le 0$），$f(x) = \\dfrac{x}{2}$（$x \\ge 0$）。\n$x \\le 0$：$h(x) = -x - (-(x - 6)) = -6$。\n$0 \\le x \\le 6$：$h(x) = \\dfrac{x}{2} + (x - 6) = \\dfrac{3x}{2} - 6$，由 $-6$ 增到 3。\n$x \\ge 6$：$h(x) = \\dfrac{x}{2} - \\dfrac{x - 6}{2} = 3$。\n最小值 $-6$，最大值 3。\n\n故選 (A)(D)"
+  },
+  {
+    "id": "85-gsat-math-14",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "14. 有一個 101 項的等差數列 $a_1, a_2, a_3, \\cdots, a_{101}$，其和為 0，且 $a_{71} = 71$。問下列選項那些正確？",
+    "options": [
+      "$a_1 + a_{101} > 0$",
+      "$a_2 + a_{100} < 0$",
+      "$a_3 + a_{99} = 0$",
+      "$a_{51} = 51$",
+      "$a_1 < 0$"
+    ],
+    "answerIndices": [
+      2,
+      4
+    ],
+    "explanation": "和 $= \\dfrac{101(a_1 + a_{101})}{2} = 0$，所以 $a_1 + a_{101} = 0$，且 $a_{51} = \\dfrac{a_1 + a_{101}}{2} = 0$。\n對稱的兩項和都等於 $2a_{51} = 0$，所以 (A)(B) 錯、(C) 對；(D) 錯。\n$a_{71} = a_{51} + 20d = 71$，$d > 0$，$a_1 = a_{51} - 50d < 0$，(E) 對。\n\n故選 (C)(E)"
+  },
+  {
+    "id": "85-gsat-math-15",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "15. 設 $D$ 點在 $\\triangle ABC$ 的 $\\overline{BC}$ 邊上，且 $\\triangle ABD$ 的面積 $= \\dfrac23 \\triangle ADC$ 的面積，若 $B$ 的坐標為 $(0, 5)$，$C$ 的坐標為 $(7, 0)$，則 $D$ 的坐標為 (A)。（分數請寫成 a/b）",
+    "blanks": [
+      "14/5",
+      "3"
+    ],
+    "blankLabels": [
+      "D 的 x 坐標",
+      "D 的 y 坐標"
+    ],
+    "acceptedBlanks": [
+      [
+        "14/5",
+        "2.8"
+      ],
+      [
+        "3"
+      ]
+    ],
+    "explanation": "兩三角形同高，面積比等於底邊比：$\\overline{BD} : \\overline{DC} = 2 : 3$。\n$D = B + \\dfrac25(C - B) = (0, 5) + \\dfrac25(7, -5) = \\left(\\dfrac{14}{5}, 3\\right)$。"
+  },
+  {
+    "id": "85-gsat-math-16",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "16. 圓心在原點的兩個同心圓，面積分別為 $75\\pi$ 和 $27\\pi$。設 $P$ 點在第一象限。若 $P$ 點到大圓、小圓、$X$ 軸的距離均相等，則 $P$ 點的坐標為 (B)。",
+    "selfGrade": true,
+    "blanks": [
+      "$\\left(3\\sqrt5, \\sqrt3\\right)$"
+    ],
+    "blankLabels": [
+      "P 的坐標"
+    ],
+    "explanation": "大圓半徑 $5\\sqrt3$，小圓半徑 $3\\sqrt3$。P 到兩圓等距，P 在兩圓之間且 $\\overline{OP} = \\dfrac{5\\sqrt3 + 3\\sqrt3}{2} = 4\\sqrt3$，到兩圓的距離都是 $\\sqrt3$。\nP 到 $X$ 軸的距離 $y = \\sqrt3$，$x = \\sqrt{48 - 3} = 3\\sqrt5$。P 為 $\\left(3\\sqrt5, \\sqrt3\\right)$。"
+  },
+  {
+    "id": "85-gsat-math-17",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "17. 圖 5 中，至少包含 $A$ 或 $B$ 兩點之一的長方形共有 (C) 個。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/85-gsat-math-17.png\" alt=\"圖5 三乘三的方格，A 在左下角那格，B 在右下角那格\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "blanks": [
+      "15"
+    ],
+    "blankLabels": [
+      "長方形個數"
+    ],
+    "explanation": "長方形由格線圍成。包含 A 所在格（最下列、最左行）：上邊有 3 種選法、右邊有 3 種，共 9 個；同理包含 B 的有 9 個。\n同時包含 A、B：左右必須跨滿三行，只有上邊可選，3 個。\n$9 + 9 - 3 = 15$ 個。"
+  },
+  {
+    "id": "85-gsat-math-18",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "18. 擲一均勻硬幣三次，每出現一個正面得 5 元，一個反面賠 2 元，則所得總額之期望值為 (D) 元。（分數請寫成 a/b）",
+    "blanks": [
+      "9/2"
+    ],
+    "blankLabels": [
+      "期望值"
+    ],
+    "acceptedBlanks": [
+      [
+        "9/2",
+        "4.5"
+      ]
+    ],
+    "explanation": "每次的期望值 $\\dfrac12 \\times 5 + \\dfrac12 \\times (-2) = \\dfrac32$，三次共 $\\dfrac92$ 元。"
+  },
+  {
+    "id": "85-gsat-math-19",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "19. 空間中三向量 $\\vec u = (u_1, u_2, u_3)$，$\\vec v = (v_1, v_2, v_3)$，$\\vec w = (w_1, w_2, w_3)$，所張平行六面體的體積為 $\\begin{vmatrix} u_1 & u_2 & u_3 \\\\ v_1 & v_2 & v_3 \\\\ w_1 & w_2 & w_3 \\end{vmatrix}$ 的絕對值。今已知 $\\vec a$，$\\vec b$，$\\vec c$ 三向量所張平行六面體的體積為 5，則 $2\\vec a + 3\\vec b$，$\\vec b$，$\\vec c$ 三向量所張平行六面體的體積為 (E)。",
+    "blanks": [
+      "10"
+    ],
+    "blankLabels": [
+      "體積"
+    ],
+    "explanation": "行列式第一列減去第二列的 3 倍，值不變：$\\det(2\\vec a + 3\\vec b, \\vec b, \\vec c) = \\det(2\\vec a, \\vec b, \\vec c) = 2\\det(\\vec a, \\vec b, \\vec c)$。\n體積 $= 2 \\times 5 = 10$。"
+  },
+  {
+    "id": "85-gsat-math-20",
+    "examType": "學測",
+    "year": 85,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "20. 學校蓋了一棟正四面體的玻璃溫室（如圖 6）。今欲將一鋼柱橫架在室中，作為吊花的橫樑。其兩端分別固定在兩面牆 $ABC$ 和 $ACD$ 的重心 $E$，$F$ 處。生物老師要先知道這個鋼柱多長，才能請工人製作。雖然 $\\overline{BD}$ 的長度很容易量出，卻很難爬到 $E$，$F$ 點測量 $\\overline{EF}$ 長。這位同學在紙上劃出圖 6，算出 $\\overline{EF} : \\overline{BD}$ 就解決了問題。問 $\\overline{EF} : \\overline{BD} =$ (F)。（分數請寫成 a/b）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/85-gsat-math-20.png\" alt=\"圖6 正四面體 ABCD，E、F 分別為面 ABC、ACD 的重心，以虛線相連\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "blanks": [
+      "1/3"
+    ],
+    "blankLabels": [
+      "EF : BD"
+    ],
+    "explanation": "$E = \\dfrac{A + B + C}{3}$，$F = \\dfrac{A + C + D}{3}$，$\\overrightarrow{EF} = \\dfrac{D - B}{3} = \\dfrac13\\overrightarrow{BD}$。\n所以 $\\overline{EF} : \\overline{BD} = \\dfrac13$（與是否為正四面體無關）。"
   }
 ]
