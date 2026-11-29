@@ -285189,5 +285189,401 @@
       "36"
     ],
     "explanation": "以港口為原點，$A(27, 8)$、$B(2, 3)$。原航向 $\\overrightarrow{AB} = (-25, -5)$，新航向 $\\overrightarrow{BO} = (-2, -3)$。\n$\\cos\\theta = \\dfrac{50 + 15}{\\sqrt{650}\\sqrt{13}} = \\dfrac{65}{65\\sqrt2} = \\dfrac1{\\sqrt2}$，$\\theta = 45^\\circ$。由 $(-25, -5)$ 轉到 $(-2, -3)$ 是逆時針（向左）轉，左轉 45 度。"
+  },
+  {
+    "id": "88-gsat-math-01",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "points": 5,
+    "question": "1. 下列何者是 $2^{100}$ 除以 10 的餘數？",
+    "options": [
+      "0",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answerIndex": 3,
+    "explanation": "$2^n$ 的個位數依 2, 4, 8, 6 循環，週期 4。$100$ 是 4 的倍數，個位數為 6。\n\n故選 (D)"
+  },
+  {
+    "id": "88-gsat-math-02",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "points": 5,
+    "question": "2. 下列五個數中，何者為最小？",
+    "options": [
+      "$2^{\\frac13}$",
+      "$\\left(\\dfrac18\\right)^{-2}$",
+      "$2^{-\\frac14}$",
+      "$\\left(\\dfrac12\\right)^{\\frac12}$",
+      "$8^{-\\frac13}$"
+    ],
+    "answerIndex": 4,
+    "explanation": "都化成 2 的次方：$2^{\\frac13}$、$2^6$、$2^{-\\frac14}$、$2^{-\\frac12}$、$2^{-1}$。指數最小的是 $-1$，即 $8^{-\\frac13} = \\dfrac12$。\n\n故選 (E)"
+  },
+  {
+    "id": "88-gsat-math-03",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "points": 5,
+    "question": "3. 圖一為一正立方體，A, B, C 分別為所在的邊之中點，通過 A, B, C 三點的平面與此立方體表面相截，問下列何者為其截痕的形狀？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/88-gsat-math-03.png\" alt=\"圖一 正立方體：A、C 分別在上底面左右兩條前後向稜的中點，B 在前方左側直立稜的中點\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "直角三角形",
+      "非直角的三角形",
+      "正方形",
+      "非正方形的長方形",
+      "六邊形"
+    ],
+    "answerIndex": 3,
+    "explanation": "設邊長為 2。A、C 是上底面左右兩條前後向稜的中點，$\\overline{AC}$ 平行於前方的上稜，長 2；B 是前方左側直立稜的中點。\n截面含 $\\overline{AC}$，又過 B，所以它與前表面的交線也平行於 $\\overline{AC}$（過 B 的水平線）。截痕是以這兩條平行線段為對邊的四邊形，另一組邊（如 A 到 B）垂直於 $\\overline{AC}$，長 $\\sqrt{1^2 + 1^2} = \\sqrt2$。\n截痕為 $2 \\times \\sqrt2$ 的長方形，不是正方形。\n\n故選 (D)"
+  },
+  {
+    "id": "88-gsat-math-04",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "4. 設 $\\triangle ABC$ 的三頂點 A, B, C 所對邊的邊長分別為 $a, b, c$，$\\overline{AH}$ 為高，則 $\\overline{AH}$ 之長為",
+    "options": [
+      "$b\\sin B$",
+      "$c\\sin C$",
+      "$b\\sin C$",
+      "$c\\sin B$",
+      "$a\\sin A$"
+    ],
+    "answerIndices": [
+      2,
+      3
+    ],
+    "explanation": "$H$ 在 $\\overline{BC}$ 上，$\\triangle ABH$ 中 $\\overline{AH} = c\\sin B$；$\\triangle ACH$ 中 $\\overline{AH} = b\\sin C$。\n\n故選 (C)(D)"
+  },
+  {
+    "id": "88-gsat-math-05",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "5. 試選出正確的選項：",
+    "options": [
+      "$0.3\\overline{43}$ 不是有理數",
+      "$0.\\overline{34} > \\dfrac13$",
+      "$0.\\overline{34} > 0.343$",
+      "$0.\\overline{34} < 0.35$",
+      "$0.\\overline{34} = 0.3\\overline{43}$"
+    ],
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "循環小數都是有理數，(A) 錯。$0.\\overline{34} = 0.343434\\cdots$，大於 $0.3333\\cdots$、大於 $0.343$、小於 $0.35$；而 $0.3\\overline{43} = 0.3434\\cdots$ 與它相同。\n\n故選 (B)(C)(D)(E)"
+  },
+  {
+    "id": "88-gsat-math-06",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "6. 三次方程式 $x^3 + x^2 - 2x - 1 = 0$ 在下列那些連續整數之間有根？",
+    "options": [
+      "−2 與 −1 之間",
+      "−1 與 0 之間",
+      "0 與 1 之間",
+      "1 與 2 之間",
+      "2 與 3 之間"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "$f(-2) = -1$，$f(-1) = 1$，$f(0) = -1$，$f(1) = -1$，$f(2) = 7$，$f(3) = 29$。\n變號發生在 $(-2, -1)$、$(-1, 0)$、$(1, 2)$，三個實根都找到了。\n\n故選 (A)(B)(D)"
+  },
+  {
+    "id": "88-gsat-math-07",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "7. 關於橢圓 $\\Gamma$：$\\sqrt{(x - 1)^2 + (y - 2)^2} + \\sqrt{(x + 1)^2 + (y + 2)^2} = 6$，下列何者為真？",
+    "options": [
+      "$(0, 0)$ 是 $\\Gamma$ 的中心",
+      "$(1, 2)$、$(-1, -2)$ 為 $\\Gamma$ 的焦點",
+      "$\\Gamma$ 的短軸為 4",
+      "$\\Gamma$ 對稱於直線 $x = y$",
+      "$\\Gamma$ 對稱於 $(1, 2)$ 與 $(-1, -2)$ 的連線"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "由定義，焦點為 $(1, 2)$、$(-1, -2)$，中心為兩者中點 $(0, 0)$。$2a = 6$，$c = \\sqrt5$，$b = \\sqrt{9 - 5} = 2$，短軸長 4。\n橢圓對稱於焦點連線 $y = 2x$ 及其過中心的垂線，不對稱於 $x = y$。\n\n故選 (A)(B)(C)(E)"
+  },
+  {
+    "id": "88-gsat-math-08",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "8. 下列各選項中的行列式，那些與行列式 $\\begin{vmatrix} a_1 & a_2 & a_3 \\\\ b_1 & b_2 & b_3 \\\\ c_1 & c_2 & c_3 \\end{vmatrix}$ 相等？",
+    "options": [
+      "$\\begin{vmatrix} a_1 & a_2 & a_3 \\\\ c_1 & c_2 & c_3 \\\\ b_1 & b_2 & b_3 \\end{vmatrix}$",
+      "$\\begin{vmatrix} a_1 & b_1 & c_1 \\\\ a_2 & b_2 & c_2 \\\\ a_3 & b_3 & c_3 \\end{vmatrix}$",
+      "$\\begin{vmatrix} a_1 & a_2 & a_3 \\\\ b_1 - c_1 & b_2 - c_2 & b_3 - c_3 \\\\ c_1 & c_2 & c_3 \\end{vmatrix}$",
+      "$\\begin{vmatrix} a_1 & a_2 & a_3 \\\\ b_1 c_1 & b_2 c_2 & b_3 c_3 \\\\ c_1 & c_2 & c_3 \\end{vmatrix}$",
+      "$\\begin{vmatrix} a_3 & a_2 & a_1 \\\\ b_3 & b_2 & b_1 \\\\ c_3 & c_2 & c_1 \\end{vmatrix}$"
+    ],
+    "answerIndices": [
+      1,
+      2
+    ],
+    "explanation": "(A) 第二、三列互換，值變號。(B) 轉置，值不變。(C) 第二列減去第三列，值不變。(D) 不是行列式的基本運算，一般不相等。(E) 第一、三行互換，值變號。\n\n故選 (B)(C)"
+  },
+  {
+    "id": "88-gsat-math-09",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "9. 測量一物件的長度 9 次，得其長（公尺）為\n2.43, 2.46, 2.41, 2.45, 2.44, 2.48, 2.46, 2.47, 2.45\n將上面的數據每一個都乘以 100，再減去 240 得一組新數據為\n3, 6, 1, 5, 4, 8, 6, 7, 5\n問下列選項，何者為真？",
+    "options": [
+      "新數據的算術平均數為 5",
+      "新數據的標準差為 2",
+      "原數據的算術平均數為 2.45",
+      "原數據的標準差為 0.2",
+      "原數據的中位數為 2.45"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "新數據和為 45，平均 5；離差平方和 $4 + 1 + 16 + 0 + 1 + 9 + 1 + 4 + 0 = 36$，標準差 $\\sqrt{\\dfrac{36}9} = 2$。\n原數據 $= \\dfrac{\\text{新} + 240}{100}$：平均 $2.45$，標準差 $\\dfrac2{100} = 0.02$（不是 0.2）。新數據排序 1, 3, 4, 5, 5, 6, 6, 7, 8，中位數 5，原數據中位數 2.45。\n\n故選 (A)(B)(C)(E)"
+  },
+  {
+    "id": "88-gsat-math-10",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "10. 圖二為一正立方體，試問下列何者為真？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/88-gsat-math-10.png\" alt=\"圖二 正立方體：下底面 A、B、C、D，上底面 E、F、G、H，E 在 A 正上方、F 在 B 正上方\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "$\\overrightarrow{EA} \\cdot \\overrightarrow{EG} = 0$",
+      "$\\overrightarrow{ED} \\cdot \\overrightarrow{EF} = 0$",
+      "$\\overrightarrow{EF} + \\overrightarrow{EH} = \\overrightarrow{AC}$",
+      "$\\overrightarrow{EC} \\cdot \\overrightarrow{AG} = 0$",
+      "$\\overrightarrow{EF} + \\overrightarrow{EA} + \\overrightarrow{EH} = \\overrightarrow{EC}$"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "設 $A(0,0,0)$、$B(1,0,0)$、$D(0,1,0)$、$E(0,0,1)$，則 $C(1,1,0)$、$F(1,0,1)$、$G(1,1,1)$、$H(0,1,1)$。\n(A) $(0,0,-1)\\cdot(1,1,0) = 0$。(B) $(0,1,-1)\\cdot(1,0,0) = 0$。(C) $(1,0,0) + (0,1,0) = (1,1,0) = \\overrightarrow{AC}$。\n(D) $(1,1,-1)\\cdot(1,1,1) = 1 \\ne 0$。(E) $(1,0,0) + (0,0,-1) + (0,1,0) = (1,1,-1) = \\overrightarrow{EC}$。\n\n故選 (A)(B)(C)(E)"
+  },
+  {
+    "id": "88-gsat-math-A",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "A. 一個正三角形的面積為 36，今截去三個角（如圖三），使成為正六邊形，此正六邊形的面積為 ⑪⑫。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/88-gsat-math-A.png\" alt=\"圖三 正三角形三邊各三等分，以虛線截去三個角，剩下正六邊形\" style=\"width:100%;max-width:160px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "blanks": [
+      "2",
+      "4"
+    ],
+    "blankLabels": [
+      "11",
+      "12"
+    ],
+    "explanation": "正六邊形的邊長為原三角形邊長的 $\\dfrac13$，截去的三個角都是邊長 $\\dfrac13$ 的小正三角形，各占原面積 $\\dfrac19$。六邊形面積 $= 36 \\times \\left(1 - \\dfrac39\\right) = 24$。"
+  },
+  {
+    "id": "88-gsat-math-B",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "B. 本金 100 元，年利率 6%，每半年複利一次，五年期滿，共得本利和為 ⑬⑭⑮ 元。（元以下四捨五入）",
+    "blanks": [
+      "1",
+      "3",
+      "4"
+    ],
+    "blankLabels": [
+      "13",
+      "14",
+      "15"
+    ],
+    "explanation": "每期利率 3%，共 10 期：$100 \\times 1.03^{10} \\approx 134.39$，約 134 元。"
+  },
+  {
+    "id": "88-gsat-math-C",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "C. 一位海盜欲將三件珠寶埋藏在一個島上的三個地方，海盜就以島上的一棵大王椰子樹為中心，由大王椰子樹向東走 12 步埋他的第一件珠寶；由大王椰子樹向東走 4 步，再往北走 $a$ 步埋他的第二件珠寶；最後由大王椰子樹向東走 $a$ 步，再往南走 8 步埋他的第三件珠寶。事隔多年之後，海盜僅記得 $a > 0$ 及埋藏珠寶的三個地方在同一直線上。那麼 $a =$ ⑯⑰。",
+    "blanks": [
+      "1",
+      "6"
+    ],
+    "blankLabels": [
+      "16",
+      "17"
+    ],
+    "explanation": "三點 $(12, 0)$、$(4, a)$、$(a, -8)$ 共線：$\\dfrac{a - 0}{4 - 12} = \\dfrac{-8 - 0}{a - 12}$，$a(a - 12) = 64$，$a^2 - 12a - 64 = 0$，$a = 16$（負根不合）。"
+  },
+  {
+    "id": "88-gsat-math-D",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "D. 設 $0 < \\theta < \\dfrac\\pi4$，且 $2 + \\sqrt3$ 為 $x^2 - (\\tan\\theta + \\cot\\theta)x + 1 = 0$ 的一根，則 $\\tan\\theta =$ ⑱ $- \\sqrt{⑲}$。",
+    "blanks": [
+      "2",
+      "3"
+    ],
+    "blankLabels": [
+      "18",
+      "19"
+    ],
+    "explanation": "兩根乘積為 1，另一根為 $\\dfrac1{2 + \\sqrt3} = 2 - \\sqrt3$。而 $\\tan\\theta$、$\\cot\\theta$ 正是此方程式的兩根（和為 $\\tan\\theta + \\cot\\theta$、積為 1）。$0 < \\theta < \\dfrac\\pi4$ 時 $\\tan\\theta < 1$，所以 $\\tan\\theta = 2 - \\sqrt3$。"
+  },
+  {
+    "id": "88-gsat-math-E",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "E. 有一輪子，半徑 50 公分，讓它在地上滾動 200 公分的長度，問輪子繞軸轉動 ⑳㉑㉒ 度。（度以下四捨五入）",
+    "blanks": [
+      "2",
+      "2",
+      "9"
+    ],
+    "blankLabels": [
+      "20",
+      "21",
+      "22"
+    ],
+    "explanation": "滾動長度等於轉過的弧長：$\\theta = \\dfrac{200}{50} = 4$ 弧度 $= 4 \\times \\dfrac{180^\\circ}\\pi \\approx 229.2^\\circ$，約 229 度。"
+  },
+  {
+    "id": "88-gsat-math-F",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "F. 在 $\\triangle ABC$ 中，已知 $\\angle C = 60^\\circ$，$\\overline{AC} = 3000$ 公尺，$\\overline{BC} = 2000$ 公尺，則 $\\angle A$ 為 ㉓㉔ 度。（度以下四捨五入）（參考資料：$\\sqrt3 \\approx 1.732$，$\\sqrt7 \\approx 2.646$，$\\sqrt{21} \\approx 4.583$）",
+    "blanks": [
+      "4",
+      "1"
+    ],
+    "blankLabels": [
+      "23",
+      "24"
+    ],
+    "explanation": "$\\overline{AB}^2 = 3000^2 + 2000^2 - 2 \\cdot 3000 \\cdot 2000 \\cdot \\dfrac12 = 7 \\times 10^6$，$\\overline{AB} = 1000\\sqrt7$。\n$\\sin A = \\dfrac{2000\\sin60^\\circ}{1000\\sqrt7} = \\dfrac{\\sqrt3}{\\sqrt7} = \\dfrac{\\sqrt{21}}7 \\approx 0.6547$，$A$ 為銳角（對邊 2000 不是最長邊），$A \\approx 40.9^\\circ$，約 41 度。"
+  },
+  {
+    "id": "88-gsat-math-G",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "G. 袋子裡有 3 個球，2 個球上標 1 元，1 個球上標 5 元。從袋中任取 2 個球，即可得到兩個球所標錢數的總和，則此玩法所得錢數的期望值是 $\\dfrac{㉕㉖}3$ 元。",
+    "blanks": [
+      "1",
+      "4"
+    ],
+    "blankLabels": [
+      "25",
+      "26"
+    ],
+    "explanation": "取到兩個 1 元的機率 $\\dfrac13$，得 2 元；取到 1 元與 5 元的機率 $\\dfrac23$，得 6 元。期望值 $= \\dfrac23 + 4 = \\dfrac{14}3$ 元。"
+  },
+  {
+    "id": "88-gsat-math-H",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "H. 有一片長方形牆壁，尺寸為 12×1（即：長 12 單位長，寬 1 單位長）。若有許多白色及咖啡色壁磚，白色壁磚尺寸為 2×1，咖啡色壁磚尺寸為 4×1，用這些壁磚貼滿此長方形，問可貼成幾種不同的圖案？㉗㉘ 種。",
+    "blanks": [
+      "1",
+      "3"
+    ],
+    "blankLabels": [
+      "27",
+      "28"
+    ],
+    "explanation": "設白磚 $x$ 塊、咖啡磚 $y$ 塊，$2x + 4y = 12$。\n$y = 0$：1 種；$y = 1, x = 4$：$C^5_1 = 5$ 種；$y = 2, x = 2$：$C^4_2 = 6$ 種；$y = 3, x = 0$：1 種。共 13 種。"
+  },
+  {
+    "id": "88-gsat-math-I",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "I. 擲 3 粒公正骰子，問恰好有兩粒點數相同的機率為 $\\dfrac{㉙㉚}{6^3}$。",
+    "blanks": [
+      "9",
+      "0"
+    ],
+    "blankLabels": [
+      "29",
+      "30"
+    ],
+    "explanation": "選哪兩粒相同 $C^3_2 = 3$，相同的點數 6 種，第三粒不同 5 種：$3 \\times 6 \\times 5 = 90$，機率 $\\dfrac{90}{6^3}$。"
+  },
+  {
+    "id": "88-gsat-math-J",
+    "examType": "學測",
+    "year": 88,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "J. 在空間中，連接點 $P(2, 1, 3)$ 與點 $Q(4, 5, 5)$ 的線段 $\\overline{PQ}$ 之垂直平分面為 ㉛$x$ + ㉜$y$ + ㉝$z = 13$。",
+    "blanks": [
+      "1",
+      "2",
+      "1"
+    ],
+    "blankLabels": [
+      "31",
+      "32",
+      "33"
+    ],
+    "explanation": "法向量 $\\overrightarrow{PQ} = (2, 4, 2) \\parallel (1, 2, 1)$，過中點 $(3, 3, 4)$：$x + 2y + z = 3 + 6 + 4 = 13$。"
   }
 ]
