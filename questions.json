@@ -223835,7 +223835,7 @@
       "向量 PR",
       "點 R"
     ],
-    "explanation": "• $\\overrightarrow{PQ} = (2 - 4,\\ 8 - (-4)) = (-2, 12)$。\n• 逆時鐘旋轉 $90^\\circ$：$(a, b) \\to (-b, a)$，得 $\\overrightarrow{PR} = (-12, -2)$。\n• $R = P + \\overrightarrow{PR} = (4 - 12,\\ -4 - 2) = (-8, -6)$。"
+    "explanation": "• 北極星 $P$ 在甲星軌跡起點 $(8, 0)$ 與終點 $(0, 0)$ 的中垂線 $x = 4$ 上，且 $\\overrightarrow{P(8,0)}$ 逆時鐘轉 $90^\\circ$ 後得到 $\\overrightarrow{P(0,0)}$。設 $P(4, k)$：$\\overrightarrow{P(8,0)} = (4, -k)$ 轉 $90^\\circ$ 為 $(k, 4)$，應等於 $\\overrightarrow{P(0,0)} = (-4, -k)$，所以 $k = -4$，$P(4, -4)$（即第 19 題的結果）。\n• $\\overrightarrow{PQ} = (2 - 4,\\ 8 - (-4)) = (-2, 12)$。\n• 逆時鐘旋轉 $90^\\circ$：$(a, b) \\to (-b, a)$，得 $\\overrightarrow{PR} = (-12, -2)$。\n• $R = P + \\overrightarrow{PR} = (4 - 12,\\ -4 - 2) = (-8, -6)$。"
   },
   {
     "id": "115-ast-ma-01",
@@ -229790,7 +229790,7 @@
       "14",
       "15"
     ],
-    "explanation": "$f(0) = 1$、$f(1) = 3$、$f(2) = 7$。二次多項式的二階差固定：差為 2、4，下一個差 6，$f(3) = 13$。\n$a_5 = 12 + 13 = 25$。"
+    "explanation": "由遞迴式 $f(n - 2) = a_n - a_{n-1}$：\n$f(0) = a_2 - a_1 = 1$，$f(1) = a_3 - a_2 = 3$，$f(2) = a_4 - a_3 = 7$。\n二次多項式在連續整數上的函數值，「差的差」（二階差）是固定的：\n• 一階差：$f(1) - f(0) = 2$，$f(2) - f(1) = 4$\n• 二階差：$4 - 2 = 2$，所以下一個一階差是 $4 + 2 = 6$，$f(3) = 7 + 6 = 13$。\n$a_5 = a_4 + f(3) = 12 + 13 = 25$。"
   },
   {
     "id": "106-gsat-math-B",
@@ -229836,7 +229836,7 @@
     "blankLabels": [
       "24"
     ],
-    "explanation": "$x = -1$ 代入：$-5 + a + 4 - a + 1 = 0$，所以 $5x^3 + (a + 4)x^2 + ax + 1 = (x + 1)(5x^2 + (a - 1)x + 1)$。\n二次式有理根 ⇔ 判別式 $(a - 1)^2 - 20 = m^2$ 為完全平方：$(a - 1 - m)(a - 1 + m) = 20$，兩因數同奇偶，只有 $2\\times10$，得 $a - 1 = 6$，$a = 7$。"
+    "explanation": "先找一個有理根。由有理根檢驗，有理根只可能是 $\\pm1$、$\\pm\\dfrac15$。試 $x = -1$：\n$$-5 + (a + 4) - a + 1 = 0$$\n不論 $a$ 為何都成立，所以 $x + 1$ 是因式。用綜合除法：\n$$5x^3 + (a + 4)x^2 + ax + 1 = (x + 1)\\big(5x^2 + (a - 1)x + 1\\big)$$\n其餘兩根也要是有理數，所以二次式的判別式 $(a - 1)^2 - 20$ 必須是完全平方數，設為 $m^2$（$m \\ge 0$ 整數）：\n$$(a - 1)^2 - m^2 = 20 \\;\\Rightarrow\\; (a - 1 - m)(a - 1 + m) = 20$$\n兩個因數的和 $2(a - 1)$ 是偶數，所以兩因數同奇偶；20 的分解中只有 $2 \\times 10$ 兩數都是偶數：$a - 1 - m = 2$，$a - 1 + m = 10$，得 $a - 1 = 6$，$a = 7$。\n（驗算：$5x^2 + 6x + 1 = (5x + 1)(x + 1)$，根都是有理數。）"
   },
   {
     "id": "106-gsat-math-D",
@@ -231912,7 +231912,7 @@
       "34",
       "35"
     ],
-    "explanation": "設底面中心為原點、邊長 $2a$、高 $h = \\dfrac25a$。相鄰兩斜面的法向量 $(h, 0, a)$、$(0, h, a)$：\n$$|\\cos| = \\frac{a^2}{h^2 + a^2} = \\frac{1}{\\frac{4}{25} + 1} = \\frac{25}{29}$$"
+    "explanation": "設底面正方形中心為原點，邊長 $2a$，金字塔高 $h$。\n斜面的坡度是斜面與底面夾角 $\\theta$ 的正切：從中心到底邊中點的距離是 $a$，所以 $\\tan\\theta = \\dfrac ha = \\dfrac25$，$h = \\dfrac25a$。\n頂點 $T(0, 0, h)$。含底邊 $x = a$ 的斜面通過 $T$ 與直線 $x = a, z = 0$，方程式為 $\\dfrac xa + \\dfrac zh = 1$，法向量 $\\left(\\dfrac1a, 0, \\dfrac1h\\right) \\parallel (h, 0, a)$。\n同理含底邊 $y = a$ 的相鄰斜面，法向量 $(0, h, a)$。\n兩平面夾角的餘弦（取絕對值）等於法向量夾角餘弦的絕對值：\n$$|\\cos| = \\frac{|0 + 0 + a^2|}{\\sqrt{h^2 + a^2}\\sqrt{h^2 + a^2}} = \\frac{a^2}{h^2 + a^2} = \\frac{1}{\\left(\\frac25\\right)^2 + 1} = \\frac{25}{29}$$"
   },
   {
     "id": "104-gsat-math-J",
@@ -233648,7 +233648,7 @@
       "253"
     ],
     "answerIndex": 1,
-    "explanation": "黃 $2a + 1$、綠 $2b + 1$，紅 $= 22 - 2(a + b) \\ge 1$，所以 $a + b \\le 10$（$a, b \\ge 0$）。\n非負整數解個數 $\\dbinom{12}{2} = 66$。\n\n故選 (B)"
+    "explanation": "黃、綠都是奇數顆，設黃 $= 2a + 1$、綠 $= 2b + 1$（$a, b \\ge 0$ 整數），紅 $= 24 - (2a + 1) - (2b + 1) = 22 - 2(a + b)$。\n紅色至少 1 顆：$22 - 2(a + b) \\ge 1$，因為左邊是偶數，其實就是 $\\ge 2$，即 $a + b \\le 10$。\n所以要數「$a + b \\le 10$ 的非負整數解」有幾組。引入 $c = 10 - (a + b) \\ge 0$，變成 $a + b + c = 10$ 的非負整數解，個數為\n$$H^3_{10} = C^{10 + 2}_{2} = C^{12}_2 = 66$$\n（或直接數：$a + b = 0, 1, \\ldots, 10$ 的解分別有 $1, 2, \\ldots, 11$ 組，共 $1 + 2 + \\cdots + 11 = 66$。）\n\n故選 (B)"
   },
   {
     "id": "102-gsat-math-06",
@@ -235648,7 +235648,7 @@
       "既非等差亦非等比數列"
     ],
     "answerIndex": 1,
-    "explanation": "取對數：$2b_{n+1} = 2b_n - \\dfrac12$，$b_{n+1} = b_n - \\dfrac14$，是公差 $-\\dfrac14$ 的等差數列。\n\n故選 (B)"
+    "explanation": "兩邊取常用對數（$a_n > 0$ 才能取對數）：\n$$\\log(a_{n+1})^2 = \\log\\frac{1}{\\sqrt{10}} + \\log(a_n)^2 \\;\\Rightarrow\\; 2b_{n+1} = -\\frac12 + 2b_n$$\n（$\\log\\dfrac{1}{\\sqrt{10}} = \\log10^{-\\frac12} = -\\dfrac12$。）\n所以 $b_{n+1} = b_n - \\dfrac14$，每一項都比前一項少 $\\dfrac14$，是公差 $-\\dfrac14$（負數）的等差數列。\n\n故選 (B)"
   },
   {
     "id": "100-gsat-math-04",
@@ -235806,7 +235806,7 @@
       3,
       4
     ],
-    "explanation": "$L$ 必通過圓盤 $x^2 + y^2 \\le 4$ 內一點。\n• (A) ✗：如 $y = 1$。\n• (B) ✗：如 $y = -1$。\n• (C) ✗：如 $y = 1.9$，與半徑 $\\sqrt3$ 的圓不相交。\n• (D) ✓：圓盤 $x^2 + y^2 \\le 4$ 整個在圓 $(x - 2)^2 + y^2 = 16$ 的內部（含邊界），過其中一點的直線必與大圓相交。\n• (E) ✓：圓盤也整個在橢圓內部（含邊界），同理。\n\n故選 (D)(E)"
+    "explanation": "$L$ 和圓 $C$ 相交，所以 $L$ 至少通過圓盤 $x^2 + y^2 \\le 4$ 裡的一點 $Q$。只要 $Q$ 一定在某個封閉圖形的「內部（含邊界）」，直線 $L$ 就一定會穿出去和那個圖形相交。\n• (A) ✗：例如 $L: y = 1$，與 $x$ 軸平行。\n• (B) ✗：例如 $L: y = -1$，而 $\\left(\\frac12\\right)^x > 0$ 永遠在 $x$ 軸上方。\n• (C) ✗：例如 $L: y = 1.9$，到原點距離 $1.9 > \\sqrt3$，不與此圓相交。\n• (D) ✓：圓盤內任一點 $Q(x, y)$ 到 $(2, 0)$ 的距離 $\\le \\overline{Q O} + 2 \\le 2 + 2 = 4$，所以 $Q$ 在半徑 4 的圓內（含邊界），$L$ 必與此圓相交。\n• (E) ✓：$x^2 + y^2 \\le 4$ 時 $\\dfrac{x^2}{9} + \\dfrac{y^2}{4} \\le \\dfrac{x^2}{4} + \\dfrac{y^2}{4} \\le 1$，$Q$ 在橢圓內（含邊界），$L$ 必與橢圓相交。\n\n故選 (D)(E)"
   },
   {
     "id": "100-gsat-math-12",
@@ -235868,7 +235868,7 @@
       "15",
       "16"
     ],
-    "explanation": "$a = 5(1 - r) = 7(1 - 3r)$，$r = \\dfrac18$，$a = \\dfrac{35}8$。所求 $\\dfrac{35/8}{1 - 1/4} = \\dfrac{35}6$。"
+    "explanation": "無窮等比級數和 $= \\dfrac{\\text{首項}}{1 - \\text{公比}}$：\n$$\\frac{a}{1 - r} = 5，\\quad \\frac{a}{1 - 3r} = 7$$\n所以 $a = 5(1 - r) = 7(1 - 3r)$，$5 - 5r = 7 - 21r$，$16r = 2$，$r = \\dfrac18$，$a = 5 \\cdot \\dfrac78 = \\dfrac{35}{8}$。\n（$|3r| = \\dfrac38 < 1$，級數確實收斂。）\n公比 $2r = \\dfrac14$ 的級數和：$\\dfrac{35/8}{1 - 1/4} = \\dfrac{35}{8} \\cdot \\dfrac43 = \\dfrac{35}{6}$。"
   },
   {
     "id": "100-gsat-math-B",
@@ -235949,7 +235949,7 @@
       "27",
       "28"
     ],
-    "explanation": "設目前質量 $a, b, c$，半年前 $2a, 3b, 4c$，一年前 $4a, 9b, 16c$：\n$a + 2b + c = 8$，$2a + 6b + 4c = 22$，$4a + 18b + 16c = 66$。\n解得 $a = 4$、$b = 1$、$c = 2$。"
+    "explanation": "設目前質量 $a, b, c$。每過半年 A、B、C 分別剩 $\\dfrac12, \\dfrac13, \\dfrac14$，往回推：半年前是 $2a, 3b, 4c$，一年前是 $4a, 9b, 16c$。\n輻射強度 $=$ A 的質量 $\\times 1$ $+$ B 的質量 $\\times 2$ $+$ C 的質量 $\\times 1$：\n① 目前：$a + 2b + c = 8$\n② 半年前：$2a + 6b + 4c = 22$，即 $a + 3b + 2c = 11$\n③ 一年前：$4a + 18b + 16c = 66$，即 $2a + 9b + 8c = 33$\n② − ①：$b + c = 3$。③ − 2×①：$5b + 6c = 17$。\n由 $b = 3 - c$：$15 - 5c + 6c = 17$，$c = 2$，$b = 1$，再代回 ①：$a = 8 - 2 - 2 = 4$。"
   },
   {
     "id": "100-gsat-math-F",
@@ -236009,7 +236009,7 @@
       "34",
       "35"
     ],
-    "explanation": "方向向量同時垂直 $H$ 的法向量 $(1, -1, 1)$ 與 $\\overrightarrow{OP} = (2, 1, 1)$：\n$(1, -1, 1)\\times(2, 1, 1) = (-2, 1, 3)$，取 $(2, -1, -3)$。"
+    "explanation": "$L$ 的方向向量 $\\vec v = (2, p, q)$ 要同時滿足兩個條件：\n① $L$ 在平面 $H$ 上，所以 $\\vec v$ 垂直 $H$ 的法向量 $(1, -1, 1)$：$2 - p + q = 0$。\n② $P$ 是 $L$ 上離原點最近的點，所以 $\\overrightarrow{OP} \\perp L$，即 $\\vec v \\perp (2, 1, 1)$：$4 + p + q = 0$。\n兩式相加：$6 + 2q = 0$，$q = -3$；代回得 $p = -1$。方向向量為 $(2, -1, -3)$。"
   },
   {
     "id": "100-ast-ma-01",
@@ -236661,7 +236661,7 @@
       "$l_1 < l_3 < l_2$"
     ],
     "answerIndex": 3,
-    "explanation": "• $l_1 = 10$。\n• $\\Gamma_2$：$\\dfrac{x^2}{50} + \\dfrac{y^2}{18} = 1$，$l_2 = 10\\sqrt2$。\n• $\\Gamma_3$：配方 $\\dfrac{(x - 5)^2}{25} + \\dfrac{y^2}9 = 1$，只是平移，$l_3 = 10$。\n\n故選 (D)"
+    "explanation": "• $\\Gamma_1$：$a = 5$，長軸長 $l_1 = 10$。\n• $\\Gamma_2$：兩邊除以 2 得 $\\dfrac{x^2}{50} + \\dfrac{y^2}{18} = 1$，$a = \\sqrt{50} = 5\\sqrt2$，$l_2 = 10\\sqrt2$。\n• $\\Gamma_3$：把 $x$ 的部分配方，$\\dfrac{x^2}{25} - \\dfrac{2x}{5} = \\dfrac{x^2 - 10x}{25} = \\dfrac{(x - 5)^2}{25} - 1$，所以方程式變成\n$$\\frac{(x - 5)^2}{25} + \\frac{y^2}{9} = 1$$\n只是 $\\Gamma_1$ 向右平移 5，$l_3 = 10$。\n所以 $l_1 = l_3 < l_2$。\n\n故選 (D)"
   },
   {
     "id": "99-gsat-math-08",
@@ -236703,7 +236703,7 @@
       0,
       4
     ],
-    "explanation": "• (A) ✓：奇數次實係數方程式必有實根。\n• (B) ✗：左邊恆正。\n• (C) ✗：令 $t = \\log_2x$，$t + \\dfrac1t = 1$ 判別式 $< 0$。\n• (D) ✗：$\\sin x \\le 1$、$\\cos2x \\le 1$，和最多 2。\n• (E) ✓：$4\\sin x + 3\\cos x$ 的最大值為 5 $\\ge \\dfrac92$。\n\n故選 (A)(E)"
+    "explanation": "• (A) ✓：三次實係數方程式必有實根（例如 $f(0) = -1 < 0$、$f(1) = 1 > 0$，0 與 1 之間有根）。\n• (B) ✗：$2^x > 0$、$2^{-x} > 0$，和恆正，不會等於 0。\n• (C) ✗：令 $t = \\log_2x$，則 $\\log_x2 = \\dfrac1t$，方程式為 $t + \\dfrac1t = 1$，即 $t^2 - t + 1 = 0$，判別式 $1 - 4 < 0$，無實數解。\n• (D) ✗：$\\sin x \\le 1$、$\\cos2x \\le 1$，左邊最大是 2，不可能等於 3。\n• (E) ✓：疊合 $4\\sin x + 3\\cos x = 5\\sin(x + \\varphi)$（$\\sqrt{4^2 + 3^2} = 5$），值域 $[-5, 5]$，而 $\\dfrac92$ 在範圍內。\n\n故選 (A)(E)"
   },
   {
     "id": "99-gsat-math-10",
@@ -236898,7 +236898,7 @@
       "26",
       "27"
     ],
-    "explanation": "兩根差的平方 $= a^2 - 4b = 49$。$\\overline{RS}^2 = a^2 - 4(b + 2) = 41$。"
+    "explanation": "設 $y = x^2 + ax + b$ 與 $x$ 軸交點的 $x$ 坐標為 $\\alpha, \\beta$，由根與係數：$\\alpha + \\beta = -a$，$\\alpha\\beta = b$。\n$$\\overline{PQ}^2 = (\\alpha - \\beta)^2 = (\\alpha + \\beta)^2 - 4\\alpha\\beta = a^2 - 4b = 49$$\n同理 $\\overline{RS}^2 = a^2 - 4(b + 2) = (a^2 - 4b) - 8 = 49 - 8 = 41$，$\\overline{RS} = \\sqrt{41}$。"
   },
   {
     "id": "99-gsat-math-G",
@@ -237840,7 +237840,7 @@
       "22",
       "23"
     ],
-    "explanation": "焦距 $\\dfrac18$：$\\left(x + \\dfrac34\\right)^2 = \\dfrac12(y - k)$，即 $y = 2\\left(x + \\dfrac34\\right)^2 + k$。\n與 $y = x^2$ 聯立：$x^2 + 3x + \\dfrac98 + k = 0$ 恰一解，判別式 $9 - 4\\left(\\dfrac98 + k\\right) = 0$，$k = \\dfrac98$。"
+    "explanation": "開口向上、頂點 $\\left(-\\dfrac34, k\\right)$、焦距 $c$ 的拋物線為 $\\left(x + \\dfrac34\\right)^2 = 4c(y - k)$。\n$c = \\dfrac18$，$4c = \\dfrac12$：$\\left(x + \\dfrac34\\right)^2 = \\dfrac12(y - k)$，即 $y = 2\\left(x + \\dfrac34\\right)^2 + k = 2x^2 + 3x + \\dfrac98 + k$。\n與 $y = x^2$ 聯立：$x^2 + 3x + \\dfrac98 + k = 0$。\n恰交於一點 ⇔ 此方程式恰有一解 ⇔ 判別式 $= 0$：$9 - 4\\left(\\dfrac98 + k\\right) = 0$，$\\dfrac92 - 4k = 0$，$k = \\dfrac98$。"
   },
   {
     "id": "98-gsat-math-F",
@@ -237858,7 +237858,7 @@
       "24",
       "25"
     ],
-    "explanation": "比率 $r$ 滿足 $r^5 = 0.75$。$\\log r = \\dfrac{\\log3 - 2\\log2 + 0}{5}$，即 $\\dfrac{0.4771 - 0.6020}{5} = -0.0250 = 0.9750 - 1$，$r \\approx 0.944$。\n每年至少減少 $1 - 0.944 = 5.6\\%$。"
+    "explanation": "設每年排放量變成前一年的 $r$ 倍，五年後 $r^5 = 0.75 = \\dfrac34$。取對數：\n$$5\\log r = \\log3 - \\log4 = 0.4771 - 2 \\times 0.3010 = -0.1249，\\quad \\log r \\approx -0.0250 = 0.9750 - 1$$\n查表 $\\log9.44 \\approx 0.9750$，所以 $r \\approx 0.944$。\n每年至少要減少 $1 - 0.944 = 0.056 = 5.6\\%$。"
   },
   {
     "id": "98-gsat-math-G",
@@ -237896,7 +237896,7 @@
       "29",
       "30"
     ],
-    "explanation": "橢圓 $\\overline{PF_1} + \\overline{PF_2} = 2a$；雙曲線 $|\\overline{PF_1} - \\overline{PF_2}| = 2b$（$b$ 為橢圓短半軸）。\n$\\overline{PF_1}\\cdot\\overline{PF_2} = \\dfrac{(2a)^2 - (2b)^2}4 = a^2 - b^2 = c^2 = 64$，$c = 8$，$\\overline{F_1F_2} = 16$。"
+    "explanation": "設 $\\overline{PF_1} = m$、$\\overline{PF_2} = n$，橢圓長半軸 $a$、短半軸 $b$、焦距 $c$（$a^2 = b^2 + c^2$）。\n• $P$ 在橢圓上：$m + n = 2a$。\n• $P$ 在雙曲線上，且雙曲線貫軸長等於橢圓短軸長 $2b$：$|m - n| = 2b$。\n利用 $(m + n)^2 - (m - n)^2 = 4mn$：\n$$mn = \\frac{(2a)^2 - (2b)^2}{4} = a^2 - b^2 = c^2$$\n所以 $c^2 = 64$，$c = 8$，$\\overline{F_1F_2} = 2c = 16$。"
   },
   {
     "id": "98-gsat-math-I",
@@ -238854,7 +238854,7 @@
       "31",
       "32"
     ],
-    "explanation": "三邊長 3、3、9。正立方體邊長 3，$E$ 垂直第三邊方向 $(3, -6, 6) \\parallel (1, -2, 2)$，且過 $(1, -2, 2)$：$x - 2y + 2z = 1 + 4 + 4 = 9$。"
+    "explanation": "與 $O$ 相鄰的三頂點給出長方體的三條邊：\n• $(2, 2, 1)$ 長 $\\sqrt{4 + 4 + 1} = 3$；$(2, -1, -2)$ 長 3；$(3, -6, 6)$ 長 $\\sqrt{9 + 36 + 36} = 9$。\n所以長方體是 $3 \\times 3 \\times 9$。要切出含 $O$ 的正立方體（邊長 3），截面必須垂直於長 9 的那條邊，並在離 $O$ 距離 3 的位置。\n• 長邊方向 $(3, -6, 6) \\parallel (1, -2, 2)$，作為平面的法向量。\n• 沿長邊走 3 的點：$\\dfrac39(3, -6, 6) = (1, -2, 2)$，平面要通過這一點。\n平面：$x - 2y + 2z = 1 + 4 + 4 = 9$，所以 $(b, c, d) = (-2, 2, 9)$。"
   },
   {
     "id": "97-gsat-math-F",
@@ -238902,7 +238902,7 @@
       "36",
       "37"
     ],
-    "explanation": "對直線反射時，沿 $L$ 方向的分量不變、垂直分量變號。$\\vec u$、$\\vec v$ 等長，所以 $\\vec u + \\vec v = (-1, 3)$ 沿 $L$ 方向，$\\vec w = (1, -3)$。"
+    "explanation": "反射時，入射方向和反射方向對稱於直線 $L$。\n$\\vec u = (1, 2)$ 與 $\\vec v = (-2, 1)$ 長度都是 $\\sqrt5$，兩個等長向量相加，結果落在它們夾角的平分線上；把入射方向反過來看，$L$ 正是 $-\\vec u$ 與 $\\vec v$ 的角平分線，或等價地：沿 $L$ 的分量反射前後不變。\n驗證：取 $\\vec w \\parallel \\vec u + \\vec v = (-1, 3)$，$\\vec u$ 與 $\\vec v$ 在 $\\vec w$ 上的投影：$\\vec u \\cdot (-1, 3) = 5$，$\\vec v \\cdot (-1, 3) = 5$，相等（沿 $L$ 的分量不變）；而垂直方向 $(3, 1)$：$\\vec u \\cdot (3, 1) = 5$，$\\vec v \\cdot (3, 1) = -5$，正好變號。\n所以 $L$ 的方向向量為 $(-1, 3) \\parallel (1, -3)$。"
   },
   {
     "id": "97-gsat-math-H",
@@ -239608,7 +239608,7 @@
       1,
       3
     ],
-    "explanation": "四個球心兩兩相距 2，$PABC$ 是稜長 2 的正四面體，$A, B, C$ 都在高度 1。\n• (A)(B) ✓。\n• (C) ✗：三邊都是 2。\n• (D) ✓：正三角形 $PAB$ 的高 $\\sqrt3$。\n• (E) ✗：正四面體的高 $2\\sqrt{\\dfrac23} = \\dfrac{2\\sqrt6}3$，$P$ 的高度 $1 + \\dfrac{2\\sqrt6}3$。\n\n故選 (A)(B)(D)"
+    "explanation": "四個球半徑都是 1，兩兩相切，所以任兩個球心的距離都是 $1 + 1 = 2$：$PABC$ 是稜長 2 的正四面體。三個下方的球放在 $xy$ 平面上，球心 $A, B, C$ 的高度都是 1。\n• (A) ✓：$A, B, C$ 都在 $z = 1$ 平面上。(B) ✓：三邊都是 2。\n• (C) ✗：$\\triangle PAB$ 三邊都是 2。\n• (D) ✓：$\\triangle PAB$ 是邊長 2 的正三角形，$P$ 到 $AB$ 的距離 $=$ 高 $= \\sqrt3$。\n• (E) ✗：$P$ 在 $\\triangle ABC$ 重心 $G$ 的正上方。正三角形 $ABC$ 的高 $\\sqrt3$，$\\overline{AG} = \\dfrac23\\sqrt3$。\n$\\overline{PG} = \\sqrt{\\overline{PA}^2 - \\overline{AG}^2} = \\sqrt{4 - \\dfrac43} = \\dfrac{2\\sqrt6}{3}$，$P$ 的高度為 $1 + \\dfrac{2\\sqrt6}{3}$，不是 $1 + \\sqrt3$。\n\n故選 (A)(B)(D)"
   },
   {
     "id": "96-gsat-math-10",
@@ -240492,7 +240492,7 @@
       "$\\sqrt3\\cos84^\\circ + \\sin84^\\circ$"
     ],
     "answerIndex": 3,
-    "explanation": "$\\sqrt3\\cos\\theta + \\sin\\theta = 2\\sin(\\theta + 60^\\circ)$。等於 $\\sqrt2$ 時 $\\sin(\\theta + 60^\\circ) = \\dfrac{\\sqrt2}2$，在選項範圍內 $\\theta + 60^\\circ = 135^\\circ$，$\\theta = 75^\\circ$，最接近 $74^\\circ$。\n\n故選 (D)"
+    "explanation": "先把 $\\sqrt3\\cos\\theta + \\sin\\theta$ 化成一個正弦函數（疊合）：\n$$\\sqrt3\\cos\\theta + \\sin\\theta = 2\\left(\\frac{\\sqrt3}{2}\\cos\\theta + \\frac12\\sin\\theta\\right) = 2(\\sin60^\\circ\\cos\\theta + \\cos60^\\circ\\sin\\theta) = 2\\sin(\\theta + 60^\\circ)$$\n要等於 $\\sqrt2$：$\\sin(\\theta + 60^\\circ) = \\dfrac{\\sqrt2}{2}$，所以 $\\theta + 60^\\circ = 45^\\circ$ 或 $135^\\circ$。\n選項中 $\\theta$ 在 $44^\\circ$ 到 $84^\\circ$ 之間，$\\theta + 60^\\circ$ 在 $104^\\circ$ 到 $144^\\circ$ 之間，只能是 $135^\\circ$，即 $\\theta = 75^\\circ$。\n最接近 $75^\\circ$ 的是 $74^\\circ$。\n\n故選 (D)"
   },
   {
     "id": "95-gsat-math-05",
@@ -240509,7 +240509,7 @@
       "117 小時"
     ],
     "answerIndex": 4,
-    "explanation": "$\\dfrac{3^{t/3}}{2^{t/2}} = 10$，$t\\left(\\dfrac{\\log3}3 - \\dfrac{\\log2}2\\right) = 1$，$t(0.15903 - 0.15051) = 1$，$t \\approx 117$。\n\n故選 (E)"
+    "explanation": "設一開始兩種細菌都是 $N$ 隻，$t$ 小時後：\n• A 每 2 小時變 2 倍，經過 $\\dfrac t2$ 個「2 小時」：$A = N \\cdot 2^{t/2}$。\n• B 每 3 小時變 3 倍，經過 $\\dfrac t3$ 個「3 小時」：$B = N \\cdot 3^{t/3}$。\n要 $\\dfrac BA = \\dfrac{3^{t/3}}{2^{t/2}} = 10$，兩邊取常用對數：\n$$\\frac t3\\log3 - \\frac t2\\log2 = \\log10 = 1$$\n代入 $\\log3 \\approx 0.4771$、$\\log2 \\approx 0.3010$：$t(0.15903 - 0.15050) = 1$，$t \\approx \\dfrac{1}{0.00853} \\approx 117$ 小時。\n\n故選 (E)"
   },
   {
     "id": "95-gsat-math-06",
@@ -240578,7 +240578,7 @@
       3,
       4
     ],
-    "explanation": "公差 $d = \\dfrac{4 - a_1}2 \\in (1, 2)$。\n• (A) ✓：公比 $2^d$。\n• (B) ✓：$d > 0$。\n• (C) ✓：$a_2 = 4 - d > 2$。\n• (D) ✓：$a_4 = 4 + d > 5$。\n• (E) ✓：$2^{a_2 + a_4} = 2^{2a_3} = 256$。\n\n故選 (A)(B)(C)(D)(E)"
+    "explanation": "設公差 $d$。由 $a_3 = a_1 + 2d = 4$ 得 $a_1 = 4 - 2d$；又 $0 < a_1 < 2$，所以 $0 < 4 - 2d < 2$，即 $1 < d < 2$。\n• (A) ✓：$\\dfrac{b_{n+1}}{b_n} = \\dfrac{2^{a_{n+1}}}{2^{a_n}} = 2^{a_{n+1} - a_n} = 2^d$，是固定的公比。\n• (B) ✓：$d > 0$，$a_2 > a_1$，而 $2^x$ 遞增，所以 $b_2 > b_1$。\n• (C) ✓：$a_2 = 4 - d > 4 - 2 = 2$，所以 $b_2 = 2^{a_2} > 2^2 = 4$。\n• (D) ✓：$a_4 = 4 + d > 5$，所以 $b_4 > 2^5 = 32$。\n• (E) ✓：$b_2 b_4 = 2^{a_2 + a_4}$，而 $a_2 + a_4 = 2a_3 = 8$（等差中項），所以 $b_2 b_4 = 2^8 = 256$。\n\n故選 (A)(B)(C)(D)(E)"
   },
   {
     "id": "95-gsat-math-09",
@@ -240600,7 +240600,7 @@
       2,
       4
     ],
-    "explanation": "甲算的是 $f(x) - x^3$，乙算的是 $f(x) - 4x$。設 $g(x) = x - r$，餘式相等：$f(r) - r^3 = f(r) - 4r$，$r^3 = 4r$，$r = 0, \\pm2$。\n\n故選 (A)(C)(E)"
+    "explanation": "設 $f(x) = 3x^3 + px^2 + 2x + q$。\n• 甲把三次項係數 3 看成 2，他計算的多項式是 $2x^3 + px^2 + 2x + q = f(x) - x^3$。\n• 乙把一次項係數 2 看成 $-2$，他計算的多項式是 $3x^3 + px^2 - 2x + q = f(x) - 4x$。\n設 $g(x) = x - r$，由餘式定理，兩人的餘式分別是 $f(r) - r^3$ 與 $f(r) - 4r$。\n兩者相等：$r^3 = 4r$，$r(r^2 - 4) = 0$，$r = 0, 2, -2$，即 $g(x) = x$、$x - 2$、$x + 2$。\n\n故選 (A)(C)(E)"
   },
   {
     "id": "95-gsat-math-10",
@@ -241483,7 +241483,7 @@
       "5 個"
     ],
     "answerIndex": 2,
-    "explanation": "$43659 = 3^4\\times539 = 3^4\\times7^2\\times11$，質因數 3、7、11，共 3 個。\n\n故選 (C)"
+    "explanation": "依序用小質數試除：\n$43659 \\div 3 = 14553$，$14553 \\div 3 = 4851$，$4851 \\div 3 = 1617$，$1617 \\div 3 = 539$（539 的數字和 17，不再是 3 的倍數）。\n$539 \\div 7 = 77$，$77 = 7 \\times 11$。\n所以 $43659 = 3^4 \\times 7^2 \\times 11$，不同的質因數有 3、7、11，共 3 個。\n\n故選 (C)"
   },
   {
     "id": "94-gsat-math-02",
@@ -241500,7 +241500,7 @@
       "41155"
     ],
     "answerIndex": 0,
-    "explanation": "$210^2 - 55^2 = 44100 - 3025 = 41075$。\n\n故選 (A)"
+    "explanation": "所求 $=$（1 到 20 的立方和）$-$（1 到 10 的立方和）：\n$$\\left(\\frac{20 \\times 21}{2}\\right)^2 - \\left(\\frac{10 \\times 11}{2}\\right)^2 = 210^2 - 55^2 = 44100 - 3025 = 41075$$\n\n故選 (A)"
   },
   {
     "id": "94-gsat-math-03",
@@ -241534,7 +241534,7 @@
       "24"
     ],
     "answerIndex": 1,
-    "explanation": "$a + b = 7^{11}(1 + 49) = 50\\times7^{11}$，$\\log_7(a + b) = 11 + \\log_750 \\approx 11 + 2.01 = 13.01$。\n\n故選 (B)"
+    "explanation": "由對數定義，$a = 7^{11}$，$b = 7^{13} = 49 \\times 7^{11}$。\n$a + b = 7^{11}(1 + 49) = 50 \\times 7^{11}$，所以\n$$\\log_7(a + b) = \\log_7 7^{11} + \\log_7 50 = 11 + \\log_7 50$$\n因為 $7^2 = 49$ 非常接近 50，$\\log_7 50$ 只比 2 大一點點，所以 $\\log_7(a + b) \\approx 13$。\n\n故選 (B)"
   },
   {
     "id": "94-gsat-math-05",
@@ -241699,7 +241699,7 @@
       "12",
       "13"
     ],
-    "explanation": "設商 $x^3 + ax^2 + bx + c$，展開比較：$a + 1 = 1$、$b + a + 2 = 1$、$c + 2b = 2$，得 $a = 0$、$b = -1$、$c = 4$。\n$p = c + b + 2a = 3$，$q = 2c = 8$。"
+    "explanation": "$x^2 + x + 2$ 整除被除式，表示可寫成 $(x^2 + x + 2)(x^3 + ax^2 + bx + c)$。展開：\n$$x^5 + (a + 1)x^4 + (b + a + 2)x^3 + (c + b + 2a)x^2 + (c + 2b)x + 2c$$\n和 $x^5 + x^4 + x^3 + px^2 + 2x + q$ 逐項比較係數：\n• $x^4$：$a + 1 = 1$，$a = 0$\n• $x^3$：$b + a + 2 = 1$，$b = -1$\n• $x$：$c + 2b = 2$，$c = 4$\n• $x^2$：$p = c + b + 2a = 4 - 1 + 0 = 3$\n• 常數：$q = 2c = 8$"
   },
   {
     "id": "94-gsat-math-B",
@@ -241775,7 +241775,7 @@
       "21",
       "22"
     ],
-    "explanation": "$z^2 = -2i$，$z^{10} = (-2i)^5 = -32i$。和 $= \\dfrac{1 - z^{10}}{1 - z} = \\dfrac{1 + 32i}{i} = 32 - i$。"
+    "explanation": "這是首項 1、公比 $z$ 的等比級數，共 10 項：$1 + z + \\cdots + z^9 = \\dfrac{1 - z^{10}}{1 - z}$。\n• $z^2 = (1 - i)^2 = 1 - 2i + i^2 = -2i$，所以 $z^{10} = (z^2)^5 = (-2i)^5 = -32i^5 = -32i$。\n• $1 - z = 1 - (1 - i) = i$。\n$$\\frac{1 - z^{10}}{1 - z} = \\frac{1 + 32i}{i} = \\frac{(1 + 32i)(-i)}{i(-i)} = \\frac{-i + 32}{1} = 32 - i$$\n所以 $a = 32$，$b = -1$。"
   },
   {
     "id": "94-gsat-math-E",
@@ -241797,7 +241797,7 @@
       "25",
       "26"
     ],
-    "explanation": "$A(a, 0)$、$B(0, b)$：$(a - 2, -1)\\cdot(-2, b - 1) = 0$，$b = 5 - 2a$（$0 < a < \\dfrac52$）。\n面積 $\\dfrac{a(5 - 2a)}2$，在 $a = \\dfrac54$ 時最大，為 $\\dfrac{25}{16}$。"
+    "explanation": "設 $A(a, 0)$、$B(0, b)$，$a, b > 0$。\n$\\overrightarrow{PA} = (a - 2, -1)$，$\\overrightarrow{PB} = (-2, b - 1)$，垂直表示內積為 0：\n$$-2(a - 2) - (b - 1) = 0 \\;\\Rightarrow\\; b = 5 - 2a$$\n$b > 0$ 需 $0 < a < \\dfrac52$。\n$\\triangle OAB$ 面積 $= \\dfrac12ab = \\dfrac12a(5 - 2a) = -a^2 + \\dfrac52a$，是開口向下的二次函數，頂點在 $a = \\dfrac{5/2}{2} = \\dfrac54$：\n最大面積 $= -\\dfrac{25}{16} + \\dfrac52 \\cdot \\dfrac54 = \\dfrac{25}{16}$。"
   },
   {
     "id": "94-gsat-math-F",
@@ -242713,7 +242713,7 @@
       "19",
       "20"
     ],
-    "explanation": "取 $A(0, 0)$、$B(3, 0)$、$C(0, 3)$，$P(2, 1)$、$Q(1, 2)$。$\\tan\\angle PAQ = \\dfrac{|2\\cdot2 - 1\\cdot1|}{2\\cdot1 + 1\\cdot2} = \\dfrac34$。"
+    "explanation": "取坐標 $A(0, 0)$、$B(3, 0)$、$C(0, 3)$，三等分點 $P(2, 1)$、$Q(1, 2)$。\n• $\\overrightarrow{AP} = (2, 1)$ 與 $x$ 軸的夾角 $\\alpha$：$\\tan\\alpha = \\dfrac12$。\n• $\\overrightarrow{AQ} = (1, 2)$ 與 $x$ 軸的夾角 $\\beta$：$\\tan\\beta = 2$。\n$\\angle PAQ = \\beta - \\alpha$，由正切差角公式：\n$$\\tan\\angle PAQ = \\frac{\\tan\\beta - \\tan\\alpha}{1 + \\tan\\beta\\tan\\alpha} = \\frac{2 - \\frac12}{1 + 1} = \\frac34$$"
   },
   {
     "id": "93-gsat-math-E",
@@ -242749,7 +242749,7 @@
       "23",
       "24"
     ],
-    "explanation": "切線在平面上且垂直半徑 $\\overrightarrow{PQ} = (-10, 8, 26) \\parallel (-5, 4, 13)$，方向為 $(1, -2, 1)\\times(-5, 4, 13) = (-30, -18, -6) \\parallel (5, 3, 1)$。"
+    "explanation": "切線同時要滿足兩個條件：\n① 在圓所在的平面上，所以垂直平面的法向量 $\\vec n = (1, -2, 1)$。\n② 垂直於切點的半徑 $\\overrightarrow{PQ} = (-10, 8, 26)$，可用 $(-5, 4, 13)$。\n設方向向量 $(a, b, 1)$，兩個內積為 0：\n$$a - 2b + 1 = 0，\\quad -5a + 4b + 13 = 0$$\n由第一式 $a = 2b - 1$，代入第二式：$-10b + 5 + 4b + 13 = 0$，$b = 3$，$a = 5$。\n（驗算：$Q$ 在平面上 $-9 - 18 + 27 = 0$。）"
   },
   {
     "id": "93-gsat-math-G",
@@ -243976,7 +243976,7 @@
       "$\\dfrac23$"
     ],
     "answerIndex": 2,
-    "explanation": "$\\triangle ABP$ 面積 $= \\dfrac12|\\overrightarrow{AB}\\times\\overrightarrow{AP}| = \\dfrac25\\cdot\\dfrac12|\\overrightarrow{AB}\\times\\overrightarrow{AC}|$（$\\overrightarrow{AB}$ 分量與自己的外積為 0），比值 $\\dfrac25$。\n\n故選 (C)"
+    "explanation": "$\\triangle ABP$ 和 $\\triangle ABC$ 有共同的底 $\\overline{AB}$，面積比等於高的比，也就是 $P$、$C$ 到直線 $AB$ 的距離比。\n$\\overrightarrow{AP} = \\dfrac15\\overrightarrow{AB} + \\dfrac25\\overrightarrow{AC}$：沿 $\\overrightarrow{AB}$ 方向走的部分不改變到直線 $AB$ 的距離，只有 $\\dfrac25\\overrightarrow{AC}$ 讓 $P$ 離開直線 $AB$，所以 $P$ 到 $AB$ 的距離是 $C$ 到 $AB$ 距離的 $\\dfrac25$。\n$$\\frac{\\triangle ABP}{\\triangle ABC} = \\frac25$$\n\n故選 (C)"
   },
   {
     "id": "92-gsat-math-05",
@@ -244126,7 +244126,7 @@
       2,
       4
     ],
-    "explanation": "• (A) ✗：$(1, -4, a)$ 不可能平行 $(1, -2, 1)$。\n• (B) ✓：$1 + 8 + a = 0$，$a = -9$。\n• 係數行列式 $= 5 - a$。$a \\ne 5$ 時交於一點，(C) ✓。\n• $a = 5$ 時 $(1, -4, 5) = -3(1, -2, 1) + 2(2, -5, 4)$，但常數 $-3\\cdot5 + 2\\cdot(-3) = -21 \\ne 10$，三平面沒有公共點：(D) ✗、(E) ✓。\n\n故選 (B)(C)(E)"
+    "explanation": "三個法向量：$\\pi_a$ 為 $(1, -4, a)$，$E_1$ 為 $(1, -2, 1)$，$E_2$ 為 $(2, -5, 4)$。\n• (A) ✗：平行需 $(1, -4, a) = k(1, -2, 1)$，由第一分量 $k = 1$，但 $-4 \\ne -2$，不可能。\n• (B) ✓：法向量內積為 0，$1 + 8 + a = 0$，$a = -9$。\n• 三平面交於一點 ⇔ 係數行列式不為 0：\n$$\\begin{vmatrix} 1 & -4 & a \\\\ 1 & -2 & 1 \\\\ 2 & -5 & 4 \\end{vmatrix} = 1(-8 + 5) + 4(4 - 2) + a(-5 + 4) = -3 + 8 - a = 5 - a$$\n$a \\ne 5$ 時交於一點，(C) ✓。\n• $a = 5$ 時行列式為 0，檢查是否交於一直線：$(1, -4, 5) = -3(1, -2, 1) + 2(2, -5, 4)$，但常數項 $-3 \\times 5 + 2 \\times (-3) = -21 \\ne 10$，所以 $\\pi_5$ 和 $E_1$、$E_2$ 的交線平行而不相交，三平面沒有共同點：(D) ✗、(E) ✓。\n\n故選 (B)(C)(E)"
   },
   {
     "id": "92-gsat-math-A",
@@ -245239,7 +245239,7 @@
       "30",
       "31"
     ],
-    "explanation": "光線在 $(0, 1)$ 碰到 $L$。$L$ 的單位方向 $\\vec u = \\dfrac{(2, 1)}{\\sqrt5}$，入射方向 $\\vec d = (0, 1)$，反射方向 $2(\\vec d\\cdot\\vec u)\\vec u - \\vec d = \\left(\\dfrac45, -\\dfrac35\\right)$。\n從 $(0, 1)$ 沿 $(4, -3)$ 走到 $y = 0$：$t = \\dfrac13$，$x = \\dfrac43$。"
+    "explanation": "光線沿 $y$ 軸往上，在 $x = 0$ 處碰到 $L$：$y = 1$，入射點 $M(0, 1)$。\n反射光線的延長線會通過原點 $O$ 對 $L$ 的對稱點 $O'$（鏡面成像）。求 $O'$：\n• $L$：$x - 2y + 2 = 0$，法向量 $(1, -2)$。過 $O$ 垂直 $L$ 的直線 $(t, -2t)$，代入 $L$：$t + 4t + 2 = 0$，$t = -\\dfrac25$，垂足 $\\left(-\\dfrac25, \\dfrac45\\right)$。\n• $O' = 2 \\times$ 垂足 $= \\left(-\\dfrac45, \\dfrac85\\right)$。\n反射光線就是直線 $O'M$ 從 $M$ 往外的部分：斜率 $\\dfrac{1 - 8/5}{0 + 4/5} = -\\dfrac34$，方程式 $y = -\\dfrac34x + 1$。\n令 $y = 0$：$x = \\dfrac43$。"
   },
   {
     "id": "91-gsat-math-01",
@@ -245434,7 +245434,7 @@
       3,
       4
     ],
-    "explanation": "• (A) ✗、(C) ✓：$y = 10^x$ 恆在 $y = x$ 上方。\n• (B) ✓：$x < 0$ 時，$x \\to 0^-$ 有 $10^x > x^2$，$x = -1$ 時 $10^{-1} < 1$，之間有交點。\n• (D) ✓：$x > 0$ 時 $x > 2\\log x$（$2\\log x - x$ 的最大值為負）。\n• (E) ✓：$y = -x$ 遞減、$10^x$ 遞增，在 $x < 0$ 處相交。\n\n故選 (B)(C)(D)(E)"
+    "explanation": "• (A) ✗、(C) ✓：$y = 10^x$ 的圖形恆在 $y = x$ 上方（$x \\le 0$ 時 $10^x > 0 \\ge x$；$x > 0$ 時 $10^x > 1 + x > x$），所以 $10^x = x$ 無解、$10^x > x$ 恆成立。\n• (B) ✓：令 $g(x) = 10^x - x^2$。$g(0) = 1 > 0$，$g(-1) = 0.1 - 1 < 0$，$g$ 連續，在 $-1$ 與 $0$ 之間有根。\n• (D) ✓：$0 < x \\le 1$ 時 $10^x > 1 \\ge x^2$。$x > 1$ 時，$x$ 每增加 1，$10^x$ 變成 10 倍，而 $x^2$ 變成 $\\left(\\dfrac{x + 1}{x}\\right)^2 < 4$ 倍，$10^x$ 一直領先（在 $x = 1$ 時 $10 > 1$），所以 $10^x > x^2$。\n• (E) ✓：$y = 10^x$ 遞增、$y = -x$ 遞減。$x = 0$ 時 $1 > 0$；$x = -1$ 時 $0.1 < 1$，兩圖形在 $-1$ 與 $0$ 之間相交。\n\n故選 (B)(C)(D)(E)"
   },
   {
     "id": "91-gsat-math-11",
@@ -284488,7 +284488,7 @@
       3,
       4
     ],
-    "explanation": "$x$ 在第二象限，$\\cos x = -\\dfrac45$，$\\tan x = -\\dfrac34$，$\\cot x = -\\dfrac43$，$\\sec x = -\\dfrac54$，$\\csc x = \\dfrac53$。\n\n故選 (C)(D)(E)"
+    "explanation": "$\\dfrac\\pi2 < x < \\pi$，$x$ 在第二象限：$\\sin x > 0$、$\\cos x < 0$。\n$\\cos x = -\\sqrt{1 - \\sin^2 x} = -\\sqrt{1 - \\dfrac{9}{25}} = -\\dfrac45$。\n依定義：$\\tan x = \\dfrac{\\sin x}{\\cos x} = -\\dfrac34$，$\\cot x = \\dfrac{1}{\\tan x} = -\\dfrac43$，$\\sec x = \\dfrac{1}{\\cos x} = -\\dfrac54$，$\\csc x = \\dfrac{1}{\\sin x} = \\dfrac53$。\n所以 (A)(B) 錯，(C)(D)(E) 對。\n\n故選 (C)(D)(E)"
   },
   {
     "id": "90-gsat-math-05",
@@ -284597,7 +284597,7 @@
       1,
       3
     ],
-    "explanation": "漸近線為 $y = \\pm\\dfrac25x$，即 (A)(D)，不與雙曲線相交。\n過原點、斜率絕對值大於 $\\dfrac25$ 的直線（如 $y = \\dfrac35x$）落在兩漸近線夾住 $y$ 軸的區域，也不相交。\n(C) 與漸近線平行但不重合，交於一點；(E) 水平線與雙曲線交於兩點。\n\n故選 (A)(B)(D)"
+    "explanation": "雙曲線 $\\dfrac{x^2}{25} - \\dfrac{y^2}{4} = 1$ 的漸近線為 $y = \\pm\\dfrac25x$。把每條直線代入雙曲線檢查有沒有解：\n• (A) $y = \\dfrac25x$：$\\dfrac{x^2}{25} - \\dfrac{4x^2/25}{4} = 0 = 1$，無解，不相交。(D) $y = -\\dfrac25x$ 同理不相交。\n• (B) $y = \\dfrac35x$：$\\dfrac{x^2}{25} - \\dfrac{9x^2/25}{4} = \\dfrac{x^2}{25}\\left(1 - \\dfrac94\\right) = -\\dfrac{x^2}{20} \\le 0$，不可能等於 1，不相交。\n• (C) $y = \\dfrac{2x + 1}{5}$：$\\dfrac{x^2}{25} - \\dfrac{(2x + 1)^2}{100} = 1$，乘 100 得 $4x^2 - (4x^2 + 4x + 1) = 100$，$x = -\\dfrac{101}{4}$，有一個交點。\n• (E) $y = 100$：$\\dfrac{x^2}{25} = 1 + 2500$，有兩個交點。\n\n故選 (A)(B)(D)"
   },
   {
     "id": "90-gsat-math-10",
@@ -284752,7 +284752,7 @@
       "25",
       "26"
     ],
-    "explanation": "直線 BC 斜率 $\\dfrac83$：$y = \\dfrac83(x + 4)$；直線 AC 斜率 $-\\dfrac89$：$y = -\\dfrac89(x - 2)$。\n聯立：$3(x + 4) = -(x - 2)$，$x = -\\dfrac52$，$y = 4$，$C\\left(-\\dfrac52, 4\\right)$。\n$\\overline{CD} = \\sqrt{5^2 + 12^2} = 13$。"
+    "explanation": "C 在 $x$ 軸上方，B 在左、A 在右。\n• 在 B 點，$\\angle ABC$ 是 BC 與 $x$ 軸正方向的夾角，所以直線 BC 的斜率 $= \\tan\\angle ABC = \\dfrac83$：$y = \\dfrac83(x + 4)$。\n• 在 A 點，$\\angle BAC$ 是 AC 與 $x$ 軸「負」方向的夾角，所以 AC 的斜角為 $180^\\circ - \\angle BAC$，斜率 $= -\\tan\\angle BAC = -\\dfrac89$：$y = -\\dfrac89(x - 2)$。\n聯立：$\\dfrac83(x + 4) = -\\dfrac89(x - 2)$，兩邊乘 $\\dfrac98$ 得 $3(x + 4) = -(x - 2)$，$x = -\\dfrac52$，$y = \\dfrac83 \\cdot \\dfrac32 = 4$，$C\\left(-\\dfrac52, 4\\right)$。\n$\\overline{CD} = \\sqrt{\\left(\\dfrac52 + \\dfrac52\\right)^2 + (-8 - 4)^2} = \\sqrt{25 + 144} = 13$。"
   },
   {
     "id": "90-gsat-math-H",
@@ -284769,7 +284769,7 @@
     "blankLabels": [
       "27"
     ],
-    "explanation": "每個小正四面體的邊長是原來的 $\\dfrac12$，體積是 $\\dfrac18 \\times 12 = \\dfrac32$。正八面體 $= 12 - 4 \\times \\dfrac32 = 6$。"
+    "explanation": "連接各邊中點後，每個角落的小四面體都和原四面體相似，邊長是原來的 $\\dfrac12$。\n相似立體的體積比等於邊長比的立方：每個小四面體體積 $= \\left(\\dfrac12\\right)^3 \\times 12 = \\dfrac32$。\n原四面體 $=$ 4 個小四面體 $+$ 正八面體，所以正八面體 $= 12 - 4 \\times \\dfrac32 = 6$。"
   },
   {
     "id": "90-gsat-math-I",
@@ -285125,7 +285125,7 @@
       "25",
       "26"
     ],
-    "explanation": "兩球心距離 $25$，高度差 $15$，水平距離 $= \\sqrt{25^2 - 15^2} = 20$ 公分（即 $2\\sqrt{Rr}$）。"
+    "explanation": "從側面看：兩球都和桌面相切，球心分別在接觸點正上方 20 與 5 公分處；兩球相切，球心距離為半徑和 $20 + 5 = 25$。\n連接兩球心，並從小球心畫一條水平線，得到直角三角形：\n• 斜邊 $= 25$（球心距離）\n• 鉛直股 $= 20 - 5 = 15$（兩球心高度差）\n• 水平股 $=$ 兩接觸點的距離 $= \\sqrt{25^2 - 15^2} = \\sqrt{400} = 20$ 公分。"
   },
   {
     "id": "89-gsat-math-H",
@@ -285416,7 +285416,7 @@
       "11",
       "12"
     ],
-    "explanation": "正六邊形的邊長為原三角形邊長的 $\\dfrac13$，截去的三個角都是邊長 $\\dfrac13$ 的小正三角形，各占原面積 $\\dfrac19$。六邊形面積 $= 36 \\times \\left(1 - \\dfrac39\\right) = 24$。"
+    "explanation": "設原正三角形邊長 $s$，在三個角各截去邊長 $x$ 的小正三角形（角是 $60^\\circ$，截下的兩腰相等，所以截下的是正三角形，截邊也長 $x$）。\n六邊形的邊：截邊長 $x$，原邊剩下的中段長 $s - 2x$。正六邊形每邊相等：$x = s - 2x$，$x = \\dfrac s3$。\n相似圖形面積比等於邊長比的平方，每個小三角形面積 $= \\left(\\dfrac13\\right)^2 \\times 36 = 4$。\n六邊形面積 $= 36 - 3 \\times 4 = 24$。"
   },
   {
     "id": "88-gsat-math-B",
@@ -285546,7 +285546,7 @@
       "27",
       "28"
     ],
-    "explanation": "設白磚 $x$ 塊、咖啡磚 $y$ 塊，$2x + 4y = 12$。\n$y = 0$：1 種；$y = 1, x = 4$：$C^5_1 = 5$ 種；$y = 2, x = 2$：$C^4_2 = 6$ 種；$y = 3, x = 0$：1 種。共 13 種。"
+    "explanation": "設白磚 $x$ 塊、咖啡磚 $y$ 塊，長度 $2x + 4y = 12$，即 $x + 2y = 6$。\n磚塊排成一列，圖案由「哪幾個位置放咖啡磚」決定：共 $x + y$ 塊中選 $y$ 塊為咖啡色，有 $C^{x+y}_y$ 種。\n• $y = 0$，$x = 6$：$C^6_0 = 1$ 種\n• $y = 1$，$x = 4$：$C^5_1 = 5$ 種\n• $y = 2$，$x = 2$：$C^4_2 = 6$ 種\n• $y = 3$，$x = 0$：$C^3_3 = 1$ 種\n共 $1 + 5 + 6 + 1 = 13$ 種。"
   },
   {
     "id": "88-gsat-math-I",
@@ -285997,7 +285997,7 @@
       "$90^\\circ$"
     ],
     "answerIndex": 0,
-    "explanation": "兩直線的斜角分別為 $60^\\circ$ 與 $30^\\circ$，交角為 $30^\\circ$（另一個交角為 $150^\\circ$）。\n\n故選 (A)"
+    "explanation": "直線的斜率等於它的斜角 $\\theta$ 的正切值（$m = \\tan\\theta$）。\n• 斜率 $\\sqrt3$：$\\tan\\theta_1 = \\sqrt3$，所以 $\\theta_1 = 60^\\circ$。\n• 斜率 $\\dfrac{1}{\\sqrt3}$：$\\tan\\theta_2 = \\dfrac{1}{\\sqrt3}$，所以 $\\theta_2 = 30^\\circ$。\n兩直線的交角就是兩個斜角的差：$60^\\circ - 30^\\circ = 30^\\circ$（另一個交角是它的補角 $150^\\circ$）。\n\n故選 (A)"
   },
   {
     "id": "86-gsat-math-02",
@@ -286048,7 +286048,7 @@
       "8"
     ],
     "answerIndex": 2,
-    "explanation": "$\\dfrac{a}{1 - r} = \\dfrac89$，$ar^3 = \\dfrac{3}{32}$。消去 $a$：$\\dfrac89(1 - r)r^3 = \\dfrac{3}{32}$，即 $(1 - r)r^3 = \\dfrac{27}{256}$。\n$r = \\dfrac34$ 時 $\\dfrac14 \\cdot \\dfrac{27}{64} = \\dfrac{27}{256}$ 成立。分母為 4。\n\n故選 (C)"
+    "explanation": "設首項 $a$、公比 $r$（無窮等比級數要收斂，$|r| < 1$）。\n• 級數和：$\\dfrac{a}{1 - r} = \\dfrac89$，所以 $a = \\dfrac89(1 - r)$。\n• 第四項：$ar^3 = \\dfrac{3}{32}$。\n把 $a$ 代入第二式：$\\dfrac89(1 - r)r^3 = \\dfrac{3}{32}$，兩邊乘 $\\dfrac98$ 得 $(1 - r)r^3 = \\dfrac{27}{256}$。\n\n因為 $r$ 是有理數，設 $r = \\dfrac{p}{q}$（最簡分數），則 $\\dfrac{(q - p)p^3}{q^4} = \\dfrac{27}{256} = \\dfrac{27}{4^4}$。\n分母是 $4^4$，試 $q = 4$：$(4 - p)p^3 = 27 = 1 \\times 3^3$，取 $p = 3$ 正好成立。\n所以 $r = \\dfrac34$，驗算：$\\left(1 - \\dfrac34\\right)\\left(\\dfrac34\\right)^3 = \\dfrac14 \\cdot \\dfrac{27}{64} = \\dfrac{27}{256}$。分母為 4。\n\n故選 (C)"
   },
   {
     "id": "86-gsat-math-05",
@@ -286065,7 +286065,7 @@
       "$6\\sqrt3 - 9$"
     ],
     "answerIndex": 4,
-    "explanation": "每個角（$120^\\circ$）剪掉腰長 $x$ 的等腰三角形，底邊為 $x\\sqrt3$。正十二邊形每邊相等：$x\\sqrt3 = 3 - 2x$。\n$x = \\dfrac{3}{2 + \\sqrt3} = 3(2 - \\sqrt3)$，邊長 $= x\\sqrt3 = 6\\sqrt3 - 9$。\n\n故選 (E)"
+    "explanation": "正六邊形每個內角 $120^\\circ$。在每個角剪掉一個兩腰長都是 $x$ 的等腰三角形（頂角 $120^\\circ$）。\n• 剪掉的三角形底邊（成為十二邊形的一邊）：由餘弦定理\n$$\\text{底}^2 = x^2 + x^2 - 2x \\cdot x\\cos120^\\circ = 3x^2，\\quad \\text{底} = \\sqrt3\\,x$$\n• 原來每條邊長 3，兩端各被剪掉 $x$，剩下的中段長 $3 - 2x$，也是十二邊形的一邊。\n正十二邊形每邊相等：$\\sqrt3\\,x = 3 - 2x$，所以\n$$x = \\frac{3}{2 + \\sqrt3} = \\frac{3(2 - \\sqrt3)}{(2 + \\sqrt3)(2 - \\sqrt3)} = 3(2 - \\sqrt3)$$\n邊長 $= \\sqrt3\\,x = 3\\sqrt3(2 - \\sqrt3) = 6\\sqrt3 - 9$。\n\n故選 (E)"
   },
   {
     "id": "86-gsat-math-06",
@@ -286137,7 +286137,7 @@
       1,
       2
     ],
-    "explanation": "$\\sum (x - n)^2$ 在 $x$ 等於這些 $n$ 的平均數時最小：$a = \\dfrac{1 + 2 + 3 + 8 + 9 + 10}{6} = 5.5$。\n$5.5$ 不是整數；$5.1 < 5.5 < 5.9$；$|5.5 - 4| = 1.5$，$|5.5 - 6| = 0.5$ 不小於 0.5。\n\n故選 (B)(C)"
+    "explanation": "把 $f(x)$ 展開成二次函數（共 6 項，$n = 1, 2, 3, 8, 9, 10$）：\n$$f(x) = \\sum (x - n)^2 = 6x^2 - 2(1 + 2 + 3 + 8 + 9 + 10)x + (\\text{常數}) = 6x^2 - 66x + (\\text{常數})$$\n開口向上的二次函數在頂點 $x = -\\dfrac{b}{2a} = \\dfrac{66}{12} = 5.5$ 有最小值，所以 $a = 5.5$（恰好是這 6 個數的平均數）。\n• (A) 5.5 不是整數，錯。\n• (B)(C) $5.1 < 5.5 < 5.9$，都對。\n• (D) $|5.5 - 4| = 1.5$，錯。\n• (E) $|5.5 - 6| = 0.5$，不小於 0.5，錯。\n\n故選 (B)(C)"
   },
   {
     "id": "86-gsat-math-10",
@@ -286256,7 +286256,7 @@
       "16",
       "17"
     ],
-    "explanation": "$\\overrightarrow{AB} \\cdot \\overrightarrow{AD} = 1 \\cdot 2 \\cos 120^\\circ = -1$。\n$|\\overrightarrow{AC}|^2 = 9 \\cdot 1 + 4 \\cdot 4 + 12 \\cdot (-1) = 13$，$\\overline{AC} = \\sqrt{13}$。"
+    "explanation": "利用 $|\\vec v|^2 = \\vec v \\cdot \\vec v$ 展開：\n$$|\\overrightarrow{AC}|^2 = (3\\overrightarrow{AB} + 2\\overrightarrow{AD}) \\cdot (3\\overrightarrow{AB} + 2\\overrightarrow{AD}) = 9|\\overrightarrow{AB}|^2 + 12\\,\\overrightarrow{AB} \\cdot \\overrightarrow{AD} + 4|\\overrightarrow{AD}|^2$$\n其中 $|\\overrightarrow{AB}| = 1$，$|\\overrightarrow{AD}| = 2$，$\\overrightarrow{AB} \\cdot \\overrightarrow{AD} = 1 \\cdot 2 \\cos 120^\\circ = -1$。\n$$|\\overrightarrow{AC}|^2 = 9 \\cdot 1 + 12 \\cdot (-1) + 4 \\cdot 4 = 13，\\quad \\overline{AC} = \\sqrt{13}$$"
   },
   {
     "id": "86-gsat-math-D",
@@ -286660,7 +286660,7 @@
     "blankLabels": [
       "P 的坐標"
     ],
-    "explanation": "大圓半徑 $5\\sqrt3$，小圓半徑 $3\\sqrt3$。P 到兩圓等距，P 在兩圓之間且 $\\overline{OP} = \\dfrac{5\\sqrt3 + 3\\sqrt3}{2} = 4\\sqrt3$，到兩圓的距離都是 $\\sqrt3$。\nP 到 $X$ 軸的距離 $y = \\sqrt3$，$x = \\sqrt{48 - 3} = 3\\sqrt5$。P 為 $\\left(3\\sqrt5, \\sqrt3\\right)$。"
+    "explanation": "面積 $\\pi r^2 = 75\\pi$、$27\\pi$，所以大圓半徑 $5\\sqrt3$，小圓半徑 $3\\sqrt3$。\nP 到兩圓的距離相等，P 必在兩圓之間（在大圓內、小圓外）：\n• 到大圓的距離 $= 5\\sqrt3 - \\overline{OP}$，到小圓的距離 $= \\overline{OP} - 3\\sqrt3$。\n• 兩者相等：$5\\sqrt3 - \\overline{OP} = \\overline{OP} - 3\\sqrt3$，得 $\\overline{OP} = 4\\sqrt3$，此距離為 $\\sqrt3$。\nP 到 $X$ 軸的距離也是 $\\sqrt3$，P 在第一象限，所以 $y = \\sqrt3$；再由 $x^2 + y^2 = (4\\sqrt3)^2 = 48$ 得 $x = \\sqrt{48 - 3} = 3\\sqrt5$。\nP 為 $\\left(3\\sqrt5, \\sqrt3\\right)$。"
   },
   {
     "id": "85-gsat-math-17",
