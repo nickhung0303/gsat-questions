@@ -284808,5 +284808,386 @@
       "32"
     ],
     "explanation": "9 人平分成 3 隊：$\\dfrac{C^9_3 C^6_3 C^3_3}{3!} = 280$ 種。\n甲、乙同隊：再從 7 人選 1 人同隊，剩 6 人平分 2 隊 $\\dfrac{C^6_3}{2} = 10$，共 $7 \\times 10 = 70$ 種。\n所求 $= 280 - 70 = 210$。"
+  },
+  {
+    "id": "89-gsat-math-01",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "points": 5,
+    "question": "1. 有一等腰三角形底邊為 10，頂角 72°。下列何者可以表示腰長？",
+    "options": [
+      "$5\\sin36^\\circ$",
+      "$5\\tan36^\\circ$",
+      "$5\\cot36^\\circ$",
+      "$5\\sec36^\\circ$",
+      "$5\\csc36^\\circ$"
+    ],
+    "answerIndex": 4,
+    "explanation": "頂角平分線垂直平分底邊，得直角三角形：對頂角一半 $36^\\circ$ 的對邊為 5、斜邊為腰長 $\\ell$。$\\sin36^\\circ = \\dfrac5\\ell$，$\\ell = 5\\csc36^\\circ$。\n\n故選 (E)"
+  },
+  {
+    "id": "89-gsat-math-02",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "points": 5,
+    "question": "2. 在坐標平面上，根據方程式 $x + 5y - 7 = 0$、$2x + y + 4 = 0$、$x - y - 1 = 0$ 畫出三條直線 $L_1, L_2, L_3$，如圖所示。試選出方程式與直線間正確的配置？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/89-gsat-math-02.png\" alt=\"三條直線：L1 斜率為正；L2 斜率為負且很陡，與 x 軸交於 y 軸左方；L3 斜率為負但很平緩\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "$L_1$：$x + 5y - 7 = 0$；$L_2$：$2x + y + 4 = 0$；$L_3$：$x - y - 1 = 0$",
+      "$L_1$：$x - y - 1 = 0$；$L_2$：$x + 5y - 7 = 0$；$L_3$：$2x + y + 4 = 0$",
+      "$L_1$：$2x + y + 4 = 0$；$L_2$：$x + 5y - 7 = 0$；$L_3$：$x - y - 1 = 0$",
+      "$L_1$：$x - y - 1 = 0$；$L_2$：$2x + y + 4 = 0$；$L_3$：$x + 5y - 7 = 0$",
+      "$L_1$：$2x + y + 4 = 0$；$L_2$：$x - y - 1 = 0$；$L_3$：$x + 5y - 7 = 0$"
+    ],
+    "answerIndex": 3,
+    "explanation": "三條直線斜率：$x - y - 1 = 0$ 為 $1$（正）；$2x + y + 4 = 0$ 為 $-2$（負且陡）；$x + 5y - 7 = 0$ 為 $-\\dfrac15$（負且平緩）。\n圖中 $L_1$ 斜率為正，$L_2$ 陡降，$L_3$ 平緩下降，所以 $L_1$：$x - y - 1 = 0$，$L_2$：$2x + y + 4 = 0$，$L_3$：$x + 5y - 7 = 0$。\n\n故選 (D)"
+  },
+  {
+    "id": "89-gsat-math-03",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "points": 5,
+    "question": "3. 下列 5 組資料（每組各有 10 筆）\nA：1, 1, 1, 1, 1, 10, 10, 10, 10, 10\nB：1, 1, 1, 1, 1, 5, 5, 5, 5, 5\nC：4, 4, 4, 5, 5, 5, 5, 6, 6, 6\nD：1, 1, 2, 2, 3, 3, 4, 4, 5, 5\nE：1, 2, 3, 4, 5, 6, 7, 8, 9, 10\n試問哪一組資料的標準差最大？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answerIndex": 0,
+    "explanation": "A 的資料全部集中在兩端，每筆離平均 $5.5$ 都是 $4.5$，標準差 $= 4.5$。B 同理為 $2$；E 約 $2.87$；C、D 更小。\n\n故選 (A)"
+  },
+  {
+    "id": "89-gsat-math-04",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "points": 5,
+    "question": "4. 如圖所示有 5 筆 $(X, Y)$ 資料：$A(1, 3)$、$B(2, 4)$、$C(4, 5)$、$D(3, 10)$、$E(10, 12)$。試問：去掉哪一筆資料後，剩下來 4 筆資料的相關係數最大？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/89-gsat-math-04.png\" alt=\"散布圖：A(1,3)、B(2,4)、C(4,5) 接近一直線，E(10,12) 在右上，D(3,10) 明顯高出其他點\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answerIndex": 3,
+    "explanation": "A、B、C、E 幾乎排成一直線（斜率約 1），只有 $D(3, 10)$ 偏離趨勢很遠。去掉 D，其餘四點的線性關係最強，相關係數最大。\n\n故選 (D)"
+  },
+  {
+    "id": "89-gsat-math-05",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "points": 5,
+    "question": "5. 假設世界人口自 1980 年起，50 年內每年增長率均固定。已知 1987 年世界人口達 50 億，1999 年第 60 億人誕生在賽拉佛耶。根據這些資料推測 2023 年世界人口數最接近下列哪一個數？",
+    "options": [
+      "75 億",
+      "80 億",
+      "86 億",
+      "92 億",
+      "100 億"
+    ],
+    "answerIndex": 2,
+    "explanation": "每 12 年人口變為 $\\dfrac{60}{50} = 1.2$ 倍。1987 到 2023 年共 36 年，為三個 12 年：$50 \\times 1.2^3 = 86.4$ 億。\n\n故選 (C)"
+  },
+  {
+    "id": "89-gsat-math-06",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "points": 5,
+    "question": "6. 在 1999 年 6 月 1 日數學家利用超級電腦驗證出 $2^{6972593} - 1$ 是一個質數。若想要列印出此質數至少需要多少張 A4 紙？假定每張 A4 紙，可列印出 3000 個數字。在下列選項中，選出最接近的張數。$[\\log_{10} 2 \\approx 0.3010]$",
+    "options": [
+      "50",
+      "100",
+      "200",
+      "500",
+      "700"
+    ],
+    "answerIndex": 4,
+    "explanation": "$\\log 2^{6972593} \\approx 6972593 \\times 0.3010 \\approx 2098750$，所以這個數約有 $2098751$ 位（減 1 不改變位數）。需要 $\\dfrac{2098751}{3000} \\approx 700$ 張。\n\n故選 (E)"
+  },
+  {
+    "id": "89-gsat-math-07",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "points": 5,
+    "question": "7. 設 $P_1$ 表示丟 2 個公正硬幣時，恰好出現 1 個正面的機率，$P_2$ 表示擲 2 個均勻骰子，恰好出現 1 個偶數點的機率，$P_3$ 表示丟 4 個公正硬幣時，恰好出現 2 個正面的機率。試問下列選項何者為真？",
+    "options": [
+      "$P_1 = P_2 = P_3$",
+      "$P_1 = P_2 > P_3$",
+      "$P_1 = P_3 < P_2$",
+      "$P_1 = P_3 > P_2$",
+      "$P_3 > P_2 > P_1$"
+    ],
+    "answerIndex": 1,
+    "explanation": "骰子出現偶數的機率也是 $\\dfrac12$，所以 $P_1 = P_2 = C^2_1\\left(\\dfrac12\\right)^2 = \\dfrac12$。$P_3 = C^4_2\\left(\\dfrac12\\right)^4 = \\dfrac38 < \\dfrac12$。\n\n故選 (B)"
+  },
+  {
+    "id": "89-gsat-math-08",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "8. 在坐標平面上，以 $(-1, 1)$、$(3, 1)$ 為焦點，且通過點 $(3, 4)$ 畫一雙曲線。試問此雙曲線也會通過下列哪些點？",
+    "options": [
+      "$(1, 1)$",
+      "$(-1, 4)$",
+      "$(3, -2)$",
+      "$(-1, -2)$",
+      "$(3, 1)$"
+    ],
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "雙曲線對稱於中心 $(1, 1)$、焦點所在直線 $y = 1$ 與其中垂線 $x = 1$。$(3, 4)$ 對 $x = 1$ 對稱得 $(-1, 4)$，對 $y = 1$ 對稱得 $(3, -2)$，對中心對稱得 $(-1, -2)$，都在雙曲線上。\n$(1, 1)$ 是中心、$(3, 1)$ 是焦點，都不在雙曲線上。\n\n故選 (B)(C)(D)"
+  },
+  {
+    "id": "89-gsat-math-09",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "9. 阿山家在一條東西向馬路的北方 D 點處，為了不同目的，他走到馬路的路線有下列三條：向南走 $a$ 公尺到 A 點之後，繼續向南走 $a$ 公尺到達馬路；向東南走 $b$ 公尺到 B 點之後，繼續向南走 $b$ 公尺到達馬路；向東走 $c$ 公尺到 C 點之後，繼續向南走 $c$ 公尺到達馬路。根據上述資料，下列選項何者為真？",
+    "options": [
+      "$c = 2a$",
+      "$a < b < c$",
+      "$b = \\sqrt2a$",
+      "A, B, C, D 四點共圓",
+      "A, B, C 三點剛好在以 D 點為焦點的拋物線上"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "D 到馬路距離為 $2a$。向東走不改變高度，所以 $c = 2a$。\n向東南走 $b$ 下降 $\\dfrac b{\\sqrt2}$，所以 $\\dfrac b{\\sqrt2} + b = 2a$，$b = \\dfrac{2\\sqrt2a}{\\sqrt2 + 1} = 2(2 - \\sqrt2)a \\approx 1.17a$，$a < b < c$，$b \\ne \\sqrt2a$。\nA、B、C 到 D 的距離分別是 $a, b, c$，到馬路的距離也分別是 $a, b, c$，所以三點都在以 D 為焦點、馬路為準線的拋物線上。\n\n故選 (A)(B)(E)"
+  },
+  {
+    "id": "89-gsat-math-10",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "10. 將行列式 $\\begin{vmatrix} x & 1 & 2 \\\\ 1 & x & 2 \\\\ 1 & 2 & x \\end{vmatrix}$ 展開得到多項式 $f(x)$。下列有關 $f(x)$ 的敘述，何者為真？",
+    "options": [
+      "$f(x)$ 是一個三次多項式",
+      "$f(1) = 0$",
+      "$f(2) = 0$",
+      "$f(-3) = 0$",
+      "$f(5) = 0$"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "$f(x) = x(x^2 - 4) - (x - 2) + 2(2 - x) = x^3 - 7x + 6 = (x - 1)(x - 2)(x + 3)$。\n是三次多項式，根為 $1, 2, -3$，$f(5) = 96 \\ne 0$。\n\n故選 (A)(B)(C)(D)"
+  },
+  {
+    "id": "89-gsat-math-A",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "A. 今年（公元 2000 年是閏年）的 1 月 1 日是星期六。試問下一個 1 月 1 日也是星期六，發生在公元哪一年？答：20⑪⑫ 年。",
+    "blanks": [
+      "0",
+      "5"
+    ],
+    "blankLabels": [
+      "11",
+      "12"
+    ],
+    "explanation": "平年 365 天使星期往後推 1 天，閏年 366 天推 2 天。2000 年（閏）→ 2001 年 1/1 星期一；2002 星期二；2003 星期三；2004 星期四；2004 是閏年 → 2005 年 1/1 星期六。"
+  },
+  {
+    "id": "89-gsat-math-B",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "B. 將自然數按下列規律排列，每一列比前一列多一個數：第 1 列：1；第 2 列：2, 3；第 3 列：4, 5, 6；第 4 列：7, 8, 9, 10；第 5 列：11, 12, 13, 14, 15；……。試問第 100 列第 3 個數是多少？答：⑬⑭⑮⑯。",
+    "blanks": [
+      "4",
+      "9",
+      "5",
+      "3"
+    ],
+    "blankLabels": [
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "explanation": "前 99 列共 $\\dfrac{99 \\times 100}2 = 4950$ 個數，第 100 列第 1 個數為 4951，第 3 個數為 4953。"
+  },
+  {
+    "id": "89-gsat-math-C",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "C. 設三次方程式 $x^3 - 17x^2 + 32x - 30 = 0$ 有兩複數根 $a + i$、$1 + bi$，其中 $a, b$ 是不為 0 的實數。試求它的實根。答：⑰⑱。",
+    "blanks": [
+      "1",
+      "5"
+    ],
+    "blankLabels": [
+      "17",
+      "18"
+    ],
+    "explanation": "實係數方程式的虛根成共軛對，$a + i$ 與 $1 + bi$ 互為共軛：$a = 1$，$b = -1$，兩虛根為 $1 \\pm i$。根的和 $= 17$，實根 $= 17 - 2 = 15$。"
+  },
+  {
+    "id": "89-gsat-math-D",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "D. 空間中有一直線 $L$ 與平面 $E: x + 2y + 3z = 9$ 垂直。試求通過點 $(2, -3, 4)$ 且與直線 $L$ 垂直的平面方程式。答：$x +$ ⑲$y +$ ⑳$z =$ ㉑。",
+    "blanks": [
+      "2",
+      "3",
+      "8"
+    ],
+    "blankLabels": [
+      "19",
+      "20",
+      "21"
+    ],
+    "explanation": "$L$ 的方向向量為 $E$ 的法向量 $(1, 2, 3)$，所求平面與 $L$ 垂直，法向量也是 $(1, 2, 3)$：$x + 2y + 3z = 2 - 6 + 12 = 8$。"
+  },
+  {
+    "id": "89-gsat-math-E",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "E. 在某海防觀測站的東方 12 海浬處有 A、B 兩艘船相會之後，A 船以每小時 12 海浬的速度往南航行，B 船以每小時 3 海浬的速度向北航行。問幾小時後，觀測站及 A、B 兩船恰成一直角三角形？答：㉒ 小時。",
+    "blanks": [
+      "2"
+    ],
+    "blankLabels": [
+      "22"
+    ],
+    "explanation": "觀測站為原點，$t$ 小時後 $A(12, -12t)$、$B(12, 3t)$。直角在觀測站：$\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = 144 - 36t^2 = 0$，$t = 2$。（直角不可能在 A 或 B，因為 AB 垂直於 x 軸而 OA、OB 都不水平。）"
+  },
+  {
+    "id": "89-gsat-math-F",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "F. 氣象局測出在 20 小時期間，颱風中心的位置由恆春東南方 400 公里直線移動到恆春南 15° 西的 200 公里處，試求颱風移動的平均速度。（整數以下，四捨五入）答：㉓㉔ 公里/時。",
+    "blanks": [
+      "1",
+      "7"
+    ],
+    "blankLabels": [
+      "23",
+      "24"
+    ],
+    "explanation": "東南方（南偏東 45°）與南偏西 15° 夾角 $60^\\circ$。移動距離 $= \\sqrt{400^2 + 200^2 - 2 \\cdot 400 \\cdot 200\\cos60^\\circ} = \\sqrt{120000} \\approx 346.4$ 公里，平均速度 $\\approx \\dfrac{346.4}{20} \\approx 17$ 公里/時。"
+  },
+  {
+    "id": "89-gsat-math-G",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "G. 桌面上有大小兩顆球，相互靠在一起。已知大球的半徑為 20 公分，小球半徑 5 公分。試求這兩顆球分別與桌面相接觸的兩點之間的距離。答：㉕㉖ 公分。",
+    "blanks": [
+      "2",
+      "0"
+    ],
+    "blankLabels": [
+      "25",
+      "26"
+    ],
+    "explanation": "兩球心距離 $25$，高度差 $15$，水平距離 $= \\sqrt{25^2 - 15^2} = 20$ 公分（即 $2\\sqrt{Rr}$）。"
+  },
+  {
+    "id": "89-gsat-math-H",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "H. 體操委員會由 10 位女性委員與 5 位男性委員組成。委員會要由 6 位委員組團出國考察，如以性別做分層，並在各層依比例隨機抽樣，試問此考察團共有多少種組成方式？答：㉗㉘㉙㉚ 種。",
+    "blanks": [
+      "2",
+      "1",
+      "0",
+      "0"
+    ],
+    "blankLabels": [
+      "27",
+      "28",
+      "29",
+      "30"
+    ],
+    "explanation": "女男比 $2 : 1$，6 人中女性 4 人、男性 2 人：$C^{10}_4 \\times C^5_2 = 210 \\times 10 = 2100$ 種。"
+  },
+  {
+    "id": "89-gsat-math-I",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "I. 交通規則測驗時，答對有兩種可能，一種是會做而答對，一種是不會做但猜對。已知小華練習交通規則筆試測驗，會做的機率是 0.8。現有一題 5 選 1 的交通規則選擇題，設小華會做就答對，不會做就亂猜。已知此題小華答對，試問在此條件之下，此題小華是因會做而答對（不是亂猜）的機率是多少？答：$\\dfrac{㉛㉜}{㉝㉞}$。（以最簡分數表示）",
+    "blanks": [
+      "2",
+      "0",
+      "2",
+      "1"
+    ],
+    "blankLabels": [
+      "31",
+      "32",
+      "33",
+      "34"
+    ],
+    "explanation": "$P(\\text{會做} \\mid \\text{答對}) = \\dfrac{0.8}{0.8 + 0.2 \\times \\dfrac15} = \\dfrac{0.8}{0.84} = \\dfrac{20}{21}$。"
+  },
+  {
+    "id": "89-gsat-math-J",
+    "examType": "學測",
+    "year": 89,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "J. 如下圖所示，有一船位於甲港口的東方 27 公里北方 8 公里 A 處，直朝位於港口的東方 2 公里北方 3 公里 B 處的航標駛去，到達航標後即修正航向以便直線駛入港口。試問船在航標處的航向修正應該向左轉多少度？（整數以下，四捨五入）答：㉟㊱ 度。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/89-gsat-math-J.png\" alt=\"船由右上方的 A 駛向左方的航標 B，在 B 左轉後駛向左下方的甲港口\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "blanks": [
+      "4",
+      "5"
+    ],
+    "blankLabels": [
+      "35",
+      "36"
+    ],
+    "explanation": "以港口為原點，$A(27, 8)$、$B(2, 3)$。原航向 $\\overrightarrow{AB} = (-25, -5)$，新航向 $\\overrightarrow{BO} = (-2, -3)$。\n$\\cos\\theta = \\dfrac{50 + 15}{\\sqrt{650}\\sqrt{13}} = \\dfrac{65}{65\\sqrt2} = \\dfrac1{\\sqrt2}$，$\\theta = 45^\\circ$。由 $(-25, -5)$ 轉到 $(-2, -3)$ 是逆時針（向左）轉，左轉 45 度。"
   }
 ]
