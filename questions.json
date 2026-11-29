@@ -299436,5 +299436,1238 @@
       3
     ],
     "explanation": "沒有精卵結合，是無性生殖 (A)。桃莉的細胞核基因完全來自提供乳腺細胞的羊，保留了它的遺傳性狀 (D)；不發生基因重組，與提供卵的母羊只有少量粒線體基因相同。\n\n故選 (A)(D)"
+  },
+  {
+    "id": "86-gsat-nat-01",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "1. 某日新聞播報一則消息：「今日清晨三點二十分發生有感地震，震央位於花蓮東方外海，深度約 50 公里，地震強度 5.2。嘉義地區受到波及，震毀房屋一間。」下列有關地震的敘述何者正確？",
+    "options": [
+      "目前的科技無法估算出震源的深度",
+      "地震強度應改為地震規模",
+      "發生在花蓮東方外海的地震不可能震毀嘉義的房屋",
+      "有感地震是指地震儀能夠偵測到，而人不能感知的地震",
+      "台灣地區所發生的地震震央都在花蓮外海"
+    ],
+    "answerIndex": 1,
+    "explanation": "5.2 是描述地震釋放能量的「規模」，「強度」（震度）是各地搖晃程度，應改為規模 (B)。\n震源深度可由地震波資料推算；遠處的地震也可能因地質條件造成房屋損壞；有感地震是人能感覺到的地震；台灣各地都有地震。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-02",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "2. 一個一個發光體的亮度與它的表面積成正比，將這觀念應用到右邊之赫羅圖中，可知甲星的直徑大約是乙星直徑的幾倍？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-02.png\" alt=\"圖1 赫羅圖：縱軸恆星光度（對數尺度，標示 0.01、1、100），橫軸恆星表面溫度（左高右低）；甲星光度約 100，乙星光度約 0.01，兩者在同一條鉛直虛線上（表面溫度相同）；太陽在主序帶上光度為 1\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "0.01 倍",
+      "0.1 倍",
+      "10 倍",
+      "100 倍",
+      "10000 倍"
+    ],
+    "answerIndex": 3,
+    "explanation": "甲、乙表面溫度相同，單位面積發光相同，光度與表面積成正比。光度比 $\\dfrac{100}{0.01} = 10^4$，表面積比 $10^4$，直徑比 $\\sqrt{10^4} = 100$。\n\n故選 (D)"
+  },
+  {
+    "id": "86-gsat-nat-03",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "3. 東京的晝夜溫差比臺北大，主要原因為何？",
+    "options": [
+      "臺北比較靠近赤道，比東京接收較多的陽光，所以晝夜溫差較小",
+      "臺北所在的緯度比較低，晝夜長短相差較小，導致晝夜溫差較小",
+      "台灣島面積比日本本州島小，導致臺北晝夜溫差比東京小",
+      "東京面積比臺北大，散熱較快，所以晝夜溫差較大"
+    ],
+    "answerIndex": 1,
+    "explanation": "依大考中心公告答案：臺北緯度較低，一年中晝夜長短的差異較小，白天增溫與夜晚降溫的時間較平均，晝夜溫差較小。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-04",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "4. 下列對「大陸棚」的敘述，何者正確？大陸棚是",
+    "options": [
+      "接連在海岸之外，坡度最平緩的海底",
+      "大陸邊緣上，坡度最大的地方",
+      "最接近洋底盆地的地方",
+      "連接在大陸坡的外邊，坡度又趨平緩的地方"
+    ],
+    "answerIndex": 0,
+    "explanation": "大陸棚緊接海岸向外延伸，坡度最平緩、水深多在 200 公尺內。坡度最大的是大陸坡；大陸坡外坡度變緩的是大陸緣積。\n\n故選 (A)"
+  },
+  {
+    "id": "86-gsat-nat-05",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "5. 下面那一項是表示一般河流在出海口附近的流況剖面圖？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-05.png\" alt=\"四個河口剖面選項（右為陸地、左為海）：(A) 河水在上層向海流出，海水以楔形從下層向陸地流入，兩者以傾斜界面分隔；(B) 海水與河水以鉛直界面左右分開；(C) 海水與河水以向陸地傾斜的界面分開，海水在上；(D) 河水佔據上層並向海流，海水只在底部薄層流入\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "圖 (A)",
+      "圖 (B)",
+      "圖 (C)",
+      "圖 (D)"
+    ],
+    "answerIndex": 0,
+    "explanation": "河水是淡水，密度比海水小，會浮在上層流向海洋；密度大的海水從底層以楔形（鹽水楔）伸入河口。符合 (A)。\n\n故選 (A)"
+  },
+  {
+    "id": "86-gsat-nat-06",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "6. 表一所示為重要礦物性質。表一中合乎（甲）具有白色條痕；（乙）具有良好解理；（丙）顏色中不含綠色；（丁）密度高於 2.62 克/立方公分，四個條件的礦物為何？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-06.png\" alt=\"表一 礦物性質（顏色；條痕；解理；密度 克/立方公分）：石英 白或黑色、白、無、2.65～2.66；正長石 肉紅或灰色、白、良、2.54～2.62；鈣長石 灰、白、良、2.62～2.76；霞石 白帶灰、白、可、2.55～2.65；黑雲母 黑至綠、白帶綠、優、2.8～3.2；角閃石 淺黑至深綠、白、良、2.9～3.3；輝石 黑、白帶綠、良、3.2～3.4；橄欖石 橄欖綠、深綠白、劣、3.27～4.27\" style=\"width:100%;max-width:440px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "石英",
+      "角閃石",
+      "鈣長石",
+      "輝石",
+      "橄欖石"
+    ],
+    "answerIndex": 2,
+    "explanation": "白色條痕且解理良好：正長石、鈣長石、角閃石。角閃石顏色含綠，排除；正長石密度不超過 2.62，排除。剩下鈣長石：灰色、白條痕、解理良、密度 2.62～2.76。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-07",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "7. 伽利略號太空船在 1996 年飛抵木星探測，傳回許多木星及其衛星的清晰影像，其中一幅衛星的影像如圖 2 所示。圖中標示的甲、乙、丙分別表示三個地形，它們發生的先後順序（由老到新）為何？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-07.png\" alt=\"圖2 木星衛星表面：甲是一組細密的平行紋路區；乙是一條斜穿過甲區、較寬的溝紋帶；丙是一個隕石坑，疊在乙的溝紋帶上\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "甲乙丙",
+      "丙乙甲",
+      "乙甲丙",
+      "乙丙甲"
+    ],
+    "answerIndex": 0,
+    "explanation": "依截切律，切過其他地形的較新。乙的溝紋帶切過甲的紋路，乙比甲新；丙隕石坑疊在乙上面，最新。由老到新為甲、乙、丙。\n\n故選 (A)"
+  },
+  {
+    "id": "86-gsat-nat-08",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "【第 8-9 題為題組】北大西洋之中洋脊兩側海洋地殼之地磁紀錄如圖 3。依照圖 3 下面之比例尺，海洋地殼之地磁倒轉紀錄，及地質年代表（表二）回答 8-9 題：\n8. 若北大西洋之海底擴張速率為等速，則此處海底擴張之速率每百萬年約幾公里？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-08.png\" alt=\"表二 地質年代表（開始時間，百萬年前）：新生代 第四紀 2、第三紀 65；中生代 白堊紀 136、侏儸紀 190、三疊紀 225；古生代 二疊紀 280、石炭紀 345、泥盆紀 395、志留紀 440、奧陶紀 500、寒武紀 570；並以條帶表示人類、菊石類、大型爬蟲類、三葉蟲、魚類等生物存在的時期\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" /><img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-08b.png\" alt=\"圖3 中洋脊立體圖：中央有斷裂谷，兩側海洋地殼呈正、反地磁條帶對稱排列；下方標示由中洋脊向兩側的年齡 7.3 百萬年…3 百萬年、5 百萬年，比例尺 0～100 公里\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "10 公里",
+      "20 公里",
+      "50 公里",
+      "100 公里",
+      "200 公里"
+    ],
+    "answerIndex": 1,
+    "explanation": "由圖 3 下方比例尺，離中洋脊 500 萬年的地殼距中洋脊約 100 公里，擴張速率約 $\\dfrac{100}{5} = 20$ 公里/百萬年。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-09",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "【第 8-9 題為題組】北大西洋之中洋脊兩側海洋地殼之地磁紀錄如圖 3。依照圖 3 下面之比例尺，海洋地殼之地磁倒轉紀錄，及地質年代表（表二）回答 8-9 題：\n9. 北大西洋寬約 6000 公里，已知北大西洋之中洋脊位於北大西洋中央部位，北大西洋中最老的海洋地殼的地質時代大約為何？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-08.png\" alt=\"表二 地質年代表（開始時間，百萬年前）：新生代 第四紀 2、第三紀 65；中生代 白堊紀 136、侏儸紀 190、三疊紀 225；古生代 二疊紀 280、石炭紀 345、泥盆紀 395、志留紀 440、奧陶紀 500、寒武紀 570；並以條帶表示人類、菊石類、大型爬蟲類、三葉蟲、魚類等生物存在的時期\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" /><img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-08b.png\" alt=\"圖3 中洋脊立體圖：中央有斷裂谷，兩側海洋地殼呈正、反地磁條帶對稱排列；下方標示由中洋脊向兩側的年齡 7.3 百萬年…3 百萬年、5 百萬年，比例尺 0～100 公里\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "第三紀",
+      "侏儸紀",
+      "石炭紀",
+      "奧陶紀",
+      "寒武紀"
+    ],
+    "answerIndex": 1,
+    "explanation": "最老的洋殼在大洋邊緣，距中洋脊約 3000 公里。以每百萬年 20 公里計算，年齡約 $\\dfrac{3000}{20} = 150$ 百萬年，由表二落在侏儸紀（190～136 百萬年前）。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-10",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "【第 10-11 題為題組】開鑿水井遇到之地層如圖 4，請參考前述之地質年代表（表二）及開鑿水井之結果，回答 10-11 題：\n10. 在沈積岩層 1 中發現菊石化石，沈積岩層 2 中發現三葉蟲化石，沈積岩層 3 為不含化石之礫岩，而火成岩經定年後，其結晶年代約為 5 百萬年，下列五個敘述中何者錯誤？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-10.png\" alt=\"圖4 水井剖面：地表以下依序為沈積岩層 1、一層水平的火成岩、沈積岩層 2、沈積岩層 3；水井由地表鑽穿火成岩，井底在沈積岩層 3 中\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "沈積岩層 1 之主要岩石可能是石灰岩",
+      "火成岩的形成可能是一種侵入作用",
+      "沈積岩層 2 之年代較火成岩為老",
+      "沈積岩層 1 之年代較火成岩為年輕",
+      "沈積岩層 3 可能是主要的含水層"
+    ],
+    "answerIndex": 3,
+    "explanation": "菊石生存於中生代，沈積岩層 1 年代約數千萬到兩億年前，比 5 百萬年的火成岩老得多，所以 (D) 錯誤。火成岩夾在比它老的岩層之間，應是岩漿侵入形成的岩床。菊石是海生生物，岩層 1 可能是石灰岩；礫岩孔隙大，可作含水層。\n\n故選 (D)"
+  },
+  {
+    "id": "86-gsat-nat-11",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "【第 10-11 題為題組】開鑿水井遇到之地層如圖 4，請參考前述之地質年代表（表二）及開鑿水井之結果，回答 10-11 題：\n11. 若該火成岩之礦物成分主要是石英、正長石及少量白雲母，最可能之火成岩種類為何？",
+    "options": [
+      "玄武岩",
+      "輝長岩",
+      "橄欖岩",
+      "花崗岩",
+      "玻基輝橄岩"
+    ],
+    "answerIndex": 3,
+    "explanation": "以石英、正長石、雲母為主的是酸性（富含矽）火成岩，侵入岩為花崗岩。玄武岩、輝長岩、橄欖岩富含輝石、橄欖石等鐵鎂礦物。\n\n故選 (D)"
+  },
+  {
+    "id": "86-gsat-nat-12",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "【第 12-13 題為題組】人類對於礦物資源的利用由來甚久，早期的人類即知道從礦物中提煉出金屬，製成銅鐵器具。隨著人類生活水準提升，人類仰賴能源礦產更甚，寶石礦物亦愈顯珍貴。然而人類使用地球資源的同時，也面臨了一新的問題。燃燒煤、石油所產生的 CO₂ 氣體，將可能導致全球溫度上升。大量使用氟氯碳化合物，將可能造成平流層中 O₃ 的減少。工廠排放的硫氧化合物是導致酸雨的主要元兇之一，進而可能導致土壤、地下水的性質改變。核能污染將對土地造成長期的威脅。我們只有一個地球，人類使用地球資源時，必須要慎思。\n12. 人類使用地球資源時，不會影響到地球的那一部分？",
+    "options": [
+      "生物圈",
+      "岩石圈",
+      "大氣圈",
+      "水圈",
+      "軟流圈"
+    ],
+    "answerIndex": 4,
+    "explanation": "軟流圈位於地下約 100 公里以下的上部地函，人類活動無法影響。文中提到的溫室氣體、臭氧層、酸雨、核污染分別影響大氣圈、水圈、岩石圈（土地）與生物圈。\n\n故選 (E)"
+  },
+  {
+    "id": "86-gsat-nat-13",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "points": 2,
+    "question": "【第 12-13 題為題組】人類對於礦物資源的利用由來甚久，早期的人類即知道從礦物中提煉出金屬，製成銅鐵器具。隨著人類生活水準提升，人類仰賴能源礦產更甚，寶石礦物亦愈顯珍貴。然而人類使用地球資源的同時，也面臨了一新的問題。燃燒煤、石油所產生的 CO₂ 氣體，將可能導致全球溫度上升。大量使用氟氯碳化合物，將可能造成平流層中 O₃ 的減少。工廠排放的硫氧化合物是導致酸雨的主要元兇之一，進而可能導致土壤、地下水的性質改變。核能污染將對土地造成長期的威脅。我們只有一個地球，人類使用地球資源時，必須要慎思。\n13. 燃燒煤、石油可能導致全球溫度改變的主要原因為何？",
+    "options": [
+      "CO₂ 增加，大量吸收太陽輻射",
+      "CO₂ 增加，大量吸收地球輻射",
+      "O₃ 增加，大量吸收太陽輻射",
+      "O₃ 增加，大量吸收地球輻射"
+    ],
+    "answerIndex": 1,
+    "explanation": "燃燒化石燃料使 CO₂ 增加，CO₂ 吸收地表放出的紅外線（地球輻射），減少熱散失，造成溫室效應。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-14",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "14. 細胞的外形頗多變化。下列四種不同的動植物細胞中，何者為動物細胞？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-14.png\" alt=\"四張細胞圖：(A) 形狀不規則、排列緊密並有氣孔構造的表皮細胞；(B) 散布的橢圓形細胞，每個中央有深色細胞核，細胞間沒有細胞壁相連；(C) 長形細胞，有明顯細胞壁，周邊排列許多顆粒（葉綠體）；(D) 排列整齊的長方形細胞，有細胞壁\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "圖 (A)",
+      "圖 (B)",
+      "圖 (C)",
+      "圖 (D)"
+    ],
+    "answerIndex": 1,
+    "explanation": "(B) 為一個個分散、沒有細胞壁的橢圓形有核細胞，是蛙或鳥類的紅血球，屬於動物細胞。其他三圖都有細胞壁，(A) 有氣孔、(C) 有葉綠體，都是植物細胞。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-15",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "15. 圖 5 的甲、乙、丙是三種不同濃度的蔗糖溶液。將 2% 的蔗糖溶液置於用半透性膜做成的袋子中，綁緊後再分別置於甲、乙、丙三種蔗糖溶液中一段時間後，觀察其情形如圖 5 所示。試推測甲、乙、丙溶液濃度的高低順序為何？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-15.png\" alt=\"圖5 裝 98% 水、2% 蔗糖的半透膜袋分別放入甲、乙、丙三杯溶液：甲杯中的袋子脹大成圓形，乙杯中的袋子嚴重萎縮，丙杯中的袋子略微萎縮\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "甲 > 乙 > 丙",
+      "甲 > 丙 > 乙",
+      "乙 > 甲 > 丙",
+      "乙 > 丙 > 甲",
+      "丙 > 甲 > 乙"
+    ],
+    "answerIndex": 3,
+    "explanation": "袋子脹大表示水流入袋中，外液濃度低於 2%（甲最稀）；袋子萎縮表示水流出，外液較濃，萎縮越嚴重外液越濃。乙萎縮最多，濃度最高，所以乙 > 丙 > 甲。\n\n故選 (D)"
+  },
+  {
+    "id": "86-gsat-nat-16",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "16. 下列物質與該物質在生物體內流動的方向（或通路）何者正確？",
+    "options": [
+      "光合作用合成的醣類：葉 → 導管 → 根 → 貯藏",
+      "含氮代謝物質：腎 → 膀胱 → 輸尿管 → 體外",
+      "二氧化碳：組織 → 血管 → 肺泡 → 大氣",
+      "肺循環中的血液：右心室 → 肺靜脈 → 肺動脈"
+    ],
+    "answerIndex": 2,
+    "explanation": "CO₂ 由組織擴散進入血液，運到肺泡排出 (C)。醣類由篩管運輸；尿液由腎 → 輸尿管 → 膀胱 → 尿道；肺循環是右心室 → 肺動脈 → 肺 → 肺靜脈 → 左心房。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-17",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "17. 下列反應何者主要在組織微血管中發生？",
+    "options": [
+      "血紅素與氧結合成氧合血紅素",
+      "氧合血紅素分解成血紅素與氧",
+      "碳酸分解成水和二氧化碳",
+      "碳酸血紅素分解成血紅素與二氧化碳"
+    ],
+    "answerIndex": 1,
+    "explanation": "組織中氧分壓低，氧合血紅素在此釋出氧給細胞。其他三個反應主要發生在肺泡微血管。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-18",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "18. 下列何種生殖方式，可使子代的基因發生重組？",
+    "options": [
+      "分裂生殖",
+      "出芽生殖",
+      "有性生殖",
+      "營養繁殖"
+    ],
+    "answerIndex": 2,
+    "explanation": "有性生殖經減數分裂（互換、獨立分配）與精卵隨機結合，使子代基因重新組合。其他都是無性生殖，子代與親代遺傳相同。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-19",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "19. 碗豆種皮之顏色性狀中，黃色種皮為顯性，綠色種皮為隱性。小華以黃色種皮及綠色種皮之純種碗豆互相交配得第一子代，再以其第一子代彼此交配，結果其表型的顯隱性比率與孟德爾單性狀交配實驗中的第二子代之比率相當接近。下列何者最可能是本次實驗第二子代的結果？",
+    "options": [
+      "黃色：綠色 = 2.96：1.00",
+      "黃色：綠色 = 1.00：0.99",
+      "黃色：綠色 = 1.00：3.01",
+      "黃色：綠色 = 4.01：0.01"
+    ],
+    "answerIndex": 0,
+    "explanation": "單性狀雜交的第二子代，顯性：隱性約為 3：1，最接近的是 2.96：1.00。\n\n故選 (A)"
+  },
+  {
+    "id": "86-gsat-nat-20",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "【第 20-21 題為題組】圖 6 中甲～戊所指為腎元及其附近約五個部位，回答 20-21 題：\n20. 大部分的水、離子及脂肪酸、葡萄糖、胺基酸在那一部位中被重新吸收再送回血液？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-20.png\" alt=\"圖6 腎元：甲指向進入腎小球的血管，乙、丙指向腎小球外的鮑氏囊與周圍構造，丁指向緊接鮑氏囊的彎曲腎小管，戊指向右側匯集尿液的集尿管\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "甲",
+      "乙",
+      "丙",
+      "丁",
+      "戊"
+    ],
+    "answerIndex": 3,
+    "explanation": "依大考中心公告答案，丁所指的是腎小管（緊接鮑氏囊的彎曲段，近曲小管），大部分的水、離子與全部的葡萄糖、胺基酸在此再吸收回血液。\n\n故選 (D)"
+  },
+  {
+    "id": "86-gsat-nat-21",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "【第 20-21 題為題組】圖 6 中甲～戊所指為腎元及其附近約五個部位，回答 20-21 題：\n21. 從圖 6 各部位抽取液體，那一部位不應含有蛋白質及葡萄糖？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-20.png\" alt=\"圖6 腎元：甲指向進入腎小球的血管，乙、丙指向腎小球外的鮑氏囊與周圍構造，丁指向緊接鮑氏囊的彎曲腎小管，戊指向右側匯集尿液的集尿管\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "甲",
+      "乙",
+      "丙",
+      "丁",
+      "戊"
+    ],
+    "answerIndex": 4,
+    "explanation": "戊是腎元末端的集尿管，內含已形成的尿液。蛋白質不會被濾出，葡萄糖在腎小管已全部再吸收，所以正常尿液中兩者都沒有；其他部位是血管或剛濾出的濾液，含葡萄糖（血管中還有蛋白質）。\n\n故選 (E)"
+  },
+  {
+    "id": "86-gsat-nat-22",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "【第 22-23 題為題組】鐮刀型貧血症是由一對對偶基因發生突變，而產生變異型血紅素所造成的一群症狀。正常人血紅素以 HbA 表示，變異型血紅素則以 Hbs 表示。Hbs 分子仍可攜帶氧，但當它將氧釋出至體內其他細胞後，會與紅血球中的其他分子結合，並堆積為長型、堅固之棒狀，使紅血球彎曲成鐮刀型。基因 IᴬIᴬ 與 IᴬIˢ 的個體具有完全正常的功能，而 IˢIˢ 的個體則表現出嚴重之貧血症狀。\n22. 圖 7 為某家族之鐮刀型貧血症之譜系圖，個體丁絕不可能的基因型為何？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-22.png\" alt=\"圖7 譜系：一對正常父母生下乙（正常女）、丙（患病女）、丁（正常男）；乙與甲（正常男）生下戊（患病女）、己（正常女）、庚（正常女）\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "IᴬIᴬ",
+      "IᴬIˢ",
+      "IˢIˢ",
+      "無法判斷"
+    ],
+    "answerIndex": 2,
+    "explanation": "丁表型正常（男性方形空白），不可能是會嚴重發病的 IˢIˢ。他的父母都是正常卻生出患者丙，兩人都是 IᴬIˢ，所以丁可能是 IᴬIᴬ 或 IᴬIˢ。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-23",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "【第 22-23 題為題組】鐮刀型貧血症是由一對對偶基因發生突變，而產生變異型血紅素所造成的一群症狀。正常人血紅素以 HbA 表示，變異型血紅素則以 Hbs 表示。Hbs 分子仍可攜帶氧，但當它將氧釋出至體內其他細胞後，會與紅血球中的其他分子結合，並堆積為長型、堅固之棒狀，使紅血球彎曲成鐮刀型。基因 IᴬIᴬ 與 IᴬIˢ 的個體具有完全正常的功能，而 IˢIˢ 的個體則表現出嚴重之貧血症狀。\n23. 參考圖 7，個體甲與個體乙可能的基因型分別為何？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-22.png\" alt=\"圖7 譜系：一對正常父母生下乙（正常女）、丙（患病女）、丁（正常男）；乙與甲（正常男）生下戊（患病女）、己（正常女）、庚（正常女）\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "甲：IᴬIˢ，乙：IᴬIᴬ",
+      "甲：IᴬIˢ，乙：IᴬIˢ",
+      "甲：IᴬIˢ，乙：IˢIˢ",
+      "甲：IᴬIᴬ，乙：IˢIˢ"
+    ],
+    "answerIndex": 1,
+    "explanation": "甲、乙表型都正常，卻生出患者戊（IˢIˢ），兩人各提供一個 Iˢ，所以都是 IᴬIˢ。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-24",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "24. 色盲遺傳屬於性聯遺傳，且其基因為隱性，位於 X 染色體上，下列有關色盲之敘述何者合理？",
+    "options": [
+      "色盲女子與正常男子結婚，其女孩皆為色盲",
+      "色盲女子與正常男子結婚，其男孩皆為色盲",
+      "不帶色盲基因女子與色盲男子結婚，其男孩皆為色盲",
+      "不帶色盲基因女子與色盲男子結婚，其女孩皆為色盲"
+    ],
+    "answerIndex": 1,
+    "explanation": "色盲女子 $X^bX^b$ 的兒子 X 染色體一定來自母親，皆為色盲 (B)；女兒從父親得到正常 X，表型正常（帶因）。正常女子與色盲男子的兒子都正常，女兒都是帶因者。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-25",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "25. 下列有關族群及群落的敘述，何者正確？",
+    "options": [
+      "某一族群保持在機動的平衡狀態，這種穩定不變化的情形稱為極相",
+      "某地區某一族群的出生率提高，其他因素不變則可增加該族群的密度",
+      "某一地區之負荷量，指此地區的物種數維持一個恆定的數目",
+      "新生地的群落若隨時間而改變，則通常群落會趨向單純"
+    ],
+    "answerIndex": 1,
+    "explanation": "族群密度受出生、死亡、遷入、遷出影響，出生率提高且其他不變，密度增加 (B)。極相是指群落演替的最後穩定階段；負荷量是環境能容納某族群的最大個體數；演替通常使群落越來越複雜。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-26",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "【第 26-27 題為題組】圖 8 為葉子的橫切面圖。圖 9 為保衛細胞開合的模式圖。\n26. 位於下表皮的氣孔所逸出的氧不是由那一部位產生？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-26.png\" alt=\"圖8 葉橫切面：（甲）上表皮、（乙）柵狀組織、（丙）海綿組織、（丁）下表皮的保衛細胞。圖9 保衛細胞：（戊）兩個保衛細胞較瘦、中間氣孔窄；（己）保衛細胞膨大、中間氣孔張開\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "甲",
+      "乙",
+      "丙",
+      "丁"
+    ],
+    "answerIndex": 0,
+    "explanation": "氧由進行光合作用、含葉綠體的細胞產生：柵狀組織（乙）、海綿組織（丙）與保衛細胞（丁）都有葉綠體；上表皮細胞（甲）沒有葉綠體，不產生氧。\n\n故選 (A)"
+  },
+  {
+    "id": "86-gsat-nat-27",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "【第 26-27 題為題組】圖 8 為葉子的橫切面圖。圖 9 為保衛細胞開合的模式圖。\n27. 保衛細胞與氣孔的開合有關。圖 9 中（戊）轉變成（己），試問保衛細胞發生了什麼變化？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-26.png\" alt=\"圖8 葉橫切面：（甲）上表皮、（乙）柵狀組織、（丙）海綿組織、（丁）下表皮的保衛細胞。圖9 保衛細胞：（戊）兩個保衛細胞較瘦、中間氣孔窄；（己）保衛細胞膨大、中間氣孔張開\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "細胞吸水，氣孔關閉",
+      "細胞失水，氣孔張開",
+      "細胞吸水，氣孔張開",
+      "細胞失水，氣孔關閉"
+    ],
+    "answerIndex": 2,
+    "explanation": "由戊到己，保衛細胞變得膨大飽滿，中間的氣孔開口變大。保衛細胞吸水膨脹時，因內側壁較厚而向外彎曲，使氣孔張開。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-28",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "【第 28-29 題為題組】圖 10 為小腸後半段的絨毛模式圖。\n28. 下列何種物質可在丁部位發現？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-28.png\" alt=\"圖10 小腸絨毛：（甲）指向絨毛內的網狀微血管，（乙）指向右側絨毛中央的黑色管道（乳糜管），（丙）指向絨毛表面的表皮細胞，（丁）指向絨毛底部連接各乳糜管的網狀管道（淋巴管）\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "脂肪",
+      "胺基酸",
+      "雙醣",
+      "葡萄糖"
+    ],
+    "answerIndex": 0,
+    "explanation": "依大考中心公告答案，丁是由絨毛中央乳糜管匯集而成的淋巴管，運送被吸收的脂肪（乳糜微粒）。胺基酸與葡萄糖由微血管吸收；雙醣在小腸中被分解後才吸收。\n\n故選 (A)"
+  },
+  {
+    "id": "86-gsat-nat-29",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "points": 2,
+    "question": "【第 28-29 題為題組】圖 10 為小腸後半段的絨毛模式圖。\n29. 下列有關小腸絨毛結構及功能的敘述，何者正確？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-28.png\" alt=\"圖10 小腸絨毛：（甲）指向絨毛內的網狀微血管，（乙）指向右側絨毛中央的黑色管道（乳糜管），（丙）指向絨毛表面的表皮細胞，（丁）指向絨毛底部連接各乳糜管的網狀管道（淋巴管）\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "甲為乳糜管，它是輸送葡萄糖的通路",
+      "乙為微血管，它是輸送胺基酸的通路",
+      "丙為絨毛表皮細胞，它的面積愈大吸收能力愈大",
+      "丁為靜脈，它將進入乙的養分送入肝臟"
+    ],
+    "answerIndex": 2,
+    "explanation": "絨毛表皮細胞負責吸收，表面積越大（還有微絨毛）吸收能力越強 (C)。乳糜管運送脂肪而非葡萄糖；丁是淋巴管，不是靜脈。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-30",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "30. 圖 11 為一個 500 毫升的燒杯，其中裝有蒸餾水，試問下列何者是蒸餾水體積正確的讀數？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-30.png\" alt=\"圖11 500 mL 燒杯，刻度標示 100、200、300、400、500 mL（每 100 mL 間有一條短刻度），水面在 300 與 400 刻度之間偏上\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "370 毫升",
+      "385 毫升",
+      "400 毫升",
+      "400.00 毫升"
+    ],
+    "answerIndex": 0,
+    "explanation": "燒杯刻度粗略，只能估讀到最小刻度（50 mL）的下一位，讀數應為三位有效數字、不能寫出過多小數。依大考中心公告答案，水面讀數為 370 毫升；(D) 400.00 寫出不合理的精確度。\n\n故選 (A)"
+  },
+  {
+    "id": "86-gsat-nat-31",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "31. 下列有關元素週期性質及週期表的敘述，何者正確？",
+    "options": [
+      "現在的週期表是依各元素原子量從小到大的順序排列",
+      "就導電性，元素大體上可分為金屬、類金屬及非金屬三大類",
+      "週期表左下方的元素是在水中呈酸性的非金屬",
+      "類金屬的化學性質介於金屬及非金屬之間，所以列在週期表中央，統稱 B 族"
+    ],
+    "answerIndex": 1,
+    "explanation": "依導電性，元素可分為金屬（良導體）、類金屬（半導體）與非金屬 (B)。現代週期表依原子序排列；左下方是活潑金屬，氧化物溶於水呈鹼性；類金屬在週期表右側金屬與非金屬的分界線附近，中央的 B 族是過渡元素。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-32",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "32. 鐵是工業上最重要的金屬之一，其提煉法是在高爐裡將含氧之鐵礦以焦碳還原，在生鐵、熟鐵及鋼三種物質中，其含碳量之多寡順序，何者正確？",
+    "options": [
+      "生鐵 > 鋼 > 熟鐵",
+      "鋼 > 生鐵 > 熟鐵",
+      "鋼 > 熟鐵 > 生鐵",
+      "熟鐵 > 生鐵 > 鋼"
+    ],
+    "answerIndex": 0,
+    "explanation": "生鐵含碳約 2～4.5%，鋼約 0.02～2%，熟鐵含碳最少（約 0.1% 以下）。\n\n故選 (A)"
+  },
+  {
+    "id": "86-gsat-nat-33",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "33. 裝有下列氣體的同體積、同壓力的五種氣球，以蠟燭將其燒破，何者的爆炸力會最大？",
+    "options": [
+      "氫氣",
+      "氫氣與氮氣（體積比 2:1）之混合氣體",
+      "氧氣與氮氣（體積比 2:1）之混合氣體",
+      "氫氣與氧氣（體積比 2:1）之混合氣體",
+      "氧氣"
+    ],
+    "answerIndex": 3,
+    "explanation": "氫氣與氧氣以 2:1 混合恰好完全反應（$2\\text{H}_2 + \\text{O}_2 \\to 2\\text{H}_2\\text{O}$），瞬間全部燃燒，爆炸最猛烈。純氫只能在球外與空氣接觸處燃燒。\n\n故選 (D)"
+  },
+  {
+    "id": "86-gsat-nat-34",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "34. 將 pH 0.0 的鹽酸溶液 1 mL 與 pH 13.0 的氫氧化鈉溶液 10 mL 混合後，溶液的 pH 值為何？",
+    "options": [
+      "13",
+      "7.0",
+      "6.5",
+      "1.0"
+    ],
+    "answerIndex": 1,
+    "explanation": "pH 0 的鹽酸 [H⁺] = 1 M，1 mL 含 0.001 莫耳；pH 13 的 NaOH [OH⁻] = 0.1 M，10 mL 含 0.001 莫耳。恰好完全中和，生成 NaCl，pH = 7.0。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-35",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "35. 表三是一些元素的原子序及原子量（H：1，1.01；O：8，16.0；Na：11，23.0；Cl：17，35.5；Cu：29，63.5）。在等質量的氫氣、水、食鹽、銅中，何者具有最多的電子？",
+    "options": [
+      "氫氣",
+      "水",
+      "食鹽",
+      "銅"
+    ],
+    "answerIndex": 0,
+    "explanation": "每克所含電子莫耳數 = 每單位的電子數 ÷ 式量：H₂ $\\dfrac{2}{2.02} \\approx 0.99$；H₂O $\\dfrac{10}{18} \\approx 0.56$；NaCl $\\dfrac{28}{58.5} \\approx 0.48$；Cu $\\dfrac{29}{63.5} \\approx 0.46$。氫氣最多。\n\n故選 (A)"
+  },
+  {
+    "id": "86-gsat-nat-36",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "36. 下列有關鹼金屬及其化合物通性的敘述，何者正確？",
+    "options": [
+      "鹼金屬可溶於水，並釋出氧氣",
+      "鹼金屬在水中使溶液呈鹼性，並釋出氫氣",
+      "鹼金屬氧化物在水中使溶液呈酸性，並釋出氧氣",
+      "鹼金屬氫氧化物在水中使溶液呈鹼性，並釋出氫氣"
+    ],
+    "answerIndex": 1,
+    "explanation": "鹼金屬與水反應：$2\\text{Na} + 2\\text{H}_2\\text{O} \\to 2\\text{NaOH} + \\text{H}_2$，溶液呈鹼性並放出氫氣。鹼金屬氧化物溶於水呈鹼性；氫氧化物溶解時不放出氣體。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-37",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "37. 碳在地球表面的循環與生態平衡關係密切，相關的重要含碳物質如有機質、碳酸鹽（CO₃²⁻）、一氧化碳、二氧化碳、天然氣（主要含甲烷）、石油（主要含碳氫化合物）、石墨、煤等，下列有關碳之氧化還原性質的敘述，何者正確？",
+    "options": [
+      "石墨主要由甲烷還原而成",
+      "二氧化碳在水中氧化就形成碳酸鹽",
+      "二氧化碳中的碳具有碳的最高氧化態",
+      "植物行光合作用是將二氧化碳還原成碳及氧"
+    ],
+    "answerIndex": 2,
+    "explanation": "CO₂ 中碳的氧化數為 +4，是碳的最高氧化態 (C)。甲烷中碳為 −4，變成石墨（0）是氧化；CO₂ 溶於水形成碳酸鹽，碳的氧化數不變；光合作用把 CO₂ 還原成葡萄糖，氧來自水。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-38",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "38. 過量的紫外光照射人體會造成傷害，大氣中的臭氧可濾除紫外光，保護生物圈，下列有關臭氧的敘述，何者最合理？",
+    "options": [
+      "汽車的廢氣可產生臭氧，所以可彌補大氣中損失的臭氧",
+      "臭氧將紫外光反射回太空，所以會減弱了照射到地表的紫外光",
+      "臭氧可因吸收紫外光而分解，所以會減弱了照射到地表的紫外光",
+      "臭氧與氧氣是同一物質的不同能量態，氧氣吸收紫外光而變成高能量態的臭氧"
+    ],
+    "answerIndex": 2,
+    "explanation": "臭氧吸收紫外光後分解成 O₂ 與 O，消耗紫外光的能量，減少到達地表的量 (C)。地面產生的臭氧無法上升補充平流層；臭氧是吸收而非反射；臭氧與氧氣是同素異形體，是不同物質。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-39",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "【第 39-40 題為題組】水與煤在高溫下反應，可以得到水煤氣，其反應式為：C(s) ＋ H₂O(g) →（1500°C）CO(g) ＋ H₂(g)。\n39. 下列何者是水煤氣？",
+    "options": [
+      "從水中收集的氫氣",
+      "從水中收集的一氧化碳",
+      "氫氣與一氧化碳的混合氣",
+      "一氧化碳與水蒸氣的混合氣"
+    ],
+    "answerIndex": 2,
+    "explanation": "由反應式，水煤氣是生成的一氧化碳與氫氣的混合氣體。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-40",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "【第 39-40 題為題組】水與煤在高溫下反應，可以得到水煤氣，其反應式為：C(s) ＋ H₂O(g) →（1500°C）CO(g) ＋ H₂(g)。\n40. 在 STP 時，12 公克的煤，至多可以產生多少公升的水煤氣？（所需的原子量 C = 12.0，H = 1.01，O = 16.0）",
+    "options": [
+      "11.2",
+      "22.4",
+      "44.8",
+      "67.2"
+    ],
+    "answerIndex": 2,
+    "explanation": "12 克碳為 1 莫耳，產生 1 莫耳 CO 與 1 莫耳 H₂，共 2 莫耳氣體，STP 下體積 $2 \\times 22.4 = 44.8$ 公升。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-41",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "【第 41-43 題為題組】一隻老鷹爪攫獵物，以 10 公尺/秒的水平等速度飛行，飛行之中獵物突然脫落。\n41. 老鷹受地球引力的反作用力為何？",
+    "options": [
+      "空氣對老鷹的浮力",
+      "獵物對老鷹的引力",
+      "老鷹拍動翅膀的上昇力",
+      "老鷹對地球的引力"
+    ],
+    "answerIndex": 3,
+    "explanation": "作用力與反作用力作用在兩個互相作用的物體上：地球吸引老鷹，反作用力是老鷹吸引地球。\n\n故選 (D)"
+  },
+  {
+    "id": "86-gsat-nat-42",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "【第 41-43 題為題組】一隻老鷹爪攫獵物，以 10 公尺/秒的水平等速度飛行，飛行之中獵物突然脫落。\n42. 如果忽略空氣阻力，下列何圖最可能代表地面上靜止觀察者所看到的獵物運動軌跡？（假設老鷹是由左面右飛行，O 點為獵物脫落之處）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-42.png\" alt=\"四個軌跡選項，O 為起點：(A) 先水平向右一段，再垂直落下（直角）；(B) 由 O 開始向右下彎曲、越來越陡的拋物線；(C) 先近乎水平延伸較遠，再彎曲向下的較寬拋物線；(D) 先水平一段，再斜直線落下\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "圖 (A)",
+      "圖 (B)",
+      "圖 (C)",
+      "圖 (D)"
+    ],
+    "answerIndex": 1,
+    "explanation": "獵物脫落時有 10 公尺/秒的水平速度，之後只受重力，做水平拋射運動，軌跡從 O 點開始就是向下彎的拋物線。依大考中心公告答案，以 (B) 最能代表。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-43",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "【第 41-43 題為題組】一隻老鷹爪攫獵物，以 10 公尺/秒的水平等速度飛行，飛行之中獵物突然脫落。\n43. 如果忽略空氣阻力，下列何圖代表獵物的「力學能」隨著獵物在垂直方向下降時距離的變化關係？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-43.png\" alt=\"四個能量對下降距離 h 的圖，虛線為總能：(A) 位能由高直線下降、動能由低直線上升，總能水平；(B) 標示相反：動能直線下降、位能直線上升；(C) 位能直線下降、動能沿曲線先緩後急上升；(D) 動能直線上升、位能沿曲線先緩後急下降\" style=\"width:100%;max-width:440px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "圖 (A)",
+      "圖 (B)",
+      "圖 (C)",
+      "圖 (D)"
+    ],
+    "answerIndex": 0,
+    "explanation": "位能 $mgh$ 隨下降距離直線減少，減少的位能全部轉為動能，動能直線增加，總力學能守恆不變。獵物原有水平速度，所以動能起始值不為零。符合 (A)。\n\n故選 (A)"
+  },
+  {
+    "id": "86-gsat-nat-44",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "44. 一座容積為 224 立方公尺的冷藏庫，內部溫度為 −23°C，壓力為一大氣壓。當冷藏庫內未存放物品時，它約含有多少空氣分子？假設為理想氣體。（理想氣體常數 R = 0.08208 公升-大氣壓/莫耳-度 = 8.317 焦耳/莫耳-度 = 1.987 卡/莫耳-度）",
+    "options": [
+      "1.1 莫耳",
+      "22.4 莫耳",
+      "224 莫耳",
+      "2240 莫耳",
+      "11000 莫耳"
+    ],
+    "answerIndex": 4,
+    "explanation": "$n = \\dfrac{PV}{RT} = \\dfrac{1 \\times 224000}{0.08208 \\times 250} \\approx 1.09 \\times 10^4$ 莫耳，約 11000 莫耳（注意 224 立方公尺 = 224000 公升，−23°C = 250 K）。\n\n故選 (E)"
+  },
+  {
+    "id": "86-gsat-nat-45",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "45. 小華將等質量的 70°C 熱水和 0°C 的冰塊在絕熱的保溫杯中混合，則混合後的溫度為何？（水的比熱為 1 卡/公克-度，冰的熔化熱為 80 卡/公克）",
+    "options": [
+      "0°C",
+      "5°C",
+      "35°C",
+      "70°C"
+    ],
+    "answerIndex": 0,
+    "explanation": "每克熱水降到 0°C 放出 70 卡，但每克冰完全熔化需要 80 卡。熱量不足以把冰全部熔化，最後是冰水共存，溫度為 0°C。\n\n故選 (A)"
+  },
+  {
+    "id": "86-gsat-nat-46",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "46. 兩個並排而且深度相同的水池，一個裝水，另一個未裝水，在兩池的中央各豎立著一支長度相同而且比池深略長的標桿，陽光斜照會將標桿投影在池底。則下列敘述何者正確？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-46.png\" alt=\"圖12 上：無水的水池，中央豎一根略高於池深的桿子，陽光斜照；下：裝滿水的水池，同樣的桿子\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "裝水池中桿影較長",
+      "兩池中的桿影長度相同",
+      "未裝水的池中桿影較長",
+      "裝水池中的桿影是否較長，視陽光斜照的角度而定"
+    ],
+    "answerIndex": 2,
+    "explanation": "陽光進入水中時偏向法線，光線變得較陡，桿頂的影子落在離桿較近處。所以裝水的池中桿影較短，未裝水的池中桿影較長。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-47",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "47. 某弦樂器的一弦，其振動時的琴音基頻為 440 Hz。今以手指頭壓該琴弦的某一位置而奏出頻率為 528 Hz 的琴音，則下列敘述何者正確？",
+    "options": [
+      "琴音 528 Hz 的波長較 440 Hz 的波長為長",
+      "手指壓住時振動的弦長變為原長的 440/528",
+      "528 Hz 的聲速較 440 Hz 的聲速為大",
+      "528 Hz 的聲速較 440 Hz 的聲速為小"
+    ],
+    "answerIndex": 1,
+    "explanation": "弦上波速固定，基頻與弦長成反比，頻率變為 $\\dfrac{528}{440}$ 倍，弦長變為 $\\dfrac{440}{528}$ 倍 (B)。空氣中聲速與頻率無關，頻率高的波長較短。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-48",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "48. 一個密度均勻的星球，分裂為 8 個密度不變，質量相等的星球。則每個星球表面的重力加速度變為原來的多少倍？",
+    "options": [
+      "1/8",
+      "1/2",
+      "2",
+      "8"
+    ],
+    "answerIndex": 1,
+    "explanation": "$g = \\dfrac{GM}{R^2} = \\dfrac{4}{3}\\pi G\\rho R$，與半徑成正比。質量變為 $\\dfrac18$、密度不變，體積為 $\\dfrac18$，半徑為 $\\dfrac12$，所以 g 變為 $\\dfrac12$。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-49",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "49. 下列有關等速圓周運動的敘述，何者正確？",
+    "options": [
+      "向心力持續作功，使之保持運動狀態",
+      "向心力產生向心加速度，使運動方向改變",
+      "如果向心力突然消失，物體將沿徑向，向外射出",
+      "等速圓周運動的速度是保持不變的"
+    ],
+    "answerIndex": 1,
+    "explanation": "向心力與速度垂直，不作功，只改變運動方向 (B)。向心力消失時物體沿切線方向直線飛出；等速圓周運動的速率不變，但速度方向一直在改變。\n\n故選 (B)"
+  },
+  {
+    "id": "86-gsat-nat-50",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "【第 50-52 題為題組】圖 13 所示為一鋅銅電池，鋅片與銅片的厚度皆為 0.1 公分，大小皆為 4 平方公分。已知此電池的電動勢為 1.1 伏特。\n50. 將電池的兩極接上電阻為 3.0 歐姆的燈泡，構成通路。此時兩電極的電位差應為何？（要考慮鹽橋和溶液的電阻）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-50.png\" alt=\"圖13 鋅銅電池：左燒杯裝 1M Zn(NO₃)₂ 並插入鋅片（負極），右燒杯裝 1M CuSO₄ 並插入銅片（正極），兩杯以鹽橋相連\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "1.1 伏特",
+      "比 1.1 伏特大",
+      "比 1.1 伏特小",
+      "有時比 1.1 伏特小，有時比較大"
+    ],
+    "answerIndex": 2,
+    "explanation": "鹽橋與溶液有內電阻，電流流過時內電阻分去一部分電壓，兩極間的端電壓小於電動勢 1.1 伏特。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-51",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "【第 50-52 題為題組】圖 13 所示為一鋅銅電池，鋅片與銅片的厚度皆為 0.1 公分，大小皆為 4 平方公分。已知此電池的電動勢為 1.1 伏特。\n51. 若忽略溶液及鹽橋的電阻，燈泡所消耗的電功率應為幾瓦特？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-50.png\" alt=\"圖13 鋅銅電池：左燒杯裝 1M Zn(NO₃)₂ 並插入鋅片（負極），右燒杯裝 1M CuSO₄ 並插入銅片（正極），兩杯以鹽橋相連\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "3.3",
+      "1.2",
+      "1.1",
+      "0.40",
+      "0.36"
+    ],
+    "answerIndex": 3,
+    "explanation": "$P = \\dfrac{V^2}{R} = \\dfrac{1.1^2}{3.0} \\approx 0.40$ 瓦特。\n\n故選 (D)"
+  },
+  {
+    "id": "86-gsat-nat-52",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "【第 50-52 題為題組】圖 13 所示為一鋅銅電池，鋅片與銅片的厚度皆為 0.1 公分，大小皆為 4 平方公分。已知此電池的電動勢為 1.1 伏特。\n52. 若鋅、銅兩金屬片的面積增加為 8 平方公分，厚度增加為 0.2 公分，此電池的電動勢將為幾伏特？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-50.png\" alt=\"圖13 鋅銅電池：左燒杯裝 1M Zn(NO₃)₂ 並插入鋅片（負極），右燒杯裝 1M CuSO₄ 並插入銅片（正極），兩杯以鹽橋相連\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "0.28",
+      "0.55",
+      "1.1",
+      "2.2",
+      "4.4"
+    ],
+    "answerIndex": 2,
+    "explanation": "電池的電動勢由電極材料與溶液濃度決定，與電極大小、厚度無關，仍為 1.1 伏特。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-53",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "53. 通電流的導線在磁場中會受到力的作用。設電流為 $\\vec I$，磁場為 $\\vec B$，作用力為 $\\vec F$。$\\vec B$ 與 $\\vec F$ 互相垂直。下列各圖所表示的情形，那一種正可能真正發生的情形？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-53.png\" alt=\"四個三維向量圖：(A) I 向上、B 向右、F 也向右（與 B 同方向）；(B) I 向上、B 向右、F 指向斜前方（垂直於 I 與 B）但方向與右手定則相反；(C) F 向上、B 向右、I 指向斜前方，三者互相垂直；(D) I、F 都向上、B 向右\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "圖 (A)",
+      "圖 (B)",
+      "圖 (C)",
+      "圖 (D)"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\vec F = I\\vec L \\times \\vec B$，F 必須同時垂直於 I 與 B，排除 (A)(D)。(B)(C) 三者都互相垂直，再用右手定則判斷方向：(C) 中由 I（指向前方）轉向 B（向右），大拇指指向上方，與 F 一致；依大考中心公告答案為 (C)。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-54",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "54. 冰箱與冷氣機的構造均含有壓縮器、凝結器、膨脹閥、汽化器四部分，另外還須用到冷媒。其中冰箱用以冷卻食物的構造部分為何？",
+    "options": [
+      "壓縮器",
+      "凝結器",
+      "膨脹閥",
+      "汽化器"
+    ],
+    "answerIndex": 3,
+    "explanation": "冷媒在汽化器（蒸發器）中由液態汽化，吸收周圍的熱，使冰箱內部降溫。凝結器在冰箱背後放熱。\n\n故選 (D)"
+  },
+  {
+    "id": "86-gsat-nat-55",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "55. 彩色電視機中的電子槍，它們射出來的電子束可在電視螢幕上，分別產生三種色光。這三種色光是下列的那一項？",
+    "options": [
+      "紅、黃、綠",
+      "黃、藍、綠",
+      "紅、綠、藍",
+      "紅、黃、藍",
+      "紅、橙、紫"
+    ],
+    "answerIndex": 2,
+    "explanation": "彩色電視以光的三原色紅、綠、藍（RGB）混合出各種顏色。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-56",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "物理",
+    "points": 2,
+    "question": "56. 下面有關各種形態的能量相互轉換的敘述中，那一項是錯誤的？",
+    "options": [
+      "家庭瓦斯爐將化學能轉換成熱能",
+      "水力發電機將力學能轉換成電能",
+      "飛機噴射引擎將電能轉換成力學能",
+      "光合作用將光能轉換成化學能",
+      "太陽電池將光能轉換成電能"
+    ],
+    "answerIndex": 2,
+    "explanation": "噴射引擎燃燒燃料，把化學能（經熱能）轉換成力學能，不是電能。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-57",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "type": "multiple",
+    "points": 2,
+    "question": "57. 下列選項中，那兩種現象同時牽扯到太陽、月亮與地球的相對位置？（應選二項）",
+    "options": [
+      "一年四季的變遷",
+      "月相盈虧的變化",
+      "晝夜交替的情形",
+      "中午時刻的太陽仰角變化",
+      "潮汐的變化"
+    ],
+    "answerIndices": [
+      1,
+      4
+    ],
+    "explanation": "月相取決於日、地、月的相對位置；潮汐由月球與太陽的引潮力共同造成（大潮、小潮）。四季、晝夜與太陽仰角只與地球和太陽有關。\n\n故選 (B)(E)"
+  },
+  {
+    "id": "86-gsat-nat-58",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "type": "multiple",
+    "points": 2,
+    "question": "58. 如果颱風來臨時正逢大潮，海水漲得特別高，河口區海水倒灌嚴重造成災害，試判斷當天的農曆日期與月相。（A-C 選一項，D-E 選一項）",
+    "options": [
+      "農曆十五前後",
+      "農曆初七、初八",
+      "農曆初一前後",
+      "滿月",
+      "弦月"
+    ],
+    "answerIndices": [
+      0,
+      3
+    ],
+    "explanation": "大潮發生在日、地、月近乎成一直線時，即農曆初一（新月）或十五（滿月）前後。選項中能同時配合的是農曆十五前後與滿月。\n\n故選 (A)(D)"
+  },
+  {
+    "id": "86-gsat-nat-59",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "生物",
+    "type": "multiple",
+    "points": 2,
+    "question": "59. 表四為動物或植物細胞可能有的構造，那兩種構造是植物細胞所獨有？（應選二項）",
+    "options": [
+      "細胞壁",
+      "粒線體",
+      "高基氏體",
+      "大液泡",
+      "中心體"
+    ],
+    "answerIndices": [
+      0,
+      3
+    ],
+    "explanation": "細胞壁與大型中央液泡是植物細胞特有。粒線體、高基氏體動植物都有；中心體是動物細胞（與低等植物）才有。\n\n故選 (A)(D)"
+  },
+  {
+    "id": "86-gsat-nat-60",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "type": "multiple",
+    "points": 2,
+    "question": "60. 就下列的化學鍵及分子間作用力中，選出乾冰具有那兩種？（應選二項）",
+    "options": [
+      "離子鍵",
+      "共價鍵",
+      "金屬鍵",
+      "凡得瓦力",
+      "氫鍵"
+    ],
+    "answerIndices": [
+      1,
+      3
+    ],
+    "explanation": "乾冰是固態 CO₂，分子內 C 與 O 以共價鍵結合，分子之間以凡得瓦力相吸形成分子晶體。\n\n故選 (B)(D)"
+  },
+  {
+    "id": "86-gsat-nat-61",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "type": "multiple",
+    "points": 2,
+    "question": "【第 61-62 題為題組】圖 14 為 1985 年某月 24 日 8 時的地面天氣圖，依據此天氣圖回答 61-62 題。\n（第參部分題群題原卷計分：每題完全答對得 2 分，未完全答對不給分；本題庫多選題依 App 統一計分。）\n61. 請問當時臺北（A-D 選一項）和蘭嶼（E-H 選一項）分別吹什麼風向的風？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-61.png\" alt=\"圖14 東亞地面天氣圖：台灣東方海上（約北緯 22 度、東經 128 度）有密集同心等壓線的颱風；一條冷暖鋒符號交替的鋒面由日本南方外海經台灣北方延伸到大陸東南部；北方大陸另有一道冷鋒\" style=\"width:100%;max-width:480px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "臺北：南風",
+      "臺北：西南風",
+      "臺北：東北風",
+      "臺北：東風",
+      "蘭嶼：北風",
+      "蘭嶼：西北風",
+      "蘭嶼：東南風",
+      "蘭嶼：南風"
+    ],
+    "answerIndices": [
+      2,
+      4
+    ],
+    "explanation": "台灣東方有颱風（中心約在 22°N、128°E），北方鋒面後有高壓。颱風呈逆時針環流，台灣位於颱風西北方，臺北吹東北風；蘭嶼位於颱風正西方，吹北風。\n\n故選 (C)(E)"
+  },
+  {
+    "id": "86-gsat-nat-62",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "地科",
+    "type": "multiple",
+    "points": 2,
+    "question": "【第 61-62 題為題組】圖 14 為 1985 年某月 24 日 8 時的地面天氣圖，依據此天氣圖回答 61-62 題。\n（第參部分題群題原卷計分：每題完全答對得 2 分，未完全答對不給分；本題庫多選題依 App 統一計分。）\n62. 位在日本外海至大陸東南部的鋒面是何種鋒面？（甲，A-D 選一項）；這個鋒面在一天內會如何移動？（乙，E-G 選一項）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/86-gsat-nat-61.png\" alt=\"圖14 東亞地面天氣圖：台灣東方海上（約北緯 22 度、東經 128 度）有密集同心等壓線的颱風；一條冷暖鋒符號交替的鋒面由日本南方外海經台灣北方延伸到大陸東南部；北方大陸另有一道冷鋒\" style=\"width:100%;max-width:480px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "甲：冷鋒",
+      "甲：暖鋒",
+      "甲：囚錮鋒",
+      "甲：滯留鋒",
+      "乙：向東南方移動",
+      "乙：向西北方移動",
+      "乙：滯留在原處"
+    ],
+    "answerIndices": [
+      3,
+      6
+    ],
+    "explanation": "圖中這條鋒面的符號是冷鋒三角形與暖鋒半圓形交替畫在兩側，是滯留鋒（梅雨鋒面），移動緩慢，一天內大致滯留在原處。\n\n故選 (D)(G)"
+  },
+  {
+    "id": "86-gsat-nat-63",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "【第 63-66 題為題組】小琪發現實驗室藥品架上有四個裝未知物質的容器，老師給他一張可能的清單如表五：A H₂；B O₂；C 空氣；D CO；E CO₂；F NO₂；G 1M NaCl 水溶液；H 1M KMnO₄ 水溶液；I 1M NaOH 水溶液；J 1M HCl 水溶液；K 1M 醋酸水溶液；L 蒸餾水。\n小琪將四個容器分別標上甲、乙、丙、丁，並作了一些實驗，結果彙整如下：\n（實驗一）甲、乙是無色氣體\n（實驗二）丙、丁是無色液體\n（實驗三）用潤濕的石蕊試紙測試，乙及丁使藍石蕊試紙呈紅色，試甲及丙，則紅藍石蕊試紙均不變色\n（實驗四）由密度測得甲的平均分子量是 28±1\n（實驗五）燃燒的蠟燭置入充滿甲的瓶中，可繼續燃燒，置入充滿乙的瓶中，則立刻熄滅\n（實驗六）燃燒的蠟燭立於盛水的燒杯中，使充滿甲的瓶倒蓋在燃燒的蠟燭上，並將瓶口沒入水中，可見瓶中水位升高，蠟燭熄滅時，水面就停止上升\n（實驗七）將數滴 0.1M 硝酸銀滴入丙及丁中，可使丙立刻產生白色沉澱，丁則無可見的反應發生\n根據以上的資料，甲、乙、丙、丁各為何？（第參部分題群題，原卷完全答對才給分）\n63. 甲為何？",
+    "options": [
+      "H₂",
+      "O₂",
+      "空氣",
+      "CO",
+      "CO₂",
+      "NO₂",
+      "1M NaCl 水溶液",
+      "1M KMnO₄ 水溶液",
+      "1M NaOH 水溶液",
+      "1M HCl 水溶液",
+      "1M 醋酸水溶液",
+      "蒸餾水"
+    ],
+    "answerIndex": 2,
+    "explanation": "甲是無色氣體，不使石蕊試紙變色，平均分子量 28±1，能助燃但蠟燭燒到一部分就熄滅、水位上升（約五分之一）：符合「空氣」（平均分子量約 29，含約 21% 氧氣）。\n\n故選 (C)"
+  },
+  {
+    "id": "86-gsat-nat-64",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "【第 63-66 題為題組】小琪發現實驗室藥品架上有四個裝未知物質的容器，老師給他一張可能的清單如表五：A H₂；B O₂；C 空氣；D CO；E CO₂；F NO₂；G 1M NaCl 水溶液；H 1M KMnO₄ 水溶液；I 1M NaOH 水溶液；J 1M HCl 水溶液；K 1M 醋酸水溶液；L 蒸餾水。\n小琪將四個容器分別標上甲、乙、丙、丁，並作了一些實驗，結果彙整如下：\n（實驗一）甲、乙是無色氣體\n（實驗二）丙、丁是無色液體\n（實驗三）用潤濕的石蕊試紙測試，乙及丁使藍石蕊試紙呈紅色，試甲及丙，則紅藍石蕊試紙均不變色\n（實驗四）由密度測得甲的平均分子量是 28±1\n（實驗五）燃燒的蠟燭置入充滿甲的瓶中，可繼續燃燒，置入充滿乙的瓶中，則立刻熄滅\n（實驗六）燃燒的蠟燭立於盛水的燒杯中，使充滿甲的瓶倒蓋在燃燒的蠟燭上，並將瓶口沒入水中，可見瓶中水位升高，蠟燭熄滅時，水面就停止上升\n（實驗七）將數滴 0.1M 硝酸銀滴入丙及丁中，可使丙立刻產生白色沉澱，丁則無可見的反應發生\n根據以上的資料，甲、乙、丙、丁各為何？（第參部分題群題，原卷完全答對才給分）\n64. 乙為何？",
+    "options": [
+      "H₂",
+      "O₂",
+      "空氣",
+      "CO",
+      "CO₂",
+      "NO₂",
+      "1M NaCl 水溶液",
+      "1M KMnO₄ 水溶液",
+      "1M NaOH 水溶液",
+      "1M HCl 水溶液",
+      "1M 醋酸水溶液",
+      "蒸餾水"
+    ],
+    "answerIndex": 4,
+    "explanation": "乙是無色氣體，使潤濕的藍色石蕊試紙變紅（溶於水呈酸性），燃燒的蠟燭放入立刻熄滅（不助燃）：是二氧化碳。NO₂ 是紅棕色，排除。\n\n故選 (E)"
+  },
+  {
+    "id": "86-gsat-nat-65",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "【第 63-66 題為題組】小琪發現實驗室藥品架上有四個裝未知物質的容器，老師給他一張可能的清單如表五：A H₂；B O₂；C 空氣；D CO；E CO₂；F NO₂；G 1M NaCl 水溶液；H 1M KMnO₄ 水溶液；I 1M NaOH 水溶液；J 1M HCl 水溶液；K 1M 醋酸水溶液；L 蒸餾水。\n小琪將四個容器分別標上甲、乙、丙、丁，並作了一些實驗，結果彙整如下：\n（實驗一）甲、乙是無色氣體\n（實驗二）丙、丁是無色液體\n（實驗三）用潤濕的石蕊試紙測試，乙及丁使藍石蕊試紙呈紅色，試甲及丙，則紅藍石蕊試紙均不變色\n（實驗四）由密度測得甲的平均分子量是 28±1\n（實驗五）燃燒的蠟燭置入充滿甲的瓶中，可繼續燃燒，置入充滿乙的瓶中，則立刻熄滅\n（實驗六）燃燒的蠟燭立於盛水的燒杯中，使充滿甲的瓶倒蓋在燃燒的蠟燭上，並將瓶口沒入水中，可見瓶中水位升高，蠟燭熄滅時，水面就停止上升\n（實驗七）將數滴 0.1M 硝酸銀滴入丙及丁中，可使丙立刻產生白色沉澱，丁則無可見的反應發生\n根據以上的資料，甲、乙、丙、丁各為何？（第參部分題群題，原卷完全答對才給分）\n65. 丙為何？",
+    "options": [
+      "H₂",
+      "O₂",
+      "空氣",
+      "CO",
+      "CO₂",
+      "NO₂",
+      "1M NaCl 水溶液",
+      "1M KMnO₄ 水溶液",
+      "1M NaOH 水溶液",
+      "1M HCl 水溶液",
+      "1M 醋酸水溶液",
+      "蒸餾水"
+    ],
+    "answerIndex": 6,
+    "explanation": "丙是無色液體、對石蕊試紙呈中性，加入硝酸銀立刻產生白色 AgCl 沉澱，含 Cl⁻：是 1M NaCl 水溶液。（KMnO₄ 為紫色，排除；HCl 呈酸性。）\n\n故選 (G)"
+  },
+  {
+    "id": "86-gsat-nat-66",
+    "examType": "學測",
+    "year": 86,
+    "subject": "自然",
+    "section": "化學",
+    "points": 2,
+    "question": "【第 63-66 題為題組】小琪發現實驗室藥品架上有四個裝未知物質的容器，老師給他一張可能的清單如表五：A H₂；B O₂；C 空氣；D CO；E CO₂；F NO₂；G 1M NaCl 水溶液；H 1M KMnO₄ 水溶液；I 1M NaOH 水溶液；J 1M HCl 水溶液；K 1M 醋酸水溶液；L 蒸餾水。\n小琪將四個容器分別標上甲、乙、丙、丁，並作了一些實驗，結果彙整如下：\n（實驗一）甲、乙是無色氣體\n（實驗二）丙、丁是無色液體\n（實驗三）用潤濕的石蕊試紙測試，乙及丁使藍石蕊試紙呈紅色，試甲及丙，則紅藍石蕊試紙均不變色\n（實驗四）由密度測得甲的平均分子量是 28±1\n（實驗五）燃燒的蠟燭置入充滿甲的瓶中，可繼續燃燒，置入充滿乙的瓶中，則立刻熄滅\n（實驗六）燃燒的蠟燭立於盛水的燒杯中，使充滿甲的瓶倒蓋在燃燒的蠟燭上，並將瓶口沒入水中，可見瓶中水位升高，蠟燭熄滅時，水面就停止上升\n（實驗七）將數滴 0.1M 硝酸銀滴入丙及丁中，可使丙立刻產生白色沉澱，丁則無可見的反應發生\n根據以上的資料，甲、乙、丙、丁各為何？（第參部分題群題，原卷完全答對才給分）\n66. 丁為何？",
+    "options": [
+      "H₂",
+      "O₂",
+      "空氣",
+      "CO",
+      "CO₂",
+      "NO₂",
+      "1M NaCl 水溶液",
+      "1M KMnO₄ 水溶液",
+      "1M NaOH 水溶液",
+      "1M HCl 水溶液",
+      "1M 醋酸水溶液",
+      "蒸餾水"
+    ],
+    "answerIndex": 10,
+    "explanation": "丁是無色液體，使藍色石蕊試紙變紅（酸性），但加硝酸銀沒有沉澱，不含 Cl⁻：是 1M 醋酸水溶液。\n\n故選 (K)"
   }
 ]
