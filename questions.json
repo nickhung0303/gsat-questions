@@ -286733,5 +286733,370 @@
       "EF : BD"
     ],
     "explanation": "$E = \\dfrac{A + B + C}{3}$，$F = \\dfrac{A + C + D}{3}$，$\\overrightarrow{EF} = \\dfrac{D - B}{3} = \\dfrac13\\overrightarrow{BD}$。\n所以 $\\overline{EF} : \\overline{BD} = \\dfrac13$（與是否為正四面體無關）。"
+  },
+  {
+    "id": "84-gsat-math-01",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "points": 5,
+    "question": "1. 圖 1 中 A、B、C、D、E 為坐標平面上的五個點。將這五點的坐標 $(x, y)$ 分別代入 $x - y = k$，問那一點所得的 $k$ 值最大？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/84-gsat-math-01.png\" alt=\"圖1 第一象限的五個點：A 在左下，B、C 在上方，D 在右上，E 最靠右且最低\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answerIndex": 4,
+    "explanation": "$k = x - y$ 越大，表示點越靠右、越靠下。直線 $x - y = k$ 往右下平移時 $k$ 增大，最後碰到的是最右下方的 E。\n\n故選 (E)"
+  },
+  {
+    "id": "84-gsat-math-02",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "points": 5,
+    "question": "2. 若將 $\\dfrac{1}{4369} + \\dfrac{1}{5911}$ 化為最簡分數，則其分母為何？",
+    "options": [
+      "100487",
+      "100489",
+      "10280",
+      "25825159",
+      "25825161"
+    ],
+    "answerIndex": 0,
+    "explanation": "用輾轉相除：$5911 - 4369 = 1542$，$4369 = 2 \\times 1542 + 1285$，$1542 - 1285 = 257$，$1285 = 5 \\times 257$，所以 $\\gcd = 257$。\n$4369 = 17 \\times 257$，$5911 = 23 \\times 257$。\n$\\dfrac{1}{17 \\cdot 257} + \\dfrac{1}{23 \\cdot 257} = \\dfrac{23 + 17}{17 \\cdot 23 \\cdot 257} = \\dfrac{40}{100487}$，40 與 100487 互質。\n\n故選 (A)"
+  },
+  {
+    "id": "84-gsat-math-03",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "points": 5,
+    "question": "3. 圖 2 表示長方形垛的疊法。某水果販將橘子堆成長方形垛。若最底層長邊有 10 個橘子，短邊有 5 個，則此長方形垛最多有幾個橘子？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/84-gsat-math-03.png\" alt=\"圖2 橘子堆成長方形垛，每往上一層長、短邊各少 1 個\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+    ],
+    "answerIndex": 2,
+    "explanation": "每往上一層，長、短邊各少一個：$10 \\times 5$、$9 \\times 4$、$8 \\times 3$、$7 \\times 2$、$6 \\times 1$。\n$50 + 36 + 24 + 14 + 6 = 130$ 個。\n\n故選 (C)"
+  },
+  {
+    "id": "84-gsat-math-04",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "points": 5,
+    "question": "4. 以下選項所列的各平面，那一個平面與球 $x^2 + y^2 + z^2 - 2x + 4y + 2z - 19 = 0$ 相交所成的圓之面積最大？",
+    "options": [
+      "$x + y + z = 0$",
+      "$z = -1$",
+      "$y = 1$",
+      "$x = 2$",
+      "$x = 2y$"
+    ],
+    "answerIndex": 1,
+    "explanation": "配方：$(x - 1)^2 + (y + 2)^2 + (z + 1)^2 = 25$，球心 $(1, -2, -1)$，半徑 5。\n截圓半徑 $= \\sqrt{25 - d^2}$，$d$ 為球心到平面的距離，$d$ 越小圓越大。\n平面 $z = -1$ 通過球心，$d = 0$，截出大圓，面積最大。\n\n故選 (B)"
+  },
+  {
+    "id": "84-gsat-math-05",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "points": 5,
+    "question": "5. 我國自用小汽車的牌照號碼，前兩位為大寫英文字母，後四位為數字，例如 AB-0950。若最後一位數字不用 4，且後四位數字沒有 0000 這個號碼，那麼我國可能有的自用小汽車牌照號碼有多少個？",
+    "options": [
+      "$26 \\times 25 \\times (4320 - 1)$",
+      "$26 \\times 25 \\times 4320 - 1$",
+      "$26 \\times 25 \\times (5040 - 1)$",
+      "$26 \\times 26 \\times (9000 - 1)$",
+      "$26 \\times 26 \\times 9000 - 1$"
+    ],
+    "answerIndex": 3,
+    "explanation": "英文字母可重複：$26 \\times 26$ 種。\n四位數字：前三位各 10 種，最後一位不用 4 有 9 種，共 $9000$ 種，再去掉 0000，剩 $9000 - 1$ 種。\n共 $26 \\times 26 \\times (9000 - 1)$ 個。\n\n故選 (D)"
+  },
+  {
+    "id": "84-gsat-math-06",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "points": 5,
+    "question": "6. 某肥皂廠商欲推出一種新產品，在上市前以不同的單價 $x$（單位：十元）調查市場的需求量 $y$（單位：萬盒）。調查結果如下表。問 $x$ 和 $y$ 的相關係數最接近下列那一個值？",
+    "svg": "<svg viewBox=\"0 0 304 68\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:364.8px;height:auto;display:block;\"><rect x=\"2\" y=\"4\" width=\"50\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"27\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">x</text><rect x=\"52\" y=\"4\" width=\"50\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"77\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">8</text><rect x=\"102\" y=\"4\" width=\"50\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"127\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">9</text><rect x=\"152\" y=\"4\" width=\"50\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"177\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">10</text><rect x=\"202\" y=\"4\" width=\"50\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"227\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">11</text><rect x=\"252\" y=\"4\" width=\"50\" height=\"30\" fill=\"#2e5d4b\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"277\" y=\"24\" fill=\"#ffeb3b\" font-size=\"15\" text-anchor=\"middle\">12</text><rect x=\"2\" y=\"34\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"27\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">y</text><rect x=\"52\" y=\"34\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"77\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">11</text><rect x=\"102\" y=\"34\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"127\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">12</text><rect x=\"152\" y=\"34\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"177\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">10</text><rect x=\"202\" y=\"34\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"227\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">8</text><rect x=\"252\" y=\"34\" width=\"50\" height=\"30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"277\" y=\"54\" fill=\"#ffffff\" font-size=\"15\" text-anchor=\"middle\">9</text></svg>",
+    "options": [
+      "$\\dfrac45$",
+      "$\\dfrac25$",
+      "0",
+      "$-\\dfrac25$",
+      "$-\\dfrac45$"
+    ],
+    "answerIndex": 4,
+    "explanation": "$\\bar x = 10$，$\\bar y = 10$。離差 $x$：$-2, -1, 0, 1, 2$；$y$：$1, 2, 0, -2, -1$。\n$\\sum (x - \\bar x)(y - \\bar y) = -2 - 2 + 0 - 2 - 2 = -8$，$\\sum (x - \\bar x)^2 = 10$，$\\sum (y - \\bar y)^2 = 10$。\n$r = \\dfrac{-8}{\\sqrt{10 \\cdot 10}} = -\\dfrac45$。\n\n故選 (E)"
+  },
+  {
+    "id": "84-gsat-math-07",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "points": 5,
+    "question": "7. 設 $m$ 為實數，若二次函數 $y = mx^2 + 10x + m + 6$ 的圖形在直線 $y = 2$ 的上方，則 $m$ 的範圍為何？",
+    "options": [
+      "$m > 0$",
+      "$m > -2 + \\sqrt{29}$",
+      "$0 < m < -2 + \\sqrt{29}$",
+      "$-2 - \\sqrt{29} < m < -2 + \\sqrt{29}$",
+      "$m > -2 + \\sqrt{29}$ 或 $m < -2 - \\sqrt{29}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "需 $mx^2 + 10x + m + 4 > 0$ 對所有實數 $x$ 成立：$m > 0$ 且判別式 $100 - 4m(m + 4) < 0$。\n$m^2 + 4m - 25 > 0$，$m > -2 + \\sqrt{29}$ 或 $m < -2 - \\sqrt{29}$。配合 $m > 0$，得 $m > -2 + \\sqrt{29}$。\n\n故選 (B)"
+  },
+  {
+    "id": "84-gsat-math-08",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "8. 下面有五組函數，那些組的兩個函數，其圖形互相對稱於 y 軸？",
+    "options": [
+      "$y = \\left(\\dfrac12\\right)^{3x}$ 和 $y = 2^{3x}$",
+      "$y = 2^{3x}$ 和 $y = 3^{2x}$",
+      "$y = x^2$ 和 $y = -x^2$",
+      "$y = \\log x$ 和 $y = \\log(-x)$",
+      "$y = \\cos x$ 和 $y = \\sin\\left(x - \\dfrac{\\pi}{2}\\right)$"
+    ],
+    "answerIndices": [
+      0,
+      3
+    ],
+    "explanation": "$y = f(x)$ 與 $y = f(-x)$ 的圖形對稱於 $y$ 軸。\n(A) $\\left(\\dfrac12\\right)^{3x} = 2^{-3x}$，對。(B) $3^{2x} = 9^x$，$2^{3x} = 8^x$，不是。\n(C) 對稱於 $x$ 軸。(D) 對。(E) $\\sin\\left(x - \\dfrac{\\pi}{2}\\right) = -\\cos x$，與 $\\cos x$ 對稱於 $x$ 軸。\n\n故選 (A)(D)"
+  },
+  {
+    "id": "84-gsat-math-09",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "9. $\\cos 74^\\circ - \\cos 14^\\circ$ 等於下列那些式子？",
+    "options": [
+      "$\\cos 60^\\circ$",
+      "$2\\sin 30^\\circ \\sin 44^\\circ$",
+      "$2\\cos 30^\\circ \\cos 44^\\circ$",
+      "$\\sin 16^\\circ - \\sin 76^\\circ$",
+      "$\\sin 164^\\circ + \\cos 166^\\circ$"
+    ],
+    "answerIndices": [
+      3,
+      4
+    ],
+    "explanation": "和差化積：$\\cos 74^\\circ - \\cos 14^\\circ = -2\\sin 44^\\circ \\sin 30^\\circ = -\\sin 44^\\circ < 0$，(A)(B)(C) 都是正數，錯。\n(D) $\\sin 16^\\circ - \\sin 76^\\circ = 2\\cos 46^\\circ \\sin(-30^\\circ) = -\\cos 46^\\circ = -\\sin 44^\\circ$，對。\n(E) $\\sin 164^\\circ = \\sin 16^\\circ$，$\\cos 166^\\circ = -\\cos 14^\\circ = -\\sin 76^\\circ$，與 (D) 相同，對。\n\n故選 (D)(E)"
+  },
+  {
+    "id": "84-gsat-math-10",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "10. 已知等軸雙曲線 $\\Gamma$ 的一條漸近線為 $x - y = 0$，中心的坐標為 $(1, 1)$，且 $\\Gamma$ 通過點 $(3, 0)$。試問下列敘述那些是正確的？",
+    "options": [
+      "$\\Gamma$ 的兩條漸近線互相垂直",
+      "$x + y = 0$ 為 $\\Gamma$ 的另外一條漸近線",
+      "$\\Gamma$ 的貫軸在直線 $y = 1$ 上",
+      "點 $\\left(1, \\sqrt3 - 1\\right)$ 為 $\\Gamma$ 的一個頂點",
+      "點 $\\left(1, \\sqrt6 - 1\\right)$ 為 $\\Gamma$ 的一個焦點"
+    ],
+    "answerIndices": [
+      0,
+      2
+    ],
+    "explanation": "等軸雙曲線的漸近線互相垂直，(A) 對。另一條漸近線過中心 $(1, 1)$ 且垂直 $x - y = 0$：$x + y = 2$，(B) 錯。\n方程式設為 $(x - y)(x + y - 2) = k$，代入 $(3, 0)$ 得 $k = 3$。\n兩軸是 $x = 1$ 與 $y = 1$。代入 $y = 1$：$(x - 1)^2 = 3$，有實數解 $x = 1 \\pm \\sqrt3$；代入 $x = 1$：$-(y - 1)^2 = 3$ 無解。所以貫軸在 $y = 1$ 上，(C) 對；頂點為 $(1 \\pm \\sqrt3, 1)$，(D) 錯。\n$a = \\sqrt3$，$c = \\sqrt2 a = \\sqrt6$，焦點 $(1 \\pm \\sqrt6, 1)$，(E) 錯。\n\n故選 (A)(C)"
+  },
+  {
+    "id": "84-gsat-math-11",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "multiple",
+    "points": 5,
+    "question": "11. 圖 3 中 $ABCD$ 為正四面體，$M$ 為 $\\overline{CD}$ 的中點，試問下列那些敘述是正確的？",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/84-gsat-math-11.png\" alt=\"圖3 正四面體 ABCD，M 為 CD 中點，連 AM、BM\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "options": [
+      "直線 $CD$ 與平面 $ABM$ 垂直",
+      "向量 $\\overrightarrow{AB}$ 與向量 $\\overrightarrow{CD}$ 垂直",
+      "$\\angle AMB > \\angle ADB$",
+      "平面 $ACD$ 與平面 $BCD$ 的二面角（銳角）大於 $60^\\circ$",
+      "$\\overline{BA} = \\overline{BM}$"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "設邊長 1。$\\triangle ACD$、$\\triangle BCD$ 都是正三角形，中線 $\\overline{AM} \\perp \\overline{CD}$、$\\overline{BM} \\perp \\overline{CD}$，所以 $CD$ 垂直平面 $ABM$，(A) 對；$\\overline{AB}$ 在此平面上，(B) 對。\n$\\overline{AM} = \\overline{BM} = \\dfrac{\\sqrt3}{2}$，$\\cos\\angle AMB = \\dfrac{\\frac34 + \\frac34 - 1}{2 \\cdot \\frac34} = \\dfrac13$，$\\angle AMB \\approx 70.5^\\circ > 60^\\circ = \\angle ADB$，(C) 對。\n$\\angle AMB$ 就是平面 $ACD$ 與 $BCD$ 的二面角，(D) 對。\n$\\overline{BA} = 1 \\ne \\dfrac{\\sqrt3}{2} = \\overline{BM}$，(E) 錯。\n\n故選 (A)(B)(C)(D)"
+  },
+  {
+    "id": "84-gsat-math-12",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "12. 已知兩拋物線 $x = y^2 + 3y - 2$ 與 $y = x^2 + kx + 19$ 有交點，其中兩個交點在直線 $x + y = 3$ 上，則 $k$ 的值等於多少？(A)",
+    "blanks": [
+      "-11"
+    ],
+    "blankLabels": [
+      "k"
+    ],
+    "explanation": "以 $y = 3 - x$ 代入第一條：$x = (3 - x)^2 + 3(3 - x) - 2$，整理得 $x^2 - 10x + 16 = 0$，$x = 2$ 或 8，交點 $(2, 1)$、$(8, -5)$。\n兩點都在第二條拋物線上：$1 = 4 + 2k + 19$，$k = -11$；驗算 $(8, -5)$：$64 - 88 + 19 = -5$，成立。"
+  },
+  {
+    "id": "84-gsat-math-13",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "13. 已知二多項式 $P(x) = 1 + 2x + 3x^2 + \\cdots + 10x^9 + 11x^{10} = \\sum_{i=0}^{10}(i + 1)x^i$，與 $Q(x) = 1 + 3x^2 + 5x^4 + \\cdots + 9x^8 + 11x^{10} = \\sum_{i=0}^{5}(2i + 1)x^{2i}$。則 $P(x)$ 和 $Q(x)$ 的乘積中，$x^9$ 的係數為 (B)。",
+    "blanks": [
+      "110"
+    ],
+    "blankLabels": [
+      "x⁹ 的係數"
+    ],
+    "explanation": "$x^9$ 由 $Q$ 的 $x^{2j}$ 乘 $P$ 的 $x^{9 - 2j}$ 得到（$j = 0, 1, 2, 3, 4$）：\n$1 \\cdot 10 + 3 \\cdot 8 + 5 \\cdot 6 + 7 \\cdot 4 + 9 \\cdot 2 = 10 + 24 + 30 + 28 + 18 = 110$。"
+  },
+  {
+    "id": "84-gsat-math-14",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "14. 林先生和陳小姐一起到遊樂場玩打靶遊戲。林先生射擊命中靶的機率是 2/5，陳小姐的機率是 1/2。林先生先射，陳小姐後射；林先生射中與否不會影響陳小姐的命中率。若他們兩人向靶各射一次，問只有陳小姐射中的機率為多少？(C)（分數請寫成 a/b）",
+    "blanks": [
+      "3/10"
+    ],
+    "blankLabels": [
+      "機率"
+    ],
+    "acceptedBlanks": [
+      [
+        "3/10",
+        "0.3"
+      ]
+    ],
+    "explanation": "林先生沒射中且陳小姐射中：$\\left(1 - \\dfrac25\\right) \\times \\dfrac12 = \\dfrac{3}{10}$。"
+  },
+  {
+    "id": "84-gsat-math-15",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "15. 設 $n$ 為自然數，則滿足 $10^{n-1} > 9^n$ 的 $n$ 值中最小的為 (D)。",
+    "blanks": [
+      "22"
+    ],
+    "blankLabels": [
+      "n"
+    ],
+    "explanation": "取對數：$n - 1 > n\\log 9 = 2n\\log 3 \\approx 0.9542n$，$0.0458n > 1$，$n > 21.8$，最小的自然數為 22。"
+  },
+  {
+    "id": "84-gsat-math-16",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "16. 有四條直線 $L_1: x - y = 1$，$L_2: x + y = 4$，$L_3: 8x + y = -10$ 和 $L_4: x = 2$。這四條直線圍出一個四邊形。請問此四邊形較短的對角線長度為多少？(E)",
+    "blanks": [
+      "5"
+    ],
+    "blankLabels": [
+      "對角線長"
+    ],
+    "explanation": "四邊形頂點依序為 $L_3 \\cap L_2 = (-2, 6)$、$L_2 \\cap L_4 = (2, 2)$、$L_4 \\cap L_1 = (2, 1)$、$L_1 \\cap L_3 = (-1, -2)$。\n對角線：$(-2, 6)$ 到 $(2, 1)$ 長 $\\sqrt{16 + 25} = \\sqrt{41}$；$(2, 2)$ 到 $(-1, -2)$ 長 $\\sqrt{9 + 16} = 5$。較短的是 5。"
+  },
+  {
+    "id": "84-gsat-math-17",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "17. 一汽艇在湖上沿直線前進，有人用儀器在岸上先測得汽艇在正前方偏左 $50^\\circ$，距離為 200 公尺。一分鐘後，於原地再測，知汽艇駛到正前方偏右 $70^\\circ$，距離為 300 公尺。那麼此艇在這一分鐘內行駛了 (F) 公尺。",
+    "selfGrade": true,
+    "blanks": [
+      "$100\\sqrt{19}$"
+    ],
+    "blankLabels": [
+      "行駛距離（公尺）"
+    ],
+    "explanation": "兩次觀測方向的夾角為 $50^\\circ + 70^\\circ = 120^\\circ$。由餘弦定理：\n$d^2 = 200^2 + 300^2 - 2 \\cdot 200 \\cdot 300 \\cos 120^\\circ = 40000 + 90000 + 60000 = 190000$，$d = 100\\sqrt{19}$ 公尺。"
+  },
+  {
+    "id": "84-gsat-math-18",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "18. 假設某鎮每年的人口數逐年成長，且成一等比數列。已知此鎮十年前有 25 萬人，現在有 30 萬人，那麼二十年後，此鎮人口應有 (G) 萬人。（求到小數點後一位）",
+    "blanks": [
+      "43.2"
+    ],
+    "blankLabels": [
+      "人口（萬人）"
+    ],
+    "explanation": "每十年成長為 $\\dfrac{30}{25} = 1.2$ 倍，二十年後為 $30 \\times 1.2^2 = 43.2$ 萬人。"
+  },
+  {
+    "id": "84-gsat-math-19",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "19. 設 $f(x) = (\\sin x + \\cos x)^2 + 4(\\sin x + \\cos x)$，則 $f(x)$ 的最小值為 (H)。",
+    "selfGrade": true,
+    "blanks": [
+      "$2 - 4\\sqrt2$"
+    ],
+    "blankLabels": [
+      "最小值"
+    ],
+    "explanation": "令 $t = \\sin x + \\cos x = \\sqrt2\\sin(x + 45^\\circ)$，$-\\sqrt2 \\le t \\le \\sqrt2$。\n$f = t^2 + 4t = (t + 2)^2 - 4$，在 $[-\\sqrt2, \\sqrt2]$ 上遞增，最小值在 $t = -\\sqrt2$：$2 - 4\\sqrt2$。"
+  },
+  {
+    "id": "84-gsat-math-20",
+    "examType": "學測",
+    "year": 84,
+    "subject": "數學",
+    "type": "fill",
+    "points": 5,
+    "question": "20. 在空間坐標中，設 $xy$ 平面為一鏡面。有一光線通過點 $P(1, 2, 1)$，射向鏡面上的點 $O(0, 0, 0)$，經鏡面反射後通過點 $R$。若 $\\overline{OR} = 2\\overline{PO}$，則 $R$ 點的坐標為 (I)。",
+    "blanks": [
+      "-2",
+      "-4",
+      "2"
+    ],
+    "blankLabels": [
+      "R 的 x 坐標",
+      "R 的 y 坐標",
+      "R 的 z 坐標"
+    ],
+    "explanation": "入射方向 $\\overrightarrow{PO} = (-1, -2, -1)$，在 $xy$ 平面反射後 $z$ 分量變號：$(-1, -2, 1)$。\n$\\overline{OR} = 2\\overline{PO}$，$R = 2(-1, -2, 1) = (-2, -4, 2)$。"
   }
 ]
