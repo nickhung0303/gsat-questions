@@ -224808,7 +224808,7 @@
       "方式二",
       "大小關係"
     ],
-    "explanation": "• 方式一：付 225 元的機率 $1 - \\left(\\dfrac35\\right)^2 = \\dfrac{16}{25}$，付 300 元的機率 $\\dfrac{9}{25}$，\n期望值 $225\\cdot\\dfrac{16}{25} + 300\\cdot\\dfrac{9}{25} = 144 + 108 = 252$ 元。\n• 方式二：$100 \\times \\dfrac52 = 250$ 元。\n方式二的期望值較小（$250 < 252$）。"
+    "explanation": "• 方式一：兩次中至少抽中一次，只付 225 元，機率 $1 - \\left(\\dfrac35\\right)^2 = \\dfrac{16}{25}$；兩次都沒中，共付 300 元，機率 $\\dfrac{9}{25}$。\n期望值 $225\\cdot\\dfrac{16}{25} + 300\\cdot\\dfrac{9}{25} = 144 + 108 = 252$ 元。\n• 方式二：設抽到第 $X$ 次才中，$P(X = k) = \\left(\\dfrac35\\right)^{k-1}\\cdot\\dfrac25$，是成功機率 $p = \\dfrac25$ 的幾何分配，$E(X) = \\dfrac1p = \\dfrac52$ 次。\n付款 $100X$ 元，期望值 $100\\times\\dfrac52 = 250$ 元。\n方式二的期望值較小（$250 < 252$）。"
   },
   {
     "id": "114-ast-ma-15",
@@ -225738,7 +225738,7 @@
       "10-2",
       "10-3"
     ],
-    "explanation": "兩平行平面距離 $\\dfrac{|10 - (-4)|}{\\sqrt{4 + 9 + 36}} = 2$。\n$L$ 方向與法向量夾角：$\\cos\\varphi = \\dfrac{(1, -2, 2)\\cdot(2, 3, 6)}{3\\cdot7} = \\dfrac{8}{21}$。\n截線段長 $= \\dfrac{2}{8/21} = \\dfrac{21}{4}$。"
+    "explanation": "$E_1$、$E_2$ 的法向量都是 $\\vec n = (2, 3, 6)$，兩平面平行，距離 $\\dfrac{|10 - (-4)|}{\\sqrt{4 + 9 + 36}} = \\dfrac{14}{7} = 2$。\n設截出的線段長 $\\ell$。線段在法向量方向的投影長，就是兩平面間的距離：$\\ell\\,|\\cos\\varphi| = 2$，$\\varphi$ 為 $L$ 的方向與 $\\vec n$ 的夾角。\n$$\\cos\\varphi = \\frac{(1, -2, 2)\\cdot(2, 3, 6)}{|(1, -2, 2)|\\,|(2, 3, 6)|} = \\frac{2 - 6 + 12}{3\\cdot7} = \\frac{8}{21}$$\n$\\ell = \\dfrac{2}{8/21} = \\dfrac{21}{4}$。"
   },
   {
     "id": "112-ast-ma-11",
@@ -226059,7 +226059,7 @@
       "10-1",
       "10-2"
     ],
-    "explanation": "5 張卷子分到 4 天且每天至少一張：映成函數有 $4^5 - 4\\cdot3^5 + 6\\cdot2^5 - 4 = 240$ 種，國文固定週一佔其中 $\\dfrac14$，共 60 種。\n扣掉英文在週二的情形：國→一、英→二，其餘 3 張要讓週三、週四都有：$4^3 - 2\\cdot3^3 + 2^3 = 18$。\n$60 - 18 = 42$。"
+    "explanation": "國文固定在週一，週一已經有卷子。剩下英、數、社、自 4 張任意分到 4 天，但週二、三、四每天都至少要有一張。\n用排容原理（從全部分法扣掉某天沒有卷子的情形）：\n$$4^4 - \\binom31 3^4 + \\binom32 2^4 - \\binom33 1^4 = 256 - 243 + 48 - 1 = 60$$\n再扣掉英文在週二的情形：週一、週二都已有卷子，剩下數、社、自 3 張分到 4 天，週三、四都要有：\n$$4^3 - \\binom21 3^3 + \\binom22 2^3 = 64 - 54 + 8 = 18$$\n所求 $60 - 18 = 42$ 種。"
   },
   {
     "id": "111-ast-ma-11",
@@ -227006,7 +227006,7 @@
       3,
       4
     ],
-    "explanation": "$|z| = |z + 1| = 1$，解得 $z = -\\dfrac12 \\pm \\dfrac{\\sqrt3}{2}i$。\n• (A) 正確：$\\overrightarrow{AB}$ 對應複數 1，為水平方向。\n• (B) 錯誤：三邊長都是 1，正三角形。\n• (C) 錯誤：也可能在第三象限。\n• (D) 正確：$z$ 是 1 的虛立方根。\n• (E) 正確：$\\dfrac1z = \\bar z$，$1 + \\bar z = \\overline{1 + z}$，絕對值為 1。\n\n故選 (A)(D)(E)"
+    "explanation": "$A$、$B$ 都在單位圓上：$|z| = 1$、$|z + 1| = 1$。\n$|z + 1|^2 = (z + 1)(\\bar z + 1) = |z|^2 + (z + \\bar z) + 1 = 2 + 2\\,\\mathrm{Re}(z) = 1$，所以 $\\mathrm{Re}(z) = -\\dfrac12$；再由 $|z| = 1$ 得虛部 $\\pm\\dfrac{\\sqrt3}{2}$，$z = -\\dfrac12 \\pm \\dfrac{\\sqrt3}{2}i$。\n• (A) 正確：$\\overrightarrow{AB}$ 對應複數 $(z + 1) - z = 1$，為水平方向。\n• (B) 錯誤：$\\overline{OA} = \\overline{OB} = \\overline{AB} = 1$，是正三角形。\n• (C) 錯誤：虛部可能為負，也可能在第三象限。\n• (D) 正確：$z = \\cos120^\\circ \\pm i\\sin120^\\circ$，由棣美弗定理 $z^3 = \\cos360^\\circ \\pm i\\sin360^\\circ = 1$。\n• (E) 正確：$|z| = 1$ 時 $z\\bar z = 1$，$\\dfrac1z = \\bar z$；$1 + \\bar z = \\overline{1 + z}$，絕對值為 $|1 + z| = 1$。\n\n故選 (A)(D)(E)"
   },
   {
     "id": "109-ast-ma-08",
@@ -227755,7 +227755,7 @@
       "12",
       "13"
     ],
-    "explanation": "圓心 $(0, k)$，切點是圓心在直線上的投影：$\\dfrac{k\\,m}{1 + m^2}(1, m)$，其 $y$ 坐標 $\\dfrac{km^2}{1 + m^2}$。\n比值 $\\dfrac{1 + m^2}{m^2} = 5$，$m^2 = \\dfrac14$，$m = \\dfrac12$。"
+    "explanation": "設圓心 $C(0, k)$，$k > 0$。切線垂直於過切點的半徑，所以切點 $T$ 就是 $C$ 到直線 $y = mx$ 的垂足。\n直線方向向量 $(1, m)$，$C$ 在其上的投影：\n$$T = \\frac{(0, k)\\cdot(1, m)}{1 + m^2}(1, m) = \\frac{km}{1 + m^2}(1, m)$$\n所以 $T$ 的 $y$ 坐標為 $\\dfrac{km^2}{1 + m^2}$。圓心到 $x$ 軸距離 $k$，與切點到 $x$ 軸距離的比值：\n$$\\frac{k}{\\frac{km^2}{1 + m^2}} = \\frac{1 + m^2}{m^2} = 5 \\implies m^2 = \\frac14$$\n$m > 0$，$m = \\dfrac12$。"
   },
   {
     "id": "109m-ast-ma-C",
@@ -227866,7 +227866,7 @@
     "blankLabels": [
       "證明"
     ],
-    "explanation": "$f'$ 是 $f$ 的因式且 $f$ 的首項係數 1、$f'$ 的首項係數 3，所以 $f = \\dfrac13f'(x)(x + k)$。比較其他係數（$b = 3k$ 代入）得 $c = 3k^2$、$d = k^3$，$f(x) = (x + k)^3$，$f'(x) = 3(x + k)^2$ 有重根 $-k$。"
+    "explanation": "$f'(x) = 3x^2 + 2bx + c$ 是二次、首項係數 3；$f$ 是三次、首項係數 1。$f'$ 是 $f$ 的因式，商式為一次式且首項係數 $\\dfrac13$，可寫成 $f(x) = \\dfrac13f'(x)(x + k)$。\n展開：\n$$\\frac13(3x^2 + 2bx + c)(x + k) = x^3 + \\left(k + \\frac{2b}{3}\\right)x^2 + \\left(\\frac{2bk}{3} + \\frac c3\\right)x + \\frac{ck}{3}$$\n與 $x^3 + bx^2 + cx + d$ 比較係數：\n• $x^2$：$b = k + \\dfrac{2b}3$，$b = 3k$（即第 (1) 小題）。\n• $x$：$c = \\dfrac{2bk}{3} + \\dfrac c3$，$\\dfrac{2c}{3} = \\dfrac{2bk}{3}$，$c = bk = 3k^2$。\n• 常數：$d = \\dfrac{ck}{3} = k^3$。\n所以 $f(x) = x^3 + 3kx^2 + 3k^2x + k^3 = (x + k)^3$，$f'(x) = 3(x + k)^2$，$f'(x) = 0$ 有重根 $x = -k$。"
   },
   {
     "id": "109m-ast-ma-non-2-3",
@@ -228077,7 +228077,7 @@
       "16",
       "17"
     ],
-    "explanation": "$-11 < 4 - 3x < 11 \\iff -\\dfrac73 < x < 5$，整數 $-2, -1, 0, 1, 2, 3, 4$ 共 7 個。\n三數 $a < b < c$，$b \\ge \\dfrac{a + b + c}{3} \\iff b - a \\ge c - b$。\n共 $\\dbinom73 = 35$ 種；等差（$b - a = c - b$）有 $5 + 3 + 1 = 9$ 種；其餘 26 種中，$b - a > c - b$ 與 $b - a < c - b$ 對稱各半，13 種。\n$13 + 9 = 22$ 種。"
+    "explanation": "$-11 < 4 - 3x < 11 \\iff -\\dfrac73 < x < 5$，整數為 $-2, -1, 0, 1, 2, 3, 4$ 共 7 個。\n三數由小到大 $a < b < c$，中位數 $b$，平均 $\\dfrac{a + b + c}{3}$：\n$$b \\ge \\frac{a + b + c}{3} \\iff 2b \\ge a + c \\iff b - a \\ge c - b$$\n即「前一段間隔 $\\ge$ 後一段間隔」。全部選法 $\\dbinom73 = 35$ 種，分三類：\n• 等差（$b - a = c - b$）：公差 1 有 5 組、公差 2 有 3 組、公差 3 有 1 組，共 9 種。\n• $b - a > c - b$ 與 $b - a < c - b$：把每個數 $x$ 換成 $2 - x$（7 個數 $-2$～4 對 1 左右對稱），$\\{a, b, c\\}$ 變成 $\\{2 - c, 2 - b, 2 - a\\}$，前後兩段間隔互換，兩類一一對應，所以各 $\\dfrac{35 - 9}{2} = 13$ 種。\n所求 $= 13 + 9 = 22$ 種。"
   },
   {
     "id": "109m-ast-mb-non-1-1",
@@ -230191,7 +230191,7 @@
     "blankLabels": [
       "最小面積"
     ],
-    "explanation": "$a^2 = x^2 + \\left(\\dfrac{x^2}{10} - 10\\right)^2 = \\dfrac{x^4}{100} - x^2 + 100 = \\dfrac{(x^2 - 50)^2}{100} + 75 \\ge 75$（$x = \\pm5\\sqrt2$ 時等號成立）。\n最小面積 $= \\dfrac{3\\times75}{25} = 9$。"
+    "explanation": "$A = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}$，其中 $\\cos\\theta = \\dfrac45$、$\\sin\\theta = \\dfrac35$，是繞原點旋轉 $\\theta$ 的變換，長度不變。\n所以 $P_1, P_2, P_3$ 都在半徑 $a$ 的圓上，$\\angle P_1OP_2 = \\angle P_2OP_3 = \\theta$、$\\angle P_1OP_3 = 2\\theta$（$\\cos2\\theta = \\dfrac{7}{25} > 0$，$2\\theta$ 為銳角）。\n四邊形 $OP_1P_2P_3$ 的面積可以拆成兩種方式：\n$$\\triangle OP_1P_2 + \\triangle OP_2P_3 = \\triangle OP_1P_3 + \\triangle P_1P_2P_3$$\n$$\\triangle P_1P_2P_3 = 2\\cdot\\frac12a^2\\sin\\theta - \\frac12a^2\\sin2\\theta = a^2\\cdot\\frac35 - \\frac12a^2\\cdot\\frac{24}{25} = \\frac{3a^2}{25}$$\n$P_1(x, y)$ 在 $y = \\dfrac{1}{10}x^2 - 10$ 上：\n$$a^2 = x^2 + \\left(\\frac{x^2}{10} - 10\\right)^2 = \\frac{x^4}{100} - x^2 + 100 = \\frac{(x^2 - 50)^2}{100} + 75 \\ge 75$$\n（$x = \\pm5\\sqrt2$ 時等號成立）。最小面積 $= \\dfrac{3\\times75}{25} = 9$。"
   },
   {
     "id": "106-ast-ma-non-2-1",
@@ -232261,7 +232261,7 @@
     "blankLabels": [
       "極限"
     ],
-    "explanation": "$$\\lim_{n\\to\\infty}a_{2n} = \\frac{\\frac15}{1 - \\frac15} - \\frac{\\frac13}{1 - \\frac19} = \\frac14 - \\frac38 = -\\frac18$$"
+    "explanation": "把遞迴的差累加：$a_{2n} = a_0 + \\displaystyle\\sum_{k=1}^{2n}(a_k - a_{k-1})$。\n每一項都有 $\\left(\\dfrac15\\right)^k$，奇數項另外再減 $\\left(\\dfrac13\\right)^k$：\n$$a_{2n} = \\sum_{k=1}^{2n}\\left(\\frac15\\right)^k - \\left[\\frac13 + \\left(\\frac13\\right)^3 + \\cdots + \\left(\\frac13\\right)^{2n-1}\\right]$$\n第一部分是首項 $\\dfrac15$、公比 $\\dfrac15$ 的等比級數；第二部分是首項 $\\dfrac13$、公比 $\\dfrac19$ 的等比級數。$n \\to \\infty$ 時：\n$$\\lim_{n\\to\\infty}a_{2n} = \\frac{\\frac15}{1 - \\frac15} - \\frac{\\frac13}{1 - \\frac19} = \\frac14 - \\frac38 = -\\frac18$$"
   },
   {
     "id": "104-ast-ma-non-2-3",
@@ -233224,7 +233224,7 @@
     "blankLabels": [
       "c"
     ],
-    "explanation": "直線與曲線交於 $x = 0$、$x = 1 - c$。兩者之間的區域面積\n$$\\int_0^{1-c}(x - x^2 - cx)\\,dx = \\frac{(1 - c)^3}{6}$$\n要等於 $\\dfrac{1}{12}$：$(1 - c)^3 = \\dfrac12$，$c = 1 - \\dfrac{1}{\\sqrt[3]{2}}$。"
+    "explanation": "$\\Omega$ 在 $0 \\le x \\le 1$，面積 $\\dfrac16$（第 (1) 小題）。直線要切開 $\\Omega$，需 $0 < c < 1$。\n交點：$x - x^2 = cx \\iff x(1 - c - x) = 0$，$x = 0$ 或 $x = 1 - c$。令 $m = 1 - c$。\n直線上方、曲線下方那塊的面積：\n$$\\int_0^{m}\\big((x - x^2) - cx\\big)\\,dx = \\int_0^m(mx - x^2)\\,dx = \\frac{m\\cdot m^2}{2} - \\frac{m^3}{3} = \\frac{m^3}{6}$$\n要等於 $\\Omega$ 面積的一半 $\\dfrac{1}{12}$：$m^3 = \\dfrac12$，$m = \\dfrac{1}{\\sqrt[3]2}$，$c = 1 - \\dfrac{1}{\\sqrt[3]{2}}$。"
   },
   {
     "id": "103-ast-ma-non-2-1",
@@ -236195,7 +236195,7 @@
       "12",
       "13"
     ],
-    "explanation": "$f'(1) = 13$，$L: y = 13x - 10$。$f(x) - (13x - 10) = 4x^3 - 12x + 8 = 4(x - 1)^2(x + 2)$。\n面積 $\\displaystyle\\int_{-2}^1 4(x - 1)^2(x + 2)\\,dx = 4\\cdot\\dfrac{3^4}{12} = 27$。"
+    "explanation": "$f'(x) = 12x^2 + 1$，$f'(1) = 13$，切線 $L: y - 3 = 13(x - 1)$，即 $y = 13x - 10$。\n求交點：$f(x) - (13x - 10) = 4x^3 - 12x + 8 = 4(x^3 - 3x + 2)$。\n切點 $x = 1$ 必為重根，用綜合除法：$x^3 - 3x + 2 = (x - 1)^2(x + 2)$，另一交點 $x = -2$。\n在 $-2 < x < 1$ 時 $4(x - 1)^2(x + 2) > 0$，曲線在切線上方：\n$$\\int_{-2}^{1}(4x^3 - 12x + 8)\\,dx = \\Big[x^4 - 6x^2 + 8x\\Big]_{-2}^{1} = (1 - 6 + 8) - (16 - 24 - 16) = 3 + 24 = 27$$"
   },
   {
     "id": "100-ast-ma-D",
@@ -236418,7 +236418,7 @@
       "7",
       "8"
     ],
-    "explanation": "$g(x) = (x + 1)^2(x^2 - x + 2)$；$f(x) = (x + 1)(x^4 - x^3 + 2x - 4) = (x + 1)(x^2 - x + 2)(x^2 - 2)$。\n$h(x) = (x + 1)(x^2 - x + 2)$，$h(1) = 4$、$h(2) = 12$，乘積 48。"
+    "explanation": "先分解兩個多項式。\n• $g(-1) = 1 - 1 + 1 - 3 + 2 = 0$，綜合除法：$g(x) = (x + 1)(x^3 + x + 2)$；又 $x = -1$ 代入 $x^3 + x + 2$ 也為 0，再除一次：$x^3 + x + 2 = (x + 1)(x^2 - x + 2)$。所以 $g(x) = (x + 1)^2(x^2 - x + 2)$。\n• $f(-1) = -1 + 1 + 2 + 2 - 4 = 0$，綜合除法：$f(x) = (x + 1)(x^4 - x^3 + 2x - 4)$。\n看 $x^2 - x + 2$ 是否也是 $f$ 的因式：\n$$x^4 - x^3 + 2x - 4 = x^2(x^2 - x + 2) - 2x^2 + 2x - 4 = (x^2 - 2)(x^2 - x + 2)$$\n所以 $f(x) = (x + 1)(x^2 - x + 2)(x^2 - 2)$。$f$ 中 $(x + 1)$ 只有一次（$x^2 - 2$ 在 $x = -1$ 不為 0），$x^2 - 2$ 也不是 $g$ 的因式。\n最高公因式 $h(x) = (x + 1)(x^2 - x + 2)$，$h(1) = 2\\times2 = 4$、$h(2) = 3\\times4 = 12$，乘積 48。"
   },
   {
     "id": "100-ast-mb-B",
@@ -236987,7 +236987,7 @@
       "16"
     ],
     "answerIndex": 3,
-    "explanation": "$A^2 = (a^2 + bc)I = -(\\det A)I = -I$，所以 $A^{-1} = -A$。$A - A^{-1} = 2A$，$\\det(2A) = 4\\det A = 4$。\n\n故選 (D)"
+    "explanation": "先算 $A^2$：\n$$A^2 = \\begin{bmatrix} a & b \\\\ c & -a \\end{bmatrix}\\begin{bmatrix} a & b \\\\ c & -a \\end{bmatrix} = \\begin{bmatrix} a^2 + bc & ab - ab \\\\ ac - ac & bc + a^2 \\end{bmatrix} = (a^2 + bc)I$$\n又 $\\det A = -a^2 - bc = 1$，所以 $a^2 + bc = -1$，$A^2 = -I$。\n兩邊乘 $A^{-1}$：$A = -A^{-1}$，即 $A^{-1} = -A$。\n$A - A^{-1} = A + A = 2A$，二階方陣乘 2 時行列式乘 $2^2$：$\\det(2A) = 4\\det A = 4$。\n\n故選 (D)"
   },
   {
     "id": "99-ast-ma-04",
@@ -237090,7 +237090,7 @@
       "8",
       "9"
     ],
-    "explanation": "前兩式相減：$y = -2z$，$x = z$。代入第三式：$-2nz - 2nz + 3z = 8n$，$z = \\dfrac{8n}{3 - 4n}$。\n$a_n = \\dfrac{8n}{3 - 4n} \\to -2$。"
+    "explanation": "前兩式相減：$y + 2z = 0$，$y = -2z$；代回第一式 $x = -y - z = z$。\n代入第三式：$-2nz + n(-2z) + 3z = 8n$，$(3 - 4n)z = 8n$，\n$$a_n = x = z = \\frac{8n}{3 - 4n}$$\n分子分母同除以 $n$：$a_n = \\dfrac{8}{\\frac3n - 4} \\to \\dfrac{8}{0 - 4} = -2$。"
   },
   {
     "id": "99-ast-ma-B",
@@ -239303,7 +239303,7 @@
       0,
       4
     ],
-    "explanation": "$f(x)$ 整除 $x^3 + 3x^2 + x = x(x^2 + 3x + 1)$ 與 $x^3 + x^2 - 5x - 2 = (x - 2)(x^2 + 3x + 1)$，所以 $f(x) = x^2 + 3x + 1$。\n• (A) ✓。\n• (B) ✗：$b = 1$。\n• (C) ✗：判別式 $9 - 4 = 5 > 0$。\n• (D) ✗：極小值 $1 - \\dfrac94 = -\\dfrac54$。\n• (E) ✓：$f(-3) = 1$。\n\n故選 (A)(E)"
+    "explanation": "被除式減去餘式就能被 $f(x)$ 整除：\n• $(x^3 + 3x^2 + 4x + 2) - (3x + 2) = x^3 + 3x^2 + x = x(x^2 + 3x + 1)$\n• $(x^3 + x^2 - x - 1) - (4x + 1) = x^3 + x^2 - 5x - 2$；試 $x = 2$：$8 + 4 - 10 - 2 = 0$，綜合除法得 $(x - 2)(x^2 + 3x + 1)$\n$f(x)$ 是首項係數 1 的二次式，同時整除兩者，而兩者的公因式只有 $x^2 + 3x + 1$（$x$ 與 $x - 2$ 不同），所以 $f(x) = x^2 + 3x + 1$。\n• (A) ✓：$a = 3$。\n• (B) ✗：$b = 1$。\n• (C) ✗：判別式 $9 - 4 = 5 > 0$，有兩實根。\n• (D) ✗：$f(x) = \\left(x + \\dfrac32\\right)^2 - \\dfrac54$，極小值 $-\\dfrac54$。\n• (E) ✓：餘式定理 $f(-3) = 9 - 9 + 1 = 1$。\n\n故選 (A)(E)"
   },
   {
     "id": "97-ast-mb-06",
@@ -242132,7 +242132,7 @@
     "blankLabels": [
       "半長軸"
     ],
-    "explanation": "橢圓的光學性質：焦點 $F_1(0, 0)$ 對切線的對稱點 $F_1'$ 與另一焦點 $F_2$ 的距離等於 $2a$。\n$F_1$ 對 $x - y + \\sqrt2 = 0$ 的對稱點為 $(-\\sqrt2, \\sqrt2)$，到 $(4, 4)$ 的距離 $\\sqrt{(4 + \\sqrt2)^2 + (4 - \\sqrt2)^2} = 6$，$a = 3$。"
+    "explanation": "設切點為 $T$，$F_1(0, 0)$、$F_2(4, 4)$。\n橢圓的切線上，只有切點 $T$ 在橢圓上，其餘點都在橢圓外，所以 $T$ 是切線上使 $\\overline{PF_1} + \\overline{PF_2}$ 最小的點 $P$，最小值為 $2a$。\n求「直線上一點到兩定點距離和的最小值」：把 $F_1$ 對切線作對稱點 $F_1'$，則 $\\overline{PF_1} = \\overline{PF_1'}$，\n$\\overline{PF_1} + \\overline{PF_2} = \\overline{PF_1'} + \\overline{PF_2} \\ge \\overline{F_1'F_2}$，等號在 $P$ 為 $\\overline{F_1'F_2}$ 與切線的交點時成立。所以 $2a = \\overline{F_1'F_2}$。\n• 切線 $x - y + \\sqrt2 = 0$，$F_1(0, 0)$ 的垂足：沿法向量 $(1, -1)$，$(t, -t)$ 代入得 $2t + \\sqrt2 = 0$，$t = -\\dfrac{\\sqrt2}{2}$，垂足 $\\left(-\\dfrac{\\sqrt2}{2}, \\dfrac{\\sqrt2}{2}\\right)$，對稱點 $F_1' = (-\\sqrt2, \\sqrt2)$。\n• $\\overline{F_1'F_2} = \\sqrt{(4 + \\sqrt2)^2 + (4 - \\sqrt2)^2} = \\sqrt{2(16 + 2)} = 6$，所以 $a = 3$。"
   },
   {
     "id": "94-ast-ma-non-2-2",
@@ -244455,7 +244455,7 @@
       1,
       3
     ],
-    "explanation": "由題意，$f$ 的極大值為 4、極小值為 0（設在 $x = p < q$）。\n• (A)(B) ✓：$f(p) = 4$、$f(q) = 0$ 且 $f'(p) = f'(q) = 0$。\n• (C) ✗：$f = -3$ 的根在極大點左側很遠處，$f = 6$ 的根在極小點右側，前者較小。\n• (D) ✓：$f = -5$ 的唯一根在左支，且其值低於所有 $f = 2$ 的根所在位置。\n\n故選 (A)(B)(D)"
+    "explanation": "題意：水平線 $y = k$ 與圖形在 $0 < k < 4$ 時交三點、$k < 0$ 或 $k > 4$ 時只交一點，所以 $f$ 的極大值為 4、極小值為 0。首項係數為正，設極大在 $x = p$、極小在 $x = q$，$p < q$。\n圖形：$x < p$ 遞增到 4，$p < x < q$ 遞減到 0，$x > q$ 遞增。\n• (A) ✓：$x = p$ 時 $f(p) - 4 = 0$ 且 $f'(p) = 0$。\n• (B) ✓：$x = q$ 時 $f(q) = 0$ 且 $f'(q) = 0$。\n• (C) ✗：$f(x) = -3$ 比極小值 0 還小，只會發生在左邊遞增段 $x < p$；$f(x) = 6$ 比極大值 4 還大，只會發生在右邊遞增段 $x > q$。所以 $f = -3$ 的根小於 $f = 6$ 的根，與敘述相反。\n• (D) ✓：$f(x) = -5$ 的根 $r$ 在左段，且在左段 $f$ 遞增，$x < r$ 時 $f < -5$，$x > r$ 之後 $f$ 才會大於 $-5$；而 $f(x) = 2$ 的每個根處函數值是 2，所以都在 $r$ 的右邊。\n\n故選 (A)(B)(D)"
   },
   {
     "id": "92-ast-ma-A",
@@ -244758,7 +244758,7 @@
       "17",
       "18"
     ],
-    "explanation": "等腰三角形中 $\\overline{AB}^2 - \\overline{AD}^2 = \\overline{BD}\\cdot\\overline{DC}$（以高的垂足為原點計算即得）：$25 - 16 = 2a$，$a = \\dfrac92$。"
+    "explanation": "作 $\\overline{BC}$ 上的高 $\\overline{AM}$。等腰三角形的高平分底邊：$\\overline{BM} = \\overline{MC} = \\dfrac{2 + a}{2}$。\n由畢氏定理：$\\overline{AB}^2 = \\overline{AM}^2 + \\overline{BM}^2$、$\\overline{AD}^2 = \\overline{AM}^2 + \\overline{DM}^2$，相減：\n$$\\overline{AB}^2 - \\overline{AD}^2 = \\overline{BM}^2 - \\overline{DM}^2 = (\\overline{BM} - \\overline{DM})(\\overline{BM} + \\overline{DM})$$\n其中 $\\overline{BM} - \\overline{DM} = \\overline{BD} = 2$，$\\overline{BM} + \\overline{DM} = \\overline{MC} + \\overline{DM} = \\overline{DC} = a$。\n所以 $25 - 16 = 2a$，$a = \\dfrac92$。"
   },
   {
     "id": "92-ast-mb-E",
