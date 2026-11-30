@@ -354134,5 +354134,525 @@
     "answerIndex": 2,
     "explanation": "圖中 φ 是平面波與傳播方向 z 的夾角，橫向波數 $k\\sin\\varphi = \\frac{m\\pi}{d}$，所以 $\\sin\\varphi \\propto m$。\n$\\sin\\varphi_2 = \\sin36.87^\\circ = 0.6$ ⇒ $\\sin\\varphi_1 = 0.3$ ⇒ $\\varphi_1 \\approx 17.46^\\circ$。故選 (C)",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-tcuem-20.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-01",
+    "question": "A cylindrical capacitor consists of an inner conductor of radius a, and an outer conductor whose inner radius is b. The space between the conductors is filled with a dielectric of permittivity ε. The length of the capacitor is L. The capacitance of this this capacitor is",
+    "options": [
+      "$C = 2\\pi\\varepsilon L/\\ln(b/a)$",
+      "$C = 2\\pi\\varepsilon L/\\ln(a/b)$",
+      "$C = 2\\pi\\varepsilon L/\\ln(ab)$",
+      "none of the mentioned"
+    ],
+    "answerIndex": 0,
+    "explanation": "內導體每單位長帶電 $\\rho_l$，高斯定律 $E = \\frac{\\rho_l}{2\\pi\\varepsilon r}$，$V = \\int_a^bE\\,dr = \\frac{\\rho_l}{2\\pi\\varepsilon}\\ln\\frac ba$。\n$C = \\frac{\\rho_lL}{V} = \\frac{2\\pi\\varepsilon L}{\\ln(b/a)}$（b > a，分母為正）。故選 (A)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-tcuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-02",
+    "question": "Four capacitance $C_1 = 1$ (µF), $C_2 = 2$ (µF), $C_3 = 3$ (µF), $C_4 = 4$ (µF), are connected as following figure. The total equivalent capacitance is",
+    "options": [
+      "5.5 (µF)",
+      "10 (µF)",
+      "1.9 (µF)",
+      "none of the mentioned"
+    ],
+    "answerIndex": 2,
+    "explanation": "由圖：$C_1$、$C_2$ 串聯後與 $C_3$ 並聯（都接在左節點與 d 之間），再與 $C_4$ 串聯到 b。\n$C_{12} = \\frac{1\\cdot2}{3} = \\frac23$；並聯 $C_3$：$\\frac23 + 3 = \\frac{11}{3}$；串聯 $C_4$：$\\frac{(11/3)\\cdot4}{11/3 + 4} = \\frac{44}{23} \\approx 1.9\\,\\mu$F。故選 (C)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-tcuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-03",
+    "question": "The Poisson's equation determines the relation of electric potential V, electric field $\\vec E$, and charge density ρ. The correct Poisson's equation in simple medium is",
+    "options": [
+      "$\\nabla^2V = \\nabla\\cdot\\vec E = \\frac\\rho\\varepsilon$",
+      "$-\\nabla^2V = \\nabla\\cdot\\vec E = \\frac\\rho\\varepsilon$",
+      "$-\\nabla^2V = \\nabla\\cdot\\vec E = \\rho$",
+      "$-\\nabla^2V = \\nabla\\cdot\\vec E = Q$"
+    ],
+    "answerIndex": 1,
+    "explanation": "簡單介質中 $\\nabla\\cdot\\vec E = \\frac\\rho\\varepsilon$，又 $\\vec E = -\\nabla V$，所以 $\\nabla\\cdot\\vec E = -\\nabla^2V$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-04",
+    "question": "The parallel-plate capacitor is shown in following figure. The electric field $\\vec E_2$ is",
+    "options": [
+      "$\\dfrac{V}{d_2 + d_1\\frac{\\varepsilon_2}{\\varepsilon_1}}$",
+      "$\\dfrac{V}{d_2 + d_1\\frac{\\varepsilon_2}{\\varepsilon_1}}$",
+      "$\\dfrac{V}{d_1 + d_2\\frac{\\varepsilon_2}{\\varepsilon_1}}$",
+      "$\\dfrac{V}{d_1 + d_2}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "兩層介質串聯，法向 D 連續：$\\varepsilon_1E_1 = \\varepsilon_2E_2 \\Rightarrow E_1 = \\frac{\\varepsilon_2}{\\varepsilon_1}E_2$。\n$V = E_1d_1 + E_2d_2 = E_2\\left(d_2 + d_1\\frac{\\varepsilon_2}{\\varepsilon_1}\\right)$。\n原卷 (A)、(B) 印成同一個式子，兩者都算對。故選 (A)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-tcuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "acceptedAnswerIndices": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ]
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-05",
+    "question": "Two conductors in a simple lossy dielectric medium with ε & σ is shown in following figure. The RC product is",
+    "options": [
+      "$1/\\varepsilon\\sigma$",
+      "$\\sigma/\\varepsilon$",
+      "$\\varepsilon\\sigma$",
+      "$\\varepsilon/\\sigma$"
+    ],
+    "answerIndex": 3,
+    "explanation": "同一組導體：$C = \\frac{Q}{V} = \\frac{\\varepsilon\\oint\\vec E\\cdot d\\vec s}{V}$、$R = \\frac VI = \\frac{V}{\\sigma\\oint\\vec E\\cdot d\\vec s}$，相乘 $RC = \\frac\\varepsilon\\sigma$（與幾何無關，即弛豫時間）。故選 (D)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-tcuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-06",
+    "question": "The fundamental postulates for magnetostatics state/infer:",
+    "options": [
+      "$\\nabla\\cdot\\vec H = 0$",
+      "$\\nabla\\cdot\\vec J = 0$",
+      "$\\nabla\\times\\vec B = \\vec J$",
+      "None mentioned."
+    ],
+    "answerIndex": 1,
+    "explanation": "靜磁學的基本假設為 $\\nabla\\cdot\\vec B = 0$ 與 $\\nabla\\times\\vec B = \\mu_0\\vec J$（真空中）。\n對後式取散度，$\\nabla\\cdot(\\nabla\\times\\vec B) = 0 \\Rightarrow \\nabla\\cdot\\vec J = 0$，即穩態電流連續，可由假設推得。\n(A) 在磁性材料中不一定成立（散度為 0 的是 B）；(C) 少了 $\\mu_0$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-07",
+    "question": "Ampère's Circuital Law is a powerful tool to determine the magnetic flux density, but why do we still need the Biot-Savart Law?",
+    "options": [
+      "Current may not form a closed loop in a problem,",
+      "Current loop may have irregular geometry,",
+      "Point of interest may not show symmetry,",
+      "All above,",
+      "None mentioned."
+    ],
+    "answerIndex": 3,
+    "explanation": "安培環路定律只有在高度對稱、能把 B 提出積分外時才好用；電流形狀不規則、觀察點不對稱，或只處理一段（不構成封閉迴路的）電流時，都必須用 Biot–Savart 定律逐段積分。三個理由都成立。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-08",
+    "question": "The derivation of the Biot-Savart Law requires Coulomb gauge. Coulomb gauge states:",
+    "options": [
+      "$\\vec B = \\nabla\\times\\vec A$",
+      "$\\nabla\\times\\nabla\\times\\vec A = \\mu_0\\vec J$",
+      "$\\nabla\\cdot\\vec A = 0$",
+      "None mentioned."
+    ],
+    "answerIndex": 2,
+    "explanation": "向量位 A 的旋度已由 $\\vec B = \\nabla\\times\\vec A$ 決定，散度可自由選擇；庫倫規範取 $\\nabla\\cdot\\vec A = 0$，使 $\\nabla^2\\vec A = -\\mu_0\\vec J$，解出 A 再取旋度得到 Biot–Savart 定律。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-09",
+    "question": "If your eyes could see the fields of an electric dipole and a magnetic dipole, you would sense the field profiles are:",
+    "options": [
+      "Different near the dipoles,",
+      "Different far from the dipoles,",
+      "Completely the same,",
+      "Completely different."
+    ],
+    "answerIndex": 0,
+    "explanation": "遠處兩者的場形式完全相同（都正比於 $\\frac{1}{r^3}(2\\cos\\theta\\,\\hat a_r + \\sin\\theta\\,\\hat a_\\theta)$）。\n靠近時不同：電偶極的電力線從正電荷出發、終止於負電荷；磁偶極（電流迴路）的磁力線是封閉的、穿過迴路中心。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-10",
+    "question": "If we define β as the phase constant (also called the propagation constant), the group velocity is",
+    "options": [
+      "$\\frac\\omega\\beta$",
+      "$\\frac{d\\beta}{d\\omega}$",
+      "$\\frac{d\\omega}{d\\beta}$",
+      "None of the above."
+    ],
+    "answerIndex": 2,
+    "explanation": "群速 $u_g = \\frac{d\\omega}{d\\beta}$；(A) 是相速，(B) 是群速的倒數。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-11",
+    "question": "We define $\\vec P = \\vec E\\times\\vec H$, $w_e = (1/2)\\epsilon|\\vec E|^2$, $w_m = (1/2)\\mu|\\vec H|^2$, $p_\\sigma = \\sigma|\\vec E|^2$. Which one of the following expressions is the correct Poynting's theorem?",
+    "options": [
+      "$-\\oint_S\\vec P\\cdot d\\vec s = \\frac{\\partial}{\\partial t}\\int_V(w_e + w_m)dv + \\int_Vp_\\sigma dv$",
+      "$\\oint_S\\vec P\\cdot d\\vec s = \\frac{\\partial}{\\partial t}\\int_V(w_e + w_m)dv + \\int_Vp_\\sigma dv$",
+      "$-\\oint_S\\vec P\\cdot d\\vec s = \\frac{\\partial}{\\partial t}\\int_V(w_e + w_m)dv - \\int_Vp_\\sigma dv$",
+      "None of the above."
+    ],
+    "answerIndex": 0,
+    "explanation": "能量守恆：流入體積的功率（$-\\oint\\vec P\\cdot d\\vec s$，取向外為正所以加負號）= 儲存電磁能的增加率 + 歐姆損耗。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-12",
+    "question": "The E-field of a uniform plane wave propagating in a dielectric medium is given by\n$$\\vec E(z, t) = \\vec a_x\\cos\\left(2\\pi10^8t - \\frac{4\\pi}{3}z + \\frac\\pi6\\right) + 2\\vec a_y\\sin\\left(2\\pi10^8t - \\frac{4\\pi}{3}z + \\frac\\pi6\\right)\\ (V/m).$$\nAssume this dielectric medium is lossless and non-magnetic (σ = 0, µr = 1). Which of the following statements is correct?",
+    "options": [
+      "The dielectric constant εr of this medium is 4.",
+      "This plane wave is linearly polarized.",
+      "The wavelength in the dielectric medium is 6 m.",
+      "None of the above."
+    ],
+    "answerIndex": 0,
+    "explanation": "$k_0 = \\frac{\\omega}{c} = \\frac{2\\pi\\times10^8}{3\\times10^8} = \\frac{2\\pi}{3}$，$\\beta = \\frac{4\\pi}{3} = 2k_0$ ⇒ $\\sqrt{\\varepsilon_r} = 2$、$\\varepsilon_r = 4$。\nx、y 分量相差 90° 且振幅不等 ⇒ 橢圓極化；$\\lambda = \\frac{2\\pi}\\beta = 1.5$ m。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-13",
+    "question": "The instantaneous expression for the electric field of a uniform plane wave in vacuum is given by $\\vec E(z, t) = E_0\\vec a_x\\cos(\\omega t - k_0z)$. We denote the intrinsic impedance of the free space by $\\eta_0$. The magnetic field is",
+    "options": [
+      "$(E_0\\cdot\\eta_0)\\vec a_y\\cos(\\omega t - k_0z)$",
+      "$(E_0/\\eta_0)\\vec a_y\\cos(\\omega t - k_0z)$",
+      "$(E_0/\\eta_0^2)\\vec a_y\\cos(\\omega t - k_0z)$",
+      "None of the above."
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\vec H = \\frac1{\\eta_0}\\hat a_z\\times\\vec E = \\frac{E_0}{\\eta_0}\\hat a_y\\cos(\\omega t - k_0z)$（E × H 指向 +z）。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-14",
+    "question": "Assume there is a short end transmission line with infinite length as the figure shown below. The distributed parameters of the transmission line are R = 0.057 (Ω/m), L = 0.25 (µH/m), G = 22.8 (µS/m), C = 0.1 (nF/m). Please evaluate the input impedance $Z_{in}$ at 1 GHz.",
+    "options": [
+      "0.057 Ω",
+      "2500 Ω",
+      "50 Ω",
+      "None of the above."
+    ],
+    "answerIndex": 2,
+    "explanation": "無限長線沒有反射波，輸入阻抗就是特性阻抗 $Z_0 = \\sqrt{\\frac{R + j\\omega L}{G + j\\omega C}}$。\n$\\frac RL = \\frac{0.057}{0.25\\times10^{-6}} = 2.28\\times10^5$、$\\frac GC = \\frac{22.8\\times10^{-6}}{10^{-10}} = 2.28\\times10^5$，為無失真線，$Z_0 = \\sqrt{L/C} = \\sqrt{2500} = 50\\,\\Omega$（純實數）。故選 (C)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-tcuem-14.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-15",
+    "question": "A matching network composed of an ideal shunt capacitor $C_m$ transfers a load impedance of $Z_x$ to input impedance of 50Ω, as the figure shown below. Please indicate which one is the possible changing procedure of reflection coefficient on a Smith Chart (Z-Chart) from load to input port while matching?",
+    "options": [
+      "圖 (A)",
+      "圖 (B)",
+      "圖 (C)",
+      "None of the above."
+    ],
+    "answerIndex": 0,
+    "explanation": "並聯元件改變的是導納：負載點沿「等電導圓」移動，最後要落在圓心（50 Ω），所以走的是 g = 1 的等電導圓，它在 Z 圖上位於左半邊、與左端點相切、通過圓心。\n並聯電容增加電納 jB（B > 0），在 Z 圖上沿等電導圓順時針移動；g = 1 圓的最右點就是圓心，順時針到達圓心時是由上往下。\n所以軌跡從上半部（電感性）左上方沿弧線往下抵達圓心，對應圖 (A)；(B) 由下往上是加電感，(C) 從右上方來不在 g = 1 圓上。故選 (A)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-tcuem-15.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-16",
+    "question": "Given a 75-Ω characteristic impedance transmission line with length larger than the wavelength related to the sinusoidal input signal. Please evaluate the magnitude of the reflection coefficient |Γ| on this transmission line terminated by an 50Ω load impedance.",
+    "options": [
+      "0.385",
+      "2.25",
+      "0.2",
+      "None of the above."
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\Gamma_L = \\frac{50 - 75}{50 + 75} = -0.2$；無損線上反射係數大小處處相同，與線長無關。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-17",
+    "question": "A rectangular pulse $V_g(t)$ of an amplitude 15 (V) and a duration 1(µs) is applied through a series resistance $R_g$ of 25(Ω) to the input terminals of a 50(Ω) lossless transmission line. Given the speed of EM wave in this line is $1.5\\times10^8$ m/s. The line is 400 (m) long and short-circuited at the far end, as the figure shown below. Determine the voltage at the midpoint of the line at the time of 2 µs.",
+    "options": [
+      "10V",
+      "−10V",
+      "0V",
+      "None of the above."
+    ],
+    "answerIndex": 0,
+    "explanation": "送入線上的脈衝電壓 $V^+ = 15\\times\\frac{50}{25 + 50} = 10$ V，寬 1 µs。\n脈衝前緣到中點（200 m）需 $\\frac{200}{1.5\\times10^8} \\approx 1.33\\,\\mu$s，後緣在 2.33 µs 才經過；短路端的反射波要到 2.67 µs 後才回到中點。\n所以 t = 2 µs 時中點只有入射脈衝：10 V。故選 (A)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-tcuem-17.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-18",
+    "question": "In an air-filled metallic rectangular waveguide, which of the following will be the most likely answer for the fundamental mode?",
+    "options": [
+      "$TE_{11}$",
+      "$TM_{10}$",
+      "$TE_{10}$",
+      "TEM"
+    ],
+    "answerIndex": 2,
+    "explanation": "單導體波導不能傳 TEM；$TM_{10}$ 不存在（TM 的 m、n 都不能為 0）；a > b 時截止頻率最低的是 $TE_{10}$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-19",
+    "question": "The fundamental mode propagating in the Teflon-filled parallel plates will be",
+    "options": [
+      "$TE_2$",
+      "$TE_1$",
+      "$TM_1$",
+      "TEM"
+    ],
+    "answerIndex": 3,
+    "explanation": "平行板有兩個導體，可傳截止頻率為 0 的 TEM 模態，它就是主模（填充介質不影響這點）。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（台聯大）",
+    "points": 5,
+    "type": "single",
+    "id": "110-grad-tcuem-20",
+    "question": "The cutoff frequency for the $TM_3$ mode in the air-filled parallel plates (with separation of 1 cm) will be somewhere in the frequency range of",
+    "options": [
+      "DC～20 GHz",
+      "20～40 GHz",
+      "40～60 GHz",
+      "60～80 GHz"
+    ],
+    "answerIndex": 2,
+    "explanation": "$f_{c,n} = \\frac{nc}{2d} = \\frac{3\\times3\\times10^8}{2\\times0.01} = 45$ GHz。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（台聯大）",
+    "id": "109-grad-tcuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "(6%) In electrostatics, the electric field E in free space follows Gauss's law, which may be considered to originate from the postulate of electrostatics, i.e., the divergence of E is equal to the volume charge density $\\rho_v$ of free charges divided by the permittivity of free space: $\\nabla\\cdot E = \\rho_v/\\varepsilon_0$\n(a) (2%) Transform this postulate into Gauss's law in a bounded surface integral form by first taking the volume integral of both sides of the equation above and using the divergence theorem afterwards.\n(b) (1%) Explain the physical meaning of Gauss's law.\n(c) (2%) There is another postulate regarding the curl of E in free space. Express this postulate in terms of a line integral over an arbitrary closed contour C.\n(d) (1%) And explain the physical meaning of the postulate in the line integral form.",
+    "blanks": [
+      "(a) $\\oint_S\\vec E\\cdot d\\vec s = \\frac{Q}{\\varepsilon_0}$；(b) 穿出任一封閉面的電通量等於面內總電荷除以 $\\varepsilon_0$；(c) $\\nabla\\times\\vec E = 0 \\Rightarrow \\oint_C\\vec E\\cdot d\\vec l = 0$；(d) 靜電場為保守場，沿封閉路徑移動電荷不做功，兩點間電位差與路徑無關"
+    ],
+    "explanation": "(a) 兩邊對體積 V 積分：$\\int_V\\nabla\\cdot\\vec E\\,dv = \\frac1{\\varepsilon_0}\\int_V\\rho_vdv = \\frac{Q}{\\varepsilon_0}$，散度定理把左邊換成封閉面 S 上的面積分。\n(b) 電荷是電場（電通量）的源；通量只由內部淨電荷決定，與外部電荷及電荷在內部的分布無關。\n(c) 靜電場的旋度為 0；用 Stokes 定理 $\\oint_C\\vec E\\cdot d\\vec l = \\int_S(\\nabla\\times\\vec E)\\cdot d\\vec s = 0$。\n(d) E 可寫成電位梯度 $\\vec E = -\\nabla V$；靜電場中不存在環流，能量守恆。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（台聯大）",
+    "id": "109-grad-tcuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "(6%)\n(a) (2%) Write the two postulates of magnetostatics that are related to the divergence and the curl of the magnetic flux density B in nonmagnetic media.\n(b) (4%) You can use the divergence theorem and Stokes's theorem to re-express these two postulates in integral forms, respectively. Write these forms and explain their physical meanings.",
+    "blanks": [
+      "(a) $\\nabla\\cdot\\vec B = 0$，$\\nabla\\times\\vec B = \\mu_0\\vec J$；(b) $\\oint_S\\vec B\\cdot d\\vec s = 0$（沒有磁單極，磁力線封閉，穿出封閉面的淨磁通為 0）；$\\oint_C\\vec B\\cdot d\\vec l = \\mu_0I$（安培環路定律：B 沿封閉路徑的環流等於 $\\mu_0$ 乘上穿過該路徑的總電流）"
+    ],
+    "explanation": "散度式對體積積分再用散度定理得面積分形式；旋度式對開放面 S 積分再用 Stokes 定理換成邊界 C 的線積分，右邊 $\\int_S\\vec J\\cdot d\\vec s = I$。\n物理意義：磁場沒有源頭或匯點（無磁荷）；電流是磁場環流的來源。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（台聯大）",
+    "id": "109-grad-tcuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 3,
+    "question": "(3%) Figures (a) and (b) below show two magnets. (a) shows a solid cylinder, while (b) represents a hollow cylinder, with their N and S poles indicated, respectively.\nDraw the magnetic flux lines inside and outside the magnets. Also show the directions of the magnetic flux lines. Note that you also need to specify the magnetic flux lines in the hollow region. [1% for (a) and 2% for (b)]",
+    "blanks": [
+      "(a) 磁鐵外部 B 由 N 極（上）出發繞回 S 極（下），磁鐵內部由 S 往 N（向上），形成封閉迴圈；(b) 管壁材料內 B 向上（S→N），外部由 N 繞回 S；中空區域的磁力線是回流路徑的一部分，方向由 N 端往 S 端（向下）、強度較弱，與管壁內方向相反"
+    ],
+    "explanation": "B 的散度為 0，磁力線一定是封閉迴圈。\n永久磁鐵內部 B 與磁化方向相同（S → N），在外部從 N 出發回到 S。\n空心磁鐵：管壁內 B 向上；從上端 N 環面出來的磁力線一部分繞外側回到下端，另一部分經過中空區往下回到 S 端，所以中空區的 B 向下（類似外部的回流），整體仍是封閉迴圈。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-tcuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（台聯大）",
+    "id": "109-grad-tcuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "(30%) Consider oblique incidence of an EM wave from medium $n_1$ to medium $n_2$\n(a) (10%) Derive the reflection coefficient ($\\Gamma_\\perp$) and transmission coefficient ($\\tau_\\perp$) with perpendicular polarization incidence at a plane dielectric boundary.\n(b) (10%) Derive the reflection coefficient ($\\Gamma_\\parallel$) and transmission coefficient ($\\tau_\\parallel$) with parallel polarization incidence at a plane dielectric boundary.\n(c) (10%) Please write down the Brewster angles with perpendicular polarization ($\\theta_{B\\perp}$) and parallel polarization ($\\theta_{B\\parallel}$) for nonmagnetic media ($\\mu_1 = \\mu_2 = \\mu_0$).",
+    "blanks": [
+      "(a) $\\Gamma_\\perp = \\dfrac{\\eta_2\\cos\\theta_i - \\eta_1\\cos\\theta_t}{\\eta_2\\cos\\theta_i + \\eta_1\\cos\\theta_t}$，$\\tau_\\perp = \\dfrac{2\\eta_2\\cos\\theta_i}{\\eta_2\\cos\\theta_i + \\eta_1\\cos\\theta_t}$；(b) $\\Gamma_\\parallel = \\dfrac{\\eta_2\\cos\\theta_t - \\eta_1\\cos\\theta_i}{\\eta_2\\cos\\theta_t + \\eta_1\\cos\\theta_i}$，$\\tau_\\parallel = \\dfrac{2\\eta_2\\cos\\theta_i}{\\eta_2\\cos\\theta_t + \\eta_1\\cos\\theta_i}$；(c) 非磁性介質 $\\theta_{B\\perp}$ 不存在，$\\theta_{B\\parallel} = \\tan^{-1}\\dfrac{n_2}{n_1}$"
+    ],
+    "explanation": "設界面為 z = 0，入射面為 xz 面，入射角 $\\theta_i$、折射角 $\\theta_t$（Snell：$n_1\\sin\\theta_i = n_2\\sin\\theta_t$），$\\eta = \\sqrt{\\mu/\\varepsilon}$。\n(a) 垂直極化：E 只有 y 分量（切向），切向 E 連續 $E_i + E_r = E_t$；切向 H（x 分量）連續 $\\frac{\\cos\\theta_i}{\\eta_1}(E_i - E_r) = \\frac{\\cos\\theta_t}{\\eta_2}E_t$。解兩式得 $\\Gamma_\\perp = E_r/E_i$、$\\tau_\\perp = E_t/E_i$，且 $1 + \\Gamma_\\perp = \\tau_\\perp$。\n(b) 平行極化：H 只有 y 分量，切向 E（x 分量）連續 $(E_i - E_r)\\cos\\theta_i = E_t\\cos\\theta_t$（依 E_r 的參考方向而定）；切向 H 連續 $\\frac{E_i + E_r}{\\eta_1} = \\frac{E_t}{\\eta_2}$。解得上式（此組符號慣例下 $1 + \\Gamma_\\parallel = \\tau_\\parallel\\frac{\\cos\\theta_t}{\\cos\\theta_i}$）。\n(c) 令 Γ = 0：平行極化 $\\eta_2\\cos\\theta_t = \\eta_1\\cos\\theta_i$，非磁性時 $\\eta \\propto 1/n$，配合 Snell 解得 $\\tan\\theta_{B\\parallel} = n_2/n_1$；\n垂直極化要 $\\eta_2\\cos\\theta_i = \\eta_1\\cos\\theta_t$，與 Snell 聯立會得到 $n_1 = n_2$，所以 $\\mu_1 = \\mu_2$ 時不存在布魯斯特角。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（台聯大）",
+    "id": "109-grad-tcuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) The single-stub (connected in parallel) method is used to match a load impedance 25 + j25 (Ω) to a 50 (Ω) transmission line. Find the required (a) length and (b) position of the short-circuited stub made of a section of a 50 (Ω) transmission line. (Answers in terms of the wavelength λ)(Method is not restricted to Smith Chart)",
+    "blanks": [
+      "解一：位置 d = 0（直接接在負載處），短路短截線長 $l = \\frac{3\\lambda}{8}$；解二：d ≈ 0.324λ（往電源方向），$l = \\frac\\lambda8$（各可再加 λ/2 的整數倍）"
+    ],
+    "explanation": "$z_L = 0.5 + j0.5$，$y_L = \\frac{1}{0.5 + j0.5} = 1 - j1$，剛好已在 g = 1 圓上。\n解一：在負載處並聯 +j1 抵消 −j1。短路短截線輸入導納 $y = -j\\cot\\beta l = +j1 \\Rightarrow \\cot\\beta l = -1 \\Rightarrow \\beta l = \\frac{3\\pi}{4}$，$l = \\frac{3\\lambda}{8}$。\n解二：$\\Gamma_L = \\frac{z_L - 1}{z_L + 1} = -0.2 + j0.4 = 0.447\\angle116.6^\\circ$；g = 1 圓上另一點 y = 1 + j1 對應 $\\Gamma = 0.447\\angle-116.6^\\circ$。\n往電源方向旋轉 $2\\beta d = 233.1^\\circ \\Rightarrow d = \\frac{233.1}{720}\\lambda \\approx 0.324\\lambda$；該處需並聯 −j1：$\\cot\\beta l = 1 \\Rightarrow l = \\frac\\lambda8$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（台聯大）",
+    "id": "109-grad-tcuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) A load impedance 100 − j50 (Ω) is connected to a lossless line of the length 0.051λ and characteristic impedance 50(Ω). Find (a) the voltage reflection coefficient and (b) the input impedance. (Method is not restricted to Smith Chart)",
+    "blanks": [
+      "(a) $\\Gamma_L = 0.4 - j0.2 = 0.447\\angle-26.6^\\circ$（輸入端 $\\Gamma_{in} = 0.447\\angle-63.3^\\circ$）；(b) $Z_{in} \\approx 50 - j50\\,\\Omega$"
+    ],
+    "explanation": "(a) $\\Gamma_L = \\frac{Z_L - Z_0}{Z_L + Z_0} = \\frac{50 - j50}{150 - j50} = \\frac{(1 - j)(3 + j)}{10} = 0.4 - j0.2$。\n往電源方向移動 0.051λ，相角減少 $2\\beta l = 720^\\circ\\times0.051 = 36.7^\\circ$：$\\Gamma_{in} = 0.447\\angle-63.3^\\circ$。\n(b) $\\beta l = 2\\pi(0.051) = 0.3204$ rad，$t = \\tan\\beta l = 0.3319$；$z_L = 2 - j1$。\n$z_{in} = \\frac{z_L + jt}{1 + jz_Lt} = \\frac{2 - j0.668}{1.332 + j0.664} \\approx 1.003 - j1.001$，$Z_{in} \\approx 50.1 - j50.1\\,\\Omega$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（台聯大）",
+    "id": "109-grad-tcuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Considering the TE10 mode of a 10 mm × 4 mm rectangular waveguide:\n(a) (5%) Calculate the cut off frequency\nWhile the operation frequency is 20 GHz,\n(b) (2%) calculate the values of phase constant (β)\n(c) (2%), phase velocity ($u_p$)\n(d) (2%), guide wavelength ($\\lambda_g$)\n(e) (2%), group velocity ($u_g$)\n(f) (2%), and characteristic impedance ($Z_{TE10}$)",
+    "blanks": [
+      "(a) 15 GHz；(b) β ≈ 277 rad/m；(c) $u_p \\approx 4.54\\times10^8$ m/s；(d) $\\lambda_g \\approx 22.7$ mm；(e) $u_g \\approx 1.98\\times10^8$ m/s；(f) $Z_{TE10} \\approx 570\\,\\Omega$"
+    ],
+    "explanation": "(a) 假設空氣填充：$f_c = \\frac{c}{2a} = \\frac{3\\times10^8}{0.02} = 15$ GHz。\n令 $s = \\sqrt{1 - (f_c/f)^2} = \\sqrt{1 - 0.5625} = 0.6614$。\n(b) $\\beta = \\frac{2\\pi f}{c}s = 418.9\\times0.6614 \\approx 277$ rad/m。\n(c) $u_p = c/s$；(d) $\\lambda_g = \\frac{2\\pi}{\\beta} = \\frac{\\lambda_0}{s} = \\frac{15\\text{ mm}}{0.6614}$；(e) $u_g = cs$（$u_pu_g = c^2$）；(f) $Z_{TE} = \\frac{\\eta_0}{s} = \\frac{376.7}{0.6614}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（台聯大）",
+    "id": "109-grad-tcuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) As shown in the following figure, a dielectric-slab waveguide with permittivity $\\epsilon_d = 11.7\\epsilon_0$ and permeability $\\mu_d = \\mu_0$ is situated in free space ($\\epsilon_0, \\mu_0$). Assume that there is no dependence on the x-coordinate, the dielectric is lossless, and the waves propagate in the +z-direction. Determine the minimum thickness of the slab material that a TM wave of the even mode at a frequency 300 GHz may propagate along the guide.",
+    "blanks": [
+      "$d_{min} = \\dfrac{c}{f\\sqrt{\\varepsilon_r - 1}} = \\dfrac{3\\times10^8}{3\\times10^{11}\\sqrt{10.7}} \\approx 0.306$ mm（偶模指 $E_z \\propto \\cos k_yy$ 的 TM 模態）"
+    ],
+    "explanation": "厚度 d 的對稱介質板，TM 模態的截止頻率 $f_c = \\frac{(n - 1)}{d\\sqrt{\\mu_0\\varepsilon_0(\\varepsilon_r - 1)}}$，n = 1, 2, 3, …；n 奇數為奇模（$E_z \\propto \\sin$，含沒有截止的主模），n 偶數為偶模（$E_z \\propto \\cos$）。\n最低的偶模 n = 2：$f_c = \\frac{c}{d\\sqrt{\\varepsilon_r - 1}}$。要在 300 GHz 傳播需 $f > f_c$：\n$d > \\frac{c}{f\\sqrt{10.7}} = \\frac{10^{-3}}{3.271} \\approx 0.306$ mm。\n（若以磁場 $H_x$ 的對稱性命名，最低「偶」模就是無截止的主模，不需要最小厚度；本題依 $E_z$ 命名。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-tcuem-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（台聯大）",
+    "id": "109-grad-tcuem-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) A waveguide consists of an infinite dielectric slab with permittivity $\\epsilon_d = 11.7\\epsilon_0$, permeability $\\mu_d = \\mu_0$, and thickness of 1 mm. It is sitting on a perfect conductor. What are the propagating modes and what are their cutoff frequencies of the lowest-order mode?",
+    "blanks": [
+      "接地介質板只能傳「在導體面切向電場為 0」的模態：$TM_n$（$f_c = \\frac{nc}{2d\\sqrt{\\varepsilon_r - 1}}$，n = 0, 1, 2…）與 $TE_n$（$f_c = \\frac{(2n - 1)c}{4d\\sqrt{\\varepsilon_r - 1}}$，n = 1, 2…）。最低階 $TM_0$ 截止頻率為 0；接著 $TE_1 \\approx 22.9$ GHz、$TM_1 \\approx 45.9$ GHz"
+    ],
+    "explanation": "用鏡像法：導體面相當於把介質板對稱延伸成厚 2d = 2 mm 的對稱介質板，只保留在 y = 0 切向電場為零的模態。\n對稱板模態截止 $f_c = \\frac{mc}{2(2d)\\sqrt{\\varepsilon_r - 1}}$，m = 0, 1, 2, …。\nTM：$E_z$ 在導體面須為 0，留下 m = 0, 2, 4…（即 $TM_0, TM_1, \\ldots$），$TM_0$ 沒有截止。\nTE：$E_x$ 須為 0，留下 m = 1, 3, …，最低 $TE_1$：$f_c = \\frac{c}{4d\\sqrt{10.7}} = \\frac{3\\times10^8}{4\\times10^{-3}\\times3.271} \\approx 22.9$ GHz。\n$TM_1$：$\\frac{c}{2d\\sqrt{10.7}} \\approx 45.9$ GHz。"
   }
 ]
