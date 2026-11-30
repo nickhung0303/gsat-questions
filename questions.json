@@ -320595,7 +320595,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "分析下圖之電路。假設運算放大器(Operational Amplifier)之電壓增益為 $5$ 倍 ($A_v=5$)，其餘特性為理想，試求輸入電阻 $R_i$。",
+    "question": "分析下圖之電路。假設運算放大器(Operational Amplifier)之電壓增益為 $5$ 倍，其餘特性為理想，試求輸入電阻 $R_i$。",
     "options": [],
     "blanks": [
       "見詳解"
@@ -320671,7 +320671,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "如圖所示電路，假設電容皆為無窮大，二極體之導通電流 $I_D$ 與其跨壓 $V_D$ 之關係為 $I_D = I_S e^{V_D/V_T}$，其中熱電壓 (Thermal Voltage) 為 $V_T = 25\\,\\text{mV}$。\n\n已知：\n\n• 直流偏壓電流源 $I_Q = 0.5\\,\\text{mA}$\n• 負載電阻 $R_L = 50\\,\\Omega$\n\n求小訊號電壓增益 $v_o/v_s$。",
+    "question": "如以下電路，假設電容皆為無窮大，二極體之導通電流 $I_D$ 與其跨壓 $V_D$ 之關係為 $I_D = I_S e^{V_D/V_T}$，其中熱電壓 (Thermal Voltage) 為 $V_T = 25\\,\\text{mV}$，求小訊號電壓增益 $v_o/v_s$。",
     "options": [],
     "blanks": [
       "見詳解"
@@ -321969,7 +321969,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "如下圖所示之電路，運算放大器電壓增益為 8 倍，其特性為理想。求輸入阻抗 $R_i$ 為多少 $\\Omega$？",
+    "question": "如下圖所示之電路，運算放大器電壓增益為 8 倍，其餘特性為理想。求輸入阻抗 $R_i$ 為多少 $\\Omega$？",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322007,7 +322007,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "如下圖所示之電路，運算放大器為理想。求電壓增益 $V_o/V_I$ 為多少？（正負號要對才給分）",
+    "question": "如下圖所示之電路，運算放大器為理想。求電壓增益 $v_O/v_I$ 為多少？（正負號要對才給分）",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322141,7 +322141,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "假設運算放大器的開路增益為 $A_{open} = 1000$，NMOS/PMOS 電晶體的臨界電壓 $|V_{TH}| = 1\\text{ V}$。求輸入輸出轉換曲線的交叉失真電壓 $V_{dist}$ 為多少？",
+    "question": "假設運算放大器的開迴路增益為 $A_{open} = 1000$，NMOS/PMOS 電晶體的臨界電壓 $|V_{TH}| = 1\\text{ V}$。求輸入輸出轉換曲線的交叉失真電壓 $V_{dist}$ 為多少？",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322393,7 +322393,7 @@
     "subject": "電子學（成大）",
     "points": 16,
     "type": "fill",
-    "question": "A MOSFET differential amplifier shown in Fig. 3 is biased with a current source $I=400 \\mu\\text{A}$. The transistors have $W/L=16$, $k_n'=400 \\mu\\text{A/V}^2$, $V_A=20\\text{ V}$. $C_{gs}=40\\text{ fF}$, $C_{gd}=5\\text{ fF}$, and $C_{db}=5\\text{ fF}$. The drain resistors are $10\\text{ k}\\Omega$ each. Also, there is a $100\\text{-fF}$ capacitive load between each drain and ground.\n\n(a) Find the transconductance, $g_m$ (4%)\n(b) Find the differential gain, $A_d$ (4%)\n(c) If the input signal source has a small resistance $R_{sig}$ and thus the frequency response is determined primarily by the output pole, estimate the 3-dB frequency $f_H$. (4%)\n(d) If, in a different situation, the amplifier is fed symmetrically with a signal source of $40\\text{ k}\\Omega$ resistance (i.e., $20\\text{ k}\\Omega$ in series with each gate terminal), use the open-circuit time-constants method to estimate $f_H$ (4%)",
+    "question": "A MOSFET differential amplifier shown in Fig. 3 is biased with a current source $I=400 \\mu\\text{A}$. The transistors have $W/L=16$, $k_n=400 \\mu\\text{A/V}^2$, $V_A=20\\text{ V}$. $C_{gs}=40\\text{ fF}$, $C_{gd}=5\\text{ fF}$, and $C_{db}=5\\text{ fF}$. The drain resistors are $10\\text{ k}\\Omega$ each. Also, there is a $100\\text{-fF}$ capacitive load between each drain and ground.\n\n(a) Find the transconductance, $g_m$ (4%)\n(b) Find the differential gain, $A_d$ (4%)\n(c) If the input signal source has a small resistance $R_{sig}$ and thus the frequency response is determined primarily by the output pole, estimate the 3-dB frequency $f_H$. (4%)\n(d) If, in a different situation, the amplifier is fed symmetrically with a signal source of $40\\text{ k}\\Omega$ resistance (i.e., $20\\text{ k}\\Omega$ in series with each gate terminal), use the open-circuit time-constants method to estimate $f_H$ (4%)",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322451,7 +322451,7 @@
     "subject": "電子學（成大）",
     "points": 10,
     "type": "fill",
-    "question": "For the circuit schematic of a 2-stage CMOS operational amplifier shown in Fig. 6, assuming $V_{DD}=1.5\\text{V}$, $V_{SS}=-1.5\\text{V}$, $V_{tn}=|V_{tp}|=0.5\\text{V}$, and all transistors are operated with overdrive voltage of 0.2V magnitude.\n\n(a) Find its input common-mode range. (3%)\n(b) Find its allowed range for $V_o$. (3%)\n(c) What is the function of capacitor $C_C$? (4%)",
+    "question": "For the circuit schematic of a 2-stage CMOS operational amplifier shown in Fig. 6, assuming $V_{DD}=1.5\\text{V}$, $-V_{SS}=-1.5\\text{V}$, $V_{tn}=|V_{tp}|=0.5\\text{V}$, and all transistors are operated with overdrive voltage of 0.2V magnitude.\n\n(a) Find its input common-mode range. (3%)\n(b) Find its allowed range for $V_o$. (3%)\n(c) What is the function of capacitor $C_C$? (4%)",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322508,7 +322508,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "如 Fig. 1 所示之電路，其中 $V_{DD} = 7\\text{V}, V_{SS} = 0\\text{V}, V_B = 5\\text{V}$，其共模輸入（common-mode input）電壓的交流（AC）部分定義為 $v_{icm}$，若題目未說明，則輸入端 $V_{ip}$ 與 $V_{in}$ 的共模輸入電壓的直流（DC）部分為 $2.5\\text{V}$。令所有 N-type MOSFETs (MN0, MN1, MN2, MN3) 有相同的 $\\mu_n C_{ox} \\frac{W}{L} = 100 \\mu\\text{A/V}^2$，且它們的截止電壓（threshold voltage）皆為 $V_{tn} = 1\\text{ V}$，通道長度調變係數（channel-length modulation coefficient）皆為 $\\lambda_n = 0.01\\text{ V}^{-1}$；所有 P-type MOSFETs (MP0, MP1, MP2) 有相同的截止電壓 $V_{tp} = -1\\text{ V}$ 以及相同的通道長度調變係數 $\\lambda_p = 0.01\\text{ V}^{-1}$，另外 MP1 與 MP2 有相同的 $\\mu_p C_{ox} \\frac{W}{L} = 800 \\mu\\text{A/V}^2$，MP0 的 $\\mu_p C_{ox} \\frac{W}{L} = 400 \\mu\\text{A/V}^2$。\n此電路的差動輸出差動模式小訊號增益（differential-output small-signal differential-mode gain）$\\left( A_d = \\frac{v_{op} - v_{on}}{v_{ip} - v_{in}} \\right)$ 的值為 (V/V)。",
+    "question": "如 Fig. 1 所示之電路，其中 $V_{DD} = 7\\text{V}, V_{SS} = 0\\text{V}, V_B = 5\\text{V}$，其共模輸入（common-mode input）電壓的交流（AC）部分定義為 $v_{icm}$，若題目未說明，則輸入端 $V_{ip}$ 與 $V_{in}$ 的共模輸入電壓的直流（DC）部分為 $2.5\\text{V}$。令所有 N-type MOSFETs (MN0, MN1, MN2, MN3) 有相同的 $\\mu_n C_{ox} \\frac{W}{L} = 100 \\mu\\text{A/V}^2$，且它們的截止電壓（threshold voltage）皆為 $V_{tn} = 1\\text{ V}$，通道長度調變係數（channel-length modulation coefficient）皆為 $\\lambda_n = 0.01\\text{ V}^{-1}$；所有 P-type MOSFETs (MP0, MP1, MP2) 有相同的截止電壓 $V_{tp} = -1\\text{ V}$ 以及相同的通道長度調變係數 $\\lambda_p = 0.01\\text{ V}^{-1}$，另外 MP1 與 MP2 有相同的 $\\mu_p C_{ox} \\frac{W}{L} = 800 \\mu\\text{A/V}^2$，MP0 的 $\\mu_p C_{ox} \\frac{W}{L} = 400 \\mu\\text{A/V}^2$。\n此電路的差動輸出差動模式小訊號增益（differential-output small-signal differential-mode gain）$\\left( A_d = \\frac{v_{op} - v_{on}}{v_{ip} - v_{in}} \\right)$ 的值為 $\\underline{\\hspace{1.5cm}}$ (V/V)。",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322527,7 +322527,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "承第 1 題，此電路的單端輸出共模小訊號增益的絕對值 $\\left( |A_{cm}| = \\left| \\frac{v_{op}}{v_{icm}} \\right| \\right)$ 為 (V/V)。",
+    "question": "承第 1 題，此電路的單端輸出共模小訊號增益 (single-ended output small-signal common-mode gain) 的絕對值 $\\left( |A_{cm}| = \\left| \\frac{v_{op}}{v_{icm}} \\right| \\right)$ 為 $\\underline{\\hspace{1.5cm}}$ (V/V)。",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322545,7 +322545,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "承第 1 題，可允許的 $V_{ip}$ 與 $V_{in}$ 的共模輸入電壓的最低值為 (V)。",
+    "question": "承第 1 題，可允許的 $V_{ip}$ 與 $V_{in}$ 的共模輸入電壓的最低值為 $\\underline{\\hspace{1.5cm}}$ (V)，共模輸入電壓低於此最低值時，此電路的差動模式信號增益將急遽降低。",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322563,7 +322563,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "承第 1 題，忽略通道長度調變效應，當輸入端 $V_{ip}$ 與 $V_{in}$ 的電位差絕對值大於 (V) 時，MP1 或 MP2 會進入截止區。",
+    "question": "承第 1 題，忽略所有 MOSFETs 的通道長度調變效應，當輸入端 $V_{ip}$ 與 $V_{in}$ 的電位差絕對值大於 $\\underline{\\hspace{1.5cm}}$ (V) 時，MP1 或 MP2 會進入截止區 (cutoff region)。",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322581,7 +322581,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "<b>下圖電路中，所有 BJT 的共射極電流增益($\\beta$)為 100，$g_m = 20\\text{ mA/V}$。請問下圖的輸入阻抗 $R_{in}$ 為何？（忽略 $r_o$）（計算至小數點以下第二位有效數字）（答案單位為 k$\\Omega$）</b>",
+    "question": "下圖電路中，所有 BJT 的共射極電流增益($\\beta$)為 100，$g_m = 20\\text{ mA/V}$。請問下圖的輸入阻抗 $R_{in}$ 為何？（忽略 $r_o$）（計算至小數點以下第二位有效數字）（答案單位為 k$\\Omega$）",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322600,7 +322600,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "<b>下圖為一個 BJT 電晶體的差動對放大器，Q1 和 Q2 為相同的電晶體，假設 $V_T = 25\\text{ mV}$，BJT 的共射極電流增益($\\beta$)為 100，忽略 Early effect。請問下圖的電路因為電阻誤差所產生的輸入偏差電壓（offset voltage ($|V_{OS}|$)）為何？（計算至小數點以下第二位有效數字）（單位：mV）</b>",
+    "question": "下圖為一個 BJT 電晶體的差動對放大器，Q1 和 Q2 為相同的電晶體，假設 $V_T = 25\\text{ mV}$，BJT 的共射極電流增益($\\beta$)為 100，忽略 Early effect。請問下圖的電路因為電阻誤差所產生的輸入偏差電壓（offset voltage ($|V_{OS}|$)）為何？（計算至小數點以下第二位有效數字）（單位：mV）",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322619,7 +322619,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "<b>下圖為 BJT 放大器電路，$I_C = 1\\text{ mA}, R_C = R_L = 1\\text{ k}\\Omega, \\beta_1 = \\beta_2 = 49, V_T = 25\\text{ mV}$，假設理想電流源且忽略 Early effect。請計算此電路的小訊號放大增益 ($A_v = |V_{out}/V_{in}|$)。（四捨五入至小數點以下第二位有效數字）</b>",
+    "question": "下圖為 BJT 放大器電路，$I_C = 1\\text{ mA}, R_C = R_L = 1\\text{ k}\\Omega, \\beta_1 = \\beta_2 = 49, V_T = 25\\text{ mV}$，假設理想電流源且忽略 Early effect。請計算此電路的小訊號放大增益 ($A_v = |V_{out}/V_{in}|$)。（四捨五入至小數點以下第二位有效數字）",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322751,7 +322751,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "下圖電路中的運算放大器（Op-Amp），除了開迴路電壓增益（Open-loop gain, $A$）是有限大小外，其他特性皆為理想，即輸入阻抗為無窮大、輸出阻抗為零、共模增益（Common-mode Gain）為零、輸入補償電壓（Input offset voltage）為零。下圖電路中，當輸入電壓 $v_1$ 為 $4$ 伏特(volts)時，輸出電壓 $v_o$ 的量測顯示為 $4$ 伏特。請問該運算放大器的開迴路電壓增益為多少？ $A = $ V/V。",
+    "question": "下圖電路中的運算放大器（Op-Amp），除了開迴路電壓增益（Open-loop gain, $A$）是有限大小外，其他特性皆為理想，即輸入阻抗為無窮大、輸出阻抗為零、共模增益（Common-mode Gain）為零、輸入補償電壓（Input offset voltage）為零。下圖電路中，當輸入電壓 $v_1$ 為 $4$ 伏特(volts)時，輸出電壓 $v_o$ 的量測顯示為 $4$ 伏特。請問該運算放大器的開迴路電壓增益為多少？ $A = \\underline{\\hspace{1.5cm}}$ V/V。",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322788,7 +322788,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "假設下圖電路中的二極體有電流順向導通時，電壓降為 $0.7$ 伏特 (Volts) 且內阻為 $0$。請求出電流 $I$ 與電壓 $V$ 的大小。（兩項同時答對才給分）\n\n$V = $ Volts $I = $ mA",
+    "question": "假設下圖電路中的二極體有電流順向導通時，電壓降為 $0.7$ 伏特 (Volts) 且內阻為 $0$。請求出電流 $I$ 與電壓 $V$ 的大小。（兩項同時答對才給分）\n\n$V = \\underline{\\hspace{1.5cm}}$ Volts　$I = \\underline{\\hspace{1.5cm}}$ mA",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322921,7 +322921,7 @@
     "subject": "電子學（成大）",
     "points": 12,
     "type": "fill",
-    "question": "The CMOS cascode differential amplifier of Fig. 3 is fabricated in a $0.18\\text{-}\\mu\\text{m}$ technology for which $\\mu_n C_{ox}=4\\mu_p C_{ox}=400 \\mu\\text{A/V}^2$, $|V_t|=0.5\\text{ V}$, and $|V_A'|=10 \\text{ V/}\\mu\\text{m}$. Assume the bias current $I=100\\mu\\text{A}$, and all transistors have a channel length twice the minimum length and are operating at $|V_{ov}|=|V_{GS}-V_t|=0.2\\text{ V}$.\n\n(a) Find $W/L$ for each of $Q_1$ to $Q_4$ (4%)\n(b) Find $W/L$ for each of $Q_5$ to $Q_8$ (4%)\n(c) Determine the differential voltage gain $A_d(=v_{od}/v_{id})$ (4%)",
+    "question": "The CMOS cascade differential amplifier of Fig. 3 is fabricated in a $0.18\\text{-}\\mu\\text{m}$ technology for which $\\mu_n C_{ox}=4\\mu_p C_{ox}=400 \\mu\\text{A/V}^2$, $|V_t|=0.5\\text{ V}$, and $|V_A'|=10 \\text{ V/}\\mu\\text{m}$. Assume the bias current $I=100\\mu\\text{A}$, and all transistors have a channel length twice the minimum length and are operating at $|V_{ov}|=|V_{GS}-V_t|=0.2\\text{ V}$.\n\n(a) Find $W/L$ for each of $Q_1$ to $Q_4$ (4%)\n(b) Find $W/L$ for each of $Q_5$ to $Q_8$ (4%)\n(c) Determine the differential voltage gain $A_d(=v_{od}/v_{id})$ (4%)",
     "options": [],
     "blanks": [
       "見詳解"
@@ -322959,7 +322959,7 @@
     "subject": "電子學（成大）",
     "points": 10,
     "type": "fill",
-    "question": "<b>Explanatory questions:</b>\n\n(a) Draw and explain the circuit diagram of a basic Wien-bridge oscillator. (5%)\n(b) A student mistakenly configures a Sallen and Key filter as shown in Fig. 5. Explain why this is not a useful circuit. (5%)",
+    "question": "Explanatory questions:\n\n(a) Draw and explain the circuit diagram of a basic Wien-bridge oscillator. (5%)\n(b) A student mistakenly configures a Sallen and Key filter as shown in Fig. 5. Explain why this is not a useful circuit. (5%)",
     "options": [],
     "blanks": [
       "見詳解"
@@ -323128,7 +323128,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "下圖電路中，假設電晶體操作於主動區 (forward active mode)，不考慮 Early Effect（即 $r_o = \\infty$），假設 $R_1$ 為 $40 \\text{ k}\\Omega$、$R_2$ 為 $10 \\text{ k}\\Omega$、$R_C$ 為 $10 \\text{ k}\\Omega$。請計算電路輸出阻抗為多少 $\\text{k}\\Omega$。",
+    "question": "下圖電路中，假設電晶體操作於主動區 (forward active mode)，不考慮 Early Effect，假設 $R_1$ 為 $40 \\text{ k}\\Omega$、$R_2$ 為 $10 \\text{ k}\\Omega$、$R_C$ 為 $10 \\text{ k}\\Omega$。請計算電路輸出阻抗為多少 $\\text{k}\\Omega$。",
     "options": [],
     "blanks": [
       "見詳解"
@@ -323242,7 +323242,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "下圖為一個 $2\\times4$ micro LED 顯示器及其驅動電路，電源源 $V_{DD}$ 為 $5\\text{ V}$，運算放大器除了一個 $100\\text{ mV}$ 的偏差電壓 ($V_{OS}$)，其他特性和理想運算放大器一樣；每一個電晶體的 aspect ratio 標示在表（一）中，電晶體的特性為：$V_{tn}=V_{tp}=1\\text{ V}，\\mu_n C_{ox}=2\\mu_p C_{ox}=20 \\mu\\text{A/V}^2$，micro LED 在順向偏壓的等效電路如圖中所示；NMOS 及 PMOS 電晶體操作在 triode region 的電流方程式分別如下：\n\n• NMOS 電流：$i_{Dn} = \\mu_n C_{ox} (W/L) (v_{GS} - V_{tn}) v_{DS}$\n• PMOS 電流：$i_{Dp} = \\mu_p C_{ox} (W/L) (v_{SG} - V_{tp}) v_{SD}$\n\n忽略電晶體通道長度效應（channel length modulation），請算流過編號為 D1 的 micro LED 的電流 ($I_{D1}$) 是多少微安 ($\\mu\\text{A}$)?\n\n表（一）電晶體之寬長比 ($W/L$)",
+    "question": "下圖為一個 $2\\times4$ micro LED 顯示器及其驅動電路，電壓源 $V_{DD}$ 為 $5\\text{ V}$，運算放大器除了有一個 $100\\text{ mV}$ 的偏差電壓，其他特性和理想運算放大器的特性一樣；每一個電晶體的 aspect ratio 標示在表（一）中，電晶體的特性為：$V_{tn}=V_{tp}=1\\text{ V}，\\mu_n C_{ox}=2\\mu_p C_{ox}=20 \\mu\\text{A/V}^2$，micro LED 在順向偏壓的等效電路如圖中所示；NMOS 及 PMOS 電晶體操作在 triode region 的電流方程式分別如下：\n\n• NMOS 電流：$i_{Dn} = \\mu_n C_{ox} (W/L) (v_{GS} - V_{tn}) v_{DS}$\n• PMOS 電流：$i_{Dp} = \\mu_p C_{ox} (W/L) (v_{SG} - V_{tp}) v_{SD}$\n\n忽略電晶體通道長度效應（channel length modulation），請算出流過編號為 D1 的 micro LED 的電流 ($I_{D1}$) 是多少微安 ($\\mu\\text{A}$)?\n\n表（一）電晶體之寬長比 ($W/L$)",
     "options": [],
     "blanks": [
       "見詳解"
@@ -323534,7 +323534,7 @@
     "subject": "電子學（成大）",
     "points": 15,
     "type": "fill",
-    "question": "Please analysis and design an oscillator which uses a bistable circuit. (15%)\n\n(a) Fig. 6 shows a square waveform generator. The positive and negative saturation levels of the op-amp used in the bistable circuit are $L_+$ and $L_-$, respectively. The trigger levels are $V_+$ and $V_-$. If $V_{\\pm} = \\beta L_{\\pm}$, derive a relationship between the oscillator period $T$ and the time-constant $\\tau = RC$. (5%)\n(b) Follow 6(a), how to modify the circuit of Fig. 6 to generate a triangular waveform. You are allowed to use one more op amp. (5%)\n(c) Based on the conditions of 6(a), please derive a relationship between the oscillator period $T$ and the $RC$ for the circuit you design in 6(b). (5%)",
+    "question": "Please analysis and design an oscillator which uses a bistable circuit. (15%)\n\n(a) Fig. 6 shows a square waveform generator. The positive and negative saturation levels of the op-amp used in the bistable circuit are $L_+$ and $L_-$, respectively. The trigger levels are $V_+$ and $V_-$. If $V_{\\pm} = \\beta L_{\\pm}$, derive a relationship between the oscillator period and the time-constant $\\tau = RC$. (5%)\n(b) Follow 6(a), how to modify the circuit of Fig. 6 to generate a triangular waveform. You are allowed to use one more op amp. (5%)\n(c) Based on the conditions of 6(a), please derive a relationship between the oscillator period and the $RC$ for the circuit you design in 6(b). (5%)",
     "options": [],
     "blanks": [
       "見詳解"
@@ -324182,7 +324182,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "左下圖中的運算放大器為理想，輸出訊號 $V_o$ 與時間的關係圖如下圖所示。在 $R_1 = 30\\,\\text{k}\\Omega$；$C_1 = 50\\,\\text{nF}$ 下，$t = 2\\,\\text{msec}$ 時，求輸入端的電壓值 $V_i (\\text{Volts})$。",
+    "question": "左下圖中的運算放大器為理想，輸出訊號 $V_o$ 與時間的關係圖如右下圖所示。在 $R_1 = 30\\,\\text{k}\\Omega$；$C_1 = 50\\,\\text{nF}$ 下，$t = 2\\,\\text{msec}$ 時，求輸入端的電壓值 $V_i (\\text{Volts})$。",
     "options": [],
     "blanks": [
       "$1.5\\,\\text{V}$"
@@ -324283,7 +324283,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "multiple",
-    "question": "如下圖所示的共源放大器 (CS amplifier) 以及串疊放大器 (Cascode amplifier)，假設輸出端負載電容均為 $C_L$，負載電阻均為 $R_L$，以下那幾項的數值，串疊放大器會比共源放大器來得大？（可複選，全對才給分）",
+    "question": "如下圖所示的共源放大器以及串疊放大器，假設輸出端負載電容均為 $C_L$，負載電阻均為 $R_L$，以下那幾項的數值，串疊放大器會比共源放大器來得大？（可複選，全對才給分）",
     "options": [
       "直流增益 (DC Gain)；",
       "3dB 頻率 ($f_{3dB}$)；",
@@ -324459,7 +324459,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "multiple",
-    "question": "如下圖所示的 MOSFET 差動對，當共模輸入 $v_{CM}$ 的電壓上升時，以下那幾點為正確？(可複選)",
+    "question": "如下圖所示的 MOSFET 差動對，當共模輸入 $v_{CM}$ 的電壓 (input common-mode voltage) 上升時，以下那幾點為正確？(可複選)",
     "options": [
       "$V_{O1}$ 的電壓上升",
       "$V_S$ 的電壓上升",
@@ -324573,7 +324573,7 @@
     "subject": "電子學（成大）",
     "points": 12,
     "type": "fill",
-    "question": "The two-stage CMOS op amp in Fig. 2 is fabricated in a 0.18-$\\mu$m technology with $V_{tn} = -V_{tp} = 0.6$ V. If each of $Q_1, Q_2, Q_3$, and $Q_4$ is conducting a drain current of $100 \\text{ } \\mu \\text{A}$ and each of $Q_6$ and $Q_7$ is conducting a current of $200 \\text{ } \\mu \\text{A}$. Assume that all transistors operate at $0.2\\text{-V}$ overdrive voltages ($V_{ov} = |V_{GS} - V_{t}| = 0.2$ V).\n\n(a) Find the input common-mode voltage range. (4%)\n(b) Find the allowable range of the output voltage. (4%)\n(c) With $v_A = v_{id}/2$ and $v_B = -v_{id}/2$, find the voltage gain $v_o/v_{id}$. Assume an Early voltage of $10$ V. (4%)",
+    "question": "The two-stage CMOS op amp in Fig. 2 is fabricated in a 0.18-$\\mu$m technology with $V_{tn} = -V_{tp} = 0.6$ V. If each of $Q_1, Q_2, Q_3$, and $Q_4$ is conducting a drain current of $100 \\text{ } \\mu \\text{A}$ and each of $Q_6$ and $Q_7$ is conducting a current of $200 \\text{ } \\mu \\text{A}$. Assume that all transistors operate at $0.2\\text{-V}$ overdrive voltages ($V_{ov} = V_{GS} - V_{tn} = 0.2$ V).\n\n(a) Find the input common-mode voltage. (4%)\n(b) Find the allowable range of the output voltage. (4%)\n(c) With $v_A = v_{id}/2$ and $v_B = -v_{id}/2$, find the voltage gain $v_o/v_{id}$. Assume an Early voltage of $10$ V. (4%)",
     "options": [],
     "blanks": [
       "見詳解"
@@ -324687,7 +324687,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "給定一個由理想運算放大器以及電阻所組成的電路。已知輸入訊號分別為 $0.1\\,\\text{V}$、$0.2\\,\\text{V}$、$0.3\\,\\text{V}$，請計算輸出電壓 $V_o$ 為 V（四捨五入取至小數點後第二位）。\n\n<b>電路參數：</b>\n\n• 反相輸入端電阻：$10\\,\\Omega$ 接 $0.1\\,\\text{V}$，$10\\,\\Omega$ 接 $0.2\\,\\text{V}$。\n• 同相輸入端電阻：$20\\,\\Omega$ 接 $0.3\\,\\text{V}$，對地 $20\\,\\Omega$。\n• 回授電阻：$100\\,\\Omega$。\n• 負載電阻：$500\\,\\Omega$。",
+    "question": "給定一個由理想運算放大器以及電阻所組成的電路如下圖。已知輸入訊號分別為 $0.1\\,\\text{V}$、$0.2\\,\\text{V}$、$0.3\\,\\text{V}$，請計算輸出電壓 $V_o$ 為 $\\underline{\\hspace{1.5cm}}$ V（四捨五入取至小數點後第二位）。",
     "options": [],
     "blanks": [
       "$0.15\\,\\text{V}$"
@@ -324706,7 +324706,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "給定一個由理想運算放大器構成的積分器。其中該運算放大器的輸出飽和電壓 (saturation voltages) 為 $\\pm 10\\,\\text{V}$ 且其輸出電流被限制在 $\\pm 20\\,\\text{mA}$ 區間內。此積分器的輸出電壓 $V_o$ 以及該 $10\\,\\text{pF}$ 電容的跨壓在時間等於 0 時的起始值 (initial values) 皆等於 $0\\,\\text{V}$。\n\n若於時間等於 0 的時候從輸入端 $V_i$ 輸入一個 $0.1\\,\\text{V}$ 的電壓（階躍函數），試問在時間為 ns（依前述單位四捨五入取整數）的時候，此運算放大器的輸出電壓 $V_o$ 將達到其飽和電壓其中之一？\n\n<b>電路參數：</b> $R = 20\\,\\Omega$，$C = 10\\,\\text{pF}$。",
+    "question": "給定一個由理想運算放大器構成的積分器如下圖所示。其中該運算放大器的輸出飽和電壓 (saturation voltages) 為 $\\pm 10\\,\\text{V}$ 且其輸出電流被限制在 $\\pm 20\\,\\text{mA}$ 區間內。此積分器的輸出電壓 $V_o$ 以及該 $10\\,\\text{pF}$ 電容的跨壓在時間等於 0 時的起始值 (initial values) 皆等於 $0\\,\\text{V}$。若於時間等於 0 的時候從輸入端 $V_i$ 輸入一個 $0.1\\,\\text{V}$ 的電壓，如下圖左側輸入電壓 $V_i$ 的波形所示，試問在時間為 $\\underline{\\hspace{1cm}}$ ns（依前述單位四捨五入取整數）的時候，此運算放大器的輸出電壓 $V_o$ 將達到其飽和電壓其中之一？",
     "options": [],
     "blanks": [
       "$20\\,\\text{ns}$"
@@ -324725,7 +324725,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "下圖是一個由二極體 (diodes) 所構成的電路。其中四個二極體特性皆相同。這些二極體在順向偏壓小於 $0.7\\,\\text{V}$ 時的電流為零，而在其順向偏壓大於 $0.7\\,\\text{V}$ 時，其電流和電壓做圖的斜率為 $0.025\\,\\Omega^{-1}$。\n\n現在於輸入端輸入一振幅為 $0.009\\,\\text{V}$ 的低頻交流電壓源 $V_i(t) = 0.009 \\times \\sin(\\omega t)\\,(\\text{V})$，忽略二極體的寄生電容的影響，試求輸出端電壓 ($V_o$) 的交流振幅為 mV（四捨五入取整數）。\n\n<b>電路參數：</b> 上下電流源 $I = 2.5\\,\\text{mA}$，負載電阻 $R_L = 50\\,\\Omega$。",
+    "question": "下圖 (a) 是一個由二極體 (diodes) 所構成的電路。其中四個二極體特性皆相同。這些二極體在順向偏壓小於 $0.7\\,\\text{V}$ 時的電流為零，而在其順向偏壓大於 $0.7\\,\\text{V}$ 時，其電流和電壓做圖的斜率為 $0.025\\,\\Omega^{-1}$（二極體的完整電壓電流特性圖請參考下圖 (b)）。現在於輸入端輸入一振幅為 $0.009\\,\\text{V}$ 的低頻交流電壓源 $V_i(t) = 0.009 \\times \\sin(\\omega t)\\,(\\text{V})$，忽略二極體的寄生電容的影響，試求輸出端電壓 ($V_o$) 的交流振幅為 $\\underline{\\hspace{1.5cm}}$ mV（四捨五入取整數）。",
     "options": [],
     "blanks": [
       "$5\\,\\text{mV}$"
@@ -324744,7 +324744,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "下圖是一個由一個 $5\\,\\text{k}\\Omega$ 的電阻以及四個特性相同的二極體所構成的偏壓產生電路。令 thermal voltage $V_T = kT/q = 0.025\\,\\text{V}$ 且這些二極體的電流電壓公式中的 $n$ 值 $= 1$。此四顆串聯的二極體產生了一個直流輸出電壓 $V_o = 3\\,\\text{V}$，試計算當此 $8\\,\\text{V}$ 的電源有了 $\\pm 51\\,\\text{mV}$ 的變異時，其輸出電壓 $V_o$ 的變異為 $\\pm$ mV（四捨五入取整數）。",
+    "question": "下圖是一個由一個 $5\\,\\text{k}\\Omega$ 的電阻以及四個特性相同的二極體所構成的偏壓產生電路。令 thermal voltage $V_T = kT/q = 0.025\\,\\text{V}$ 且這些二極體的電流電壓公式中的 $n$ 值 $= 1$。此四顆串聯的二極體產生了一個直流輸出電壓 $V_o = 3\\,\\text{V}$，試計算當此 $8\\,\\text{V}$ 的電源有了 $\\pm 51\\,\\text{mV}$ 的變異時，其輸出電壓 $V_o$ 的變異為 $\\pm \\underline{\\hspace{1cm}}$ mV（四捨五入取整數）。",
     "options": [],
     "blanks": [
       "$1\\,\\text{mV}$"
@@ -324769,7 +324769,7 @@
       "通道長度調變參數 ($\\lambda$) 決定 MOSFET 操作在飽和區時其輸出特性曲線 ($I_{DS}-V_{DS}$) 的斜率。通道長度調變參數越大，則操作在飽和區的 N 型 MOSFET 的小訊號輸出電阻就越小。",
       "因為 MOSFET 的閘極沒有直流電流，所以 MOSFET 放大器可以使用非常大的閘極偏壓電阻。又因為 MOSFET 的閘極是直流開路，所以沒有交流訊號可通過它。",
       "在不考慮通道長度調變效應的情形下，當增強型 (enhancement-type) N 型 MOSFET 由三極區 (triode region) 進入飽和區 (saturation region) 的交界處時，其在汲極端的通道深度變為零，稱為通道夾止 (channel pinched off)，此時該 N 型 MOSFET 的汲極-源極電壓差 $v_{DS}$ 必等於其閘極-源極電壓差 $v_{GS}$ 與其臨界電壓 $V_t$ 之差。",
-      "增強型 (enhancement-type) MOSFET 有兩個相互競爭的電場，通過閘極下方絕緣層材料的電場主要負責感應通道，而汲極至源極的電場則試圖從通道中抽取出來源極發射的載子。"
+      "增強型 (enhancement-type) MOSFET 有兩個相互競爭的電場，通過閘極下方絕緣層材料的電場主要負責感應通道，而汲極至源極的電場則試圖從通道中抽取出源極發射的載子。"
     ],
     "answerIndices": [
       1,
@@ -324808,7 +324808,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "如下圖，$v_{sig}$ 為直流電壓為零的交流小訊號輸入電壓源，假設 MOSFET 的臨界電壓為 $0.6\\,\\text{V}$，$\\mu_n C_{ox} \\frac{W}{L} = 5\\,\\text{mA/V}^2$，過驅 (overdrive) 電壓 $V_{OV} = 0.4\\,\\text{V}$，轉導 $g_m = 2\\,\\text{mA/V}$，$R_D = 20\\,\\text{k}\\Omega$，若不計通道長度調變 (channel-length modulation) 效應，則小訊號增益 $v_o/v_{sig} =$ V/V（請標正負號，四捨五入取至小數點後第一位）。",
+    "question": "如下圖，$v_{sig}$ 為直流電壓為零的交流小訊號輸入電壓源，假設 MOSFET 的臨界電壓為 $0.6\\,\\text{V}$，$\\mu_n C_{ox} \\frac{W}{L} = 5\\,\\text{mA/V}^2$，過驅 (overdrive) 電壓 $V_{OV} = 0.4\\,\\text{V}$，轉導 $g_m = 2\\,\\text{mA/V}$，$R_D = 20\\,\\text{k}\\Omega$，若不計通道長度調變 (channel-length modulation) 效應，則小訊號增益 $v_o/v_{sig} = \\underline{\\hspace{1.5cm}}$ V/V（請標正負號，四捨五入取至小數點後第一位）。",
     "options": [],
     "blanks": [
       "$1.9\\,\\text{V/V}$"
@@ -324871,7 +324871,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "下圖為一轉阻 (transresistance) 回授放大器，其中電流源 $I$ 為一理想直流電流源。已知 MOSFET $Q$ 的 $g_m = 4.5\\,\\text{mA/V}$, $r_o = 20\\,\\text{k}\\Omega$, $R_F = 20\\,\\text{k}\\Omega$, $C_C = \\infty$, 以及 $R_S = 5\\,\\text{k}\\Omega$。令 $A_f \\equiv V_o/I_s$，則 $|A_f| =$ k$\\Omega$（四捨五入取整數）。",
+    "question": "下圖為一轉阻 (transresistance) 回授放大器，其中電流源 $I$ 為一理想直流電流源。已知 MOSFET $Q$ 的 $g_m = 4.5\\,\\text{mA/V}$, $r_o = 20\\,\\text{k}\\Omega$, $R_F = 20\\,\\text{k}\\Omega$, $C_C = \\infty$, 以及 $R_S = 5\\,\\text{k}\\Omega$。令 $A_f \\equiv V_o/I_s$，則 $|A_f| = \\underline{\\hspace{1.5cm}}$ k$\\Omega$（四捨五入取整數）。",
     "options": [],
     "blanks": [
       "$18\\,\\text{k}\\Omega$"
@@ -324928,7 +324928,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "如以下電路圖所示，假設 Q1 與 Q2 的電流增益 $I_C/I_B = \\beta$ 是無限大且它們的 $V_{BE(\\text{ON})} = 0.7\\,\\text{V}$，請算出 $V_o =$ V（四捨五入取整數）。",
+    "question": "如以下電路圖所示，假設 Q1 與 Q2 的電流增益 $I_C/I_B = \\beta$ 是無限大且它們的 $V_{BE(\\text{ON})} = 0.7\\,\\text{V}$，請算出 $V_o = \\underline{\\hspace{1.5cm}}$ V（四捨五入取整數）。",
     "options": [],
     "blanks": [
       "$3\\,\\text{V}$"
@@ -324947,7 +324947,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "如以下電路圖所示的放大器，$R_C=3\\,\\text{k}\\Omega$，$R_B=20\\,\\text{k}\\Omega$，$v_{sig}$ 為一小訊號交流輸入電壓源，該 BJT 電晶體操作於主動區時的 $I_C = I_S \\exp(V_{BE}/V_T)$，$I_C/I_B = \\beta = 99$，thermal voltage $V_T = 25\\,\\text{mV}$，$r_o = \\text{無限大}$。當該 BJT 電晶體操作於飽和區時的 $V_{CE(\\text{SAT})} = 0.2\\,\\text{V}$。請算出圖上所標示的放大器的 $R_{\\text{in}} =$ $\\text{k}\\Omega$（四捨五入取整數）。",
+    "question": "如以下電路圖所示的放大器，$R_C=3\\,\\text{k}\\Omega$，$R_B=20\\,\\text{k}\\Omega$，$v_{sig}$ 為一小訊號交流輸入電壓源，該 BJT 電晶體操作於主動區時的 $I_C = I_S \\exp(V_{BE}/V_T)$，$I_C/I_B = \\beta = 99$，thermal voltage $V_T = 25\\,\\text{mV}$，$r_o = \\text{無限大}$。當該 BJT 電晶體操作於飽和區時的 $V_{CE(\\text{SAT})} = 0.2\\,\\text{V}$。請算出圖上所標示的放大器的 $R_{\\text{in}} = \\underline{\\hspace{1.5cm}}$ $\\text{k}\\Omega$（四捨五入取整數）。",
     "options": [],
     "blanks": [
       "$10\\,\\text{k}\\Omega$"
@@ -324966,7 +324966,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "如以下電路圖所示，當 BJT 電晶體 $Q_1$ 及 $Q_2$ 操作於主動模式 (active mode) 時的 $I_C/I_B = \\beta = 99$ 且 $|V_{BE}| = 0.7\\,\\text{V}$。當 $V_I = 2.7\\,\\text{V}$，忽略歐理效應 (Early effect)，請求出 $V_B =$ V（四捨五入取至小數點後第一位）。",
+    "question": "如以下電路圖所示，當 BJT 電晶體 $Q_1$ 及 $Q_2$ 操作於主動模式 (active mode) 時的 $I_C/I_B = \\beta = 99$ 且 $|V_{BE}| = 0.7\\,\\text{V}$。當 $V_I = 2.7\\,\\text{V}$，忽略歐理效應 (Early effect)，請求出 $V_B = \\underline{\\hspace{1.5cm}}$ V（四捨五入取至小數點後第一位）。",
     "options": [],
     "blanks": [
       "$1.7\\,\\text{V}$"
@@ -325006,7 +325006,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "如下圖所示之放大器電路，所有 MOSFETs 都操作在飽和區 (saturation region/mode) 且皆無基板效應 (body effect)。其中所有 N 型 MOSFETs 的 $\\mu_n C_{ox} \\frac{W}{L}$ 皆為 $16\\,\\text{mA/V}^2$，臨界電壓 (threshold voltage) 皆為 $1.75\\,\\text{V}$，且通道長度調變參數皆為 $\\lambda_N = 0.05\\,\\text{V}^{-1}$。另外 P 型 MOSFET P1 的臨界電壓為 $-1.75\\,\\text{V}$，$\\mu_p C_{ox} \\frac{W}{L} = 16\\,\\text{mA/V}^2$，通道長度調變係數為 $\\lambda_P = 0\\,\\text{V}^{-1}$。$VDD=12\\,\\text{V}$，$VCMI=4\\,\\text{V}$，偏壓電流源 $IB = 0.5\\,\\text{mA}$。電阻 $R1=R2=10\\,\\text{k}\\Omega$，$R3=6\\,\\text{k}\\Omega$。$vicm$ 為此放大器的交流 (AC) 小信號共模 (common-mode) 輸入電壓，$vid$ 為此放大器交流小信號差動 (differential-mode) 輸入電壓。\n在維持所有 MOSFETs 都操作在飽和區的條件下，此放大器可容許的最低輸出電壓 $vo =$ V（四捨五入取至小數點後第二位）。",
+    "question": "如下圖所示之放大器電路，所有 MOSFETs 都操作在飽和區 (saturation region/mode) 且皆無基板效應 (body effect)。其中所有 N 型 MOSFETs 的 $\\mu_n C_{ox} \\frac{W}{L}$ 皆為 $16\\,\\text{mA/V}^2$，臨界電壓 (threshold voltage) 皆為 $1.75\\,\\text{V}$，且通道長度調變參數皆為 $\\lambda_N = 0.05\\,\\text{V}^{-1}$。另外 P 型 MOSFET P1 的臨界電壓為 $-1.75\\,\\text{V}$，$\\mu_p C_{ox} \\frac{W}{L} = 16\\,\\text{mA/V}^2$，通道長度調變係數為 $\\lambda_P = 0\\,\\text{V}^{-1}$。$VDD=12\\,\\text{V}$，$VCMI=4\\,\\text{V}$，偏壓電流源 $IB = 0.5\\,\\text{mA}$。電阻 $R1=R2=10\\,\\text{k}\\Omega$，$R3=6\\,\\text{k}\\Omega$。$vicm$ 為此放大器的交流 (AC) 小信號共模 (common-mode) 輸入電壓，$vid$ 為此放大器交流小信號差動 (differential-mode) 輸入電壓。\n在維持所有 MOSFETs 都操作在飽和區的條件下，此放大器可容許的最低輸出電壓 $vo = \\underline{\\hspace{1.5cm}}$ V（四捨五入取至小數點後第二位）。",
     "options": [],
     "blanks": [
       "$0.25\\,\\text{V}$"
@@ -325025,7 +325025,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "承第 17 題，令 $vicm=0\\,\\text{V}$，求此放大器的第一級交流小信號單端輸出差動增益 (differential gain) $\\frac{v1}{vid} =$ V/V（請標正負號，四捨五入取整數）。",
+    "question": "承第 17 題，令 $vicm=0\\,\\text{V}$，求此放大器的第一級交流小信號單端輸出差動增益 (differential gain) $\\frac{v1}{vid} = \\underline{\\hspace{1.5cm}}$ V/V（請標正負號，四捨五入取整數）。",
     "options": [],
     "blanks": [
       "$-16\\,\\text{V/V}$"
@@ -325043,7 +325043,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "承第 18 題，求此放大器的第二級交流小信號增益 (AC small-signal gain) $\\frac{vo}{v1} =$ V/V（請標正負號，四捨五入取至小數點後第一位）。",
+    "question": "承第 18 題，求此放大器的第二級交流小信號增益 (AC small-signal gain) $\\frac{vo}{v1} = \\underline{\\hspace{1.5cm}}$ V/V（請標正負號，四捨五入取至小數點後第一位）。",
     "options": [],
     "blanks": [
       "$-6.4\\,\\text{V/V}$"
@@ -325061,7 +325061,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "承第 17 題，令 $vid=0\\,\\text{V}$ 並輸入一小信號交流共模輸入電壓 $vicm$，求此放大器的小信號 AC 共模增益 $\\frac{vo}{vicm} =$ V/V（請標正負號，四捨五入取至小數點後第一位）。",
+    "question": "承第 17 題，令 $vid=0\\,\\text{V}$ 並輸入一小信號交流共模輸入電壓 $vicm$，求此放大器的小信號 AC 共模增益 $\\frac{vo}{vicm} = \\underline{\\hspace{1.5cm}}$ V/V（請標正負號，四捨五入取至小數點後第一位）。",
     "options": [],
     "blanks": [
       "$1.6\\,\\text{V/V}$"
@@ -325374,7 +325374,7 @@
     "year": 112,
     "subject": "電子學（台大）",
     "points": 5,
-    "type": "single",
+    "type": "multiple",
     "question": "Choose ALL correct statements from the following. [5%]",
     "options": [
       "For an op-amp circuit with a negative feedback, the output voltage is finite.",
@@ -325384,7 +325384,10 @@
       "Positive feedback is used in an op-amp non-inverting amplifier."
     ],
     "answerIndex": 0,
-    "explanation": "選 (a)\n\n• (a) <b>正確</b>：負回授能將閉迴路增益穩定在 $A_f = \\frac{A}{1+A\\beta} \\approx \\frac{1}{\\beta}$，使輸出電壓保持有限值而不飽和。\n• (b) <b>錯誤</b>：虛擬短路需滿足開路增益 $A \\rightarrow \\infty$。誤差電壓為 $V_\\epsilon = V_+ - V_- = \\frac{V_o}{A}$，當 $A$ 為有限值時，虛擬短路並不完美。\n• (c) <b>錯誤</b>：雙穩態電路（如施密特觸發器）需使用「正回授」產生遲滯。其觸發電位為：$V_{TH} = V_{sat} \\times \\frac{R_1}{R_1+R_2}$。\n• (d) <b>錯誤</b>：反相放大器的輸入阻抗由輸入電阻決定：$R_{in} = R_1$，通常僅為 $k\\Omega$ 等級，並非極高。\n• (e) <b>錯誤</b>：非反相放大器必須使用負回授將輸出導回 $-$ 端，其增益為 $A_v = 1 + \\frac{R_f}{R_1}$。\n\n故選 (A)"
+    "explanation": "選 (a)\n\n• (a) <b>正確</b>：負回授能將閉迴路增益穩定在 $A_f = \\frac{A}{1+A\\beta} \\approx \\frac{1}{\\beta}$，使輸出電壓保持有限值而不飽和。\n• (b) <b>錯誤</b>：虛擬短路需滿足開路增益 $A \\rightarrow \\infty$。誤差電壓為 $V_\\epsilon = V_+ - V_- = \\frac{V_o}{A}$，當 $A$ 為有限值時，虛擬短路並不完美。\n• (c) <b>錯誤</b>：雙穩態電路（如施密特觸發器）需使用「正回授」產生遲滯。其觸發電位為：$V_{TH} = V_{sat} \\times \\frac{R_1}{R_1+R_2}$。\n• (d) <b>錯誤</b>：反相放大器的輸入阻抗由輸入電阻決定：$R_{in} = R_1$，通常僅為 $k\\Omega$ 等級，並非極高。\n• (e) <b>錯誤</b>：非反相放大器必須使用負回授將輸出導回 $-$ 端，其增益為 $A_v = 1 + \\frac{R_f}{R_1}$。\n\n故選 (A)",
+    "answerIndices": [
+      0
+    ]
   },
   {
     "id": "112-grad-ntuee-05",
@@ -325431,7 +325434,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "multiple",
-    "question": "一運算放大器 (OP) 電路，其 OP 具有理想特性，$R_1=1\\,\\text{k}\\Omega$、$R_2=10\\,\\text{k}\\Omega$、$R_3=2\\,\\text{k}\\Omega$，$V_O/V_I = \\text{差動增益 } (A_d)$，下列敘述哪些是正確的？ (可複選，全對才給分)",
+    "question": "一運算放大器 (OP) 電路如下，其 OP 具有理想特性，$R_1=1\\,\\text{k}\\Omega$、$R_2=10\\,\\text{k}\\Omega$、$R_3=2\\,\\text{k}\\Omega$，$V_O/V_I$ = 差動增益 (differential gain) $A_d$，下列敘述哪些是正確的？ (可複選，全對才給分)",
     "options": [
       "$A_d = 20\\,\\text{V/V}$",
       "$A_d = 50\\,\\text{V/V}$",
@@ -325564,7 +325567,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "下圖電路中，$V_{\\text{in}}=6\\,\\text{V}$，$R_1=100\\,\\Omega$，$D_2$ 為齊納 (Zener) 二極體並具有逆偏崩潰電壓 $2.7\\,\\text{V}$ 及小訊號電阻 $3\\,\\Omega$ 的特性。$D_1$ 為一般二極體，當其順向導通時電壓降為 $0.7\\,\\text{V}$，且其電流電壓公式中 $n=1$，thermal voltage 為 $V_T=kT/q=0.026\\,\\text{V}$。若此電路中 $V_{\\text{in}}$ 有 $\\pm 52\\,\\text{mV}$ 的變化，則輸出電壓 $V_{\\text{out}}$ 會有 $\\pm$$\\,\\text{mV}$ 的變化？",
+    "question": "下圖電路中，$V_{\\text{in}}=6\\,\\text{V}$，$R_1=100\\,\\Omega$，$D_2$ 為齊納 (Zener) 二極體並具有逆偏崩潰電壓 $2.7\\,\\text{V}$ 及小訊號電阻 $3\\,\\Omega$ 的特性。$D_1$ 為一般二極體，當其順向導通時電壓降為 $0.7\\,\\text{V}$，且其電流電壓公式中 $n=1$，thermal voltage 為 $V_T=kT/q=0.026\\,\\text{V}$。若此電路中 $V_{\\text{in}}$ 有 $\\pm 52\\,\\text{mV}$ 的變化，則輸出電壓 $V_{\\text{out}}$ 會有 $\\pm\\underline{\\hspace{1cm}}\\,\\text{mV}$ 的變化？",
     "options": [],
     "blanks": [
       "見詳解"
@@ -325583,7 +325586,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "fill",
-    "question": "下圖電路中，$\\beta=100$，$I_S=4\\times 10^{-16}\\,\\text{A}$，$R_1=5\\,\\text{k}\\Omega$，若 $I_C=1\\,\\text{mA}$，熱電壓 (thermal voltage) 為 $V_T=kT/q=0.026\\,\\text{V}$，且忽略電晶體之歐里效應 (Early effect)，請計算出 $V_B$ 電壓為$\\,\\text{V}$？ (四捨五入至小數點第三位)",
+    "question": "下圖電路中，$\\beta=100$，$I_S=4\\times 10^{-16}\\,\\text{A}$，$R_1=5\\,\\text{k}\\Omega$，若 $I_C=1\\,\\text{mA}$，熱電壓 (thermal voltage) 為 $V_T=kT/q=0.026\\,\\text{V}$，且忽略電晶體之歐里效應 (Early effect)，請計算出 $V_B$ 電壓為 $\\underline{\\hspace{1cm}}\\,\\text{V}$？ (四捨五入至小數點第三位)",
     "options": [],
     "blanks": [
       "見詳解"
@@ -325959,7 +325962,7 @@
     "subject": "工程數學C（台聯大）",
     "points": 5,
     "type": "single",
-    "question": "Let $\\mathcal{M}$ and $\\mathcal{N}$ be two non-trivial subspaces of $\\mathbb{R}^n$ with sum $\\mathcal{M} + \\mathcal{N} = \\{\\underline{y} + \\underline{z} : \\underline{y} \\in \\mathcal{M}, \\underline{z} \\in \\mathcal{N}\\} = \\mathbb{R}^n$. Which of the following statements is/are true?\n\n\n<b>選項詳細推導</b>\n\n<b>(A) $\\dim(\\mathcal{M}) + \\dim(\\mathcal{N}) = n$</b>\n\n<b>判斷：錯誤 (False)</b>",
+    "question": "Let $\\mathcal{M}$ and $\\mathcal{N}$ be two non-trivial subspaces of $\\mathbb{R}^n$ with sum $\\mathcal{M} + \\mathcal{N} = \\{\\underline{y} + \\underline{z} : \\underline{y} \\in \\mathcal{M}, \\underline{z} \\in \\mathcal{N}\\} = \\mathbb{R}^n$. Which of the following statements is/are true?",
     "options": [
       "$\\dim(\\mathcal{M}) + \\dim(\\mathcal{N}) = n$.",
       "For any $\\underline{x} \\in \\mathbb{R}^n$, there exists a unique pair $\\underline{y} \\in \\mathcal{M}$ and $\\underline{z} \\in \\mathcal{N}$ such that $\\underline{x} = \\underline{y} + \\underline{z}$.",
@@ -325968,7 +325971,7 @@
       "None of the above is true."
     ],
     "answerIndex": 4,
-    "explanation": "• 根據 <b>格拉斯曼維度公式 (Grassmann's Identity)</b>：\n\n$$\\dim(\\mathcal{M} + \\mathcal{N}) = \\dim(\\mathcal{M}) + \\dim(\\mathcal{N}) - \\dim(\\mathcal{M} \\cap \\mathcal{N})$$\n• 已知 $\\mathcal{M} + \\mathcal{N} = \\mathbb{R}^n$，故 $\\dim(\\mathcal{M} + \\mathcal{N}) = n$。代入公式得：\n\n$$n = \\dim(\\mathcal{M}) + \\dim(\\mathcal{N}) - \\dim(\\mathcal{M} \\cap \\mathcal{N})$$\n• 整理後：\n\n$$\\dim(\\mathcal{M}) + \\dim(\\mathcal{N}) = n + \\dim(\\mathcal{M} \\cap \\mathcal{N})$$\n• <b>結論</b>：只有當 $\\mathcal{M} \\cap \\mathcal{N} = \\{\\underline{0}\\}$（即直和）時，$\\dim(\\mathcal{M}) + \\dim(\\mathcal{N}) = n$ 才成立。若交集維度大於 0，則兩子空間維度之和必大於 $n$。\n\n<b>(B) 對於任意 $\\underline{x} \\in \\mathbb{R}^n$，存在唯一的一對 $\\underline{y} \\in \\mathcal{M}$ 與 $\\underline{z} \\in \\mathcal{N}$ 使得 $\\underline{x} = \\underline{y} + \\underline{z}$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• <b>唯一表示性定理</b>：向量分解 $\\underline{x} = \\underline{y} + \\underline{z}$ 具有唯一性的充要條件是 $\\mathcal{M} \\cap \\mathcal{N} = \\{\\underline{0}\\}$。\n• <b>反例證明</b>：\n假設 $\\mathcal{M} \\cap \\mathcal{N} \\neq \\{\\underline{0}\\}$，取一非零向量 $\\underline{v} \\in \\mathcal{M} \\cap \\mathcal{N}$。\n若存在一組解 $\\underline{x} = \\underline{y} + \\underline{z}$，我們可以構造另一組解：\n\n$$\\underline{x} = (\\underline{y} + \\underline{v}) + (\\underline{z} - \\underline{v})$$\n\n令 $\\underline{y}' = \\underline{y} + \\underline{v}$ 且 $\\underline{z}' = \\underline{z} - \\underline{v}$。\n由於 $\\underline{v} \\in \\mathcal{M}$ 且 $\\underline{v} \\in \\mathcal{N}$，故 $\\underline{y}' \\in \\mathcal{M}$ 且 $\\underline{z}' \\in \\mathcal{N}$。\n因為 $\\underline{v} \\neq \\underline{0}$，故 $(\\underline{y}, \\underline{z}) \\neq (\\underline{y}', \\underline{z}')$，表示法不唯一。\n\n<b>(C) 若 $\\mathcal{B}_\\mathcal{M}$ 與 $\\mathcal{B}_\\mathcal{N}$ 分別為 $\\mathcal{M}$ 與 $\\mathcal{N}$ 的基底，則 $\\mathcal{B}_\\mathcal{M} \\cup \\mathcal{B}_\\mathcal{N}$ 為 $\\mathbb{R}^n$ 的基底</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• 令 $k = \\dim(\\mathcal{M}) = |\\mathcal{B}_\\mathcal{M}|$， $l = \\dim(\\mathcal{N}) = |\\mathcal{B}_\\mathcal{N}|$。\n• 聯集 $\\mathcal{B}_\\mathcal{M} \\cup \\mathcal{B}_\\mathcal{N}$ 包含的向量總數為 $k+l$（假設基底向量不重複）。\n• 由選項 (A) 的推導可知，若非直和，則 $k + l > n$。\n• 在 $n$ 維向量空間中，任何包含超過 $n$ 個向量的集合必然<b>線性相依 (Linearly Dependent)</b>，因此不可能構成基底。\n\n<b>(D) 令 $\\mathbf{P}$ 為從 $\\mathbb{R}^n$ 投影到 $\\mathcal{M}$ 的正交投影矩陣。則當 $\\underline{x} \\in \\mathcal{N}$ 時， $\\underline{x}^\\top \\mathbf{P} \\underline{x} = 0$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• <b>幾何意義</b>：$\\mathbf{P}$ 是正交投影矩陣，具有性質 $\\mathbf{P} = \\mathbf{P}^\\top = \\mathbf{P}^2$。\n• 二次形式可寫為：\n\n$$\\underline{x}^\\top \\mathbf{P} \\underline{x} = \\underline{x}^\\top \\mathbf{P}^\\top \\mathbf{P} \\underline{x} = (\\mathbf{P}\\underline{x})^\\top (\\mathbf{P}\\underline{x}) = \\|\\mathbf{P}\\underline{x}\\|^2$$\n• 題目聲稱 $\\|\\mathbf{P}\\underline{x}\\|^2 = 0$，這等價於 $\\mathbf{P}\\underline{x} = \\underline{0}$。\n• $\\mathbf{P}\\underline{x} = \\underline{0}$ 意味著 $\\underline{x}$ 位於 $\\mathcal{M}$ 的正交補空間 $\\mathcal{M}^\\perp$ 中。\n• 換句話說，此選項要求 $\\mathcal{N} \\subseteq \\mathcal{M}^\\perp$（即 $\\mathcal{N} \\perp \\mathcal{M}$）。但題目僅給定 $\\mathcal{M} + \\mathcal{N} = \\mathbb{R}^n$，並未規定兩子空間正交。\n• <b>具體反例</b>：\n在 $\\mathbb{R}^2$ 中，取 $\\mathcal{M} = \\text{span}\\{(1,0)^\\top\\}$ (x軸)，$\\mathcal{N} = \\text{span}\\{(1,1)^\\top\\}$ ($45^\\circ$ 斜線)。\n顯然 $\\mathcal{M} + \\mathcal{N} = \\mathbb{R}^2$。\n取 $\\underline{x} = (1,1)^\\top \\in \\mathcal{N}$。\n$\\mathcal{M}$ 的投影矩陣 $\\mathbf{P} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}$。\n\n$$\\underline{x}^\\top \\mathbf{P} \\underline{x} = \\begin{bmatrix} 1 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix} \\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix} = \\begin{bmatrix} 1 & 1 \\end{bmatrix} \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix} = 1 \\neq 0$$\n\n<b>(E) 以上皆非 (None of the above is true)</b>\n\n<b>判斷：正確 (True)</b>\n\n<b>結論</b>：由於 (A), (B), (C), (D) 在一般情況下皆不成立（除非加上額外條件如直和或正交），故選 (E)。"
+    "explanation": "<b>選項詳細推導</b>\n\n<b>(A) $\\dim(\\mathcal{M}) + \\dim(\\mathcal{N}) = n$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n• 根據 <b>格拉斯曼維度公式 (Grassmann's Identity)</b>：\n\n$$\\dim(\\mathcal{M} + \\mathcal{N}) = \\dim(\\mathcal{M}) + \\dim(\\mathcal{N}) - \\dim(\\mathcal{M} \\cap \\mathcal{N})$$\n• 已知 $\\mathcal{M} + \\mathcal{N} = \\mathbb{R}^n$，故 $\\dim(\\mathcal{M} + \\mathcal{N}) = n$。代入公式得：\n\n$$n = \\dim(\\mathcal{M}) + \\dim(\\mathcal{N}) - \\dim(\\mathcal{M} \\cap \\mathcal{N})$$\n• 整理後：\n\n$$\\dim(\\mathcal{M}) + \\dim(\\mathcal{N}) = n + \\dim(\\mathcal{M} \\cap \\mathcal{N})$$\n• <b>結論</b>：只有當 $\\mathcal{M} \\cap \\mathcal{N} = \\{\\underline{0}\\}$（即直和）時，$\\dim(\\mathcal{M}) + \\dim(\\mathcal{N}) = n$ 才成立。若交集維度大於 0，則兩子空間維度之和必大於 $n$。\n\n<b>(B) 對於任意 $\\underline{x} \\in \\mathbb{R}^n$，存在唯一的一對 $\\underline{y} \\in \\mathcal{M}$ 與 $\\underline{z} \\in \\mathcal{N}$ 使得 $\\underline{x} = \\underline{y} + \\underline{z}$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• <b>唯一表示性定理</b>：向量分解 $\\underline{x} = \\underline{y} + \\underline{z}$ 具有唯一性的充要條件是 $\\mathcal{M} \\cap \\mathcal{N} = \\{\\underline{0}\\}$。\n• <b>反例證明</b>：\n假設 $\\mathcal{M} \\cap \\mathcal{N} \\neq \\{\\underline{0}\\}$，取一非零向量 $\\underline{v} \\in \\mathcal{M} \\cap \\mathcal{N}$。\n若存在一組解 $\\underline{x} = \\underline{y} + \\underline{z}$，我們可以構造另一組解：\n\n$$\\underline{x} = (\\underline{y} + \\underline{v}) + (\\underline{z} - \\underline{v})$$\n\n令 $\\underline{y}' = \\underline{y} + \\underline{v}$ 且 $\\underline{z}' = \\underline{z} - \\underline{v}$。\n由於 $\\underline{v} \\in \\mathcal{M}$ 且 $\\underline{v} \\in \\mathcal{N}$，故 $\\underline{y}' \\in \\mathcal{M}$ 且 $\\underline{z}' \\in \\mathcal{N}$。\n因為 $\\underline{v} \\neq \\underline{0}$，故 $(\\underline{y}, \\underline{z}) \\neq (\\underline{y}', \\underline{z}')$，表示法不唯一。\n\n<b>(C) 若 $\\mathcal{B}_\\mathcal{M}$ 與 $\\mathcal{B}_\\mathcal{N}$ 分別為 $\\mathcal{M}$ 與 $\\mathcal{N}$ 的基底，則 $\\mathcal{B}_\\mathcal{M} \\cup \\mathcal{B}_\\mathcal{N}$ 為 $\\mathbb{R}^n$ 的基底</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• 令 $k = \\dim(\\mathcal{M}) = |\\mathcal{B}_\\mathcal{M}|$， $l = \\dim(\\mathcal{N}) = |\\mathcal{B}_\\mathcal{N}|$。\n• 聯集 $\\mathcal{B}_\\mathcal{M} \\cup \\mathcal{B}_\\mathcal{N}$ 包含的向量總數為 $k+l$（假設基底向量不重複）。\n• 由選項 (A) 的推導可知，若非直和，則 $k + l > n$。\n• 在 $n$ 維向量空間中，任何包含超過 $n$ 個向量的集合必然<b>線性相依 (Linearly Dependent)</b>，因此不可能構成基底。\n\n<b>(D) 令 $\\mathbf{P}$ 為從 $\\mathbb{R}^n$ 投影到 $\\mathcal{M}$ 的正交投影矩陣。則當 $\\underline{x} \\in \\mathcal{N}$ 時， $\\underline{x}^\\top \\mathbf{P} \\underline{x} = 0$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• <b>幾何意義</b>：$\\mathbf{P}$ 是正交投影矩陣，具有性質 $\\mathbf{P} = \\mathbf{P}^\\top = \\mathbf{P}^2$。\n• 二次形式可寫為：\n\n$$\\underline{x}^\\top \\mathbf{P} \\underline{x} = \\underline{x}^\\top \\mathbf{P}^\\top \\mathbf{P} \\underline{x} = (\\mathbf{P}\\underline{x})^\\top (\\mathbf{P}\\underline{x}) = \\|\\mathbf{P}\\underline{x}\\|^2$$\n• 題目聲稱 $\\|\\mathbf{P}\\underline{x}\\|^2 = 0$，這等價於 $\\mathbf{P}\\underline{x} = \\underline{0}$。\n• $\\mathbf{P}\\underline{x} = \\underline{0}$ 意味著 $\\underline{x}$ 位於 $\\mathcal{M}$ 的正交補空間 $\\mathcal{M}^\\perp$ 中。\n• 換句話說，此選項要求 $\\mathcal{N} \\subseteq \\mathcal{M}^\\perp$（即 $\\mathcal{N} \\perp \\mathcal{M}$）。但題目僅給定 $\\mathcal{M} + \\mathcal{N} = \\mathbb{R}^n$，並未規定兩子空間正交。\n• <b>具體反例</b>：\n在 $\\mathbb{R}^2$ 中，取 $\\mathcal{M} = \\text{span}\\{(1,0)^\\top\\}$ (x軸)，$\\mathcal{N} = \\text{span}\\{(1,1)^\\top\\}$ ($45^\\circ$ 斜線)。\n顯然 $\\mathcal{M} + \\mathcal{N} = \\mathbb{R}^2$。\n取 $\\underline{x} = (1,1)^\\top \\in \\mathcal{N}$。\n$\\mathcal{M}$ 的投影矩陣 $\\mathbf{P} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}$。\n\n$$\\underline{x}^\\top \\mathbf{P} \\underline{x} = \\begin{bmatrix} 1 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix} \\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix} = \\begin{bmatrix} 1 & 1 \\end{bmatrix} \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix} = 1 \\neq 0$$\n\n<b>(E) 以上皆非 (None of the above is true)</b>\n\n<b>判斷：正確 (True)</b>\n\n<b>結論</b>：由於 (A), (B), (C), (D) 在一般情況下皆不成立（除非加上額外條件如直和或正交），故選 (E)。"
   },
   {
     "id": "112-grad-tcumathc-08",
@@ -325977,7 +325980,7 @@
     "subject": "工程數學C（台聯大）",
     "points": 5,
     "type": "single",
-    "question": "Let $\\mathcal{U}$ and $\\mathcal{V}$ be two finite-dimensional real inner product spaces with Euclidean inner products $\\langle \\cdot, \\cdot \\rangle_\\mathcal{U}$ and $\\langle \\cdot, \\cdot \\rangle_\\mathcal{V}$ and with ordered orthonormal bases $\\mathcal{B}_\\mathcal{U} = \\{\\underline{u}_1, \\underline{u}_2, \\underline{u}_3\\}$ and $\\mathcal{B}_\\mathcal{V} = \\{\\underline{v}_1, \\underline{v}_2\\}$, respectively. Let $T: \\mathcal{U} \\to \\mathcal{V}$ be a linear transformation, and the matrix representation of $T$ with respect to $\\mathcal{B}_\\mathcal{U}$ and $\\mathcal{B}_\\mathcal{V}$ is given by\n\n$$\\mathbf{A} = \\begin{bmatrix} 1 & -2 & 1 \\\\ 1 & 0 & -1 \\end{bmatrix}.$$\n\nWhich of the following statements is/are true?\n\n\n<b>選項詳細推導</b>\n\n<b>(A) $T$ 是一對一 (one-to-one) 且映成 (onto) 的</b>\n\n<b>判斷：錯誤 (False)</b>",
+    "question": "Let $\\mathcal{U}$ and $\\mathcal{V}$ be two finite-dimensional real inner product spaces with Euclidean inner products $\\langle \\cdot, \\cdot \\rangle_\\mathcal{U}$ and $\\langle \\cdot, \\cdot \\rangle_\\mathcal{V}$ and with ordered orthonormal bases $\\mathcal{B}_\\mathcal{U} = \\{\\underline{u}_1, \\underline{u}_2, \\underline{u}_3\\}$ and $\\mathcal{B}_\\mathcal{V} = \\{\\underline{v}_1, \\underline{v}_2\\}$, respectively. Let $T: \\mathcal{U} \\to \\mathcal{V}$ be a linear transformation, and the matrix representation of $T$ with respect to $\\mathcal{B}_\\mathcal{U}$ and $\\mathcal{B}_\\mathcal{V}$ is given by\n\n$$\\mathbf{A} = \\begin{bmatrix} 1 & -2 & 1 \\\\ 1 & 0 & -1 \\end{bmatrix}.$$\n\nWhich of the following statements is/are true?",
     "options": [
       "$T$ is one-to-one and onto.",
       "If $\\underline{u} = \\underline{u}_1 - \\underline{u}_3$, then $\\sqrt{\\langle T(\\underline{u}), T(\\underline{u}) \\rangle_\\mathcal{V}} = \\sqrt{2}$.",
@@ -325986,7 +325989,7 @@
       "None of the above is true."
     ],
     "answerIndex": 4,
-    "explanation": "• <b>維度分析</b>：\n矩陣 $\\mathbf{A} \\in \\mathbb{R}^{2 \\times 3}$，表示定義域 $\\dim(\\mathcal{U}) = 3$，對應域 $\\dim(\\mathcal{V}) = 2$。\n• <b>檢查映成 (Onto)</b>：\n觀察 $\\mathbf{A}$ 的列向量，$\\begin{bmatrix} 1 & -2 & 1 \\end{bmatrix}$ 與 $\\begin{bmatrix} 1 & 0 & -1 \\end{bmatrix}$ 顯然線性獨立（不成比例）。\n故 $\\text{rank}(\\mathbf{A}) = 2$。\n因為 $\\text{rank}(\\mathbf{A}) = \\dim(\\mathcal{V}) = 2$，所以 $T$ 是<b>映成 (Onto)</b>。\n• <b>檢查一對一 (One-to-one)</b>：\n根據<b>秩-零度定理 (Rank-Nullity Theorem)</b>：\n\n$$\\dim(\\mathcal{U}) = \\text{rank}(\\mathbf{A}) + \\text{nullity}(\\mathbf{A})$$\n\n代入數值：\n\n$$3 = 2 + \\text{nullity}(\\mathbf{A}) \\implies \\text{nullity}(\\mathbf{A}) = 1 \\neq 0$$\n\n由於核空間 (Null Space) 維度不為 0（即存在非零向量映射至零向量），故 $T$ <b>不是一對一</b>。\n\n<b>(B) 若 $\\underline{u} = \\underline{u}_1 - \\underline{u}_3$，則 $\\sqrt{\\langle T(\\underline{u}), T(\\underline{u}) \\rangle_\\mathcal{V}} = \\sqrt{2}$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>計算過程：</b>\n\n• 將向量 $\\underline{u}$ 轉為座標向量：\n$[\\underline{u}]_{\\mathcal{B}_\\mathcal{U}} = \\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix}$。\n• 計算變換後的座標向量 $[\\underline{v}]_{\\mathcal{B}_\\mathcal{V}} = \\mathbf{A} [\\underline{u}]_{\\mathcal{B}_\\mathcal{U}}$：\n\n$$\\begin{bmatrix} 1 & -2 & 1 \\\\ 1 & 0 & -1 \\end{bmatrix} \\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix} = \\begin{bmatrix} 1(1) + (-2)(0) + 1(-1) \\\\ 1(1) + 0(0) + (-1)(-1) \\end{bmatrix} = \\begin{bmatrix} 0 \\\\ 2 \\end{bmatrix}$$\n• 計算範數 (Norm)：\n由於基底為單範正交基底 (Orthonormal)，範數即為座標向量的歐幾里得長度：\n\n$$\\|T(\\underline{u})\\| = \\sqrt{0^2 + 2^2} = \\sqrt{4} = 2$$\n• 選項聲稱長度為 $\\sqrt{2}$，與計算結果 $2$ 不符。\n\n<b>(C) 滿足 $T(\\underline{u}) = \\underline{v}_1 + 3\\underline{v}_2$ 的 $\\underline{u}$ 中，最小範數值為 $\\sqrt{5}$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>計算過程：</b>\n\n(a) <b>建立線性方程組</b>：\n目標向量 $\\underline{b} = \\begin{bmatrix} 1 \\\\ 3 \\end{bmatrix}$。求解 $\\mathbf{A}\\underline{x} = \\underline{b}$。\n增廣矩陣高斯消去法：\n\n$$\\left[ \\begin{array}{ccc|c} 1 & -2 & 1 & 1 \\\\ 1 & 0 & -1 & 3 \\end{array} \\right] \\xrightarrow{R_2 - R_1} \\left[ \\begin{array}{ccc|c} 1 & -2 & 1 & 1 \\\\ 0 & 2 & -2 & 2 \\end{array} \\right] \\xrightarrow{R_2 / 2} \\left[ \\begin{array}{ccc|c} 1 & -2 & 1 & 1 \\\\ 0 & 1 & -1 & 1 \\end{array} \\right]$$\n(b) <b>求解通解 (General Solution)</b>：\n由第二列：$x_2 - x_3 = 1 \\implies x_2 = 1 + x_3$。\n由第一列：$x_1 - 2x_2 + x_3 = 1 \\implies x_1 - 2(1+x_3) + x_3 = 1 \\implies x_1 = 3 + x_3$。\n令自由變數 $x_3 = t$，則通解為：\n\n$$\\underline{x}(t) = \\begin{bmatrix} 3+t \\\\ 1+t \\\\ t \\end{bmatrix} = \\begin{bmatrix} 3 \\\\ 1 \\\\ 0 \\end{bmatrix} + t \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}$$\n(c) <b>求最小範數 (Minimizing Norm)</b>：\n我們希望最小化 $\\|\\underline{x}(t)\\|^2 = (3+t)^2 + (1+t)^2 + t^2$。\n令 $f(t) = 3t^2 + 6t + 9 + t^2 + 2t + 1 + t^2 = 3t^2 + 8t + 10$。\n對 $t$ 微分求極值：\n\n$$f'(t) = 6t + 8 = 0 \\implies t = -\\frac{8}{6} = -\\frac{4}{3}$$\n(d) <b>計算最小值</b>：\n代入 $t = -4/3$ 至 $f(t)$：\n\n$$\\|\\underline{x}\\|^2_{\\min} = 3\\left(-\\frac{4}{3}\\right)^2 + 8\\left(-\\frac{4}{3}\\right) + 10 = 3\\left(\\frac{16}{9}\\right) - \\frac{32}{3} + \\frac{30}{3}$$\n\n$$= \\frac{16}{3} - \\frac{32}{3} + \\frac{30}{3} = \\frac{14}{3}$$\n\n故最小範數值為 $\\sqrt{\\frac{14}{3}}$。\n此值顯然不等於 $\\sqrt{5}$ ($\\sqrt{15/3}$)。\n\n<b>(D) 承接 (C)，達成最小範數的 $\\underline{u}$ 為 $\\underline{u}_1 + 2\\underline{u}_3$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• <b>計算最小範數向量</b>：\n將 $t = -4/3$ 代入通解公式：\n\n$$\\underline{x}_{\\min} = \\begin{bmatrix} 3 - 4/3 \\\\ 1 - 4/3 \\\\ -4/3 \\end{bmatrix} = \\begin{bmatrix} 5/3 \\\\ -1/3 \\\\ -4/3 \\end{bmatrix}$$\n• <b>驗證選項向量</b>：\n選項聲稱的向量為 $\\underline{u}_1 + 2\\underline{u}_3$，即座標 $\\underline{x}_{opt} = [1, 0, 2]^\\top$。\n首先檢查此向量是否為解（是否映射到 $[1, 3]^\\top$）：\n\n$$\\mathbf{A} \\begin{bmatrix} 1 \\\\ 0 \\\\ 2 \\end{bmatrix} = \\begin{bmatrix} 1(1) - 2(0) + 1(2) \\\\ 1(1) + 0(0) - 1(2) \\end{bmatrix} = \\begin{bmatrix} 3 \\\\ -1 \\end{bmatrix} \\neq \\begin{bmatrix} 1 \\\\ 3 \\end{bmatrix}$$\n\n此向量甚至不是方程組的解，更不可能是最小範數解。\n\n<b>(E) 以上皆非 (None of the above is true)</b>\n\n<b>判斷：正確 (True)</b>\n\n<b>結論</b>：由於 (A), (B), (C), (D) 經計算驗證後均為錯誤敘述，故正確答案為 (E)。\n\n故選 (E)"
+    "explanation": "<b>選項詳細推導</b>\n\n<b>(A) $T$ 是一對一 (one-to-one) 且映成 (onto) 的</b>\n\n<b>判斷：錯誤 (False)</b>\n\n• <b>維度分析</b>：\n矩陣 $\\mathbf{A} \\in \\mathbb{R}^{2 \\times 3}$，表示定義域 $\\dim(\\mathcal{U}) = 3$，對應域 $\\dim(\\mathcal{V}) = 2$。\n• <b>檢查映成 (Onto)</b>：\n觀察 $\\mathbf{A}$ 的列向量，$\\begin{bmatrix} 1 & -2 & 1 \\end{bmatrix}$ 與 $\\begin{bmatrix} 1 & 0 & -1 \\end{bmatrix}$ 顯然線性獨立（不成比例）。\n故 $\\text{rank}(\\mathbf{A}) = 2$。\n因為 $\\text{rank}(\\mathbf{A}) = \\dim(\\mathcal{V}) = 2$，所以 $T$ 是<b>映成 (Onto)</b>。\n• <b>檢查一對一 (One-to-one)</b>：\n根據<b>秩-零度定理 (Rank-Nullity Theorem)</b>：\n\n$$\\dim(\\mathcal{U}) = \\text{rank}(\\mathbf{A}) + \\text{nullity}(\\mathbf{A})$$\n\n代入數值：\n\n$$3 = 2 + \\text{nullity}(\\mathbf{A}) \\implies \\text{nullity}(\\mathbf{A}) = 1 \\neq 0$$\n\n由於核空間 (Null Space) 維度不為 0（即存在非零向量映射至零向量），故 $T$ <b>不是一對一</b>。\n\n<b>(B) 若 $\\underline{u} = \\underline{u}_1 - \\underline{u}_3$，則 $\\sqrt{\\langle T(\\underline{u}), T(\\underline{u}) \\rangle_\\mathcal{V}} = \\sqrt{2}$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>計算過程：</b>\n\n• 將向量 $\\underline{u}$ 轉為座標向量：\n$[\\underline{u}]_{\\mathcal{B}_\\mathcal{U}} = \\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix}$。\n• 計算變換後的座標向量 $[\\underline{v}]_{\\mathcal{B}_\\mathcal{V}} = \\mathbf{A} [\\underline{u}]_{\\mathcal{B}_\\mathcal{U}}$：\n\n$$\\begin{bmatrix} 1 & -2 & 1 \\\\ 1 & 0 & -1 \\end{bmatrix} \\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix} = \\begin{bmatrix} 1(1) + (-2)(0) + 1(-1) \\\\ 1(1) + 0(0) + (-1)(-1) \\end{bmatrix} = \\begin{bmatrix} 0 \\\\ 2 \\end{bmatrix}$$\n• 計算範數 (Norm)：\n由於基底為單範正交基底 (Orthonormal)，範數即為座標向量的歐幾里得長度：\n\n$$\\|T(\\underline{u})\\| = \\sqrt{0^2 + 2^2} = \\sqrt{4} = 2$$\n• 選項聲稱長度為 $\\sqrt{2}$，與計算結果 $2$ 不符。\n\n<b>(C) 滿足 $T(\\underline{u}) = \\underline{v}_1 + 3\\underline{v}_2$ 的 $\\underline{u}$ 中，最小範數值為 $\\sqrt{5}$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>計算過程：</b>\n\n(a) <b>建立線性方程組</b>：\n目標向量 $\\underline{b} = \\begin{bmatrix} 1 \\\\ 3 \\end{bmatrix}$。求解 $\\mathbf{A}\\underline{x} = \\underline{b}$。\n增廣矩陣高斯消去法：\n\n$$\\left[ \\begin{array}{ccc|c} 1 & -2 & 1 & 1 \\\\ 1 & 0 & -1 & 3 \\end{array} \\right] \\xrightarrow{R_2 - R_1} \\left[ \\begin{array}{ccc|c} 1 & -2 & 1 & 1 \\\\ 0 & 2 & -2 & 2 \\end{array} \\right] \\xrightarrow{R_2 / 2} \\left[ \\begin{array}{ccc|c} 1 & -2 & 1 & 1 \\\\ 0 & 1 & -1 & 1 \\end{array} \\right]$$\n(b) <b>求解通解 (General Solution)</b>：\n由第二列：$x_2 - x_3 = 1 \\implies x_2 = 1 + x_3$。\n由第一列：$x_1 - 2x_2 + x_3 = 1 \\implies x_1 - 2(1+x_3) + x_3 = 1 \\implies x_1 = 3 + x_3$。\n令自由變數 $x_3 = t$，則通解為：\n\n$$\\underline{x}(t) = \\begin{bmatrix} 3+t \\\\ 1+t \\\\ t \\end{bmatrix} = \\begin{bmatrix} 3 \\\\ 1 \\\\ 0 \\end{bmatrix} + t \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}$$\n(c) <b>求最小範數 (Minimizing Norm)</b>：\n我們希望最小化 $\\|\\underline{x}(t)\\|^2 = (3+t)^2 + (1+t)^2 + t^2$。\n令 $f(t) = 3t^2 + 6t + 9 + t^2 + 2t + 1 + t^2 = 3t^2 + 8t + 10$。\n對 $t$ 微分求極值：\n\n$$f'(t) = 6t + 8 = 0 \\implies t = -\\frac{8}{6} = -\\frac{4}{3}$$\n(d) <b>計算最小值</b>：\n代入 $t = -4/3$ 至 $f(t)$：\n\n$$\\|\\underline{x}\\|^2_{\\min} = 3\\left(-\\frac{4}{3}\\right)^2 + 8\\left(-\\frac{4}{3}\\right) + 10 = 3\\left(\\frac{16}{9}\\right) - \\frac{32}{3} + \\frac{30}{3}$$\n\n$$= \\frac{16}{3} - \\frac{32}{3} + \\frac{30}{3} = \\frac{14}{3}$$\n\n故最小範數值為 $\\sqrt{\\frac{14}{3}}$。\n此值顯然不等於 $\\sqrt{5}$ ($\\sqrt{15/3}$)。\n\n<b>(D) 承接 (C)，達成最小範數的 $\\underline{u}$ 為 $\\underline{u}_1 + 2\\underline{u}_3$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• <b>計算最小範數向量</b>：\n將 $t = -4/3$ 代入通解公式：\n\n$$\\underline{x}_{\\min} = \\begin{bmatrix} 3 - 4/3 \\\\ 1 - 4/3 \\\\ -4/3 \\end{bmatrix} = \\begin{bmatrix} 5/3 \\\\ -1/3 \\\\ -4/3 \\end{bmatrix}$$\n• <b>驗證選項向量</b>：\n選項聲稱的向量為 $\\underline{u}_1 + 2\\underline{u}_3$，即座標 $\\underline{x}_{opt} = [1, 0, 2]^\\top$。\n首先檢查此向量是否為解（是否映射到 $[1, 3]^\\top$）：\n\n$$\\mathbf{A} \\begin{bmatrix} 1 \\\\ 0 \\\\ 2 \\end{bmatrix} = \\begin{bmatrix} 1(1) - 2(0) + 1(2) \\\\ 1(1) + 0(0) - 1(2) \\end{bmatrix} = \\begin{bmatrix} 3 \\\\ -1 \\end{bmatrix} \\neq \\begin{bmatrix} 1 \\\\ 3 \\end{bmatrix}$$\n\n此向量甚至不是方程組的解，更不可能是最小範數解。\n\n<b>(E) 以上皆非 (None of the above is true)</b>\n\n<b>判斷：正確 (True)</b>\n\n<b>結論</b>：由於 (A), (B), (C), (D) 經計算驗證後均為錯誤敘述，故正確答案為 (E)。\n\n故選 (E)"
   },
   {
     "id": "112-grad-tcumathc-09",
@@ -326037,7 +326040,7 @@
     "subject": "工程數學C（台聯大）",
     "points": 5,
     "type": "multiple",
-    "question": "Consider the following differential equation:\n\n$$(x^2 + 2xy - y^2)dx + (y^2 + 2xy - x^2)dy = 0.$$\n\nWhich of the following statements is/are true?\n\n\n令標準形式為 $M(x, y)dx + N(x, y)dy = 0$，其中：\n\n$$\\begin{aligned}M(x, y) &= x^2 + 2xy - y^2 \\\\\nN(x, y) &= y^2 + 2xy - x^2\\end{aligned}$$\n\n<b>選項詳細推導</b>\n\n<b>(A) 此方程的正規形式不可分離 (Not Separable)</b>\n\n<b>判斷：正確 (True)</b>",
+    "question": "Consider the following differential equation:\n\n$$(x^2 + 2xy - y^2)dx + (y^2 + 2xy - x^2)dy = 0.$$\n\nWhich of the following statements is/are true?",
     "options": [
       "The normal form of this equation is not separable.",
       "This equation is not exact.",
@@ -326049,7 +326052,7 @@
       0,
       1
     ],
-    "explanation": "• <b>可分離定義</b>：若微分方程能寫成 $g(y)dy = f(x)dx$ 的形式，則稱為可分離。\n• <b>檢查</b>：\n移項得 $\\frac{dy}{dx} = -\\frac{x^2 + 2xy - y^2}{y^2 + 2xy - x^2}$。\n此函數 $F(x, y)$ 無法分解為 $f(x) \\cdot h(y)$ 的形式。\n故此方程<b>不可分離</b>。\n\n<b>(B) 此方程不是正合的 (Not Exact)</b>\n\n<b>判斷：正確 (True)</b>\n\n<b>解析：</b>\n\n• <b>正合性判別準則</b>：需滿足 $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$。\n• <b>偏微分計算</b>：\n\n$$\\frac{\\partial M}{\\partial y} = \\frac{\\partial}{\\partial y}(x^2 + 2xy - y^2) = 2x - 2y$$\n\n$$\\frac{\\partial N}{\\partial x} = \\frac{\\partial}{\\partial x}(y^2 + 2xy - x^2) = 2y - 2x$$\n• <b>結論</b>：\n由於 $2x - 2y \\neq 2y - 2x$ (除非 $x=y$)，故 $\\frac{\\partial M}{\\partial y} \\neq \\frac{\\partial N}{\\partial x}$。\n方程<b>不是正合微分方程</b>。\n\n<b>(C) 存在僅依賴 $x$ 的積分因子 $\\mu(x)$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• 若存在 $\\mu(x)$，則 $\\frac{1}{N}(\\frac{\\partial M}{\\partial y} - \\frac{\\partial N}{\\partial x})$ 必須僅是 $x$ 的函數。\n• 計算：\n\n$$\\frac{\\partial M}{\\partial y} - \\frac{\\partial N}{\\partial x} = (2x - 2y) - (2y - 2x) = 4x - 4y$$\n\n$$\\text{Ratio} = \\frac{4x - 4y}{y^2 + 2xy - x^2}$$\n\n此式顯然含有 $y$ 且無法消去，故不存在僅含 $x$ 的積分因子。\n\n<b>(D) 存在僅依賴 $y$ 的積分因子 $\\mu(y)$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• 若存在 $\\mu(y)$，則 $\\frac{1}{M}(\\frac{\\partial N}{\\partial x} - \\frac{\\partial M}{\\partial y})$ 必須僅是 $y$ 的函數。\n• 計算：\n\n$$\\frac{\\partial N}{\\partial x} - \\frac{\\partial M}{\\partial y} = 4y - 4x$$\n\n$$\\text{Ratio} = \\frac{4y - 4x}{x^2 + 2xy - y^2}$$\n\n此式含有 $x$ 且無法消去，故不存在僅含 $y$ 的積分因子。\n\n<b>完整通解推導 (General Solution)</b>\n\n觀察係數 $M, N$ 皆為 2 次齊次多項式 (Homogeneous functions of degree 2)，故可使用<b>齊次微分方程</b>解法。\n\n<b>步驟 1：變數變換</b>\n\n令 $y = ux$，則 $dy = u dx + x du$。代入原方程：\n\n$$(x^2 + 2x(ux) - (ux)^2)dx + ((ux)^2 + 2x(ux) - x^2)(u dx + x du) = 0$$\n\n<b>步驟 2：化簡與分離變數</b>\n\n提出 $x^2$（假設 $x \\neq 0$）：\n\n$$(1 + 2u - u^2)dx + (u^2 + 2u - 1)(u dx + x du) = 0$$\n\n展開並合併 $dx$ 項：\n\n$$[(1 + 2u - u^2) + u(u^2 + 2u - 1)] dx + x(u^2 + 2u - 1) du = 0$$\n\n整理 $dx$ 的係數：\n\n$$1 + 2u - u^2 + u^3 + 2u^2 - u = u^3 + u^2 + u + 1$$\n\n因式分解係數：\n\n$$u^3 + u^2 + u + 1 = u^2(u+1) + 1(u+1) = (u^2+1)(u+1)$$\n\n方程變為：\n\n$$(u^2+1)(u+1) dx + x(u^2 + 2u - 1) du = 0$$\n\n分離變數：\n\n$$\\frac{dx}{x} + \\frac{u^2 + 2u - 1}{(u^2+1)(u+1)} du = 0$$\n\n<b>步驟 3：部分分式積分</b>\n\n對第二項進行部分分式分解：\n\n$$\\frac{u^2 + 2u - 1}{(u^2+1)(u+1)} = \\frac{A}{u+1} + \\frac{Bu+C}{u^2+1}$$\n\n解得 $A = -1, B = 2, C = 0$。即：\n\n$$\\frac{-1}{u+1} + \\frac{2u}{u^2+1}$$\n\n積分：\n\n$$\\int \\frac{dx}{x} - \\int \\frac{du}{u+1} + \\int \\frac{2u}{u^2+1} du = C_1$$\n\n$$\\ln|x| - \\ln|u+1| + \\ln(u^2+1) = C_1$$\n\n利用對數性質合併：\n\n$$\\ln \\left| \\frac{x(u^2+1)}{u+1} \\right| = C_1 \\implies \\frac{x(u^2+1)}{u+1} = C$$\n\n<b>步驟 4：還原變數</b>\n\n將 $u = \\frac{y}{x}$ 代回：\n\n$$\\frac{x((\\frac{y}{x})^2+1)}{\\frac{y}{x}+1} = C$$\n\n分子分母同乘 $x$：\n\n$$\\frac{x(\\frac{y^2+x^2}{x^2})}{\\frac{y+x}{x}} = \\frac{\\frac{x^2+y^2}{x}}{\\frac{x+y}{x}} = \\frac{x^2+y^2}{x+y} = C$$\n\n<b>最終通解</b>：\n\n$$x^2 + y^2 = C(x + y)$$\n\n(此為一組通過原點的圓族)\n\n故選 (A)(B)"
+    "explanation": "令標準形式為 $M(x, y)dx + N(x, y)dy = 0$，其中：\n\n$$\\begin{aligned}M(x, y) &= x^2 + 2xy - y^2 \\\\\nN(x, y) &= y^2 + 2xy - x^2\\end{aligned}$$\n\n<b>選項詳細推導</b>\n\n<b>(A) 此方程的正規形式不可分離 (Not Separable)</b>\n\n<b>判斷：正確 (True)</b>\n\n• <b>可分離定義</b>：若微分方程能寫成 $g(y)dy = f(x)dx$ 的形式，則稱為可分離。\n• <b>檢查</b>：\n移項得 $\\frac{dy}{dx} = -\\frac{x^2 + 2xy - y^2}{y^2 + 2xy - x^2}$。\n此函數 $F(x, y)$ 無法分解為 $f(x) \\cdot h(y)$ 的形式。\n故此方程<b>不可分離</b>。\n\n<b>(B) 此方程不是正合的 (Not Exact)</b>\n\n<b>判斷：正確 (True)</b>\n\n<b>解析：</b>\n\n• <b>正合性判別準則</b>：需滿足 $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$。\n• <b>偏微分計算</b>：\n\n$$\\frac{\\partial M}{\\partial y} = \\frac{\\partial}{\\partial y}(x^2 + 2xy - y^2) = 2x - 2y$$\n\n$$\\frac{\\partial N}{\\partial x} = \\frac{\\partial}{\\partial x}(y^2 + 2xy - x^2) = 2y - 2x$$\n• <b>結論</b>：\n由於 $2x - 2y \\neq 2y - 2x$ (除非 $x=y$)，故 $\\frac{\\partial M}{\\partial y} \\neq \\frac{\\partial N}{\\partial x}$。\n方程<b>不是正合微分方程</b>。\n\n<b>(C) 存在僅依賴 $x$ 的積分因子 $\\mu(x)$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• 若存在 $\\mu(x)$，則 $\\frac{1}{N}(\\frac{\\partial M}{\\partial y} - \\frac{\\partial N}{\\partial x})$ 必須僅是 $x$ 的函數。\n• 計算：\n\n$$\\frac{\\partial M}{\\partial y} - \\frac{\\partial N}{\\partial x} = (2x - 2y) - (2y - 2x) = 4x - 4y$$\n\n$$\\text{Ratio} = \\frac{4x - 4y}{y^2 + 2xy - x^2}$$\n\n此式顯然含有 $y$ 且無法消去，故不存在僅含 $x$ 的積分因子。\n\n<b>(D) 存在僅依賴 $y$ 的積分因子 $\\mu(y)$</b>\n\n<b>判斷：錯誤 (False)</b>\n\n<b>解析：</b>\n\n• 若存在 $\\mu(y)$，則 $\\frac{1}{M}(\\frac{\\partial N}{\\partial x} - \\frac{\\partial M}{\\partial y})$ 必須僅是 $y$ 的函數。\n• 計算：\n\n$$\\frac{\\partial N}{\\partial x} - \\frac{\\partial M}{\\partial y} = 4y - 4x$$\n\n$$\\text{Ratio} = \\frac{4y - 4x}{x^2 + 2xy - y^2}$$\n\n此式含有 $x$ 且無法消去，故不存在僅含 $y$ 的積分因子。\n\n<b>完整通解推導 (General Solution)</b>\n\n觀察係數 $M, N$ 皆為 2 次齊次多項式 (Homogeneous functions of degree 2)，故可使用<b>齊次微分方程</b>解法。\n\n<b>步驟 1：變數變換</b>\n\n令 $y = ux$，則 $dy = u dx + x du$。代入原方程：\n\n$$(x^2 + 2x(ux) - (ux)^2)dx + ((ux)^2 + 2x(ux) - x^2)(u dx + x du) = 0$$\n\n<b>步驟 2：化簡與分離變數</b>\n\n提出 $x^2$（假設 $x \\neq 0$）：\n\n$$(1 + 2u - u^2)dx + (u^2 + 2u - 1)(u dx + x du) = 0$$\n\n展開並合併 $dx$ 項：\n\n$$[(1 + 2u - u^2) + u(u^2 + 2u - 1)] dx + x(u^2 + 2u - 1) du = 0$$\n\n整理 $dx$ 的係數：\n\n$$1 + 2u - u^2 + u^3 + 2u^2 - u = u^3 + u^2 + u + 1$$\n\n因式分解係數：\n\n$$u^3 + u^2 + u + 1 = u^2(u+1) + 1(u+1) = (u^2+1)(u+1)$$\n\n方程變為：\n\n$$(u^2+1)(u+1) dx + x(u^2 + 2u - 1) du = 0$$\n\n分離變數：\n\n$$\\frac{dx}{x} + \\frac{u^2 + 2u - 1}{(u^2+1)(u+1)} du = 0$$\n\n<b>步驟 3：部分分式積分</b>\n\n對第二項進行部分分式分解：\n\n$$\\frac{u^2 + 2u - 1}{(u^2+1)(u+1)} = \\frac{A}{u+1} + \\frac{Bu+C}{u^2+1}$$\n\n解得 $A = -1, B = 2, C = 0$。即：\n\n$$\\frac{-1}{u+1} + \\frac{2u}{u^2+1}$$\n\n積分：\n\n$$\\int \\frac{dx}{x} - \\int \\frac{du}{u+1} + \\int \\frac{2u}{u^2+1} du = C_1$$\n\n$$\\ln|x| - \\ln|u+1| + \\ln(u^2+1) = C_1$$\n\n利用對數性質合併：\n\n$$\\ln \\left| \\frac{x(u^2+1)}{u+1} \\right| = C_1 \\implies \\frac{x(u^2+1)}{u+1} = C$$\n\n<b>步驟 4：還原變數</b>\n\n將 $u = \\frac{y}{x}$ 代回：\n\n$$\\frac{x((\\frac{y}{x})^2+1)}{\\frac{y}{x}+1} = C$$\n\n分子分母同乘 $x$：\n\n$$\\frac{x(\\frac{y^2+x^2}{x^2})}{\\frac{y+x}{x}} = \\frac{\\frac{x^2+y^2}{x}}{\\frac{x+y}{x}} = \\frac{x^2+y^2}{x+y} = C$$\n\n<b>最終通解</b>：\n\n$$x^2 + y^2 = C(x + y)$$\n\n(此為一組通過原點的圓族)\n\n故選 (A)(B)"
   },
   {
     "id": "112-grad-tcumathc-12",
@@ -326184,7 +326187,7 @@
     "year": 112,
     "subject": "工程數學C（台聯大）",
     "points": 5,
-    "type": "single",
+    "type": "multiple",
     "question": "Continue from Problem 17. Which of the following statements is/are true regarding the solution $x(t)$ to the differential equation?",
     "options": [
       "$x(t)$ is an even function for $|t| \\le \\frac{1}{2}$.",
@@ -326194,7 +326197,10 @@
       "None of the above is true."
     ],
     "answerIndex": 2,
-    "explanation": "<b>詳細計算步驟</b>\n\n<b>步驟 1：分析非齊次項 $g(t)$ 與 $t=0$ 處的行為</b>\n\n(a) <b>確定 $g(t)$ 的支撐區間 (Support)</b>：\n$f(t)$ 在 $t < 1$ 時為 0。\n卷積的性質指出，若 $f(t) = 0$ 當 $t < T_1$，則 $(f*f)(t) = 0$ 當 $t < T_1 + T_1 = 2T_1$。\n在此 $T_1 = 1$，故 $g(t) = 0$ 對於所有 $t < 2$。\n因此，在區間 $t \\in [0, 1]$ 內，方程為<b>齊次方程</b>：\n\n$$t x''(t) - 2x'(t) - t x(t) = 0$$\n\n且特別地，$g(0) = 0$。\n(b) <b>計算 $x'(0)$ (驗證選項 C)</b>：\n將 $t=0$ 代入原微分方程：\n\n$$0 \\cdot x''(0) - 2x'(0) - 0 \\cdot x(0) = g(0)$$\n\n$$-2x'(0) = 0 \\implies x'(0) = 0$$\n\n<b>判定 (C)：正確 (True)</b>。\n\n<b>步驟 2：求解齊次方程 ($0 \\le t \\le 1$)</b>\n\n觀察方程 $t x'' - 2x' - t x = 0$。\n我們可以嘗試級數解或猜測閉形式解。\n\n• <b>猜測解的形式</b>：\n考慮雙曲函數組合。經測試，$x_1(t) = t \\cosh t - \\sinh t$ 為其一解。\n驗證：\n\n$$x_1' = \\cosh t + t \\sinh t - \\cosh t = t \\sinh t$$\n\n$$x_1'' = \\sinh t + t \\cosh t$$\n\n代入方程：\n\n$$t(\\sinh t + t \\cosh t) - 2(t \\sinh t) - t(t \\cosh t - \\sinh t)$$\n\n$$= t \\sinh t + t^2 \\cosh t - 2t \\sinh t - t^2 \\cosh t + t \\sinh t = 0$$\n\n成立。\n• <b>通解與邊界條件</b>：\n另一線性獨立解為 $x_2(t) = t \\sinh t - \\cosh t$。\n通解 $x(t) = c_1 (t \\cosh t - \\sinh t) + c_2 (t \\sinh t - \\cosh t)$。\n代入 $x(0)=0$：\n\n$$c_1(0) + c_2(-1) = 0 \\implies c_2 = 0$$\n\n故 $x(t) = c_1 (t \\cosh t - \\sinh t)$。\n\n代入 $x(1)=1$：\n\n$$c_1 (1 \\cdot \\cosh 1 - \\sinh 1) = 1$$\n\n利用恆等式 $\\cosh 1 - \\sinh 1 = e^{-1}$：\n\n$$c_1 (e^{-1}) = 1 \\implies c_1 = e$$\n• <b>最終解形式 ($0 \\le t \\le 1$)</b>：\n\n$$x(t) = e (t \\cosh t - \\sinh t)$$\n\n<b>步驟 3：驗證其餘選項</b>\n\n<b>驗證 (A)：$x(t)$ 為偶函數 (Even Function)</b>\n\n• 檢查 $h(t) = t \\cosh t - \\sinh t$ 的奇偶性：\n\n$$h(-t) = (-t)\\cosh(-t) - \\sinh(-t) = -t \\cosh t - (-\\sinh t) = -(t \\cosh t - \\sinh t) = -h(t)$$\n• 函數 $x(t)$ 為<b>奇函數 (Odd Function)</b>。\n• <b>判定 (A)：錯誤 (False)</b>。\n\n<b>驗證 (B)：$x(-1) = 1$</b>\n\n• 因 $x(t)$ 為奇函數，且定義域在 $t \\in [-1, 1]$ 間 $g(t)=0$ 仍適用齊次解形式。\n\n$$x(-1) = -x(1) = -1$$\n• <b>判定 (B)：錯誤 (False)</b>。\n\n<b>驗證 (D)：$x'(1) < 2$</b>\n\n• 計算導數值：\n\n$$x'(t) = e (t \\sinh t)$$\n\n$$x'(1) = e (1 \\cdot \\sinh 1) = e \\left( \\frac{e - e^{-1}}{2} \\right) = \\frac{e^2 - 1}{2}$$\n• 估算數值 ($e \\approx 2.718$)：\n\n$$x'(1) \\approx \\frac{(2.718)^2 - 1}{2} \\approx \\frac{7.389 - 1}{2} = \\frac{6.389}{2} \\approx 3.19$$\n• $3.19 \\not< 2$。\n• <b>判定 (D)：錯誤 (False)</b>。\n\n<b>結論</b>\n\n本題正確選項僅有 <b>(C)</b>。\n\n故選 (C)"
+    "explanation": "<b>詳細計算步驟</b>\n\n<b>步驟 1：分析非齊次項 $g(t)$ 與 $t=0$ 處的行為</b>\n\n(a) <b>確定 $g(t)$ 的支撐區間 (Support)</b>：\n$f(t)$ 在 $t < 1$ 時為 0。\n卷積的性質指出，若 $f(t) = 0$ 當 $t < T_1$，則 $(f*f)(t) = 0$ 當 $t < T_1 + T_1 = 2T_1$。\n在此 $T_1 = 1$，故 $g(t) = 0$ 對於所有 $t < 2$。\n因此，在區間 $t \\in [0, 1]$ 內，方程為<b>齊次方程</b>：\n\n$$t x''(t) - 2x'(t) - t x(t) = 0$$\n\n且特別地，$g(0) = 0$。\n(b) <b>計算 $x'(0)$ (驗證選項 C)</b>：\n將 $t=0$ 代入原微分方程：\n\n$$0 \\cdot x''(0) - 2x'(0) - 0 \\cdot x(0) = g(0)$$\n\n$$-2x'(0) = 0 \\implies x'(0) = 0$$\n\n<b>判定 (C)：正確 (True)</b>。\n\n<b>步驟 2：求解齊次方程 ($0 \\le t \\le 1$)</b>\n\n觀察方程 $t x'' - 2x' - t x = 0$。\n我們可以嘗試級數解或猜測閉形式解。\n\n• <b>猜測解的形式</b>：\n考慮雙曲函數組合。經測試，$x_1(t) = t \\cosh t - \\sinh t$ 為其一解。\n驗證：\n\n$$x_1' = \\cosh t + t \\sinh t - \\cosh t = t \\sinh t$$\n\n$$x_1'' = \\sinh t + t \\cosh t$$\n\n代入方程：\n\n$$t(\\sinh t + t \\cosh t) - 2(t \\sinh t) - t(t \\cosh t - \\sinh t)$$\n\n$$= t \\sinh t + t^2 \\cosh t - 2t \\sinh t - t^2 \\cosh t + t \\sinh t = 0$$\n\n成立。\n• <b>通解與邊界條件</b>：\n另一線性獨立解為 $x_2(t) = t \\sinh t - \\cosh t$。\n通解 $x(t) = c_1 (t \\cosh t - \\sinh t) + c_2 (t \\sinh t - \\cosh t)$。\n代入 $x(0)=0$：\n\n$$c_1(0) + c_2(-1) = 0 \\implies c_2 = 0$$\n\n故 $x(t) = c_1 (t \\cosh t - \\sinh t)$。\n\n代入 $x(1)=1$：\n\n$$c_1 (1 \\cdot \\cosh 1 - \\sinh 1) = 1$$\n\n利用恆等式 $\\cosh 1 - \\sinh 1 = e^{-1}$：\n\n$$c_1 (e^{-1}) = 1 \\implies c_1 = e$$\n• <b>最終解形式 ($0 \\le t \\le 1$)</b>：\n\n$$x(t) = e (t \\cosh t - \\sinh t)$$\n\n<b>步驟 3：驗證其餘選項</b>\n\n<b>驗證 (A)：$x(t)$ 為偶函數 (Even Function)</b>\n\n• 檢查 $h(t) = t \\cosh t - \\sinh t$ 的奇偶性：\n\n$$h(-t) = (-t)\\cosh(-t) - \\sinh(-t) = -t \\cosh t - (-\\sinh t) = -(t \\cosh t - \\sinh t) = -h(t)$$\n• 函數 $x(t)$ 為<b>奇函數 (Odd Function)</b>。\n• <b>判定 (A)：錯誤 (False)</b>。\n\n<b>驗證 (B)：$x(-1) = 1$</b>\n\n• 因 $x(t)$ 為奇函數，且定義域在 $t \\in [-1, 1]$ 間 $g(t)=0$ 仍適用齊次解形式。\n\n$$x(-1) = -x(1) = -1$$\n• <b>判定 (B)：錯誤 (False)</b>。\n\n<b>驗證 (D)：$x'(1) < 2$</b>\n\n• 計算導數值：\n\n$$x'(t) = e (t \\sinh t)$$\n\n$$x'(1) = e (1 \\cdot \\sinh 1) = e \\left( \\frac{e - e^{-1}}{2} \\right) = \\frac{e^2 - 1}{2}$$\n• 估算數值 ($e \\approx 2.718$)：\n\n$$x'(1) \\approx \\frac{(2.718)^2 - 1}{2} \\approx \\frac{7.389 - 1}{2} = \\frac{6.389}{2} \\approx 3.19$$\n• $3.19 \\not< 2$。\n• <b>判定 (D)：錯誤 (False)</b>。\n\n<b>結論</b>\n\n本題正確選項僅有 <b>(C)</b>。\n\n故選 (C)",
+    "answerIndices": [
+      2
+    ]
   },
   {
     "id": "112-grad-tcumathc-19",
@@ -326225,7 +326231,7 @@
     "year": 112,
     "subject": "工程數學C（台聯大）",
     "points": 5,
-    "type": "single",
+    "type": "multiple",
     "question": "Continue from Problem 19. Which of the following statements is/are true regarding the values of $d_n$ and $f_n$ in the representation of solution $v(x,t)$?",
     "options": [
       "$f_0 = 0$.",
@@ -326235,7 +326241,10 @@
       "None of the above is true."
     ],
     "answerIndex": 1,
-    "explanation": "延續第 19 題，考慮偏微分方程：\n\n$$\\frac{\\partial}{\\partial t}v(x,t) = -\\frac{\\partial^2}{\\partial x^2}v(x,t)$$\n\n通解形式為：\n\n$$v(x,t) = \\sum_{n=0}^{\\infty} e^{d_n t} [a_n \\cos(f_n x) + b_n \\sin(f_n x)]$$\n\n條件：\n\n(a) 頻率 $f_n$ 滿足 $0 \\le f_0 < f_1 < \\dots$。\n(b) 僅包含係數不全為零的項（即 $|a_n| + |b_n| > 0$）。\n\n判斷下列關於 $d_n$ 與 $f_n$ 的敘述何者正確。\n\n<b>詳細計算步驟</b>\n\n<b>步驟 1：建立 $d_n$ 與 $f_n$ 的關係</b>\n\n將通解中的一般項 $v_n(x,t) = e^{d_n t} \\cos(f_n x)$（或正弦項）代入 PDE：\n\n• 左式 (對 $t$ 微分)：\n\n$$\\frac{\\partial v_n}{\\partial t} = d_n e^{d_n t} \\cos(f_n x)$$\n• 右式 (對 $x$ 兩次微分再變號)：\n\n$$\\frac{\\partial v_n}{\\partial x} = -f_n e^{d_n t} \\sin(f_n x)$$\n\n$$\\frac{\\partial^2 v_n}{\\partial x^2} = -f_n^2 e^{d_n t} \\cos(f_n x)$$\n\n$$-\\frac{\\partial^2 v_n}{\\partial x^2} = -(-f_n^2) e^{d_n t} \\cos(f_n x) = f_n^2 e^{d_n t} \\cos(f_n x)$$\n• 比較係數得關係式：\n\n$$d_n = f_n^2$$\n\n*(註：一般熱傳導方程為 $v_t = v_{xx}$，導致 $d_n = -f_n^2$。但本題方程右邊有負號，使得 $d_n$ 為正值，這代表能量隨時間指數成長，為逆向熱方程)*\n\n<b>步驟 2：確定有效頻率序列 $\\{f_n\\}$</b>\n\n根據週期邊界條件，可能的頻率為整數 $k = 0, 1, 2, \\dots$。\n題目要求僅列出係數非零的頻率。我們需檢查初始函數 $v(x,0)$ 的傅立葉展開。\n\n<b>1. 頻率 $k=0$ (DC 項)：</b>\n前題已算出 $A_0 = 0$。故 $f=0$ 不在序列中。\n\n<b>2. 頻率 $k=1$：</b>\n檢查 $A_1$ (Cosine 係數) 與 $B_1$ (Sine 係數)。\n\n$$A_1 = \\frac{1}{\\pi} \\left[ \\int_{-\\pi}^{0} \\sin(4x)\\cos(x) dx + \\int_{0}^{\\pi} 2\\sin(2x)\\cos(x) dx \\right]$$\n\n計算第二部分積分：\n\n$$2 \\int_0^\\pi (2\\sin x \\cos x) \\cos x dx = 4 \\int_0^\\pi \\sin x \\cos^2 x dx$$\n\n令 $u = \\cos x, du = -\\sin x dx$。\n\n$$= 4 \\int_{1}^{-1} u^2 (-du) = 4 \\int_{-1}^{1} u^2 du = 4 [\\frac{u^3}{3}]_{-1}^{1} = \\frac{8}{3} \\neq 0$$\n\n因為 $A_1 \\neq 0$，故頻率 $k=1$ 存在。這就是序列中的第一項。\n\n$$\\mathbf{f_0 = 1}$$\n\n<b>3. 頻率 $k=2$：</b>\n前題已算出 $B_2 = 1 \\neq 0$。故 $k=2$ 存在。\n\n$$\\mathbf{f_1 = 2}$$\n\n<b>4. 頻率 $k=3$：</b>\n同理可驗證係數非零（函數非正交）。\n\n$$\\mathbf{f_2 = 3}$$\n\n<b>5. 頻率 $k=4$：</b>\n前題已算出 $B_4 = 0.5 \\neq 0$。\n\n$$\\mathbf{f_3 = 4}$$\n\n<b>步驟 3：驗證選項</b>\n\n<b>(A) $f_0 = 0$</b>\n\n• 解析：直流項係數 $A_0 = 0$，故 $f=0$ 被排除。序列從 $f_0=1$ 開始。\n• <b>判定：錯誤 (False)</b>。\n\n<b>(B) $f_1 = 2$</b>\n\n• 解析：序列順序為 $f_0=1, f_1=2, f_2=3, \\dots$。\n• 第二項頻率確實為 2。\n• <b>判定：正確 (True)</b>。\n\n<b>(C) $d_2 = -9$</b>\n\n• 解析：對應 $n=2$ 的頻率為 $f_2 = 3$。\n• 根據關係式 $d_n = f_n^2$：\n\n$$d_2 = (3)^2 = 9$$\n• 選項給出 $-9$（若是標準熱方程則正確，但此題不是）。\n• <b>判定：錯誤 (False)</b>。\n\n<b>(D) $d_3 = 25$</b>\n\n• 解析：對應 $n=3$ 的頻率為 $f_3 = 4$。\n• 計算 $d_3$：\n\n$$d_3 = (4)^2 = 16$$\n• 選項給出 $25$（對應頻率 5）。\n• <b>判定：錯誤 (False)</b>。\n\n<b>結論</b>\n\n本題正確選項僅有 <b>(B)</b>。\n\n故選 (B)"
+    "explanation": "延續第 19 題，考慮偏微分方程：\n\n$$\\frac{\\partial}{\\partial t}v(x,t) = -\\frac{\\partial^2}{\\partial x^2}v(x,t)$$\n\n通解形式為：\n\n$$v(x,t) = \\sum_{n=0}^{\\infty} e^{d_n t} [a_n \\cos(f_n x) + b_n \\sin(f_n x)]$$\n\n條件：\n\n(a) 頻率 $f_n$ 滿足 $0 \\le f_0 < f_1 < \\dots$。\n(b) 僅包含係數不全為零的項（即 $|a_n| + |b_n| > 0$）。\n\n判斷下列關於 $d_n$ 與 $f_n$ 的敘述何者正確。\n\n<b>詳細計算步驟</b>\n\n<b>步驟 1：建立 $d_n$ 與 $f_n$ 的關係</b>\n\n將通解中的一般項 $v_n(x,t) = e^{d_n t} \\cos(f_n x)$（或正弦項）代入 PDE：\n\n• 左式 (對 $t$ 微分)：\n\n$$\\frac{\\partial v_n}{\\partial t} = d_n e^{d_n t} \\cos(f_n x)$$\n• 右式 (對 $x$ 兩次微分再變號)：\n\n$$\\frac{\\partial v_n}{\\partial x} = -f_n e^{d_n t} \\sin(f_n x)$$\n\n$$\\frac{\\partial^2 v_n}{\\partial x^2} = -f_n^2 e^{d_n t} \\cos(f_n x)$$\n\n$$-\\frac{\\partial^2 v_n}{\\partial x^2} = -(-f_n^2) e^{d_n t} \\cos(f_n x) = f_n^2 e^{d_n t} \\cos(f_n x)$$\n• 比較係數得關係式：\n\n$$d_n = f_n^2$$\n\n*(註：一般熱傳導方程為 $v_t = v_{xx}$，導致 $d_n = -f_n^2$。但本題方程右邊有負號，使得 $d_n$ 為正值，這代表能量隨時間指數成長，為逆向熱方程)*\n\n<b>步驟 2：確定有效頻率序列 $\\{f_n\\}$</b>\n\n根據週期邊界條件，可能的頻率為整數 $k = 0, 1, 2, \\dots$。\n題目要求僅列出係數非零的頻率。我們需檢查初始函數 $v(x,0)$ 的傅立葉展開。\n\n<b>1. 頻率 $k=0$ (DC 項)：</b>\n前題已算出 $A_0 = 0$。故 $f=0$ 不在序列中。\n\n<b>2. 頻率 $k=1$：</b>\n檢查 $A_1$ (Cosine 係數) 與 $B_1$ (Sine 係數)。\n\n$$A_1 = \\frac{1}{\\pi} \\left[ \\int_{-\\pi}^{0} \\sin(4x)\\cos(x) dx + \\int_{0}^{\\pi} 2\\sin(2x)\\cos(x) dx \\right]$$\n\n計算第二部分積分：\n\n$$2 \\int_0^\\pi (2\\sin x \\cos x) \\cos x dx = 4 \\int_0^\\pi \\sin x \\cos^2 x dx$$\n\n令 $u = \\cos x, du = -\\sin x dx$。\n\n$$= 4 \\int_{1}^{-1} u^2 (-du) = 4 \\int_{-1}^{1} u^2 du = 4 [\\frac{u^3}{3}]_{-1}^{1} = \\frac{8}{3} \\neq 0$$\n\n因為 $A_1 \\neq 0$，故頻率 $k=1$ 存在。這就是序列中的第一項。\n\n$$\\mathbf{f_0 = 1}$$\n\n<b>3. 頻率 $k=2$：</b>\n前題已算出 $B_2 = 1 \\neq 0$。故 $k=2$ 存在。\n\n$$\\mathbf{f_1 = 2}$$\n\n<b>4. 頻率 $k=3$：</b>\n同理可驗證係數非零（函數非正交）。\n\n$$\\mathbf{f_2 = 3}$$\n\n<b>5. 頻率 $k=4$：</b>\n前題已算出 $B_4 = 0.5 \\neq 0$。\n\n$$\\mathbf{f_3 = 4}$$\n\n<b>步驟 3：驗證選項</b>\n\n<b>(A) $f_0 = 0$</b>\n\n• 解析：直流項係數 $A_0 = 0$，故 $f=0$ 被排除。序列從 $f_0=1$ 開始。\n• <b>判定：錯誤 (False)</b>。\n\n<b>(B) $f_1 = 2$</b>\n\n• 解析：序列順序為 $f_0=1, f_1=2, f_2=3, \\dots$。\n• 第二項頻率確實為 2。\n• <b>判定：正確 (True)</b>。\n\n<b>(C) $d_2 = -9$</b>\n\n• 解析：對應 $n=2$ 的頻率為 $f_2 = 3$。\n• 根據關係式 $d_n = f_n^2$：\n\n$$d_2 = (3)^2 = 9$$\n• 選項給出 $-9$（若是標準熱方程則正確，但此題不是）。\n• <b>判定：錯誤 (False)</b>。\n\n<b>(D) $d_3 = 25$</b>\n\n• 解析：對應 $n=3$ 的頻率為 $f_3 = 4$。\n• 計算 $d_3$：\n\n$$d_3 = (4)^2 = 16$$\n• 選項給出 $25$（對應頻率 5）。\n• <b>判定：錯誤 (False)</b>。\n\n<b>結論</b>\n\n本題正確選項僅有 <b>(B)</b>。\n\n故選 (B)",
+    "answerIndices": [
+      1
+    ]
   },
   {
     "id": "113-grad-nckuee-01",
@@ -326320,7 +326329,7 @@
     "subject": "電子學（成大）",
     "points": 20,
     "type": "fill",
-    "question": "Figs. 5(a) and (b) show two types of oscillators, and the configuration in Fig. 5(b) is the most commonly used configuration nowadays. Please answer the following questions. (20%)\n\n(a) <b>Describe the Barkhausen criterion. (4%)</b>\n(b) <b>Draw the small signal model and derive the loop gain of Fig. 5(a). (6%)</b>\n(c) <b>According to the results in (b), prove that the oscillation frequency $\\omega_0 = \\frac{1}{\\sqrt{L \\frac{C_1 C_2}{C_1 + C_2}}}$. (4%)</b>",
+    "question": "Figs. 5(a) and (b) show two types of oscillators, and the configuration in Fig. 5(b) is the most commonly used configuration nowadays. Please answer the following questions. (20%)\n\n(a) Describe the Barkhausen criterion. (4%)\n(b) Draw the small signal model and derive the loop gain of Fig. 5(a). (6%)\n(c) According to the results in (b), prove that the oscillation frequency $\\omega_0 = \\frac{1}{\\sqrt{L \\frac{C_1 C_2}{C_1 + C_2}}}$. (4%)\n(d) What is the role of inverter with feedback resistor $R_F$ in Fig. 5(b)? (6%)",
     "options": [],
     "blanks": [
       "見詳解"
@@ -326796,7 +326805,7 @@
     "subject": "工程數學C（台聯大）",
     "points": 5,
     "type": "multiple",
-    "question": "1. Consider the matrix:\n\n$$\\begin{bmatrix}\n3 & 1 & 2 & 4 & 5 \\\\\n2 & 1 & 3 & 4 & 6 \\\\\n4 & 7 & 8 & -1 & -2\n\\end{bmatrix}$$\n\nwhich has reduced row echelon form of the following\n\n$$\\begin{bmatrix}\n1 & 0 & 0 & x & y \\\\\n0 & 1 & 0 & z & w \\\\\n0 & 0 & 1 & u & \\frac{54}{23}\n\\end{bmatrix}$$\n\nWhich of the following statements is/are true?",
+    "question": "Consider the matrix:\n\n$$\\begin{bmatrix}\n3 & 1 & 2 & 4 & 5 \\\\\n2 & 1 & 3 & 4 & 6 \\\\\n4 & 7 & 8 & -1 & -2\n\\end{bmatrix}$$\n\nwhich has reduced row echelon form of the following\n\n$$\\begin{bmatrix}\n1 & 0 & 0 & x & y \\\\\n0 & 1 & 0 & z & w \\\\\n0 & 0 & 1 & u & \\frac{54}{23}\n\\end{bmatrix}$$\n\nWhich of the following statements is/are true?",
     "options": [
       "$x = \\frac{29}{23}$",
       "$y = -\\frac{31}{23}$",
@@ -326816,8 +326825,8 @@
     "year": 113,
     "subject": "工程數學C（台聯大）",
     "points": 5,
-    "type": "single",
-    "question": "<b>2. Let</b>\n\n$$A = \\frac{1}{8}\n\\begin{bmatrix}\n\\sqrt{3} & 1 \\\\\n-1 & \\sqrt{3}\n\\end{bmatrix}$$\n\nand\n\n$$(A^{-1})^{10} =\n\\begin{bmatrix}\nx & y \\\\\nz & w\n\\end{bmatrix}.$$\n\nWhich of the following statements is/are true?",
+    "type": "multiple",
+    "question": "Let\n\n$$A = \\frac{1}{8}\n\\begin{bmatrix}\n\\sqrt{3} & 1 \\\\\n-1 & \\sqrt{3}\n\\end{bmatrix}$$\n\nand\n\n$$(A^{-1})^{10} =\n\\begin{bmatrix}\nx & y \\\\\nz & w\n\\end{bmatrix}.$$\n\nWhich of the following statements is/are true?",
     "options": [
       "$x = 524288$.",
       "$y = 524288$.",
@@ -326826,7 +326835,10 @@
       "None of the above is true."
     ],
     "answerIndex": 0,
-    "explanation": "<b>1. 矩陣分解 (提取旋轉結構)</b>\n將 $A$ 改寫為純量與旋轉矩陣 $R(\\theta)$ 的乘積：\n\n$$A = \\frac{1}{8} \\begin{bmatrix} \\sqrt{3} & 1 \\\\ -1 & \\sqrt{3} \\end{bmatrix}\n= \\underbrace{\\frac{2}{8}}_{\\text{提出係數}} \\begin{bmatrix} \\frac{\\sqrt{3}}{2} & \\frac{1}{2} \\\\ -\\frac{1}{2} & \\frac{\\sqrt{3}}{2} \\end{bmatrix}\n= \\frac{1}{4} \\underbrace{\\begin{bmatrix} \\cos(-\\frac{\\pi}{6}) & -\\sin(-\\frac{\\pi}{6}) \\\\ \\sin(-\\frac{\\pi}{6}) & \\cos(-\\frac{\\pi}{6}) \\end{bmatrix}}_{R(-\\frac{\\pi}{6})}$$\n\n<b>2. 計算反矩陣 $A^{-1}$ 與其 10 次方</b>\n利用性質 $(c \\cdot R(\\theta))^{-1} = c^{-1} \\cdot R(-\\theta)$：\n\n$$A^{-1} = \\left( \\frac{1}{4} \\right)^{-1} R\\left( -(-\\frac{\\pi}{6}) \\right) = 4 R\\left( \\frac{\\pi}{6} \\right)$$\n\n利用棣美弗定理推廣 $R(\\theta)^n = R(n\\theta)$：\n\n$$\\begin{aligned}(A^{-1})^{10} &= 4^{10} \\cdot R\\left( 10 \\times \\frac{\\pi}{6} \\right) \\\\\n&= 4^{10} \\cdot R\\left( \\frac{5\\pi}{3} \\right) \\quad \\left( \\text{註：} \\frac{5\\pi}{3} = 300^\\circ \\equiv -60^\\circ = -\\frac{\\pi}{3} \\right) \\\\\n&= (2^2)^{10} \\cdot R\\left( -\\frac{\\pi}{3} \\right) \\\\\n&= 2^{20} \\begin{bmatrix} \\cos(-60^\\circ) & -\\sin(-60^\\circ) \\\\ \\sin(-60^\\circ) & \\cos(-60^\\circ) \\end{bmatrix}\\end{aligned}$$\n\n<b>3. 數值計算與對照</b>\n已知 $2^{10} = 1024$，則 $2^{20} = 1024 \\times 1024 = 1,048,576$。\n\n$$\\begin{aligned}\\begin{bmatrix} x & y \\\\ z & w \\end{bmatrix}\n&= 1048576 \\begin{bmatrix} \\frac{1}{2} & \\frac{\\sqrt{3}}{2} \\\\ -\\frac{\\sqrt{3}}{2} & \\frac{1}{2} \\end{bmatrix} \\\\\n&= \\begin{bmatrix} 1048576 \\times 0.5 & 1048576 \\times \\frac{\\sqrt{3}}{2} \\\\ 1048576 \\times (-\\frac{\\sqrt{3}}{2}) & 1048576 \\times 0.5 \\end{bmatrix} \\\\\n&= \\begin{bmatrix} \\mathbf{524288} & 524288\\sqrt{3} \\\\ -524288\\sqrt{3} & \\mathbf{524288} \\end{bmatrix}\\end{aligned}$$\n\n<b>檢查選項：</b>\n(A) $x = 524288$ (吻合)\n<b>答案：(A)</b>\n\n故選 (A)"
+    "explanation": "<b>1. 矩陣分解 (提取旋轉結構)</b>\n將 $A$ 改寫為純量與旋轉矩陣 $R(\\theta)$ 的乘積：\n\n$$A = \\frac{1}{8} \\begin{bmatrix} \\sqrt{3} & 1 \\\\ -1 & \\sqrt{3} \\end{bmatrix}\n= \\underbrace{\\frac{2}{8}}_{\\text{提出係數}} \\begin{bmatrix} \\frac{\\sqrt{3}}{2} & \\frac{1}{2} \\\\ -\\frac{1}{2} & \\frac{\\sqrt{3}}{2} \\end{bmatrix}\n= \\frac{1}{4} \\underbrace{\\begin{bmatrix} \\cos(-\\frac{\\pi}{6}) & -\\sin(-\\frac{\\pi}{6}) \\\\ \\sin(-\\frac{\\pi}{6}) & \\cos(-\\frac{\\pi}{6}) \\end{bmatrix}}_{R(-\\frac{\\pi}{6})}$$\n\n<b>2. 計算反矩陣 $A^{-1}$ 與其 10 次方</b>\n利用性質 $(c \\cdot R(\\theta))^{-1} = c^{-1} \\cdot R(-\\theta)$：\n\n$$A^{-1} = \\left( \\frac{1}{4} \\right)^{-1} R\\left( -(-\\frac{\\pi}{6}) \\right) = 4 R\\left( \\frac{\\pi}{6} \\right)$$\n\n利用棣美弗定理推廣 $R(\\theta)^n = R(n\\theta)$：\n\n$$\\begin{aligned}(A^{-1})^{10} &= 4^{10} \\cdot R\\left( 10 \\times \\frac{\\pi}{6} \\right) \\\\\n&= 4^{10} \\cdot R\\left( \\frac{5\\pi}{3} \\right) \\quad \\left( \\text{註：} \\frac{5\\pi}{3} = 300^\\circ \\equiv -60^\\circ = -\\frac{\\pi}{3} \\right) \\\\\n&= (2^2)^{10} \\cdot R\\left( -\\frac{\\pi}{3} \\right) \\\\\n&= 2^{20} \\begin{bmatrix} \\cos(-60^\\circ) & -\\sin(-60^\\circ) \\\\ \\sin(-60^\\circ) & \\cos(-60^\\circ) \\end{bmatrix}\\end{aligned}$$\n\n<b>3. 數值計算與對照</b>\n已知 $2^{10} = 1024$，則 $2^{20} = 1024 \\times 1024 = 1,048,576$。\n\n$$\\begin{aligned}\\begin{bmatrix} x & y \\\\ z & w \\end{bmatrix}\n&= 1048576 \\begin{bmatrix} \\frac{1}{2} & \\frac{\\sqrt{3}}{2} \\\\ -\\frac{\\sqrt{3}}{2} & \\frac{1}{2} \\end{bmatrix} \\\\\n&= \\begin{bmatrix} 1048576 \\times 0.5 & 1048576 \\times \\frac{\\sqrt{3}}{2} \\\\ 1048576 \\times (-\\frac{\\sqrt{3}}{2}) & 1048576 \\times 0.5 \\end{bmatrix} \\\\\n&= \\begin{bmatrix} \\mathbf{524288} & 524288\\sqrt{3} \\\\ -524288\\sqrt{3} & \\mathbf{524288} \\end{bmatrix}\\end{aligned}$$\n\n<b>檢查選項：</b>\n(A) $x = 524288$ (吻合)\n<b>答案：(A)</b>\n\n故選 (A)",
+    "answerIndices": [
+      0
+    ]
   },
   {
     "id": "113-grad-tcumathc-03",
@@ -326835,7 +326847,7 @@
     "subject": "工程數學C（台聯大）",
     "points": 5,
     "type": "multiple",
-    "question": "<b>3. Given the matrix A below</b>\n\n$$\\mathbf{A} =\n\\begin{bmatrix}\n1 & 2 & -3 & 2 \\\\\n0 & -1 & -1 & 3 \\\\\n1 & 4 & -1 & -2\n\\end{bmatrix},$$\n\n<b>which of the following statements is/are true?</b>",
+    "question": "Given the matrix A below\n\n$$\\mathbf{A} =\n\\begin{bmatrix}\n1 & 2 & -3 & 2 \\\\\n0 & -1 & -1 & 3 \\\\\n1 & 4 & -1 & -2\n\\end{bmatrix},$$\n\nwhich of the following statements is/are true?",
     "options": [
       "$\\dim(\\text{col}(\\mathbf{A})) = 3$.",
       "$\\dim(\\text{row}(\\mathbf{A})) = 2$.",
@@ -326856,7 +326868,7 @@
     "subject": "工程數學C（台聯大）",
     "points": 5,
     "type": "multiple",
-    "question": "<b>4. Suppose $\\mathcal{T}: \\mathbb{R}^3 \\to \\mathbb{R}^2$ is a linear transformation such that</b>\n\n$$\\mathcal{T}\\left(\\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}\\right) = \\begin{bmatrix} 4 \\\\ 8 \\end{bmatrix}, \\quad\n\\mathcal{T}\\left(\\begin{bmatrix} 1 \\\\ 0 \\\\ 1 \\end{bmatrix}\\right) = \\begin{bmatrix} 3 \\\\ 6 \\end{bmatrix}, \\quad\n\\mathcal{T}\\left(\\begin{bmatrix} 2 \\\\ 1 \\\\ 1 \\end{bmatrix}\\right) = \\begin{bmatrix} 5 \\\\ 10 \\end{bmatrix}.$$\n\nNow if for any $[x_1, x_2, x_3]^T \\in \\mathbb{R}^3$\n\n$$\\mathcal{T}\\left(\\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix}\\right) = \\begin{bmatrix} a \\\\ b \\end{bmatrix},$$\n\nthen which of the following statements is/are true?",
+    "question": "Suppose $\\mathcal{T}: \\mathbb{R}^3 \\to \\mathbb{R}^2$ is a linear transformation such that\n\n$$\\mathcal{T}\\left(\\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}\\right) = \\begin{bmatrix} 4 \\\\ 8 \\end{bmatrix}, \\quad\n\\mathcal{T}\\left(\\begin{bmatrix} 1 \\\\ 0 \\\\ 1 \\end{bmatrix}\\right) = \\begin{bmatrix} 3 \\\\ 6 \\end{bmatrix}, \\quad\n\\mathcal{T}\\left(\\begin{bmatrix} 2 \\\\ 1 \\\\ 1 \\end{bmatrix}\\right) = \\begin{bmatrix} 5 \\\\ 10 \\end{bmatrix}.$$\n\nNow if for any $[x_1, x_2, x_3]^T \\in \\mathbb{R}^3$\n\n$$\\mathcal{T}\\left(\\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix}\\right) = \\begin{bmatrix} a \\\\ b \\end{bmatrix},$$\n\nthen which of the following statements is/are true?",
     "options": [
       "$a + b = 3x_1 + 3x_2 + 6x_3$.",
       "$a - 2b = -3x_1 + 3x_2 - 6x_3$.",
@@ -326918,7 +326930,7 @@
     "year": 113,
     "subject": "工程數學C（台聯大）",
     "points": 5,
-    "type": "single",
+    "type": "multiple",
     "question": "For the square matrix\n\n$$\\mathbf{A} = \\begin{bmatrix} 1 & -1 \\\\ 0 & -1 \\\\ 1 & 0 \\end{bmatrix} \\begin{bmatrix} 1 & 1 & -1 \\\\ 0 & 0 & 1 \\end{bmatrix} + \\begin{bmatrix} 1 \\\\ -2 \\\\ 3 \\end{bmatrix} \\begin{bmatrix} 2 & 2 & 0 \\end{bmatrix},$$\n\nwhich of the following statements is/are true?",
     "options": [
       "$\\text{rank}(\\mathbf{A}) = 3$.",
@@ -326928,7 +326940,10 @@
       "None of the above is true."
     ],
     "answerIndex": 3,
-    "explanation": "<b>1. 計算矩陣 $\\mathbf{A}$ (Matrix Calculation)</b>\n\n$$\\begin{aligned}\\text{Term 1} &= \\begin{bmatrix} 1 & -1 \\\\ 0 & -1 \\\\ 1 & 0 \\end{bmatrix} \\begin{bmatrix} 1 & 1 & -1 \\\\ 0 & 0 & 1 \\end{bmatrix}\n= \\begin{bmatrix} 1 & 1 & -2 \\\\ 0 & 0 & -1 \\\\ 1 & 1 & -1 \\end{bmatrix} \\\\\n\\text{Term 2} &= \\begin{bmatrix} 1 \\\\ -2 \\\\ 3 \\end{bmatrix} \\begin{bmatrix} 2 & 2 & 0 \\end{bmatrix}\n= \\begin{bmatrix} 2 & 2 & 0 \\\\ -4 & -4 & 0 \\\\ 6 & 6 & 0 \\end{bmatrix} \\\\\n\\mathbf{A} &= \\text{Term 1} + \\text{Term 2}\n= \\begin{bmatrix} 1+2 & 1+2 & -2+0 \\\\ 0-4 & 0-4 & -1+0 \\\\ 1+6 & 1+6 & -1+0 \\end{bmatrix}\n= \\begin{bmatrix} \\mathbf{3} & \\mathbf{3} & -2 \\\\ \\mathbf{-4} & \\mathbf{-4} & -1 \\\\ \\mathbf{7} & \\mathbf{7} & -1 \\end{bmatrix}\\end{aligned}$$\n\n<b>2. 矩陣性質分析 (Structure Analysis)</b>\n觀察 $\\mathbf{A}$ 的行向量 (Column Vectors) $C_1, C_2, C_3$：\n\n$$C_1 = \\begin{bmatrix} 3 \\\\ -4 \\\\ 7 \\end{bmatrix}, \\quad C_2 = \\begin{bmatrix} 3 \\\\ -4 \\\\ 7 \\end{bmatrix} \\implies C_1 = C_2$$\n\n• <b>線性相依：</b> 行向量非線性獨立 $\\implies \\det(\\mathbf{A}) = 0$。\n• <b>秩 (Rank)：</b> $\\text{rank}(\\mathbf{A}) < 3$ (因為只有 2 個獨立行)。\n\n<b>3. 選項驗證 (Verification)</b>\n\n(A) $\\text{rank}(\\mathbf{A}) \\le 2 \\neq 3$ $\\times$ (錯誤)\n(B) $\\det(\\mathbf{A}\\mathbf{A}^T) = \\det(\\mathbf{A})\\det(\\mathbf{A}^T) = 0 \\cdot 0 = 0 \\neq -2$ $\\times$ (錯誤)\n(C) $\\text{rank}(\\mathbf{A}^T\\mathbf{A}) = \\text{rank}(\\mathbf{A}) < 3$，矩陣不可逆 (Singular)。\n系統僅對特定的 $\\underline{b}$ 有解，並非對所有 $\\underline{b}$ 皆相容。 $\\times$ (錯誤)\n(D) <b>建構零空間向量：</b>\n由 $C_1 = C_2$ 可知 $1 \\cdot C_1 - 1 \\cdot C_2 + 0 \\cdot C_3 = \\mathbf{0}$。\n\n$$\\text{取 } \\underline{v} = \\begin{bmatrix} 1 \\\\ -1 \\\\ 0 \\end{bmatrix} \\implies \\mathbf{A}\\underline{v} = \\mathbf{0}$$\n\n<b>正規化 (Normalize) 得到 $\\underline{e}$：</b>\n\n$$\\underline{e} = \\frac{\\underline{v}}{\\|\\underline{v}\\|} = \\frac{1}{\\sqrt{1^2+(-1)^2}} \\begin{bmatrix} 1 \\\\ -1 \\\\ 0 \\end{bmatrix} = \\begin{bmatrix} 1/\\sqrt{2} \\\\ -1/\\sqrt{2} \\\\ 0 \\end{bmatrix}$$\n\n<b>驗證特徵值條件：</b>\n\n$$\\mathbf{A}\\underline{e} = \\mathbf{0} \\implies (\\mathbf{A}^T\\mathbf{A})\\underline{e} = \\mathbf{A}^T(\\mathbf{A}\\underline{e}) = \\mathbf{A}^T(\\mathbf{0}) = \\mathbf{0} = 0 \\cdot \\underline{e}$$\n\n故 $\\underline{e}$ 為 $\\mathbf{A}^T\\mathbf{A}$ 對應特徵值 $0$ 的單位特徵向量。 ✓ (正確)\n\n<b>答案：(D)</b>\n\n故選 (D)"
+    "explanation": "<b>1. 計算矩陣 $\\mathbf{A}$ (Matrix Calculation)</b>\n\n$$\\begin{aligned}\\text{Term 1} &= \\begin{bmatrix} 1 & -1 \\\\ 0 & -1 \\\\ 1 & 0 \\end{bmatrix} \\begin{bmatrix} 1 & 1 & -1 \\\\ 0 & 0 & 1 \\end{bmatrix}\n= \\begin{bmatrix} 1 & 1 & -2 \\\\ 0 & 0 & -1 \\\\ 1 & 1 & -1 \\end{bmatrix} \\\\\n\\text{Term 2} &= \\begin{bmatrix} 1 \\\\ -2 \\\\ 3 \\end{bmatrix} \\begin{bmatrix} 2 & 2 & 0 \\end{bmatrix}\n= \\begin{bmatrix} 2 & 2 & 0 \\\\ -4 & -4 & 0 \\\\ 6 & 6 & 0 \\end{bmatrix} \\\\\n\\mathbf{A} &= \\text{Term 1} + \\text{Term 2}\n= \\begin{bmatrix} 1+2 & 1+2 & -2+0 \\\\ 0-4 & 0-4 & -1+0 \\\\ 1+6 & 1+6 & -1+0 \\end{bmatrix}\n= \\begin{bmatrix} \\mathbf{3} & \\mathbf{3} & -2 \\\\ \\mathbf{-4} & \\mathbf{-4} & -1 \\\\ \\mathbf{7} & \\mathbf{7} & -1 \\end{bmatrix}\\end{aligned}$$\n\n<b>2. 矩陣性質分析 (Structure Analysis)</b>\n觀察 $\\mathbf{A}$ 的行向量 (Column Vectors) $C_1, C_2, C_3$：\n\n$$C_1 = \\begin{bmatrix} 3 \\\\ -4 \\\\ 7 \\end{bmatrix}, \\quad C_2 = \\begin{bmatrix} 3 \\\\ -4 \\\\ 7 \\end{bmatrix} \\implies C_1 = C_2$$\n\n• <b>線性相依：</b> 行向量非線性獨立 $\\implies \\det(\\mathbf{A}) = 0$。\n• <b>秩 (Rank)：</b> $\\text{rank}(\\mathbf{A}) < 3$ (因為只有 2 個獨立行)。\n\n<b>3. 選項驗證 (Verification)</b>\n\n(A) $\\text{rank}(\\mathbf{A}) \\le 2 \\neq 3$ $\\times$ (錯誤)\n(B) $\\det(\\mathbf{A}\\mathbf{A}^T) = \\det(\\mathbf{A})\\det(\\mathbf{A}^T) = 0 \\cdot 0 = 0 \\neq -2$ $\\times$ (錯誤)\n(C) $\\text{rank}(\\mathbf{A}^T\\mathbf{A}) = \\text{rank}(\\mathbf{A}) < 3$，矩陣不可逆 (Singular)。\n系統僅對特定的 $\\underline{b}$ 有解，並非對所有 $\\underline{b}$ 皆相容。 $\\times$ (錯誤)\n(D) <b>建構零空間向量：</b>\n由 $C_1 = C_2$ 可知 $1 \\cdot C_1 - 1 \\cdot C_2 + 0 \\cdot C_3 = \\mathbf{0}$。\n\n$$\\text{取 } \\underline{v} = \\begin{bmatrix} 1 \\\\ -1 \\\\ 0 \\end{bmatrix} \\implies \\mathbf{A}\\underline{v} = \\mathbf{0}$$\n\n<b>正規化 (Normalize) 得到 $\\underline{e}$：</b>\n\n$$\\underline{e} = \\frac{\\underline{v}}{\\|\\underline{v}\\|} = \\frac{1}{\\sqrt{1^2+(-1)^2}} \\begin{bmatrix} 1 \\\\ -1 \\\\ 0 \\end{bmatrix} = \\begin{bmatrix} 1/\\sqrt{2} \\\\ -1/\\sqrt{2} \\\\ 0 \\end{bmatrix}$$\n\n<b>驗證特徵值條件：</b>\n\n$$\\mathbf{A}\\underline{e} = \\mathbf{0} \\implies (\\mathbf{A}^T\\mathbf{A})\\underline{e} = \\mathbf{A}^T(\\mathbf{A}\\underline{e}) = \\mathbf{A}^T(\\mathbf{0}) = \\mathbf{0} = 0 \\cdot \\underline{e}$$\n\n故 $\\underline{e}$ 為 $\\mathbf{A}^T\\mathbf{A}$ 對應特徵值 $0$ 的單位特徵向量。 ✓ (正確)\n\n<b>答案：(D)</b>\n\n故選 (D)",
+    "answerIndices": [
+      3
+    ]
   },
   {
     "id": "113-grad-tcumathc-08",
@@ -326936,7 +326951,7 @@
     "year": 113,
     "subject": "工程數學C（台聯大）",
     "points": 5,
-    "type": "single",
+    "type": "multiple",
     "question": "A symmetric positive-definite matrix $\\mathbf{A} = [a_{i,j}] \\in \\mathbb{R}^{3 \\times 3}$ has eigenvalues $1, 1, 3$. Which of the following statements is/are true?",
     "options": [
       "The maximum of the quadratic form $\\underline{x}^T \\mathbf{A} \\underline{x}$ over all $\\underline{x} \\in \\mathbb{R}^3$ subject to $\\|\\underline{x}\\| = 1$ is $6$.",
@@ -326946,7 +326961,10 @@
       "None of the above is true."
     ],
     "answerIndex": 4,
-    "explanation": "<b>已知條件：</b>\n矩陣 $\\mathbf{A}$ 為對稱正定 (Symmetric Positive Definite)，特徵值 (Eigenvalues) 為 $\\lambda_1=1, \\lambda_2=1, \\lambda_3=3$。\n\n<b>選項驗證：</b>\n\n(A) <b>錯誤</b>。\n二次形式極值定理 (Rayleigh Quotient)：\n\n$$\\max_{\\|\\underline{x}\\|=1} \\underline{x}^T \\mathbf{A} \\underline{x} = \\lambda_{\\max}(\\mathbf{A})$$\n\n計算：$\\lambda_{\\max} = 3 \\neq 6$。\n(B) <b>錯誤</b>。\n正定矩陣性質：\n\n$$\\mathbf{A} \\succ 0 \\implies \\forall i, \\ a_{i,i} > 0$$\n\n推導：$\\prod a_{i,i} = (\\text{正數}) \\times (\\text{正數}) \\times (\\text{正數}) > 0$。\n不可能為負值。\n(C) <b>錯誤</b>。\n令 $\\mathbf{M} = \\mathbf{A} - \\mathbf{I}$。其特徵值為 $\\mu_i = \\lambda_i(\\mathbf{A}) - 1$。\n\n$$\\mu_1 = 1 - 1 = 0, \\quad \\mu_2 = 1 - 1 = 0, \\quad \\mu_3 = 3 - 1 = 2$$\n\n由於 $\\mathbf{A}$ 對稱 $\\implies \\mathbf{M}$ 對稱 $\\implies$ 可對角化 (幾何重數 = 代數重數)。\n\n$$\\text{Nullity}(\\mathbf{M}) = \\text{幾何重數}(\\mu=0) = \\text{代數重數}(\\mu=0) = \\mathbf{2} \\neq 1$$\n(D) <b>錯誤</b>。\n相似性 (Similarity) 條件：兩矩陣相似 $\\iff$ 兩者有相同的 Jordan Form。\n\n• $\\mathbf{A}$ 對稱 $\\implies$ 可對角化，$\\mathbf{A} \\sim \\text{diag}(1, 1, 3)$。\n• <b>反例：</b> 取 $\\mathbf{B}$ 為具有 Jordan Block 的非對稱矩陣：\n\n$$\\mathbf{B} = \\begin{bmatrix} 1 & 1 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 3 \\end{bmatrix}$$\n\n$\\mathbf{B}$ 的特徵值雖為 $1, 1, 3$，但不可對角化 (幾何重數為 1)。\n• <b>結論：</b> $\\mathbf{B} \\not\\sim \\mathbf{A}$。\n(E) <b>正確</b>。\n上述 (A), (B), (C), (D) 皆為假。\n\n<b>答案：(E)</b>\n\n故選 (E)"
+    "explanation": "<b>已知條件：</b>\n矩陣 $\\mathbf{A}$ 為對稱正定 (Symmetric Positive Definite)，特徵值 (Eigenvalues) 為 $\\lambda_1=1, \\lambda_2=1, \\lambda_3=3$。\n\n<b>選項驗證：</b>\n\n(A) <b>錯誤</b>。\n二次形式極值定理 (Rayleigh Quotient)：\n\n$$\\max_{\\|\\underline{x}\\|=1} \\underline{x}^T \\mathbf{A} \\underline{x} = \\lambda_{\\max}(\\mathbf{A})$$\n\n計算：$\\lambda_{\\max} = 3 \\neq 6$。\n(B) <b>錯誤</b>。\n正定矩陣性質：\n\n$$\\mathbf{A} \\succ 0 \\implies \\forall i, \\ a_{i,i} > 0$$\n\n推導：$\\prod a_{i,i} = (\\text{正數}) \\times (\\text{正數}) \\times (\\text{正數}) > 0$。\n不可能為負值。\n(C) <b>錯誤</b>。\n令 $\\mathbf{M} = \\mathbf{A} - \\mathbf{I}$。其特徵值為 $\\mu_i = \\lambda_i(\\mathbf{A}) - 1$。\n\n$$\\mu_1 = 1 - 1 = 0, \\quad \\mu_2 = 1 - 1 = 0, \\quad \\mu_3 = 3 - 1 = 2$$\n\n由於 $\\mathbf{A}$ 對稱 $\\implies \\mathbf{M}$ 對稱 $\\implies$ 可對角化 (幾何重數 = 代數重數)。\n\n$$\\text{Nullity}(\\mathbf{M}) = \\text{幾何重數}(\\mu=0) = \\text{代數重數}(\\mu=0) = \\mathbf{2} \\neq 1$$\n(D) <b>錯誤</b>。\n相似性 (Similarity) 條件：兩矩陣相似 $\\iff$ 兩者有相同的 Jordan Form。\n\n• $\\mathbf{A}$ 對稱 $\\implies$ 可對角化，$\\mathbf{A} \\sim \\text{diag}(1, 1, 3)$。\n• <b>反例：</b> 取 $\\mathbf{B}$ 為具有 Jordan Block 的非對稱矩陣：\n\n$$\\mathbf{B} = \\begin{bmatrix} 1 & 1 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 3 \\end{bmatrix}$$\n\n$\\mathbf{B}$ 的特徵值雖為 $1, 1, 3$，但不可對角化 (幾何重數為 1)。\n• <b>結論：</b> $\\mathbf{B} \\not\\sim \\mathbf{A}$。\n(E) <b>正確</b>。\n上述 (A), (B), (C), (D) 皆為假。\n\n<b>答案：(E)</b>\n\n故選 (E)",
+    "answerIndices": [
+      4
+    ]
   },
   {
     "id": "113-grad-tcumathc-09",
@@ -326954,7 +326972,7 @@
     "year": 113,
     "subject": "工程數學C（台聯大）",
     "points": 5,
-    "type": "single",
+    "type": "multiple",
     "question": "For\n\n$$\\mathbf{A} = \\begin{bmatrix} 1 & 2 \\\\ 1 & 2 \\\\ 1 & 2 \\end{bmatrix} \\quad \\text{and} \\quad \\underline{b} = \\begin{bmatrix} 0 \\\\ 3 \\\\ 0 \\end{bmatrix},$$\n\nwhich of the following statements is/are true?",
     "options": [
       "The orthogonal projection of $\\underline{b}$ onto $\\text{col}(\\mathbf{A})$ is $[3, 3, 3]^T$.",
@@ -326964,7 +326982,10 @@
       "None of the above is true."
     ],
     "answerIndex": 1,
-    "explanation": "<b>1. 基礎分析</b>\n\n$$\\mathbf{A} = \\begin{bmatrix} 1 & 2 \\\\ 1 & 2 \\\\ 1 & 2 \\end{bmatrix}, \\quad \\underline{b} = \\begin{bmatrix} 0 \\\\ 3 \\\\ 0 \\end{bmatrix}$$\n\n觀察 $\\mathbf{A}$ 的行空間 (Column Space)：\n\n$$C(\\mathbf{A}) = \\text{span}\\left( \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix} \\right) \\quad (\\because \\text{col}_2 = 2 \\cdot \\text{col}_1)$$\n\n令基底向量 $\\mathbf{v} = [1, 1, 1]^T$。\n\n<b>2. 選項計算與驗證</b>\n\n(A) <b>正交投影 (Orthogonal Projection)</b>\n投影向量 $\\mathbf{p} = \\text{proj}_{C(\\mathbf{A})} \\underline{b}$：\n\n$$\\mathbf{p} = \\frac{\\underline{b} \\cdot \\mathbf{v}}{\\mathbf{v} \\cdot \\mathbf{v}} \\mathbf{v}\n= \\frac{0+3+0}{1+1+1} \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}\n= \\frac{3}{3} \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}\n= \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix} \\neq \\begin{bmatrix} 3 \\\\ 3 \\\\ 3 \\end{bmatrix} \\quad \\times$$\n(B) <b>最小平方誤差 (Least Squares Error)</b>\n\n$$\\min_{\\underline{x}} \\|\\mathbf{A}\\underline{x} - \\underline{b}\\|^2 = \\|\\mathbf{p} - \\underline{b}\\|^2$$\n\n誤差向量 $\\underline{e} = \\mathbf{p} - \\underline{b} = \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix} - \\begin{bmatrix} 0 \\\\ 3 \\\\ 0 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ -2 \\\\ 1 \\end{bmatrix}$\n\n$$\\|\\underline{e}\\|^2 = 1^2 + (-2)^2 + 1^2 = 1 + 4 + 1 = \\mathbf{6} \\quad \\checkmark$$\n(C) <b>最小平方解集合性質</b>\n解方程式 $\\mathbf{A}\\underline{x} = \\mathbf{p}$：\n\n$$\\begin{bmatrix} 1 & 2 \\\\ 1 & 2 \\\\ 1 & 2 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}\n\\implies x_1 + 2x_2 = 1$$\n\n集合 $\\mathcal{L} = \\{ (x_1, x_2) \\mid x_1 + 2x_2 = 1 \\}$。\n<b>檢查零向量：</b> $0 + 2(0) = 0 \\neq 1 \\implies \\mathbf{0} \\notin \\mathcal{L}$。\n$\\therefore \\mathcal{L}$ 不是子空間 (Subspace)。 $\\times$\n(D) <b>最小範數解 (Minimal Norm Solution)</b>\n目標：求 $\\min (x_1^2 + x_2^2)$ 受限於 $x_1 + 2x_2 = 1$。\n幾何意義：原點 $(0,0)$ 到直線 $x + 2y - 1 = 0$ 的距離平方。\n\n$$\\text{距離 } d = \\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}} = \\frac{|1(0) + 2(0) - 1|}{\\sqrt{1^2 + 2^2}} = \\frac{1}{\\sqrt{5}}$$\n\n$$\\min_{\\underline{x} \\in \\mathcal{L}} \\|\\underline{x}\\|^2 = d^2 = \\left( \\frac{1}{\\sqrt{5}} \\right)^2 = \\mathbf{\\frac{1}{5}} \\neq \\frac{1}{4} \\quad \\times$$\n\n<b>答案：(B)</b>\n\n故選 (B)"
+    "explanation": "<b>1. 基礎分析</b>\n\n$$\\mathbf{A} = \\begin{bmatrix} 1 & 2 \\\\ 1 & 2 \\\\ 1 & 2 \\end{bmatrix}, \\quad \\underline{b} = \\begin{bmatrix} 0 \\\\ 3 \\\\ 0 \\end{bmatrix}$$\n\n觀察 $\\mathbf{A}$ 的行空間 (Column Space)：\n\n$$C(\\mathbf{A}) = \\text{span}\\left( \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix} \\right) \\quad (\\because \\text{col}_2 = 2 \\cdot \\text{col}_1)$$\n\n令基底向量 $\\mathbf{v} = [1, 1, 1]^T$。\n\n<b>2. 選項計算與驗證</b>\n\n(A) <b>正交投影 (Orthogonal Projection)</b>\n投影向量 $\\mathbf{p} = \\text{proj}_{C(\\mathbf{A})} \\underline{b}$：\n\n$$\\mathbf{p} = \\frac{\\underline{b} \\cdot \\mathbf{v}}{\\mathbf{v} \\cdot \\mathbf{v}} \\mathbf{v}\n= \\frac{0+3+0}{1+1+1} \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}\n= \\frac{3}{3} \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}\n= \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix} \\neq \\begin{bmatrix} 3 \\\\ 3 \\\\ 3 \\end{bmatrix} \\quad \\times$$\n(B) <b>最小平方誤差 (Least Squares Error)</b>\n\n$$\\min_{\\underline{x}} \\|\\mathbf{A}\\underline{x} - \\underline{b}\\|^2 = \\|\\mathbf{p} - \\underline{b}\\|^2$$\n\n誤差向量 $\\underline{e} = \\mathbf{p} - \\underline{b} = \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix} - \\begin{bmatrix} 0 \\\\ 3 \\\\ 0 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ -2 \\\\ 1 \\end{bmatrix}$\n\n$$\\|\\underline{e}\\|^2 = 1^2 + (-2)^2 + 1^2 = 1 + 4 + 1 = \\mathbf{6} \\quad \\checkmark$$\n(C) <b>最小平方解集合性質</b>\n解方程式 $\\mathbf{A}\\underline{x} = \\mathbf{p}$：\n\n$$\\begin{bmatrix} 1 & 2 \\\\ 1 & 2 \\\\ 1 & 2 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}\n\\implies x_1 + 2x_2 = 1$$\n\n集合 $\\mathcal{L} = \\{ (x_1, x_2) \\mid x_1 + 2x_2 = 1 \\}$。\n<b>檢查零向量：</b> $0 + 2(0) = 0 \\neq 1 \\implies \\mathbf{0} \\notin \\mathcal{L}$。\n$\\therefore \\mathcal{L}$ 不是子空間 (Subspace)。 $\\times$\n(D) <b>最小範數解 (Minimal Norm Solution)</b>\n目標：求 $\\min (x_1^2 + x_2^2)$ 受限於 $x_1 + 2x_2 = 1$。\n幾何意義：原點 $(0,0)$ 到直線 $x + 2y - 1 = 0$ 的距離平方。\n\n$$\\text{距離 } d = \\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}} = \\frac{|1(0) + 2(0) - 1|}{\\sqrt{1^2 + 2^2}} = \\frac{1}{\\sqrt{5}}$$\n\n$$\\min_{\\underline{x} \\in \\mathcal{L}} \\|\\underline{x}\\|^2 = d^2 = \\left( \\frac{1}{\\sqrt{5}} \\right)^2 = \\mathbf{\\frac{1}{5}} \\neq \\frac{1}{4} \\quad \\times$$\n\n<b>答案：(B)</b>\n\n故選 (B)",
+    "answerIndices": [
+      1
+    ]
   },
   {
     "id": "113-grad-tcumathc-10",
@@ -327098,7 +327119,7 @@
     "year": 113,
     "subject": "工程數學C（台聯大）",
     "points": 5,
-    "type": "single",
+    "type": "multiple",
     "question": "For the following second order differential equation\n\n$$(2x^2 - x^3)y''(x) + (3x - 2x^2)y'(x) - (1 + 8x)y(x) = 0,$$\n\nlet $y_1(x) = x^{r_1} \\sum_{n \\ge 0} a_n x^n$ and $y_2(x) = x^{r_2} \\sum_{n \\ge 0} b_n x^n$ be the two linearly independent Frobenius series solutions for $y(x)$ when $x > 0$, where $r_1$ and $r_2$ are the zeros of the corresponding indicial equation with $r_1 \\ge r_2$. Which of the following statements is/are true?",
     "options": [
       "$r_1 - r_2$ is not an integer.",
@@ -327108,7 +327129,10 @@
       "None of the above is true."
     ],
     "answerIndex": 0,
-    "explanation": "<b>1. 確定係數函數 (Identify Coefficients)</b>\n標準形式：$y'' + \\tilde{p}(x)y' + \\tilde{q}(x)y = 0$。\n題目給定：$(2x^2 - x^3)y'' + (3x - 2x^2)y' - (1+8x)y = 0$。\n\n$$\\tilde{p}(x) = \\frac{3x - 2x^2}{x^2(2-x)}, \\quad \\tilde{q}(x) = \\frac{-(1+8x)}{x^2(2-x)}$$\n\n奇異點 (Singular Point) 為 $x=0$。\n\n<b>2. 計算指標方程式參數 (Calculate Limits)</b>\n\n$$\\begin{aligned}p_0 &= \\lim_{x \\to 0} x \\tilde{p}(x) = \\lim_{x \\to 0} \\frac{x(3x - 2x^2)}{x^2(2-x)} = \\lim_{x \\to 0} \\frac{3-2x}{2-x} = \\mathbf{\\frac{3}{2}} \\\\\nq_0 &= \\lim_{x \\to 0} x^2 \\tilde{q}(x) = \\lim_{x \\to 0} \\frac{x^2 [-(1+8x)]}{x^2(2-x)} = \\lim_{x \\to 0} \\frac{-(1+8x)}{2-x} = \\mathbf{-\\frac{1}{2}}\\end{aligned}$$\n\n<b>3. 解指標方程式 (Indicial Equation)</b>\n公式：$r(r-1) + p_0 r + q_0 = 0$\n代入數值：\n\n$$\\begin{aligned}r(r-1) + \\frac{3}{2}r - \\frac{1}{2} &= 0 \\\\\nr^2 - r + \\frac{3}{2}r - \\frac{1}{2} &= 0 \\\\\nr^2 + \\frac{1}{2}r - \\frac{1}{2} &= 0 \\\\\n2r^2 + r - 1 &= 0 \\\\\n(2r - 1)(r + 1) &= 0\\end{aligned}$$\n\n<b>指標根 (Roots)：</b>\n\n$$r_1 = \\frac{1}{2}, \\quad r_2 = -1$$\n\n<b>4. 選項驗證 (Verification)</b>\n計算兩根之差：\n\n$$r_1 - r_2 = \\frac{1}{2} - (-1) = \\frac{3}{2} = 1.5$$\n\n(A) 差值為 $1.5$ (非整數)。\n根據 Frobenius 定理 Case 1：兩根差非整數 $\\implies$ 存在兩個線性獨立的級數解 $y_1, y_2$。 $\\checkmark$ (正確)\n\n<b>答案：(A)</b>\n\n故選 (A)"
+    "explanation": "<b>1. 確定係數函數 (Identify Coefficients)</b>\n標準形式：$y'' + \\tilde{p}(x)y' + \\tilde{q}(x)y = 0$。\n題目給定：$(2x^2 - x^3)y'' + (3x - 2x^2)y' - (1+8x)y = 0$。\n\n$$\\tilde{p}(x) = \\frac{3x - 2x^2}{x^2(2-x)}, \\quad \\tilde{q}(x) = \\frac{-(1+8x)}{x^2(2-x)}$$\n\n奇異點 (Singular Point) 為 $x=0$。\n\n<b>2. 計算指標方程式參數 (Calculate Limits)</b>\n\n$$\\begin{aligned}p_0 &= \\lim_{x \\to 0} x \\tilde{p}(x) = \\lim_{x \\to 0} \\frac{x(3x - 2x^2)}{x^2(2-x)} = \\lim_{x \\to 0} \\frac{3-2x}{2-x} = \\mathbf{\\frac{3}{2}} \\\\\nq_0 &= \\lim_{x \\to 0} x^2 \\tilde{q}(x) = \\lim_{x \\to 0} \\frac{x^2 [-(1+8x)]}{x^2(2-x)} = \\lim_{x \\to 0} \\frac{-(1+8x)}{2-x} = \\mathbf{-\\frac{1}{2}}\\end{aligned}$$\n\n<b>3. 解指標方程式 (Indicial Equation)</b>\n公式：$r(r-1) + p_0 r + q_0 = 0$\n代入數值：\n\n$$\\begin{aligned}r(r-1) + \\frac{3}{2}r - \\frac{1}{2} &= 0 \\\\\nr^2 - r + \\frac{3}{2}r - \\frac{1}{2} &= 0 \\\\\nr^2 + \\frac{1}{2}r - \\frac{1}{2} &= 0 \\\\\n2r^2 + r - 1 &= 0 \\\\\n(2r - 1)(r + 1) &= 0\\end{aligned}$$\n\n<b>指標根 (Roots)：</b>\n\n$$r_1 = \\frac{1}{2}, \\quad r_2 = -1$$\n\n<b>4. 選項驗證 (Verification)</b>\n計算兩根之差：\n\n$$r_1 - r_2 = \\frac{1}{2} - (-1) = \\frac{3}{2} = 1.5$$\n\n(A) 差值為 $1.5$ (非整數)。\n根據 Frobenius 定理 Case 1：兩根差非整數 $\\implies$ 存在兩個線性獨立的級數解 $y_1, y_2$。 $\\checkmark$ (正確)\n\n<b>答案：(A)</b>\n\n故選 (A)",
+    "answerIndices": [
+      0
+    ]
   },
   {
     "id": "113-grad-tcumathc-17",
@@ -327182,7 +327206,7 @@
     "year": 113,
     "subject": "工程數學C（台聯大）",
     "points": 5,
-    "type": "single",
+    "type": "multiple",
     "question": "Continue from Problem 19. Which of the following statements is/are true regarding the values of $c_n$ and $d_n$ in the representation of solution $f(x, t)$?",
     "options": [
       "$d_0 = 0$.",
@@ -327192,16 +327216,19 @@
       "None of the above is true."
     ],
     "answerIndex": 0,
-    "explanation": "根據第 19 題的計算結果：\n\n• 展開係數：$a_0 = 4$；當 $n$ 為奇數時 $a_n = -\\frac{32}{n^2\\pi^2}$；當 $n$ 為偶數 ($n \\neq 0$) 時 $a_n = 0$。\n• 特徵值參數：$\\lambda_n = \\frac{n\\pi}{2}$。\n\n將具體係數代入熱傳導方程式通解：\n\n$$f(x,t) = \\underbrace{4}_{\\text{常數項 } (n=0)} + \\sum_{n=1}^{\\infty} \\underbrace{\\left[ \\frac{16}{n^2\\pi^2}((-1)^n - 1) \\right]}_{a_n} e^{\\overbrace{-\\frac{n^2\\pi^2}{12}}^{d_n} t} \\cos\\left( \\underbrace{\\frac{n\\pi}{2}}_{c_n} x \\right)$$\n\n展開前幾項 (非零項為 $n=0, 1, 3, 5 \\dots$)：\n\n$$f(x,t) = 4 + \\left( \\frac{-32}{\\pi^2} e^{-\\frac{\\pi^2}{12}t} \\cos\\frac{\\pi x}{2} \\right) + \\left( \\frac{-32}{9\\pi^2} e^{-\\frac{9\\pi^2}{12}t} \\cos\\frac{3\\pi x}{2} \\right) + \\dots$$\n\n<b>2. 定義參數 $c_n$ 與 $d_n$</b>\n觀察級數通式，參數 $c_n, d_n$ 依賴於自然指標 $n$ (Harmonic index)：\n\n$$c_n = \\frac{n\\pi}{2}, \\quad d_n = -\\frac{n^2\\pi^2}{12} \\quad (n=0, 1, 2, 3, \\dots)$$\n\n<b>3. 選項驗證 (Verification)</b>\n\n(A) <b>檢查 $d_0$ ($n=0$)：</b>\n\n$$d_0 = -\\frac{0^2 \\pi^2}{12} = \\mathbf{0} \\quad \\checkmark \\text{ (正確)}$$\n\n(對應穩態解/常數項 $a_0=4 \\neq 0$)。\n(B) <b>檢查 $c_1^2 + d_1$ ($n=1$)：</b>\n\n$$c_1 = \\frac{\\pi}{2}, \\quad d_1 = -\\frac{\\pi^2}{12}$$\n\n$$c_1^2 + d_1 = \\left(\\frac{\\pi^2}{4}\\right) + \\left(-\\frac{\\pi^2}{12}\\right) = \\frac{3\\pi^2 - \\pi^2}{12} = \\frac{2\\pi^2}{12} = \\mathbf{\\frac{\\pi^2}{6}}$$\n\n選項為 $\\frac{\\pi^2}{3}$。 $\\times$ (錯誤)\n(C) <b>檢查 $c_2^2 + d_1$ ($n=2, n=1$)：</b>\n\n$$c_2 = \\frac{2\\pi}{2} = \\pi$$\n\n$$c_2^2 + d_1 = \\pi^2 - \\frac{\\pi^2}{12} = \\mathbf{\\frac{11\\pi^2}{12}}$$\n\n選項為 $-\\frac{13\\pi^2}{5}$。 $\\times$ (錯誤)\n(D) <b>檢查 $c_3$ ($n=3$)：</b>\n依據定義 $c_n = \\frac{n\\pi}{2}$：\n\n$$c_3 = \\frac{3\\pi}{2}$$\n\n選項為 $\\frac{5\\pi}{2}$。 $\\times$ (錯誤)\n(註：若誤用「非零項次序」$k=0,1,3,5$ 來對應 $n=0,1,2,3$，才會算出 $c_3=5\\pi/2$，但這不符合標準級數定義。)\n\n<b>答案：(A)</b>\n\n故選 (A)"
+    "explanation": "根據第 19 題的計算結果：\n\n• 展開係數：$a_0 = 4$；當 $n$ 為奇數時 $a_n = -\\frac{32}{n^2\\pi^2}$；當 $n$ 為偶數 ($n \\neq 0$) 時 $a_n = 0$。\n• 特徵值參數：$\\lambda_n = \\frac{n\\pi}{2}$。\n\n將具體係數代入熱傳導方程式通解：\n\n$$f(x,t) = \\underbrace{4}_{\\text{常數項 } (n=0)} + \\sum_{n=1}^{\\infty} \\underbrace{\\left[ \\frac{16}{n^2\\pi^2}((-1)^n - 1) \\right]}_{a_n} e^{\\overbrace{-\\frac{n^2\\pi^2}{12}}^{d_n} t} \\cos\\left( \\underbrace{\\frac{n\\pi}{2}}_{c_n} x \\right)$$\n\n展開前幾項 (非零項為 $n=0, 1, 3, 5 \\dots$)：\n\n$$f(x,t) = 4 + \\left( \\frac{-32}{\\pi^2} e^{-\\frac{\\pi^2}{12}t} \\cos\\frac{\\pi x}{2} \\right) + \\left( \\frac{-32}{9\\pi^2} e^{-\\frac{9\\pi^2}{12}t} \\cos\\frac{3\\pi x}{2} \\right) + \\dots$$\n\n<b>2. 定義參數 $c_n$ 與 $d_n$</b>\n觀察級數通式，參數 $c_n, d_n$ 依賴於自然指標 $n$ (Harmonic index)：\n\n$$c_n = \\frac{n\\pi}{2}, \\quad d_n = -\\frac{n^2\\pi^2}{12} \\quad (n=0, 1, 2, 3, \\dots)$$\n\n<b>3. 選項驗證 (Verification)</b>\n\n(A) <b>檢查 $d_0$ ($n=0$)：</b>\n\n$$d_0 = -\\frac{0^2 \\pi^2}{12} = \\mathbf{0} \\quad \\checkmark \\text{ (正確)}$$\n\n(對應穩態解/常數項 $a_0=4 \\neq 0$)。\n(B) <b>檢查 $c_1^2 + d_1$ ($n=1$)：</b>\n\n$$c_1 = \\frac{\\pi}{2}, \\quad d_1 = -\\frac{\\pi^2}{12}$$\n\n$$c_1^2 + d_1 = \\left(\\frac{\\pi^2}{4}\\right) + \\left(-\\frac{\\pi^2}{12}\\right) = \\frac{3\\pi^2 - \\pi^2}{12} = \\frac{2\\pi^2}{12} = \\mathbf{\\frac{\\pi^2}{6}}$$\n\n選項為 $\\frac{\\pi^2}{3}$。 $\\times$ (錯誤)\n(C) <b>檢查 $c_2^2 + d_1$ ($n=2, n=1$)：</b>\n\n$$c_2 = \\frac{2\\pi}{2} = \\pi$$\n\n$$c_2^2 + d_1 = \\pi^2 - \\frac{\\pi^2}{12} = \\mathbf{\\frac{11\\pi^2}{12}}$$\n\n選項為 $-\\frac{13\\pi^2}{5}$。 $\\times$ (錯誤)\n(D) <b>檢查 $c_3$ ($n=3$)：</b>\n依據定義 $c_n = \\frac{n\\pi}{2}$：\n\n$$c_3 = \\frac{3\\pi}{2}$$\n\n選項為 $\\frac{5\\pi}{2}$。 $\\times$ (錯誤)\n(註：若誤用「非零項次序」$k=0,1,3,5$ 來對應 $n=0,1,2,3$，才會算出 $c_3=5\\pi/2$，但這不符合標準級數定義。)\n\n<b>答案：(A)</b>\n\n故選 (A)",
+    "answerIndices": [
+      0
+    ]
   },
   {
     "id": "114-grad-nckuee-01",
     "examType": "研究所",
     "year": 114,
     "subject": "電子學（成大）",
-    "points": 25,
+    "points": 30,
     "type": "fill",
-    "question": "The common-source (CS) amplifier in Fig. 1 is biased to operate at $g_m = 5 \\text{ mA/V}$, and has the following component values: $R_{\\text{sig}} = 100 \\text{ k}\\Omega$, $R_{G1} = 47 \\text{ M}\\Omega$, $R_{G2} = 10 \\text{ M}\\Omega$, $C_{C1} = 0.01 \\text{ }\\mu\\text{F}$, $R_S = 2 \\text{ k}\\Omega$, $C_S = 10 \\text{ }\\mu\\text{F}$, $R_D = 4.7 \\text{ k}\\Omega$, $R_L = 10 \\text{ k}\\Omega$, and $C_{C2} = 1 \\text{ }\\mu\\text{F}$. Neglect $r_o$ and find:\n\n(a) Midband gain ($A_M = V_o/V_{\\text{sig}}$)\n(b) Input pole ($f_{P1}$)\n(c) Source pole ($f_{P2}$)\n(d) Source zero ($f_Z$)\n(e) Output pole ($f_{P3}$)\n(f) $-3\\text{dB}$ frequency ($f_L$)\n\n(30%)",
+    "question": "The common-source (CS) amplifier in Fig. 1 is biased to operate at $g_m = 5 \\text{ mA/V}$, and has the following component values: $R_{\\text{sig}} = 100 \\text{ k}\\Omega$, $R_{G1} = 47 \\text{ M}\\Omega$, $R_{G2} = 10 \\text{ M}\\Omega$, $C_{C1} = 0.01 \\text{ }\\mu\\text{F}$, $R_S = 2 \\text{ k}\\Omega$, $C_S = 10 \\text{ }\\mu\\text{F}$, $R_D = 4.7 \\text{ k}\\Omega$, $R_L = 10 \\text{ k}\\Omega$, and $C_{C2} = 1 \\text{ }\\mu\\text{F}$. Neglect $r_o$ and find:\n\n(a) Gain ($A_M = V_o/V_{\\text{sig}}$)\n(b) Input pole ($f_{P1}$)\n(c) Source pole ($f_{P2}$)\n(d) Source zero ($f_Z$)\n(e) Output pole ($f_{P3}$)\n(f) $-3\\text{dB}$ frequency ($f_L$)\n\n(30%)",
     "options": [],
     "blanks": [
       "見詳解"
@@ -327218,7 +327245,7 @@
     "examType": "研究所",
     "year": 114,
     "subject": "電子學（成大）",
-    "points": 25,
+    "points": 20,
     "type": "fill",
     "question": "The circuit in Fig. 2 utilizes a voltage amplifier with gain $\\mu$ in a shunt-shunt feedback topology with a feedback network composed of resistor $R_F=20 \\text{ k}\\Omega$, input resistor $R_S=2 \\text{ k}\\Omega$, and load resistor $R_L=\\infty$.\n\n(a) If the amplifier $\\mu$ has a DC gain of $10^3 \\text{ V/V}$, an input resistance $R_{id}=100 \\text{ k}\\Omega$, and an output resistance $r_o=2 \\text{ k}\\Omega$, find the actual $V_o/V_s$ realized. Also, find $R_{in}$ and $R_{out}$. (15%)\n(b) If the amplifier $\\mu$ has an upper -3dB frequency of $1 \\text{ kHz}$ and a uniform -20-dB/decade gain rolloff, what is the 3-dB frequency of the gain $|V_o/V_s|$. (5%)",
     "options": [],
@@ -327237,7 +327264,7 @@
     "examType": "研究所",
     "year": 114,
     "subject": "電子學（成大）",
-    "points": 25,
+    "points": 32,
     "type": "fill",
     "question": "Please design a two-stage CMOS op amp, as shown in Fig. 3, for obtaining a dc gain of 4000 V/V. Assume that the available fabrication technology is of the 0.5-$\\mu$m type for which $V_{tn} = |V_{tp}| = 0.5\\text{ V}$, $k_n' = 200\\text{ }\\mu\\text{A/V}^2$, $k_p' = 80\\text{ }\\mu\\text{A/V}^2$, $V_{An}' = |V_{Ap}'| = 20\\text{ V/}\\mu\\text{m}$, and $V_{DD} = |V_{SS}| = 1.65\\text{ V}$. To achieve a reasonable dc gain per stage, use $L = 1\\text{ }\\mu\\text{m}$ for all devices. Also, for simplicity, operate all devices at the same $|V_{ov}|$, in the range of 0.2 V to 0.4 V. The current is given to be $I = 200\\text{ }\\mu\\text{A}$ and $I_{D6} = 500\\text{ }\\mu\\text{A}$, and $C_c$ is 1.8 pF. Please give the values realized for the following parameters (4% each):\n\n(a) input common-mode range,\n(b) maximum possible range of the output swing,\n(c) output resistance $R_o$,\n(d) common-mode rejection ratio (CMRR),\n(e) power-supply rejection ratio PSRR+,\n(f) power-supply rejection ratio PSRR-,\n(g) slew rate (SR),\n(h) unit-gain frequency ($f_t$).",
     "options": [],
@@ -327256,7 +327283,7 @@
     "examType": "研究所",
     "year": 114,
     "subject": "電子學（成大）",
-    "points": 25,
+    "points": 18,
     "type": "fill",
     "question": "For the quadrature oscillator shown in Fig. 4, please briefly answer the questions (a)-(f), (3% each)\n\n(a) What is the function of the circuit enclosed in the dash-circle line 1?\n(b) What is the function of the circuit enclosed in the dash-circle line 2?\n(c) What is the function of the circuit enclosed in the dash-circle line 3?\n(d) Which value of $R_f$ should we use for maintaining the oscillation?\n(e) Follow 4(d), what is the oscillation frequency $\\omega_0$?\n(f) What is the phase difference of the sinusoidal signals of $v_{o1}$ and $v_{o2}$?",
     "options": [],
@@ -327332,7 +327359,7 @@
     "year": 114,
     "subject": "電子學（台聯大）",
     "points": 5,
-    "type": "multiple",
+    "type": "single",
     "question": "一橋式整流電路如下圖 ，與 $R$ 有一併聯電容，其 $V_o(t)$ 的輸出是 $7 \\pm 0.5 \\text{ V}$，二極體的導通電壓 $V_{D(on)} = 0.7 \\text{ V}$。以下敘述，哪些是正確的？",
     "options": [
       "$V_S \\text{的最大振幅} (\\text{peak magnitude of } V_S) = 8.2 \\text{ V}$",
@@ -327345,7 +327372,8 @@
       4
     ],
     "explanation": "1. <b>輸出峰值電壓 $V_{o,peak}$:</b>\n$$V_{o,peak} = V_{o,avg} + \\frac{V_r}{2} = 7 \\text{ V} + 0.5 \\text{ V} = 7.5 \\text{ V}$$\n2. <b>輸入峰值電壓 $V_{S,peak}$:</b>\n在橋式整流中，輸出峰值電壓與輸入峰值電壓的關係為：\n$$V_{S,peak} = V_{o,peak} + 2V_{D(on)}$$\n$$V_{S,peak} = 7.5 \\text{ V} + 2(0.7 \\text{ V}) = 7.5 \\text{ V} + 1.4 \\text{ V} = 8.9 \\text{ V}$$\n$\\implies$ 選項 (A) $V_{S,peak} = 8.2 \\text{ V}$。故 <b>(A) 錯誤</b>。\n3. <b>最大反向偏壓 PIV (Peak-Inverse-Voltage):</b>\n對於電容濾波的橋式整流電路：\n$$\\text{PIV} = V_{S,peak} - V_{D(on)}$$\n$$\\text{PIV} = 8.9 \\text{ V} - 0.7 \\text{ V} = 8.2 \\text{ V}$$\n$\\implies$ 選項 (B) $\\text{PIV} = 8.9 \\text{ V}$。故 <b>(B) 錯誤</b>。\n4. <b>PIV 比較:</b>\n橋式整流的 $\\text{PIV} \\approx V_{o,peak}$。使用一個二極體的半波整流，其 $\\text{PIV} \\approx V_{o,peak}$。\n中心抽頭全波整流的 $\\text{PIV} \\approx 2V_{o,peak}$。\n因此，橋式整流的 $\\text{PIV}$ 並非較大。故 <b>(C) 錯誤</b>。\n\n所有選項皆錯誤，故選 (E)。\n<b>答案: (E)</b>\n\n故選 (E)",
-    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/114-grad-tcuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;margin:6px 0;\" />"
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/114-grad-tcuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;margin:6px 0;\" />",
+    "answerIndex": 4
   },
   {
     "id": "114-grad-tcuee-03",
@@ -327372,19 +327400,20 @@
     "year": 114,
     "subject": "電子學（台聯大）",
     "points": 5,
-    "type": "multiple",
+    "type": "single",
     "question": "以下對金氧半場效電晶體 (MOSFET) 的敘述，哪些是正確的？",
     "options": [
       "$\\text{在一個固定閘極電壓} (V_{GS}) \\text{下，於三極區} (\\text{triode}) \\text{隨 } V_{DS} \\text{增加通道電阻越小}$",
       "$\\text{通道越短，} i_{D}-V_{GS} \\text{特性中的次臨界導通} (\\text{subthreshold conduction}) \\text{電流越小}$",
-      "$\\text{汲極} (\\text{drain}) \\text{和基板} (\\text{substrate}) \\text{之間有偏壓產生基體效應} (\\text{body effect})$",
+      "$\\text{汲極} (\\text{drain}) \\text{和基板} (\\text{substrate}) \\text{之間有偏壓將產生基體效應} (\\text{body effect})$",
       "以上皆對",
       "以上皆非"
     ],
     "answerIndices": [
       4
     ],
-    "explanation": "1. <b>(A) 錯誤：</b> 在三極區 (Triode) 或線性區 (Linear Region)，汲極電流 $I_D$ 的完整公式為：\n$$I_D = K' \\frac{W}{L} \\left[ (V_{GS} - V_{th})V_{DS} - \\frac{1}{2} V_{DS}^2 \\right]$$\n\n通道電導 $g_{DS}$ 定義為 $g_{DS} = \\frac{\\partial I_D}{\\partial V_{DS}}$。當 $V_{DS}$ 趨近於零時，通道電阻 $R_{DS}$ 的近似公式為：\n$$R_{DS} = \\frac{1}{g_{DS}|_{V_{DS} \\approx 0}} \\approx \\frac{1}{K' \\frac{W}{L} (V_{GS} - V_{th})}$$\n\n對於非零的 $V_{DS}$，電阻 $R_{DS}$ 是 $V_{DS}$ 的函數，其微分電阻為 $r_{ds} = \\left(\\frac{\\partial I_D}{\\partial V_{DS}}\\right)^{-1}$：\n$$r_{ds} = \\frac{1}{K' \\frac{W}{L} (V_{GS} - V_{th} - V_{DS})}$$\n當 $V_{DS}$ 增加時，分母項 $(V_{GS} - V_{th} - V_{DS})$ 減小，因此通道電阻 $r_{ds}$ 增大。\n2. <b>(B) 錯誤：</b> 次臨界導通 (Subthreshold Conduction) 的汲極電流 $I_{sub}$ 是一個指數函數，其近似公式為：\n$$I_{sub} \\approx I_0 e^{\\frac{V_{GS} - V_{th}}{n V_T}}$$\n其中 $V_T$ 是熱電壓， $n$ 是次臨界擺幅係數 ($n \\ge 1$)。\n\n短通道效應會導致汲極感應障壁下降 (Drain-Induced Barrier Lowering, DIBL)，這使得臨界電壓 $V_{th}$ 隨 $V_{DS}$ 增加而下降。在短通道中， $V_{th}$ 受到 $V_{DS}$ 和 $L$ 的影響：\n$$V_{th} = V_{th0} - \\Delta V_{th}(V_{DS}, L)$$\n$V_{DS}$ 增加 $\\implies \\Delta V_{th}$ 增大 $\\implies V_{th}$ 下降。\n$V_{th}$ 下降會使得 $I_{sub}$ 增大。\n3. <b>(C) 錯誤：</b> 基體效應 (Body Effect) 是由源極 (Source) 和基板 (Substrate) 之間存在的偏壓 $V_{SB}$ 造成的，它會改變臨界電壓 $V_{th}$。\n\n基體效應對臨界電壓 $V_{th}$ 的影響公式為：\n$$V_{th} = V_{to} + \\gamma \\left( \\sqrt{2\\phi_F + V_{SB}} - \\sqrt{2\\phi_F} \\right)$$\n其中：\n\n• $V_{to}$： $V_{SB}=0$ 時的臨界電壓。\n• $\\gamma$：基體效應係數 (Body-effect coefficient)。\n• $\\phi_F$：費米電位 (Fermi potential)。\n• $V_{SB}$：源極和基板之間的電壓差。\n\n所有敘述皆錯誤，故選 (E)。"
+    "explanation": "1. <b>(A) 錯誤：</b> 在三極區 (Triode) 或線性區 (Linear Region)，汲極電流 $I_D$ 的完整公式為：\n$$I_D = K' \\frac{W}{L} \\left[ (V_{GS} - V_{th})V_{DS} - \\frac{1}{2} V_{DS}^2 \\right]$$\n\n通道電導 $g_{DS}$ 定義為 $g_{DS} = \\frac{\\partial I_D}{\\partial V_{DS}}$。當 $V_{DS}$ 趨近於零時，通道電阻 $R_{DS}$ 的近似公式為：\n$$R_{DS} = \\frac{1}{g_{DS}|_{V_{DS} \\approx 0}} \\approx \\frac{1}{K' \\frac{W}{L} (V_{GS} - V_{th})}$$\n\n對於非零的 $V_{DS}$，電阻 $R_{DS}$ 是 $V_{DS}$ 的函數，其微分電阻為 $r_{ds} = \\left(\\frac{\\partial I_D}{\\partial V_{DS}}\\right)^{-1}$：\n$$r_{ds} = \\frac{1}{K' \\frac{W}{L} (V_{GS} - V_{th} - V_{DS})}$$\n當 $V_{DS}$ 增加時，分母項 $(V_{GS} - V_{th} - V_{DS})$ 減小，因此通道電阻 $r_{ds}$ 增大。\n2. <b>(B) 錯誤：</b> 次臨界導通 (Subthreshold Conduction) 的汲極電流 $I_{sub}$ 是一個指數函數，其近似公式為：\n$$I_{sub} \\approx I_0 e^{\\frac{V_{GS} - V_{th}}{n V_T}}$$\n其中 $V_T$ 是熱電壓， $n$ 是次臨界擺幅係數 ($n \\ge 1$)。\n\n短通道效應會導致汲極感應障壁下降 (Drain-Induced Barrier Lowering, DIBL)，這使得臨界電壓 $V_{th}$ 隨 $V_{DS}$ 增加而下降。在短通道中， $V_{th}$ 受到 $V_{DS}$ 和 $L$ 的影響：\n$$V_{th} = V_{th0} - \\Delta V_{th}(V_{DS}, L)$$\n$V_{DS}$ 增加 $\\implies \\Delta V_{th}$ 增大 $\\implies V_{th}$ 下降。\n$V_{th}$ 下降會使得 $I_{sub}$ 增大。\n3. <b>(C) 錯誤：</b> 基體效應 (Body Effect) 是由源極 (Source) 和基板 (Substrate) 之間存在的偏壓 $V_{SB}$ 造成的，它會改變臨界電壓 $V_{th}$。\n\n基體效應對臨界電壓 $V_{th}$ 的影響公式為：\n$$V_{th} = V_{to} + \\gamma \\left( \\sqrt{2\\phi_F + V_{SB}} - \\sqrt{2\\phi_F} \\right)$$\n其中：\n\n• $V_{to}$： $V_{SB}=0$ 時的臨界電壓。\n• $\\gamma$：基體效應係數 (Body-effect coefficient)。\n• $\\phi_F$：費米電位 (Fermi potential)。\n• $V_{SB}$：源極和基板之間的電壓差。\n\n所有敘述皆錯誤，故選 (E)。",
+    "answerIndex": 4
   },
   {
     "id": "114-grad-tcuee-05",
@@ -327434,8 +327463,7 @@
       "$9 \\text{ K}\\Omega$",
       "$9.9 \\text{ K}\\Omega$",
       "$9.99 \\text{ K}\\Omega$",
-      "$10 \\text{ K}\\Omega$",
-      "以上皆非"
+      "$10 \\text{ K}\\Omega$"
     ],
     "answerIndex": 0,
     "explanation": "<b>答案: (A)</b>\n\n<b>詳解:</b>\n\n1. <b>核心放大器分析 (Core Amplifier):</b>\n由右圖可知，輸入訊號接在 PMOS ($M_2$) 的閘極，輸出在汲極，這是一個 共源極放大器 (Common Source Amplifier)，且使用 NMOS ($M_1$) 作為定電流主動負載。\n2. <b>參數計算:</b>\n\n• 跨導 $g_m = 1 \\text{ mA}/\\text{V}$。\n• 輸出電阻 $R_{out, core} = r_{o1} || r_{o2} = 200 \\text{ K}\\Omega || 200 \\text{ K}\\Omega = 100 \\text{ K}\\Omega$。\n3. <b>考慮負載效應的電壓增益 $A_v$:</b>\n在回授電路中，回授電阻 $R_F = 10 \\text{ K}\\Omega$ 連接在輸出與輸入之間。由於輸入端（MOS閘極）阻抗無限大，對於輸出端而言，$R_F$ 相當於一個並聯負載（假設輸入端電壓變動相對較小，或嚴格使用米勒定理/KCL推導）。\n\n• 輸出節點的總負載電阻 $R_L'$ 為 $R_{out, core}$ 與 $R_F$ 的並聯：\n$$R_L' = R_{out, core} || R_F = 100 \\text{ K}\\Omega || 10 \\text{ K}\\Omega = \\frac{100 \\times 10}{100 + 10} \\approx 9.09 \\text{ K}\\Omega$$\n• 核心放大器的加載電壓增益 $A_v$ (Voltage Gain):\n$$A_v = -g_m R_L' = -(1 \\text{ mA}/\\text{V}) \\times (9.09 \\text{ K}\\Omega) = -9.09 \\text{ V/V}$$\n4. <b>閉迴路轉阻增益 $A_{zf}$ (Transimpedance Gain):</b>\n轉阻增益定義為 $A_{zf} = \\frac{v_{out}}{i_{in}}$。\n利用輸入端 KCL: $i_{in} = \\frac{v_{in} - v_{out}}{R_F}$。\n代入 $v_{in} = \\frac{v_{out}}{A_v}$:\n$$i_{in} = \\frac{\\frac{v_{out}}{A_v} - v_{out}}{R_F} = -\\frac{v_{out}}{R_F} \\left( 1 - \\frac{1}{A_v} \\right)$$\n由於 $A_v$ 為負值 ($A_v = -|A_v|$):\n$$\\frac{i_{in}}{v_{out}} = -\\frac{1}{R_F} \\left( 1 + \\frac{1}{|A_v|} \\right)$$\n$$A_{zf} = \\frac{v_{out}}{i_{in}} = - \\frac{R_F}{1 + \\frac{1}{|A_v|}} \\approx - \\frac{R_F \\cdot |A_v|}{1 + |A_v|}$$\n這公式在輸入阻抗非零時有誤，讓我們改用更直觀的米勒近似或直接計算：\n$$i_{in} \\approx \\frac{-v_{out}}{R_F} \\implies A_{zf} \\approx -R_F \\quad (\\text{當 } A_v \\to \\infty)$$\n精確計算：\n$$i_{in} = \\frac{v_{in} - v_{out}}{R_F} = \\frac{v_{out}/(-9.09) - v_{out}}{R_F} = v_{out} \\frac{-0.11 - 1}{10 \\text{ K}\\Omega} = v_{out} \\frac{-1.11}{10 \\text{ K}\\Omega}$$\n$$A_{zf} = \\frac{v_{out}}{i_{in}} = \\frac{10 \\text{ K}\\Omega}{-1.11} \\approx -9.009 \\text{ K}\\Omega$$\n取絕對值 $|A_{zf}| \\approx 9 \\text{ K}\\Omega$。\n5. <b>結論:</b>\n由於 $R_F$ (10k) 遠小於 $r_o$ (200k)，負載效應嚴重，導致開迴路電壓增益大幅下降至約 9 倍。這使得閉迴路增益從理想的 10k 下降至約 9k。\n<b>最接近的選項為 (A) $9 \\text{ K}\\Omega$。</b>\n\n故選 (A)",
@@ -327453,8 +327481,7 @@
       "$\\infty \\ \\Omega$",
       "$10 \\text{ K}\\Omega$",
       "$1 \\text{ K}\\Omega$",
-      "$9.1 \\text{ K}\\Omega$",
-      "以上皆非"
+      "$9.1 \\text{ K}\\Omega$"
     ],
     "answerIndex": 2,
     "explanation": "<b>答案: (C)</b>\n\n<b>詳解:</b>\n此為並聯-並聯 (Shunt-Shunt) 回授組態，其特點是輸入阻抗會被迴路增益 $T$ 縮小。在忽略核心放大器 $a$ 的開迴路輸入阻抗 $R_{in,OL}$ 的影響下，輸入節點的等效阻抗 $R_{in,f}$ 的近似公式為：\n$$R_{in,f} \\approx \\frac{R_F}{1 + |A_{OL}|}$$\n\n1. <b>輸入阻抗定義:</b>\n閉迴路輸入阻抗 $R_{in} = \\frac{v_{in}}{i_{in}}$。\n2. <b>利用米勒效應 (Miller Effect) 或 KCL 推導:</b>\n回授電阻 $R_F$ 跨接在輸入與輸出之間，且電壓增益為 $A_v$。\n從輸入端看進去的等效電阻 (Miller Resistance) 為：\n$$R_{in} = \\frac{R_F}{1 - A_v}$$\n3. <b>代入數值:</b>\n使用上一題計算出的加載電壓增益 $A_v \\approx -9.09$。\n$$R_{in} = \\frac{10 \\text{ K}\\Omega}{1 - (-9.09)} = \\frac{10 \\text{ K}\\Omega}{10.09} \\approx 0.991 \\text{ K}\\Omega$$\n4. <b>結論:</b>\n計算結果約為 $991 \\Omega$，非常接近 $1 \\text{ K}\\Omega$。\n<b>故選 (C) $1 \\text{ K}\\Omega$。</b>"
@@ -327465,7 +327492,7 @@
     "year": 114,
     "subject": "電子學（台聯大）",
     "points": 5,
-    "type": "multiple",
+    "type": "single",
     "question": "以下對二極體 ($\\text{diode}, \\text{PN Junction}$) 的敘述，哪些是正確的？",
     "options": [
       "$\\text{在二極體內的擴散電流} (\\text{diffusion current}) \\text{是由多數載子} (\\text{majority carrier}) \\text{產生}$",
@@ -327477,7 +327504,8 @@
     "answerIndices": [
       3
     ],
-    "explanation": "1. <b>(A) 正確：</b> 擴散電流 (Diffusion Current) 是由載子濃度梯度引起的多數載子運動所產生。\n\n電子擴散電流密度 $J_n(\\text{diff})$ 和電洞擴散電流密度 $J_p(\\text{diff})$ 的公式為（擴散電流與濃度梯度的關係）：\n$$J_n(\\text{diff}) = q D_n \\frac{dn}{dx}$$\n$$J_p(\\text{diff}) = -q D_p \\frac{dp}{dx}$$\n其中 $D_n$ 和 $D_p$ 分別為電子和電洞的擴散係數，$q$ 為基本電荷。\n2. <b>(B) 正確：</b> 在 $\\text{PN}$ 接面處，擴散運動建立了一個內建電場 $\\mathbf{E}$，電場方向從 $\\text{N}$ 區指向 $\\text{P}$ 區 。內建電位 $V_0$ （或 $V_{bi}$）的公式與載子濃度有關：\n$$V_0 = V_T \\ln \\left( \\frac{N_A N_D}{n_i^2} \\right)$$\n其中 $V_T$ 是熱電壓，$N_A$ 是 $\\text{P}$ 區受體濃度，$N_D$ 是 $\\text{N}$ 區施體濃度，$n_i$ 是本質載子濃度。由於 $V_0 > 0$，且電場方向 $N \\to P$，故 $\\text{P}$ 區域的電位 $V_P$ 比 $\\text{N}$ 區域的電位 $V_N$ 低。\n3. <b>(C) 正確：</b> 空乏區 (Depletion Region) 的空間電荷密度 $\\rho(x)$ 是由固定的離子構成的。在 $\\text{P}$ 區一側的空間電荷密度 $\\rho_P$ 和 $\\text{N}$ 區一側的空間電荷密度 $\\rho_N$ 為：\n$$\\rho(x) = \\begin{cases} -q N_A, & \\text{在 } P \\text{ 區空乏層} (-x_p \\le x < 0) \\\\ +q N_D, & \\text{在 } N \\text{ 區空乏層} (0 < x \\le x_n) \\end{cases}$$\n在 $\\text{P}$ 區空乏層 $(-x_p \\le x < 0)$，電荷密度 $\\rho_P = -q N_A$。因此，$\\text{P}$ 區域的空乏電荷是固定的受體負離子，電荷是負的。\n\n所有敘述皆正確，故選 (D)。"
+    "explanation": "1. <b>(A) 正確：</b> 擴散電流 (Diffusion Current) 是由載子濃度梯度引起的多數載子運動所產生。\n\n電子擴散電流密度 $J_n(\\text{diff})$ 和電洞擴散電流密度 $J_p(\\text{diff})$ 的公式為（擴散電流與濃度梯度的關係）：\n$$J_n(\\text{diff}) = q D_n \\frac{dn}{dx}$$\n$$J_p(\\text{diff}) = -q D_p \\frac{dp}{dx}$$\n其中 $D_n$ 和 $D_p$ 分別為電子和電洞的擴散係數，$q$ 為基本電荷。\n2. <b>(B) 正確：</b> 在 $\\text{PN}$ 接面處，擴散運動建立了一個內建電場 $\\mathbf{E}$，電場方向從 $\\text{N}$ 區指向 $\\text{P}$ 區 。內建電位 $V_0$ （或 $V_{bi}$）的公式與載子濃度有關：\n$$V_0 = V_T \\ln \\left( \\frac{N_A N_D}{n_i^2} \\right)$$\n其中 $V_T$ 是熱電壓，$N_A$ 是 $\\text{P}$ 區受體濃度，$N_D$ 是 $\\text{N}$ 區施體濃度，$n_i$ 是本質載子濃度。由於 $V_0 > 0$，且電場方向 $N \\to P$，故 $\\text{P}$ 區域的電位 $V_P$ 比 $\\text{N}$ 區域的電位 $V_N$ 低。\n3. <b>(C) 正確：</b> 空乏區 (Depletion Region) 的空間電荷密度 $\\rho(x)$ 是由固定的離子構成的。在 $\\text{P}$ 區一側的空間電荷密度 $\\rho_P$ 和 $\\text{N}$ 區一側的空間電荷密度 $\\rho_N$ 為：\n$$\\rho(x) = \\begin{cases} -q N_A, & \\text{在 } P \\text{ 區空乏層} (-x_p \\le x < 0) \\\\ +q N_D, & \\text{在 } N \\text{ 區空乏層} (0 < x \\le x_n) \\end{cases}$$\n在 $\\text{P}$ 區空乏層 $(-x_p \\le x < 0)$，電荷密度 $\\rho_P = -q N_A$。因此，$\\text{P}$ 區域的空乏電荷是固定的受體負離子，電荷是負的。\n\n所有敘述皆正確，故選 (D)。",
+    "answerIndex": 3
   },
   {
     "id": "114-grad-tcuee-09",
@@ -327505,7 +327533,7 @@
     "subject": "電子學（台聯大）",
     "points": 5,
     "type": "single",
-    "question": "如圖所示之電路為附加偏壓電路的放大器設計 。其中 transistor $M_1$ 操作於飽和區 (Saturation Region)，且沒有 channel length modulation 效應。其小訊號 $g_m$ 為 $5 \\text{ mA}/\\text{V}$。線路中電阻 $R_1=300 \\text{ K}\\Omega$、$R_2=500 \\text{ K}\\Omega$、$R_3=10 \\text{ K}\\Omega$，電容 $C_1=90 \\text{ pF}$、$C_2=9 \\text{ pF}$、$C_3=1 \\text{ pF}$、$C_{gd}=9 \\text{ pF}$。請使用 Miller theorem 計算以下問題，請問此放大器提供平坦訊號增益為何？(請選擇最接近的數值)",
+    "question": "如圖所示之電路為附加偏壓電路的放大器設計。電源電壓為 3-V。其中 transistor $M_1$ 操作於飽和區 (Saturation Region)，且沒有 channel length modulation 效應。其小訊號 $g_m$ 為 $5 \\text{ mA}/\\text{V}$。線路中電阻 $R_1=300 \\text{ K}\\Omega$、$R_2=500 \\text{ K}\\Omega$、$R_3=10 \\text{ K}\\Omega$，電容 $C_1=90 \\text{ pF}$、$C_2=9 \\text{ pF}$、$C_3=1 \\text{ pF}$、$C_4=9 \\text{ pF}$。請使用 Miller theorem 計算以下問題，請問此放大器提供平坦訊號增益為何？(請選擇最接近的數值)",
     "options": [
       "$50$",
       "$30$",
@@ -327539,7 +327567,7 @@
     "year": 114,
     "subject": "電子學（台聯大）",
     "points": 5,
-    "type": "multiple",
+    "type": "single",
     "question": "以下金氧半場效電晶體 (MOSFET) 電路的 NMOS 和 PMOS 匹配， $V_{tn}=-V_{tp}=1 \\text{ V}$，$K_n'(W_n/L_n)=K_p'(W_p/L_p)=1 \\text{ mA}/\\text{V}^2$，$\\lambda=0$。電源電壓 $V_{DD}=2.5 \\text{ V}, V_{SS}=-2.5 \\text{ V}$。哪些敘述是正確的？",
     "options": [
       "當 $V_I=2.5 \\text{ V}$ 時的 $V_O = -2.44 \\text{ V}$",
@@ -327552,7 +327580,8 @@
       1
     ],
     "explanation": "<b>答案: (B)</b>\n\n<b>詳解:</b>\n此電路為 CMOS 反相器，但輸出端多了一個 $R_L = 10 \\text{ K}\\Omega$ 的電阻接到 $V_{SS}$ (或地)。由於選項 $(\\text{A})$ 和 $(\\text{C})$ 給出了非極限值 (即非 $\\pm 2.5 \\text{ V}$)，這表示輸出負載會影響最終電壓。選項 $(\\text{B})$ 描述的是一個理想化的轉態中間點。\n\n1. <b>理想 CMOS 輸出分析:</b>\n\n• 當 $V_I = 2.5 \\text{ V}$ (High)，NMOS 導通、PMOS 截止，輸出 $V_{OL} = V_{SS} = -2.5 \\text{ V}$。\n• 當 $V_I = -2.5 \\text{ V}$ (Low)，NMOS 截止、PMOS 導通，輸出 $V_{OH} = V_{DD} = 2.5 \\text{ V}$。\n2. <b>實際電路分析 (含 $10 \\text{ K}\\Omega$ 負載):</b>\n依題意，假設負載 $R_L = 10 \\text{ K}\\Omega$ 接於 $V_O$ 與 $V_{SS} (-2.5 \\text{ V})$ 之間。\n\n• <b>分析選項 (A) $V_I = 2.5 \\text{ V}$:</b>\nPMOS 截止，NMOS 導通。\n$$I_n = I_{R_L} = \\frac{V_O - V_{SS}}{R_L} = \\frac{V_O - (-2.5 \\text{ V})}{10 \\text{ K}\\Omega}$$\n因 NMOS 強烈導通且阻抗極小，$V_O$ 被拉向 $V_{SS}$，理想值接近 $-2.5 \\text{ V}$。選項 $-2.44 \\text{ V}$ 暗示考慮了導通電阻，但在理想匹配下通常視為 $V_{SS}$。\n• <b>分析選項 (C) $V_I = -2.5 \\text{ V}$:</b>\nNMOS 截止，PMOS 導通。\n$$I_p = I_{R_L} = \\frac{V_{DD} - V_O}{r_{DS,p}} = \\frac{V_O - V_{SS}}{R_L}$$\nPMOS 將 $V_O$ 拉向 $V_{DD}$，而 $R_L$ 拉向 $V_{SS}$，形成分壓導致 $V_O$ 略低於 $2.5 \\text{ V}$。$2.44 \\text{ V}$ 為考慮有限 $r_{DS,p}$ 的估算值，具體數值取決於 $r_{DS}$。\n• <b>分析選項 (B) $V_I = 0 \\text{ V}$ (轉換點):</b>\n因 NMOS/PMOS 匹配且電源對稱，無負載時 $V_I = 0 \\text{ V}$ 對應 $V_O = 0 \\text{ V}$。\n加入 $R_L$ 後列 KCL ($I_p = I_n + I_{R_L}$)：\n假設 $V_O = 0 \\text{ V}$，則 $I_{R_L} = \\frac{0 - (-2.5 \\text{ V})}{10 \\text{ K}\\Omega} = 0.25 \\text{ mA}$。\n此時兩管飽和且電流相等：\n$$I_n = I_p = \\frac{1}{2} K' \\frac{W}{L} (V_{GS} - V_t)^2 = 0.5 \\times 1 \\times (1.5)^2 = 1.125 \\text{ mA}$$\n檢查電流平衡：$I_p (1.125) < I_n (1.125) + I_{R_L} (0.25)$。\n因供給小於消耗，$V_O$ 將略低於 $0 \\text{ V}$。\n3. <b>結論:</b>\n雖精算後 $V_O$ 略負，但 $V_I=0 \\text{ V}$ 對應 $V_O=0 \\text{ V}$ (邏輯臨界點) 為 CMOS 理想特徵。相較 (A)(C) 依賴具體參數，(B) 更符合電路理想轉態行為。\n<b>故選 (B)。</b>",
-    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/114-grad-tcuee-12.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;margin:6px 0;\" />"
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/114-grad-tcuee-12.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;margin:6px 0;\" />",
+    "answerIndex": 1
   },
   {
     "id": "114-grad-tcuee-13",
