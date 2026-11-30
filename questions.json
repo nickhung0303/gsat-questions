@@ -357543,5 +357543,207 @@
       "$\\mathbf H = 0.1e^{-0.0432z}\\cos(4\\pi\\times10^6t - 0.1829z - 13.3^\\circ)\\mathbf a_y$ A/m；σ ≈ 1.0×10⁻³ S/m，ε ≈ 18ε₀ ≈ 1.59×10⁻¹⁰ F/m"
     ],
     "explanation": "$\\gamma^2 = (\\alpha + j\\beta)^2 = j\\omega\\mu_0(\\sigma + j\\omega\\varepsilon) = -\\omega^2\\mu_0\\varepsilon + j\\omega\\mu_0\\sigma$。\n實部：$\\alpha^2 - \\beta^2 = -\\omega^2\\mu_0\\varepsilon \\Rightarrow \\varepsilon = \\frac{0.1829^2 - 0.0432^2}{(4\\pi\\times10^6)^2\\times4\\pi\\times10^{-7}} \\approx 1.59\\times10^{-10}$ F/m。\n虛部：$2\\alpha\\beta = \\omega\\mu_0\\sigma \\Rightarrow \\sigma = \\frac{2(0.0432)(0.1829)}{4\\pi\\times10^6\\times4\\pi\\times10^{-7}} \\approx 1.0\\times10^{-3}$ S/m。\n$\\eta = \\frac{j\\omega\\mu_0}{\\gamma} \\approx 84.0\\angle13.3^\\circ\\,\\Omega$，$H_y = \\frac{E_x}{\\eta}$：振幅 8.4/84 = 0.1 A/m，相位落後 13.3°。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（成大）",
+    "id": "104-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 31,
+    "question": "Problem 1 [共 31 分] Answer the following questions.\n(a) [4 分] What are the definitions for perfect dielectrics, imperfect dielectric, imperfect conductor and perfect dconductors?\n(b) [6 分] What are the units of electric field intensity, displacement flux density, magnetic flux density, magnetic field intensity, permittivity, and permeability?\n(c) [7 分] State Poynting's theorem for a material medium.\n(d) [4 分] Discuss the reason and principle for transmission-line matching.\n(e) [5 分] Dicsuss the phenomenon of dispersion and explain how the phase and group velocities can be determined from a dispersion diagram.\n(f) [5 分] Discuss the radiation principles of linear antennas and apertual antennas.",
+    "blanks": [
+      "(a) 以損耗正切 $\\sigma/\\omega\\varepsilon$ 區分：完美介質 σ = 0；不完美介質（低損耗）$\\sigma/\\omega\\varepsilon \\ll 1$；不完美導體（良導體）$\\sigma/\\omega\\varepsilon \\gg 1$；完美導體 σ → ∞；(b) E：V/m；D：C/m²；B：Wb/m²（T）；H：A/m；ε：F/m；μ：H/m；(c) $-\\oint_S(\\mathbf E\\times\\mathbf H)\\cdot d\\mathbf s = \\frac{\\partial}{\\partial t}\\int_V\\left(\\frac12\\varepsilon E^2 + \\frac12\\mu H^2\\right)dv + \\int_V\\sigma E^2dv$；(d) 負載與線不匹配會反射，降低送達功率、產生駐波（電壓峰值、熱點）並影響電源；用 λ/4 轉換器、短截線、集總元件使線上只有行進波；(e) 相速隨頻率改變稱色散；ω–β 圖上，原點到某點連線的斜率為相速 ω/β，曲線切線斜率為群速 dω/dβ；(f) 線天線由導線上時變電流（加速電荷）輻射，場由電流分布疊加（向量位積分）；孔徑天線由開口上的場分布輻射，可用等效面電流／Huygens 原理求遠場，遠場約為孔徑場的傅立葉轉換"
+    ],
+    "explanation": "(a) 同一材料在不同頻率可能屬不同類別，判斷依據是傳導電流與位移電流之比 $\\sigma/\\omega\\varepsilon$。完美導體內 E = 0，表面只有切向 H 與法向 D。\n(c) 左邊為流入封閉面的電磁功率，等於儲能增加率加上歐姆損耗（有外加源時再加 $-\\int\\mathbf E\\cdot\\mathbf J_s dv$）。\n(d) 反射係數 $\\Gamma = \\frac{Z_L - Z_0}{Z_L + Z_0}$，匹配時 Γ = 0、VSWR = 1、送到負載的功率最大且與線長無關。\n(e) 例如波導 $\\omega^2 = \\omega_c^2 + \\beta^2v^2$：相速 > v、群速 < v，$u_pu_g = v^2$；脈衝的包絡以群速前進、會因不同頻率成分速度不同而變寬。\n(f) 線天線例：偶極、單極；孔徑天線例：喇叭、反射面；孔徑尺寸越大、波束越窄、增益越高。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（成大）",
+    "id": "104-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Problem 2 [10 分] For an anisotropic dielectric material characterized by the D and E relationship\n$$\\begin{bmatrix}D_x\\\\D_y\\\\D_z\\end{bmatrix} = \\varepsilon_0\\begin{bmatrix}8&2&0\\\\2&5&0\\\\0&0&9\\end{bmatrix}\\begin{bmatrix}E_x\\\\E_y\\\\E_z\\end{bmatrix}$$\nfind the values of the effective relative permittivity and corresponding characteristic polarizations.",
+    "blanks": [
+      "$\\varepsilon_{eff} = 9$：E 沿 $\\frac{2\\mathbf a_x + \\mathbf a_y}{\\sqrt5}$ 或 $\\mathbf a_z$（以及兩者的任意組合）；$\\varepsilon_{eff} = 4$：E 沿 $\\frac{\\mathbf a_x - 2\\mathbf a_y}{\\sqrt5}$"
+    ],
+    "explanation": "特徵極化：D 與 E 平行，$\\mathbf D = \\varepsilon_0\\varepsilon_{eff}\\mathbf E$，即矩陣的特徵值問題。\nz 分量獨立，特徵值 9、方向 $\\mathbf a_z$。xy 區塊 $\\begin{bmatrix}8&2\\\\2&5\\end{bmatrix}$：$\\lambda^2 - 13\\lambda + 36 = 0 \\Rightarrow \\lambda = 9, 4$。\nλ = 9：$-E_x + 2E_y = 0 \\Rightarrow (2, 1)$；λ = 4：$4E_x + 2E_y = 0 \\Rightarrow (1, -2)$，兩者正交（對稱矩陣）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（成大）",
+    "id": "104-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Problem 3 [20 分] A volume charge distribution is given in spherical coordinates by\n$$\\rho = \\begin{cases}\\rho_0(r/a)^2 & \\text{for } r < a\\\\0 & \\text{for } r > a\\end{cases}$$\n(a) Find the energy stored in the electric field of the charge distribution. (b) Find the work required to rearrange the charge distribution with uniform density in the region r < a.",
+    "blanks": [
+      "(a) $W = \\dfrac{4\\pi\\rho_0^2a^5}{45\\varepsilon_0}$；(b) $W_{uniform} - W = \\dfrac{12\\pi\\rho_0^2a^5}{125\\varepsilon_0} - \\dfrac{4\\pi\\rho_0^2a^5}{45\\varepsilon_0} = \\dfrac{8\\pi\\rho_0^2a^5}{1125\\varepsilon_0} \\approx 0.0223\\dfrac{\\rho_0^2a^5}{\\varepsilon_0}$（需外力做正功）"
+    ],
+    "explanation": "(a) $Q(r) = \\frac{4\\pi\\rho_0r^5}{5a^2}$，總電荷 $Q = \\frac{4\\pi\\rho_0a^3}{5}$；$E_{in} = \\frac{\\rho_0r^3}{5\\varepsilon_0a^2}$、$E_{out} = \\frac{Q}{4\\pi\\varepsilon_0r^2}$。\n內部 $\\frac{\\varepsilon_0}{2}\\int_0^a\\frac{\\rho_0^2r^6}{25\\varepsilon_0^2a^4}4\\pi r^2dr = \\frac{2\\pi\\rho_0^2a^5}{225\\varepsilon_0}$；外部 $\\frac{Q^2}{8\\pi\\varepsilon_0a} = \\frac{2\\pi\\rho_0^2a^5}{25\\varepsilon_0}$；合計 $\\frac{20\\pi\\rho_0^2a^5}{225\\varepsilon_0}$。\n(b) 同電荷均勻分布的能量 $\\frac{3Q^2}{20\\pi\\varepsilon_0a} = \\frac{12\\pi\\rho_0^2a^5}{125\\varepsilon_0}$。原分布電荷集中在外層，能量較低；改成均勻要把電荷往內推，外力做功為兩者之差。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（成大）",
+    "id": "104-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "Problem 4 [16 分] Find the numerical number(s) of k and corresponding magnetic field(s) for the electric field in free space given by $\\mathbf E = E_0\\sin6x\\sin(3\\times10^9t - kz)\\hat{\\mathbf a}_y$. Note: $c = 1/\\sqrt{\\mu_0\\varepsilon_0} = 3\\times10^8$ m/s",
+    "blanks": [
+      "k = ±8 rad/m；$\\mathbf H = -\\dfrac{kE_0}{\\omega\\mu_0}\\sin6x\\sin(\\omega t - kz)\\hat{\\mathbf a}_x + \\dfrac{6E_0}{\\omega\\mu_0}\\cos6x\\cos(\\omega t - kz)\\hat{\\mathbf a}_z$，$\\omega\\mu_0 \\approx 3770$；k = 8 時 $\\mathbf H \\approx E_0[-2.12\\sin6x\\sin(\\omega t - 8z)\\hat{\\mathbf a}_x + 1.59\\cos6x\\cos(\\omega t - 8z)\\hat{\\mathbf a}_z]\\times10^{-3}$ A/m"
+    ],
+    "explanation": "代入波動方程 $\\nabla^2\\mathbf E = \\frac1{c^2}\\partial_t^2\\mathbf E$：$-(36 + k^2) = -\\frac{\\omega^2}{c^2} = -100$ ⇒ $k^2 = 64$。\n法拉第定律 $\\mu_0\\partial_t\\mathbf H = -\\nabla\\times\\mathbf E$：$\\nabla\\times\\mathbf E = -\\partial_zE_y\\hat{\\mathbf a}_x + \\partial_xE_y\\hat{\\mathbf a}_z = kE_0\\sin6x\\cos(\\cdot)\\hat{\\mathbf a}_x + 6E_0\\cos6x\\sin(\\cdot)\\hat{\\mathbf a}_z$。\n對時間積分（$\\int\\cos(\\omega t - kz)dt = \\frac{\\sin}{\\omega}$、$\\int\\sin = -\\frac{\\cos}{\\omega}$）並取負號即得。這是兩個平面波以 $(\\pm6, 0, k)$ 方向疊加的結果，相當於平行板波導中的 $TE_1$ 型場。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（成大）",
+    "id": "104-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Problem 5 [10 分] For uniform plane waves of frequency f incident normally onto the interface from medium 1 in the system shown below, find the fraction of the incident power transmitted into medium 3 for 3000 MHz. (Medium 1: μ₀, ε₀; Medium 2: μ₀, 4ε₀, thickness 1.25 cm; Medium 3: μ₀, 9ε₀)",
+    "blanks": [
+      "48/49 ≈ 98%"
+    ],
+    "explanation": "3 GHz 時介質 2 中 $\\lambda_2 = \\frac{c}{f\\sqrt4} = 5$ cm，厚度 1.25 cm = λ₂/4。\n本質阻抗 $\\eta_1 = \\eta_0$、$\\eta_2 = \\eta_0/2$、$\\eta_3 = \\eta_0/3$。四分之一波長層：$Z_{in} = \\frac{\\eta_2^2}{\\eta_3} = \\frac{\\eta_0^2/4}{\\eta_0/3} = \\frac34\\eta_0$。\n$\\Gamma = \\frac{0.75 - 1}{0.75 + 1} = -\\frac17$，無損耗時穿透到介質 3 的功率比例 $1 - |\\Gamma|^2 = \\frac{48}{49}$。\n（完全匹配需要 $\\eta_2 = \\sqrt{\\eta_1\\eta_3} = \\eta_0/\\sqrt3$，即 $\\varepsilon_{r2} = 3$。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nckuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（成大）",
+    "id": "104-grad-nckuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 13,
+    "question": "Problem 6 [13 分] The dimension a of a parallel-plate waveguide with a dielectric of ε = 4ε₀ and μ = μ₀ is 3 cm. Determine the propagating modes for a wave of frequency 6000 MHz. For each propagating mode, find the cut-off frequency and the guide wavelength.",
+    "blanks": [
+      "TEM：$f_c = 0$、$\\lambda_g = 2.5$ cm；$TE_1$、$TM_1$：$f_c = 2.5$ GHz、$\\lambda_g \\approx 2.75$ cm；$TE_2$、$TM_2$：$f_c = 5$ GHz、$\\lambda_g \\approx 4.52$ cm"
+    ],
+    "explanation": "$f_{c,m} = \\frac{mc}{2a\\sqrt{\\varepsilon_r}} = \\frac{m\\times3\\times10^8}{2\\times0.03\\times2} = 2.5m$ GHz，m = 3 為 7.5 GHz 已截止。\n介質中波長 $\\lambda = \\frac{c}{f\\sqrt{\\varepsilon_r}} = 2.5$ cm，$\\lambda_g = \\frac{\\lambda}{\\sqrt{1 - (f_c/f)^2}}$：m = 1 時 $\\sqrt{1 - (5/12)^2} = 0.909$；m = 2 時 $\\sqrt{1 - (5/6)^2} = 0.553$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（成大）",
+    "id": "103-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "1. Answer the following questions.\n(a) [9 分] Why is the phase velocity of the electromagnetic wave in a medium given by $1/\\sqrt{\\mu\\varepsilon}$? where μ and ε are the permeability and permittivity of the medium, respectively. Why is the group velocity of electromagnetic waves always not greater than the phase volocities? Discuss the dispersion phenomena and its cause for electromagnetic waves in a lossy medium.\n(b) [5 分] What are the TE, TM, TEM, and hybrid modes in metallic or optical waveguides?\n(c) [5 分] Define the radiation resistance of an antenna. What is a radiation pattern? What is an antenna array?\n(d) [6 分] Discuss how polarization current and magnetization current arise in a material medium. How are they taken into account in Maxwell's equations?",
+    "blanks": [
+      "(a) 由 Maxwell 方程得 $\\nabla^2\\mathbf E = \\mu\\varepsilon\\partial_t^2\\mathbf E$，平面波 $k = \\omega\\sqrt{\\mu\\varepsilon}$ ⇒ $u_p = \\omega/k = 1/\\sqrt{\\mu\\varepsilon}$；群速是能量（波包）速度，在正常色散下 $u_g = u_p + k\\,du_p/dk \\le u_p$；有損介質中 $\\beta = \\omega\\sqrt{\\mu\\varepsilon}\\,\\mathrm{Re}\\sqrt{1 - j\\sigma/\\omega\\varepsilon}$ 與 ω 非線性，相速隨頻率改變（色散），原因是傳導電流使複數介電常數隨頻率變化；(b) TE：$E_z = 0$；TM：$H_z = 0$；TEM：$E_z = H_z = 0$（需兩導體）；混合模：$E_z$、$H_z$ 都不為零（光纖的 HE、EH）；(c) 輻射電阻 $R_r = 2P_{rad}/|I_0|^2$（把輻射功率等效成電阻消耗）；輻射場型：遠場強度或功率隨方向的分布；天線陣列：多個天線依特定間距、振幅、相位排列，靠干涉控制波束方向與形狀；(d) 極化電流：時變電場使束縛電荷（偶極）移動，$\\mathbf J_p = \\partial\\mathbf P/\\partial t$；磁化電流：原子的軌道與自旋電流在磁化不均勻時留下淨電流 $\\mathbf J_m = \\nabla\\times\\mathbf M$；分別併入 $\\mathbf D = \\varepsilon_0\\mathbf E + \\mathbf P$ 與 $\\mathbf H = \\mathbf B/\\mu_0 - \\mathbf M$，使 $\\nabla\\times\\mathbf H = \\mathbf J + \\partial_t\\mathbf D$ 只含自由電流"
+    ],
+    "explanation": "(a) 群速 $u_g = \\frac{d\\omega}{d\\beta}$。在一般被動介質（正常色散）$du_p/d\\omega < 0$，所以 $u_g < u_p$；在異常色散區或某些人工結構中群速可大於相速，但不傳遞資訊超光速（訊號速度 ≤ c）。\n(b) 金屬波導只能有 TE、TM；同軸線、平行板有 TEM 主模；介質波導（光纖）一般為混合模。\n(c) 例如半波偶極 $R_r \\approx 73\\,\\Omega$；陣列場型 = 單元場型 × 陣列因子。\n(d) 安培–馬克士威定律的微觀形式：$\\nabla\\times\\frac{\\mathbf B}{\\mu_0} = \\mathbf J_f + \\mathbf J_p + \\mathbf J_m + \\varepsilon_0\\partial_t\\mathbf E$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（成大）",
+    "id": "103-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "2. [18 分] Write the expressions for the electric- and magnetic-field intensities of a sinusoidally time-varying uniform plane wave propagating in free space and having the following characteristics: (a) f = 100 MHz; (b) direction of propagation in the +z-direction; and (c) polarization is right circular with the electric field in the z = 0 plane at t = 0 having an x-component equal to $E_0$ and a y-component equal to $0.75E_0$.",
+    "blanks": [
+      "$\\mathbf E = 1.25E_0[\\cos(\\omega t - kz + \\phi_0)\\mathbf a_x + \\sin(\\omega t - kz + \\phi_0)\\mathbf a_y]$，$\\omega = 2\\pi\\times10^8$、$k = \\frac{2\\pi}{3}$、$\\phi_0 = \\tan^{-1}0.75 \\approx 36.9^\\circ$；$\\mathbf H = \\frac{1.25E_0}{120\\pi}[-\\sin(\\omega t - kz + \\phi_0)\\mathbf a_x + \\cos(\\omega t - kz + \\phi_0)\\mathbf a_y]$（IEEE 右旋）"
+    ],
+    "explanation": "圓極化振幅固定：t = 0、z = 0 時 $|\\mathbf E| = \\sqrt{1 + 0.75^2}E_0 = 1.25E_0$，方向角 $\\phi_0 = 36.87^\\circ$。\nIEEE 右旋（大拇指指向 +z，四指旋轉方向）：固定 z = 0 時 E 由 +x 轉向 +y，角度 $= \\omega t + \\phi_0$；代入 $\\omega t - kz$ 得行進波。\n展開也可寫成 $E_x = E_0\\cos(\\omega t - kz) - 0.75E_0\\sin(\\omega t - kz)$、$E_y = 0.75E_0\\cos(\\omega t - kz) + E_0\\sin(\\omega t - kz)$。\n$\\mathbf H = \\frac1{\\eta_0}\\mathbf a_z\\times\\mathbf E$：$H_x = -E_y/\\eta_0$、$H_y = E_x/\\eta_0$。（若採光學慣例，右旋的旋轉方向相反，y 分量變號。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（成大）",
+    "id": "103-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 22,
+    "question": "3. [22 分] In the following figure, medium 3 extends to infinity so that no reflected (−) wave exists in that medium. For a uniform plane wave having the electric field $\\mathbf E_i = E_0\\cos(3\\times10^8\\pi t - \\pi z)\\mathbf a_x$ V/m incident from medium 1 onto the interface z = 0, obtain the expressions for the phasor electric- and magnetic-field components in all three medium. What are the reflection and transmission coefficients for the system? (Medium 1: μ₀, ε₀; Medium 2: μ₀, 9ε₀, 0 < z < 1/3 m; Medium 3: μ₀, 4ε₀)",
+    "blanks": [
+      "Γ = −1/3、穿透係數 −2/3（功率 8/9 進入介質 3）；介質 1：$\\bar E_x = E_0\\left(e^{-j\\pi z} - \\frac13e^{j\\pi z}\\right)$、$\\bar H_y = \\frac{E_0}{\\eta_0}\\left(e^{-j\\pi z} + \\frac13e^{j\\pi z}\\right)$；介質 2：$\\bar E_x = E_0\\left(\\frac59e^{-j3\\pi z} + \\frac19e^{j3\\pi z}\\right)$、$\\bar H_y = \\frac{3E_0}{\\eta_0}\\left(\\frac59e^{-j3\\pi z} - \\frac19e^{j3\\pi z}\\right)$；介質 3：$\\bar E_x = -\\frac23E_0e^{-j2\\pi(z - 1/3)}$、$\\bar H_y = -\\frac{4E_0}{3\\eta_0}e^{-j2\\pi(z - 1/3)}$（$\\eta_0 = 120\\pi$）"
+    ],
+    "explanation": "$k_0 = \\pi$（λ₀ = 2 m）；介質 2 $\\beta_2 = 3\\pi$、$\\eta_2 = \\eta_0/3$，厚度 1/3 m ⇒ $\\beta_2d = \\pi$，正好半波長，對輸入阻抗沒有影響：$Z_{in} = \\eta_3 = \\eta_0/2$。\n$\\Gamma = \\frac{\\eta_0/2 - \\eta_0}{\\eta_0/2 + \\eta_0} = -\\frac13$。z = 0 處總電場 $\\frac23E_0$、總磁場 $\\frac43\\frac{E_0}{\\eta_0}$。\n介質 2 的前進波 $E^+$、反向波 $E^-$：$E^+ + E^- = \\frac23E_0$、$\\frac{E^+ - E^-}{\\eta_0/3} = \\frac{4E_0}{3\\eta_0}$ ⇒ $E^+ = \\frac59E_0$、$E^- = \\frac19E_0$。\nz = 1/3：$e^{\\mp j\\pi} = -1$，$E = -\\frac23E_0$，接到介質 3（$\\beta_3 = 2\\pi$、$\\eta_3 = \\eta_0/2$）；檢查兩邊 H 都是 $-\\frac{4E_0}{3\\eta_0}$ ✓。\n功率：$1 - |\\Gamma|^2 = \\frac89$，也等於 $\\frac{(2/3)^2/\\eta_3}{1/\\eta_0} = \\frac89$ ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nckuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（成大）",
+    "id": "103-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "4. [14 分] The region between the two plates shown below is filled with two perfect dielectric media having permittivities $\\varepsilon_1$ for 0 < x < t and $\\varepsilon_2$ for t < x < d. (a) Find the solutions for the potentials in the two regions 0 < x < t and t < x < d. (b) Find the capacitance per unit area of the plates. (V = 0 at x = 0, V = V₀ at x = d)",
+    "blanks": [
+      "(a) $V_1 = \\dfrac{\\varepsilon_2V_0x}{\\varepsilon_2t + \\varepsilon_1(d - t)}$（0 < x < t），$V_2 = V_0 - \\dfrac{\\varepsilon_1V_0(d - x)}{\\varepsilon_2t + \\varepsilon_1(d - t)}$（t < x < d）；(b) $\\dfrac CA = \\dfrac{\\varepsilon_1\\varepsilon_2}{\\varepsilon_2t + \\varepsilon_1(d - t)}$"
+    ],
+    "explanation": "各區 Laplace 方程 $\\frac{d^2V}{dx^2} = 0$ ⇒ 線性：$V_1 = A_1x$（V(0) = 0）、$V_2 = V_0 + A_2(x - d)$（V(d) = V₀）。\n界面 x = t：電位連續 $A_1t = V_0 + A_2(t - d)$；無自由面電荷，法向 D 連續 $\\varepsilon_1A_1 = \\varepsilon_2A_2$。\n解得 $A_1 = \\frac{\\varepsilon_2V_0}{\\varepsilon_2t + \\varepsilon_1(d - t)}$、$A_2 = \\frac{\\varepsilon_1V_0}{\\varepsilon_2t + \\varepsilon_1(d - t)}$。\n(b) 板上電荷密度 $\\rho_s = \\varepsilon_1A_1$，$C/A = \\rho_s/V_0$，即兩層電容 $\\frac{\\varepsilon_1}{t}$、$\\frac{\\varepsilon_2}{d - t}$ 串聯。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nckuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（成大）",
+    "id": "103-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 21,
+    "question": "5. [11 分] (A) The following diagram represents a loaded lossy transmittion with complex characteristin impedence $\\bar Z_0$ and complex propagation constant $\\bar\\gamma$. Starting with the line voltage $\\bar V(d) = \\bar V^+e^{\\bar\\gamma d} + \\bar V^-e^{-\\bar\\gamma d}$ and line current $\\bar I(d) = \\frac1{\\bar Z_0}[\\bar V^+e^{\\bar\\gamma d} - \\bar V^-e^{-\\bar\\gamma d}]$, find the voltage reflection coefficient at any d and prove that the input impedance at d = l is given by $\\bar Z_{in} = \\bar Z_0\\frac{\\bar Z_R + \\bar Z_0\\tanh\\bar\\gamma l}{\\bar Z_R\\tanh\\bar\\gamma l + \\bar Z_0}$.\n[10分] (B) Let the length of the transmission line be l = 50 m. The input impedance is measured at a frequency of 100 MHz for two cases: with the output short-circuited, it is (10 + j49) Ω, and with the output open circuited, it is (10 − j49) Ω. Find: (a) the characteristic impedance of the line; (b) the attenuation constant of the line; and (c) the phase velocity in the line, assuming its approximate value to be 1.75 × 10⁸ m/s.",
+    "blanks": [
+      "(A) $\\bar\\Gamma(d) = \\bar\\Gamma_Re^{-2\\bar\\gamma d}$，$\\bar\\Gamma_R = \\frac{\\bar Z_R - \\bar Z_0}{\\bar Z_R + \\bar Z_0}$；$\\bar Z(d) = \\bar Z_0\\frac{1 + \\bar\\Gamma(d)}{1 - \\bar\\Gamma(d)}$，整理即得；(B)(a) $\\bar Z_0 = \\sqrt{Z_{sc}Z_{oc}} \\approx 50.0\\,\\Omega$；(b) α ≈ 2.03×10⁻³ Np/m（αl ≈ 0.101）；(c) $u_p \\approx 1.747\\times10^8$ m/s（βl = π/4 + 57π）"
+    ],
+    "explanation": "(A) $\\bar\\Gamma(d) = \\frac{\\bar V^-e^{-\\bar\\gamma d}}{\\bar V^+e^{\\bar\\gamma d}}$，d = 0 時 $\\bar V^+ + \\bar V^- = \\bar Z_R\\bar I$、$\\bar V^+ - \\bar V^- = \\bar Z_0\\bar I$ 給出 $\\bar\\Gamma_R$。\n$\\bar Z(l) = \\bar Z_0\\frac{e^{\\bar\\gamma l} + \\bar\\Gamma_Re^{-\\bar\\gamma l}}{e^{\\bar\\gamma l} - \\bar\\Gamma_Re^{-\\bar\\gamma l}}$，代入 $\\bar\\Gamma_R$、分子分母同乘 $(\\bar Z_R + \\bar Z_0)$，再除以 $\\cosh\\bar\\gamma l$ 即得題給公式。\n(B) $Z_{sc} = \\bar Z_0\\tanh\\bar\\gamma l$、$Z_{oc} = \\bar Z_0\\coth\\bar\\gamma l$。\n(a) $\\bar Z_0^2 = (10 + j49)(10 - j49) = 2501$。\n(b) $\\tanh\\bar\\gamma l = \\sqrt{Z_{sc}/Z_{oc}} = 1\\angle78.47^\\circ \\approx 0.200 + j0.980$。\n$\\bar\\gamma l = \\frac12\\ln\\frac{1 + x}{1 - x}$：實部 $\\alpha l \\approx 0.1015$，虛部 $\\beta l = 0.7854 + n\\pi$（π/4 的倍數不定）。\n(c) 以 $u_p \\approx 1.75\\times10^8$ 估 $\\beta l \\approx \\frac{2\\pi\\times10^8}{1.75\\times10^8}\\times50 = 179.5$，取 n = 57：$\\beta l = 179.86$ rad，$u_p = \\frac{\\omega l}{\\beta l} \\approx 1.747\\times10^8$ m/s。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nckuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
