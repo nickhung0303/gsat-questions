@@ -355996,5 +355996,136 @@
       "$E_y = E_0\\sin\\dfrac{m\\pi x}{a}\\cos\\dfrac{n\\pi y}{b}\\sin\\dfrac{p\\pi z}{d}$（TE、TM 模態相同形式），共振條件 $\\left(\\frac{m\\pi}a\\right)^2 + \\left(\\frac{n\\pi}b\\right)^2 + \\left(\\frac{p\\pi}d\\right)^2 = \\omega^2\\mu\\varepsilon$"
     ],
     "explanation": "無源 Maxwell 方程 ⇒ $\\nabla^2E_y + k^2E_y = 0$。分離變數 $E_y = X(x)Y(y)Z(z)$：$X'' + k_x^2X = 0$ 等三式，$k_x^2 + k_y^2 + k_z^2 = k^2$。\n邊界條件：$E_y$ 在 x = 0、a 與 z = 0、d 的牆上是切向分量，必須為 0 ⇒ $X = \\sin\\frac{m\\pi x}{a}$、$Z = \\sin\\frac{p\\pi z}{d}$。\n在 y = 0、b 的牆上 $E_y$ 是法向分量；由 $\\nabla\\cdot\\bar E = 0$，且 $E_x$、$E_z$ 在這兩面為切向（= 0），得 $\\partial_yE_y = 0$ ⇒ $Y = \\cos\\frac{n\\pi y}{b}$。\n所以 $E_y \\propto \\sin\\frac{m\\pi x}a\\cos\\frac{n\\pi y}b\\sin\\frac{p\\pi z}d$，m、p ≥ 1（否則為零），n ≥ 0。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（台聯大）",
+    "id": "100-grad-tcuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 points)\n(1). Derive the \"equation of continuity\" in differential form. (5%)\n(2). A voltage V is applied across a parallel-plate capacitor of area S as shown in following figure. The space between the conducting plates is filled with two different lossy dielectrics of thickness $d_1$ and $d_2$, permittivities $\\varepsilon_1$ and $\\varepsilon_2$, and conductivities $\\sigma_1$ and $\\sigma_2$, respectively.\n(a) Determine the electrical field intensities ($E_1$ & $E_2$) in both dielectrics. (5%)\n(b) Determine the surface charge densities $\\rho_1$ & $\\rho_2$ on the two plates, and at the interface $\\rho_s$. (5%)\n（圖中兩層厚度都標為 d，以下以一般的 $d_1$、$d_2$ 作答。）",
+    "blanks": [
+      "(1) $\\nabla\\cdot\\vec J = -\\dfrac{\\partial\\rho_v}{\\partial t}$；(2)(a) $E_1 = \\dfrac{\\sigma_2V}{\\sigma_2d_1 + \\sigma_1d_2}$，$E_2 = \\dfrac{\\sigma_1V}{\\sigma_2d_1 + \\sigma_1d_2}$（方向由上板指向下板）；(b) $\\rho_1 = \\varepsilon_1E_1$（上板），$\\rho_2 = -\\varepsilon_2E_2$（下板），$\\rho_s = \\varepsilon_2E_2 - \\varepsilon_1E_1 = \\dfrac{(\\varepsilon_2\\sigma_1 - \\varepsilon_1\\sigma_2)V}{\\sigma_2d_1 + \\sigma_1d_2}$"
+    ],
+    "explanation": "(1) 電荷守恆：流出封閉面的電流等於面內電荷減少率 $\\oint_S\\vec J\\cdot d\\vec s = -\\frac{d}{dt}\\int_V\\rho_vdv$；散度定理換成體積分，對任意體積成立 ⇒ 被積函數相等。\n(2) 直流穩態下各處電荷不再變化，$\\nabla\\cdot\\vec J = 0$：法向電流連續 $\\sigma_1E_1 = \\sigma_2E_2$；又 $E_1d_1 + E_2d_2 = V$，兩式聯立。\n(b) 導體表面 $\\rho = D_n$：上板 $\\varepsilon_1E_1$、下板（D 指向板內）$-\\varepsilon_2E_2$；介面 $\\rho_s = D_{2n} - D_{1n}$。\n只有 $\\varepsilon_1/\\sigma_1 = \\varepsilon_2/\\sigma_2$（兩層弛豫時間相同）時介面才沒有電荷。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-tcuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（台聯大）",
+    "id": "100-grad-tcuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 points) For a 50 Ohm transmission line terminated with a lossless ideal capacitor which has an impedance of −j50 Ohm at 20GHz, please make a simple drawing of the Smith chart first and then indicate the DC-20GHz trajectory (i.e. contour) of the reflection coefficient at the terminal. And what will happen to the DC-20GHz trajectory if a 10 Ohm resistor is in series with this capacitor to make it lossy now; please make a drawing of the revised trajectory on the same Smith chart too.",
+    "blanks": [
+      "純電容：軌跡在單位圓（|Γ| = 1）上，DC 時在右端開路點 Γ = 1，隨頻率升高沿圓周順時針往下移，20 GHz 到達最下方 Γ = −j（z = −j1）；串聯 10 Ω 後：軌跡改沿 r = 0.2 等電阻圓，同樣從開路點出發順時針往下，20 GHz 到 z = 0.2 − j1（Γ ≈ 0.016 − j0.82），整條都在單位圓內"
+    ],
+    "explanation": "$z(f) = -j\\frac{f_0}{f}$（$f_0$ = 20 GHz）：f → 0 時 z → −j∞（開路）；f 增加時電抗大小變小。\n純電抗 ⇒ $|\\Gamma| = 1$，只在單位圓上移動；x 從 −∞ 變到 −1，對應從右端點走到 x = −1 圓與單位圓的交點（最下方）。\n加 10 Ω：$z = 0.2 - j\\frac{f_0}{f}$，r = 0.2 固定，沿 r = 0.2 圓移動；20 GHz 時 $\\Gamma = \\frac{-0.8 - j}{1.2 - j} = \\frac{0.04 - j2}{2.44}$，|Γ| ≈ 0.82 < 1，代表有部分功率被電阻吸收。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（台聯大）",
+    "id": "100-grad-tcuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 points) A dc voltage $V_o$ is applied to a lossless and air-dielectric transmission line with a characteristic resistance $R_o$ as follows. The line is terminated into a resistive load of $R_o$ at z = $l_2$, while a lumped inductor L of zero length is placed at z = $l_1$. At t = 0, the line is connected to the dc voltage. Plot the voltage observed at z = 0 for all t ≥ 0. (Mark the voltage magnitude and time in the plot.)",
+    "blanks": [
+      "令 $T_1 = l_1/c$：$0 < t < 2T_1$ 時 $V(0, t) = V_o/2$；$t > 2T_1$ 時 $V(0, t) = \\dfrac{V_o}{2}\\left[1 + e^{-2R_o(t - 2T_1)/L}\\right]$（在 $2T_1$ 跳到 $V_o$，再以時間常數 $L/(2R_o)$ 衰減回 $V_o/2$）"
+    ],
+    "explanation": "源內阻 $R_o$ 與線匹配，t = 0 送出 $V^+ = V_o\\frac{R_o}{2R_o} = \\frac{V_o}{2}$ 的步階，送端也不會再產生反射。\n波在 $T_1$ 到達電感。電感後面是長度 $l_2 - l_1$、終端匹配的線，看進去就是 $R_o$，所以電感處的負載為 $sL + R_o$：$\\Gamma(s) = \\frac{sL}{sL + 2R_o}$。\n步階入射的反射波：$\\mathcal L^{-1}\\left\\{\\frac{V_o}{2s}\\cdot\\frac{sL}{sL + 2R_o}\\right\\} = \\frac{V_o}2e^{-2R_ot'/L}$（電感瞬間像開路全反射，之後逐漸變短路）。\n反射波再走 $T_1$ 回到 z = 0 疊加，且不再反射。穩態時電感短路，$V(0) = V_o/2$ ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-tcuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（台聯大）",
+    "id": "100-grad-tcuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 13,
+    "question": "(13 points) Let us consider some physical insights and engineering applications of electromagnetic waves.\n(1). As you learned before, TEM waves are allowed in lossless coaxial cables which were widely used in transmission line systems. Please theoretically prove (or illustrate it by using intuitive plots) that TEM waves aren't allowed in rectangular metallic waveguides. (3%)\n(2). We can deliver water and natural gas from a utility company to consumers by using a metallic pine of arbitrary cross section. Can we use metallic waveguides of an arbitrary cross section to guide microwaves from a receiving antenna to a signal processing office? Please clearly write down your explanations. (3%)\n(3). A resonant metallic cavity and an input spectrum are shown below. Please plot the corresponding output spectrum and explain your result. (3%)\n(4). Let us neglect possible absorption within rectangular metallic waveguides. A propagating electromagnetic wave shows decay along the waveguiding direction if its frequency is smaller than the cut-off frequency. Please give the physical insight why the magnitude of the wave shows decay or attenuation. (4%) No credit will be given if you use any equation or mathematical expression here.",
+    "blanks": [
+      "(1) TEM 波的磁力線必須在橫截面上形成封閉迴圈，迴圈內需要軸向電流；空心波導內沒有中心導體，TEM 又沒有 $E_z$（無位移電流），所以 H 只能為 0；(2) 可以，任何封閉金屬管都有一組由截面形狀決定的模態，只要頻率高於該形狀的截止頻率就能導波；實務上選矩形、圓形是因為模態易分析、製造容易、可確保單模；(3) 輸出只剩下輸入頻帶內、對應腔體共振頻率 $f_{mnp}$ 的窄峰（離散譜線），其餘頻率被擋掉；(4) 頻率太低時，波長太長，在牆間無法形成橫向駐波，組成模態的平面波只能幾乎垂直地在兩牆間來回反彈而不前進，能量以電抗形式儲存並被反射回去，所以場沿傳播方向迅速減弱（是反射造成的衰減，不是損耗）"
+    ],
+    "explanation": "(1) 安培定律：橫截面上 H 的環路積分等於穿過的軸向電流（傳導 + 位移）。同軸線有內導體電流，可以有環狀 H；矩形波導中心是空的，沒有傳導電流，而 TEM 的 $E_z = 0$ 也沒有軸向位移電流，所以橫向 H 環路積分為 0，H 不存在；E 也隨之為 0。（另一說法：TEM 的橫向場滿足二維拉普拉斯方程，單一導體邊界上等電位 ⇒ 場恆為 0。）\n(2) 截面形狀只影響模態場型與截止頻率，不影響「能否導波」；但截面不規則時模態難以預測、容易多模與模態轉換，所以工程上用標準形狀。\n(3) 共振腔只在 $k^2 = (m\\pi/a)^2 + (n\\pi/b)^2 + (p\\pi/d)^2$ 對應的頻率能有效耦合能量，相當於很窄的帶通濾波器組。\n(4) 無損耗時截止以下沒有能量被吸收；場的減弱來自無法傳播而被反射，像穿隧時的消逝波。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-tcuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（台聯大）",
+    "id": "100-grad-tcuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "(12 points) Let us consider a hollow rectangular metallic waveguide which has an a×b cross section and the waveguiding direction is the z-direction.\n(1). Please derive the functional form of $E_z$. (5%)\n(2). Without resorting to the $E_z$-$H_z$ formula, we can derive the functional forms of $E_x$, $E_y$, $H_x$, and $H_y$. Please determine the functional form of $H_y$ without using the $E_z$-$H_z$ formula. You get zero credit if you use the $E_z$-$H_z$ formula. (7%)",
+    "blanks": [
+      "(1) TM 模態：$E_z = E_0\\sin\\dfrac{m\\pi x}{a}\\sin\\dfrac{n\\pi y}{b}e^{-j\\beta z}$（m, n ≥ 1；TE 模態 $E_z = 0$）；(2) $H_y \\propto \\cos\\dfrac{m\\pi x}{a}\\sin\\dfrac{n\\pi y}{b}e^{-j\\beta z}$（TE、TM 皆同）"
+    ],
+    "explanation": "(1) $E_z$ 滿足 $\\nabla_t^2E_z + k_c^2E_z = 0$，分離變數 $E_z = X(x)Y(y)e^{-j\\beta z}$。$E_z$ 在四面牆上都是切向分量，必須為 0：X(0) = X(a) = 0 ⇒ $\\sin\\frac{m\\pi x}a$；Y 同理。\n(2) 先用邊界條件求 $E_x$：它在 y = 0、b 的牆上為切向 ⇒ 含 $\\sin\\frac{n\\pi y}b$；在 x = 0、a 牆上為法向，由 $\\nabla\\cdot\\vec E = 0$ 在牆上（$E_y$、$E_z$ 為切向為 0）得 $\\partial_xE_x = 0$ ⇒ 含 $\\cos\\frac{m\\pi x}a$。\n法拉第定律的 y 分量：$-j\\beta E_x - \\partial_xE_z = -j\\omega\\mu H_y$。$E_x$ 與 $\\partial_xE_z$ 都是 $\\cos\\frac{m\\pi x}a\\sin\\frac{n\\pi y}b$ 的形式，所以 $H_y$ 也是這個形式。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-tcuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（台聯大）",
+    "id": "100-grad-tcuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 points) A voltage source $V_0\\sin(\\omega t)$ is connected between two concentric conducting spheres of radii a and b (where b > a) respectively. The region between them is an insulating material with relative permittivity of $\\varepsilon_r$. Find the total displacement current through the dielectric in terms of $V_0$, ωt, a, b, and $\\varepsilon_r$.",
+    "blanks": [
+      "$i_D = \\dfrac{4\\pi\\varepsilon_0\\varepsilon_rab}{b - a}V_0\\omega\\cos\\omega t$"
+    ],
+    "explanation": "準靜態下兩球間 $D = \\frac{Q}{4\\pi R^2}$，$V = \\frac{Q}{4\\pi\\varepsilon}\\left(\\frac1a - \\frac1b\\right)$ ⇒ $D = \\frac{\\varepsilon abV}{(b - a)R^2}$。\n位移電流 $i_D = \\oint\\frac{\\partial D}{\\partial t}ds = 4\\pi R^2\\frac{\\partial D}{\\partial t} = \\frac{4\\pi\\varepsilon ab}{b - a}\\frac{dV}{dt}$，與半徑 R 無關，等於 $C\\frac{dV}{dt}$，也等於導線上的傳導電流。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（台聯大）",
+    "id": "100-grad-tcuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 points) Consider the right isosceles triangular prism upon which an incident wave of light is impingent, as shown in the figure below. Assuming $\\varepsilon_r$ = 4 for glass,\n(1) state the reason for total internal reflection at the two non-hypotenuse surfaces (7%), and\n(2) calculate the percentage of the incident light power reflected back by the prism. (8%)",
+    "blanks": [
+      "(1) n = 2，臨界角 $\\sin^{-1}\\frac12 = 30^\\circ$，光在兩個直角邊的入射角為 45° > 30°，發生全反射；(2) $(8/9)^2 = 64/81 \\approx 79\\%$"
+    ],
+    "explanation": "(1) 光垂直射入斜邊（底面）後不偏折，打到 45° 傾斜的直角邊，入射角 45°，大於臨界角 30°（由光密到光疏），全反射；再到另一直角邊同樣 45°，又全反射，最後垂直射出斜邊，方向反轉。\n(2) 全反射不損失功率，損失只在進出斜邊的兩次正向入射：$\\Gamma = \\frac{n - 1}{n + 1} = \\frac13$，每次穿透 $1 - \\frac19 = \\frac89$。\n反射回來的功率比例 $\\left(\\frac89\\right)^2 = \\frac{64}{81} \\approx 79\\%$（忽略多次內部反射）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-tcuem-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
