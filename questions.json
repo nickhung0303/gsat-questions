@@ -356127,5 +356127,115 @@
     ],
     "explanation": "(1) 光垂直射入斜邊（底面）後不偏折，打到 45° 傾斜的直角邊，入射角 45°，大於臨界角 30°（由光密到光疏），全反射；再到另一直角邊同樣 45°，又全反射，最後垂直射出斜邊，方向反轉。\n(2) 全反射不損失功率，損失只在進出斜邊的兩次正向入射：$\\Gamma = \\frac{n - 1}{n + 1} = \\frac13$，每次穿透 $1 - \\frac19 = \\frac89$。\n反射回來的功率比例 $\\left(\\frac89\\right)^2 = \\frac{64}{81} \\approx 79\\%$（忽略多次內部反射）。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-tcuem-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（交大）",
+    "id": "97-grad-nctuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(a) What are the boundary conditions for electrostatic fields at an interface between a conductor and a dielectric with permittivity ε. (5 points)\n(b) What is the resistance of a lossy material with conductivity σ and dimensions of a × b × c. (5 points)\n(c) What is a magnetic dipole? Define magnetic dipole moment. (5 points)",
+    "blanks": [
+      "(a) 導體表面切向電場 $E_t = 0$，法向 $D_n = \\varepsilon E_n = \\rho_s$（導體內 E = 0）；(b) 電流沿長度 c 流、截面 a×b 時 $R = \\dfrac{c}{\\sigma ab}$（一般 $R = \\frac{\\text{長度}}{\\sigma\\times\\text{截面積}}$）；(c) 磁偶極是遠處看起來很小的電流迴路，磁偶極矩 $\\vec m = I\\vec S = IS\\hat a_n$（A·m²，方向依右手定則）"
+    ],
+    "explanation": "(a) 靜電平衡時導體內部 E = 0，對介面取小矩形迴路 $\\oint\\vec E\\cdot d\\vec l = 0$ 得切向 E 連續 ⇒ 介質側 $E_t = 0$；取小柱形高斯面得 $D_n = \\rho_s$（法向指向介質）。\n(b) 均勻材料內 $J = \\sigma E$ 均勻：$I = \\sigma\\frac Vc ab$。若電流沿 a 或 b 方向，把長度、截面積對調即可。\n(c) 迴路尺寸遠小於觀察距離時，遠場只由 $\\vec m$ 決定：$\\vec A = \\frac{\\mu_0\\vec m\\times\\hat a_R}{4\\pi R^2}$，場型與電偶極相同。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（交大）",
+    "id": "97-grad-nctuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A point charge Q is located at a distances d from two grounded perpendicular conducting half-planes as shown in the figure. Determine the surface charge density $\\rho_s$ on the horizontal conducting plane of x ≥ 0. (15 points)",
+    "blanks": [
+      "$\\rho_s(x) = -\\dfrac{Qd}{2\\pi}\\left[\\dfrac{1}{[(x - d)^2 + d^2]^{3/2}} - \\dfrac{1}{[(x + d)^2 + d^2]^{3/2}}\\right]$"
+    ],
+    "explanation": "直角導體需三個像電荷：$-Q$ 在 (−d, d)、$-Q$ 在 (d, −d)、$+Q$ 在 (−d, −d)，使兩平面電位都為 0。\n平面 y = 0 上 $\\rho_s = \\varepsilon_0E_y(x, 0^+)$。Q（在 (d, d)）與其鏡像 −Q（在 (d, −d)）在平面上的 $E_y$ 都向下，合計 $-\\frac{2Qd}{4\\pi\\varepsilon_0[(x - d)^2 + d^2]^{3/2}}$；\n(−d, d) 的 −Q 與 (−d, −d) 的 +Q 合計向上 $+\\frac{2Qd}{4\\pi\\varepsilon_0[(x + d)^2 + d^2]^{3/2}}$。乘上 $\\varepsilon_0$ 即得。\nx = d 附近負電荷最密，x → ∞ 趨近 0。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nctuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（交大）",
+    "id": "97-grad-nctuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Consider a coaxial cable with an inner conductor of radius a and an outer conductor whose inner radius is b. The space between the conductor is filled with a dielectric whose permittivity varies linearly from $\\varepsilon_1$ at r = a to $\\varepsilon_2$ at r = b. Find the capacitance and inductance per unit length of the cable. (20 points)\n(Hint: $\\int\\frac{dx}{x^2 + kx} = \\frac1k\\ln\\left(\\frac{x}{x + k}\\right)$)",
+    "blanks": [
+      "$C' = \\dfrac{2\\pi(b\\varepsilon_1 - a\\varepsilon_2)}{(b - a)\\ln\\dfrac{b\\varepsilon_1}{a\\varepsilon_2}}$；$L' = \\dfrac{\\mu_0}{2\\pi}\\ln\\dfrac ba$（只計導體間的外電感，介質非磁性）"
+    ],
+    "explanation": "$\\varepsilon(r) = \\alpha + \\beta r$，$\\beta = \\frac{\\varepsilon_2 - \\varepsilon_1}{b - a}$、$\\alpha = \\varepsilon_1 - \\beta a = \\frac{b\\varepsilon_1 - a\\varepsilon_2}{b - a}$。\n高斯定律 $D = \\frac{\\rho_l}{2\\pi r}$，$E = \\frac{\\rho_l}{2\\pi r(\\alpha + \\beta r)}$。\n$V = \\frac{\\rho_l}{2\\pi\\beta}\\int_a^b\\frac{dr}{r^2 + kr}$（k = α/β）$= \\frac{\\rho_l}{2\\pi\\alpha}\\left[\\ln\\frac{r}{r + k}\\right]_a^b$；$b + k = \\varepsilon_2/\\beta$、$a + k = \\varepsilon_1/\\beta$，化簡得 $V = \\frac{\\rho_l}{2\\pi\\alpha}\\ln\\frac{b\\varepsilon_1}{a\\varepsilon_2}$。\n$C' = \\rho_l/V$；檢查 $\\varepsilon_1 = \\varepsilon_2 = \\varepsilon$ 時回到 $\\frac{2\\pi\\varepsilon}{\\ln(b/a)}$ ✓。\n電感：安培定律 $H = \\frac{I}{2\\pi r}$，磁通 $\\int_a^b\\mu_0H\\,dr$，與介電常數無關。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（交大）",
+    "id": "97-grad-nctuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "The electric and magnetic fields of a general TEM wave traveling in the +z direction along a transmission line may have both x- and y-components, and both components may be functions of the transverse dimensions.\n(a) Find the relations among $E_x(x, y)$, $E_y(x, y)$, $H_x(x, y)$, $H_y(x, y)$ (5 points)\n(b) Verify that all the four fields components in part (a) satisfy the two-dimensional Laplace's equation for static fields. (5 points)",
+    "blanks": [
+      "(a) $\\dfrac{E_x}{H_y} = -\\dfrac{E_y}{H_x} = \\eta = \\sqrt{\\mu/\\varepsilon}$（且 $\\beta = \\omega\\sqrt{\\mu\\varepsilon}$）；(b) 由 $\\nabla\\cdot\\vec E = 0$ 與 $(\\nabla\\times\\vec E)_z = 0$ 得 $\\nabla_t^2E_x = \\nabla_t^2E_y = 0$，H 同理"
+    ],
+    "explanation": "(a) 場含 $e^{-j\\beta z}$、$E_z = H_z = 0$。法拉第定律 x、y 分量：$j\\beta E_y = -j\\omega\\mu H_x$、$-j\\beta E_x = -j\\omega\\mu H_y$；安培定律 x、y 分量：$j\\beta H_y = j\\omega\\varepsilon E_x$、$-j\\beta H_x = j\\omega\\varepsilon E_y$。\n四式相容要求 $\\beta^2 = \\omega^2\\mu\\varepsilon$，比值為 $\\frac{\\omega\\mu}{\\beta} = \\eta$。\n(b) $\\nabla\\cdot\\vec E = \\partial_xE_x + \\partial_yE_y = 0$（$E_z = 0$），$(\\nabla\\times\\vec E)_z = \\partial_xE_y - \\partial_yE_x = -j\\omega\\mu H_z = 0$。\n則 $\\nabla_t^2E_x = \\partial_x(\\partial_xE_x + \\partial_yE_y) - \\partial_y(\\partial_xE_y - \\partial_yE_x) = 0$；$E_y$ 同理，H 用安培定律與 $\\nabla\\cdot\\vec H = 0$ 同法。所以 TEM 橫向場與二維靜電場分布相同。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（交大）",
+    "id": "97-grad-nctuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A right-hand circularly polarized plane wave represented by the phasor $E(z) = E_o(a_x - ja_y)e^{-j\\beta z}$ impinges normally on a perfectly conducting wall at z = 0\n(a) Determine the polarization of the reflected wave. (5 points)\n(b) Find the induced current on the conducting wall. (5 points)\n(c) Obtain the instantaneous expression of the total electric intensity based on the cosine time reference. (5 points)",
+    "blanks": [
+      "(a) $\\vec E_r = -E_o(\\vec a_x - j\\vec a_y)e^{j\\beta z}$，往 −z 傳播，為左旋圓極化；(b) $\\vec J_s = \\dfrac{2E_o}{\\eta_0}(\\vec a_x - j\\vec a_y)$ A/m；(c) $\\vec E(z, t) = 2E_o\\sin\\beta z\\,(\\vec a_x\\sin\\omega t - \\vec a_y\\cos\\omega t)$"
+    ],
+    "explanation": "(a) 導體表面切向 E 為 0 ⇒ Γ = −1。電場在空間中的旋轉方式不變，但傳播方向反過來，相對於新傳播方向（−z）旋轉方向相反，所以變成左旋。\n(b) $\\vec H_i = \\frac1{\\eta_0}\\vec a_z\\times\\vec E_i = \\frac{E_o}{\\eta_0}(\\vec a_y + j\\vec a_x)e^{-j\\beta z}$，$\\vec H_r = \\frac1{\\eta_0}(-\\vec a_z)\\times\\vec E_r = \\frac{E_o}{\\eta_0}(\\vec a_y + j\\vec a_x)e^{j\\beta z}$，z = 0 時總 H 加倍。\n導體在 z > 0，表面法向（指向介質）$\\hat n = -\\vec a_z$：$\\vec J_s = \\hat n\\times\\vec H = -\\vec a_z\\times\\frac{2E_o}{\\eta_0}(j\\vec a_x + \\vec a_y) = \\frac{2E_o}{\\eta_0}(\\vec a_x - j\\vec a_y)$。\n(c) 總場相量 $E_o(\\vec a_x - j\\vec a_y)(e^{-j\\beta z} - e^{j\\beta z}) = -2jE_o\\sin\\beta z(\\vec a_x - j\\vec a_y)$，乘 $e^{j\\omega t}$ 取實部（$E_o$ 取實數）。駐波：在 $\\beta z = n\\pi$ 處恆為 0。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（交大）",
+    "id": "97-grad-nctuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "A d-c voltage $V_0$ is applied at t = 0 directly to the input terminal of an open-circuited lossless transmission line of length L as shown in the following figure. Sketch the transient voltage and current waves on the line for the following time intervals:\n(a) 0 < t < T (= L/u) (note: u is the propagation velocity of the wave on the line) (5%)\n(b) T < t < 2T (5 points)\n(c) 2T < t < 3T (5 points)\n(d) 3T < t < 4T (5 points)\n(e) What happens after t = 4T? (5 points)",
+    "blanks": [
+      "令 $I_0 = V_0/Z_0$。(a) 波前 z = ut 左側 $V = V_0$、$I = I_0$，右側為 0；(b) 反射波前 z = L − u(t − T) 右側 $V = 2V_0$、I = 0，左側 $V_0$、$I_0$；(c) 波前 z = u(t − 2T) 左側 $V = V_0$、$I = -I_0$，右側 $2V_0$、0；(d) 波前 z = L − u(t − 3T) 右側 V = 0、I = 0，左側 $V_0$、$-I_0$；(e) t = 4T 時全線回到 V = 0、I = 0，之後以週期 4T 重複（無損耗，永遠振盪）"
+    ],
+    "explanation": "電源內阻為 0：$\\Gamma_g = -1$；終端開路：$\\Gamma_L = +1$。第一個送出的波 $V_1^+ = V_0$、電流 $V_0/Z_0$。\n(b) 開路端反射 $V^- = +V_0$，電流 $-I_0$，疊加後該區 2V₀、0。\n(c) 反射波到達電源，被反射為 $-V_0$（使輸入端電壓維持 $V_0$），其電流為 $-I_0$；疊加：2V₀ − V₀ = V₀，0 − I₀ = −I₀。\n(d) $-V_0$ 波在開路端反射為 $-V_0$（電流 $+I_0$）：$V_0 - V_0 = 0$、$-I_0 + I_0 = 0$。\n(e) 4T 時再被電源反射為 $+V_0$，等同 t = 0 的情形，週期 4T 重複；送端電流在 $I_0$ 與 $-I_0$ 間交替，開路端電壓在 0 與 $2V_0$ 間交替，時間平均即直流穩態（V = V₀、I = 0）。實際線路有損耗，最終收斂到穩態。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nctuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
