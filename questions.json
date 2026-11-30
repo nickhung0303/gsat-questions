@@ -345546,5 +345546,287 @@
     ],
     "explanation": "【T 型回授網路的並-並回授】（與中央 94 年第 4 題相同電路）\n回授網路：反相端經 1 kΩ 到節點 m，m 經 100 kΩ 到輸出、經 1 kΩ 接地。\n(a) 取樣輸出電壓、在輸入節點以電流相加 ⇒ 並-並，轉阻放大器。\n負載效應：輸入端 $1 + (1\\|100) \\approx 1.99\\,\\text{k}\\Omega$；輸出端 $100 + (1\\|1) = 100.5\\,\\text{k}\\Omega$；$|\\beta| = \\dfrac{1}{201\\,\\text{k}\\Omega}$。\n開迴路：$R_i = R_s\\|R_{id}\\|1.99\\,\\text{k} \\approx 0.661\\,\\text{k}\\Omega$，$R_L' = 2\\|100.5 \\approx 1.961\\,\\text{k}\\Omega$，\n$|A| = \\mu\\dfrac{R_L'}{r_o + R_L'}R_i \\approx 4379\\,\\text{k}\\Omega$，$1 + A\\beta \\approx 22.8$。\n(b) $A_f \\approx -192\\,\\text{k}\\Omega$ ⇒ $\\dfrac{v_o}{v_s} = \\dfrac{A_f}{R_s} \\approx -192$ V/V。\n(c) $R_{if} = \\dfrac{661}{22.8} \\approx 29.0\\,\\Omega$（含 $R_s$），扣掉 $R_s$：$R_{in} \\approx 29.9\\,\\Omega$。\n(d) $R_{of} = \\dfrac{r_o\\|R_L'}{22.8} \\approx 29.1\\,\\Omega$，不含 $R_L$：$R_{out} \\approx 29.5\\,\\Omega$。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中正）",
+    "id": "100-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "(a) Please draw the physical structure of the NMOS transistor and explain how it can be used as a switch in digital circuits. When the body effect is considered, explain how the NMOS switches effected. (6%)\n(b) Draw the current-voltage characteristics of an NMOS transistor. Mark the operation regions in your plot and explain how an NMOS transistor works as an amplifier. (6%)",
+    "blanks": [
+      "(a) p 基板上 n⁺ 源汲極、閘極氧化層與閘極；$V_{GS} > V_t$ 時形成通道而導通（開關閉合），否則截止；基體效應使 $V_t$ 隨 $V_{SB}$ 升高，NMOS 傳遞高電位時最多只到 $V_{DD} - V_t(V_{SB})$，導通電阻變大；(b) $i_D$–$v_{DS}$ 曲線分截止、三極、飽和區；放大器工作在飽和區，$i_D$ 受 $v_{GS}$ 控制，小信號 $g_m = 2I_D/V_{OV}$"
+    ],
+    "explanation": "(a) 結構：p 型基板中兩個 n⁺ 區為源極 S、汲極 D，中間通道上方為薄氧化層與閘極 G，基板接最低電位 B。\n開關：$v_{GS} > V_t$ 時表面反轉形成 n 通道，D–S 之間為小電阻（深三極區，$r_{DS} \\approx 1/[k_n(V_{GS} - V_t)]$），相當於開關閉合；$v_{GS} < V_t$ 時截止，開關打開。\n基體效應：$V_t = V_{t0} + \\gamma(\\sqrt{2\\phi_f + V_{SB}} - \\sqrt{2\\phi_f})$。作為傳輸閘傳遞高電位時源極電壓上升、$V_{SB}$ 變大、$V_t$ 增加，輸出最高只能到 $V_{DD} - V_t$（且 $V_t$ 比 $V_{t0}$ 大），導通電阻也變大、速度變慢（所以常改用 CMOS 傳輸閘）。\n(b) 輸出特性：$v_{GS} < V_t$ 截止；$v_{DS} < v_{GS} - V_t$ 為三極區（$i_D = k_n'[(v_{GS} - V_t)v_{DS} - \\tfrac12v_{DS}^2]$）；$v_{DS} \\ge v_{GS} - V_t$ 為飽和區（$i_D = \\tfrac12k_n'(v_{GS} - V_t)^2$，曲線近乎水平）。\n放大：偏壓在飽和區，$v_{GS}$ 的小變化造成 $i_D$ 變化 $g_mv_{gs}$，經負載電阻轉成較大的電壓變化，增益 $-g_mR_D$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中正）",
+    "id": "100-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Assume that the characteristics of the diodes in Fig. P2 can be modeled by a constant voltage, 0.6V, when they are conducting. Find the values of the labeled voltages and currents.",
+    "blanks": [
+      "(a) I = 1 mA，V = 0 V；(b) I = 0（左邊二極體截止），V = −1.65 V"
+    ],
+    "explanation": "【定壓降模型：假設—驗證】\n(a) 假設兩顆都導通：上節點 0.6 V，$V = 0$ V；3 kΩ 電流 $\\dfrac{0 + 3}{3} = 1$ mA；1.2 kΩ 電流 $\\dfrac{3 - 0.6}{1.2} = 2$ mA ⇒ $I = 2 - 1 = 1$ mA > 0，成立。\n(b) 假設兩顆都導通：$V = 0$，1 kΩ 需 3 mA，但 3 kΩ 只能供應 0.8 mA ⇒ $I = -2.2$ mA，不合 ⇒ 左邊二極體截止。\n只剩一條路徑：$\\dfrac{3 - 0.6 - (-3)}{3 + 1} = 1.35$ mA，$V = -3 + 1.35 = -1.65$ V；上節點 $-1.05$ V，左二極體逆偏，驗證成立。$I = 0$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中正）",
+    "id": "100-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "Fig. P3 shows a common-source amplifier with source degeneration resistance.\n(a) Let $R_s = 0\\,\\Omega$ and Ignore $R_{G1}$ and $R_{G2}$ for now. Plot the voltage transfer characteristic of this amplifier. (5%)\n(b) Assuming the NMOS is operating in saturation region, is the amplification linear? Please explain the reason. (3%)\n(c) Given $V_{DD} = 9$V, $V_t = 1$V, $\\mu_nC_{ox}(W/L) = 1\\ \\text{mA/V}^2$, and λ = 0, design proper DC bias for this amplifier to establish a dc drain current $I_D = 0.5$mA for linear amplification. (5%)\n(d) $R_{sig} = 500\\,\\Omega$. Draw the small-signal model and calculate the small-signal gain of your design in (C). (5%)",
+    "blanks": [
+      "(a) 截止 $v_O = V_{DD}$；飽和 $v_O = V_{DD} - \\tfrac12k_nR_D(v_I - V_t)^2$；三極區輸出接近 0；(b) 不是線性（平方律），只在小信號下近似線性；(c) 例：$V_{OV} = 1$ V，$R_S = 2\\,\\text{k}$、$V_G = 3$ V（$R_{G1} = 2\\,\\text{M}$、$R_{G2} = 1\\,\\text{M}$）、$R_D = 7\\,\\text{k}$（$V_D = 5.5$ V）；(d) $g_m = 1$ mA/V，$v_o/v_{sig} \\approx -2.33$（此設計值）"
+    ],
+    "explanation": "(a) $R_s = 0$：$v_I < V_t$ 截止，$v_O = V_{DD}$；$v_I > V_t$ 且 $v_O \\ge v_I - V_t$ 為飽和區，$v_O = V_{DD} - \\tfrac12k_nR_D(v_I - V_t)^2$（向下彎的拋物線）；$v_O < v_I - V_t$ 進入三極區，輸出趨近 0。\n(b) 飽和區 $i_D \\propto (v_{GS} - V_t)^2$，轉移曲線是拋物線，大信號下非線性（產生諧波）；只有在偏壓點附近、$|v_{gs}| \\ll 2V_{OV}$ 時可視為線性，增益 $-g_mR_D$。\n(c) 設計（答案不唯一）：$I_D = \\tfrac12(1)V_{OV}^2 = 0.5 \\Rightarrow V_{OV} = 1$ V，$V_{GS} = 2$ V。\n取 $R_S = 2\\,\\text{k}\\Omega$（$V_S = 1$ V，穩定偏壓）⇒ $V_G = 3$ V，$R_{G1} : R_{G2} = 2 : 1$，例如 2 MΩ、1 MΩ。\n為了最大對稱擺幅，汲極取在 $V_{DD}$ 與 $V_G - V_t = 2$ V 的中間：$V_D = 5.5$ V，$R_D = \\dfrac{9 - 5.5}{0.5} = 7\\,\\text{k}\\Omega$。\n(d) $g_m = \\dfrac{2I_D}{V_{OV}} = 1$ mA/V。$R_S$ 未旁路：\n$$\\frac{v_o}{v_{sig}} = -\\frac{R_{G1}\\|R_{G2}}{R_{G1}\\|R_{G2} + R_{sig}}\\cdot\\frac{g_mR_D}{1 + g_mR_S} = -0.999\\times\\frac{7}{3} \\approx -2.33.$$\n（若以電容旁路 $R_S$，增益為 $-g_mR_D = -7$。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ccuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中正）",
+    "id": "100-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Find $I_{out}$ if $I_{IN} = 80\\,\\mu$A, $R_2 = 4\\,\\text{k}\\Omega$, $\\mu_nC_{OX} = 160\\,\\mu\\text{A/V}^2$, and $(W/L)_1 = (W/L)_2 = 16$. Also, find the overdrive voltage of $M_2$, $V_{ov2}$.",
+    "blanks": [
+      "$V_{ov2} \\approx 0.144$ V，$I_{out} \\approx 26.5\\,\\mu$A"
+    ],
+    "explanation": "【Widlar 型 MOS 電流源】$\\tfrac12\\mu_nC_{ox}\\tfrac WL = 1.28\\ \\text{mA/V}^2$。\n$M_1$（二極體接法）：$0.08 = 1.28V_{OV1}^2 \\Rightarrow V_{OV1} = 0.25$ V。\n兩管閘極相同：$V_{OV1} = V_{OV2} + I_{out}R_2$，$I_{out} = 1.28V_{OV2}^2$（mA）：\n$0.25 = V_{OV2} + 4(1.28)V_{OV2}^2 \\Rightarrow 5.12V_{OV2}^2 + V_{OV2} - 0.25 = 0 \\Rightarrow V_{OV2} \\approx 0.144$ V。\n$I_{out} = 1.28(0.144)^2 \\approx 0.0265$ mA $= 26.5\\,\\mu$A。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中正）",
+    "id": "100-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(a) Sketch the general architecture of semiconductor memories and describe each functional block briefly. (5%)\n(b) The sense amplifier shown in Fig. P5 is fabricated with the following parameters: $\\mu_nC_{OX} = 2.5\\mu_pC_{OX} = 100\\,\\mu\\text{A/V}^2$, $V_{tn} = |V_{tp}| = 1$V, $V_{DD} = 5$V. In case of reading logic 1, assume that the storage cell provides a voltage increment in the Bit Line of ΔV(1) = 0.2V and the load capacitance of bit line ($C_{BL}$) is 2pF. Please determine the minimum (W/L) ratios for $M_1$ ~ $M_4$ to achieve 4ns accessing time ($v_B$ reach 4.5V). Assume $\\mu_nC_{OX}(W/L)_n = \\mu_pC_{OX}(W/L)_p$. (10%)",
+    "blanks": [
+      "(a) 記憶體陣列、列解碼器、行解碼器、感測放大器、輸入輸出緩衝與控制；(b) 估計約 $(W/L)_{1,3} \\approx 8$、$(W/L)_{2,4} \\approx 20$（以平均電流 $C\\Delta V/\\Delta t = 0.9$ mA、PMOS 以 $V_{SG} = 2.5$ V 飽和估算）"
+    ],
+    "explanation": "(a) 記憶體架構：$2^M$ 列 × $2^N$ 行的記憶單元陣列；列位址經列解碼器選出一條字元線；行位址經行解碼器選出要讀寫的位元線；感測放大器把位元線上的微小電壓差放大成完整邏輯準位；另有預充／等化電路、輸入輸出緩衝器與讀寫控制邏輯。\n(b) 讀 1：位元線預充到 $V_{DD}/2 = 2.5$ V，讀出後 BL = 2.7 V、$\\overline{\\text{BL}}$ = 2.5 V；感測放大器（交叉耦合反相器）啟動後，$M_4$（PMOS）把 BL 從 2.7 V 充到 4.5 V，$M_1$ 把 $\\overline{\\text{BL}}$ 放電到地。\n平均充電電流 $I = C_{BL}\\dfrac{\\Delta V}{\\Delta t} = 2\\,\\text{p}\\times\\dfrac{1.8}{4\\,\\text{n}} = 0.9$ mA。\n保守估計：PMOS 閘極（接 $\\overline{\\text{BL}}$）起始在 2.5 V，$V_{SG} = 2.5$ V、$|V_{OV}| = 1.5$ V 並假設在飽和區：\n$0.9 = \\tfrac12k_p(1.5)^2 \\Rightarrow k_p = \\mu_pC_{ox}(W/L)_p = 0.8\\ \\text{mA/V}^2$ ⇒ $(W/L)_p = \\dfrac{0.8}{0.04} = 20$；\n題設 $k_n = k_p$ ⇒ $(W/L)_n = \\dfrac{0.8}{0.1} = 8$。\n（實際上 $\\overline{\\text{BL}}$ 會被拉低，PMOS 驅動逐漸變強，此估計偏保守；接近終點時 PMOS 進入三極區，詳細計算需積分。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中正）",
+    "id": "100-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(a) Please use small-signal π-model to derive the voltage gain of the cascode amplifier shown in Fig. P6. Assume that $g_{m1}$ ~ $g_{m8}$ and $r_{o1}$ ~ $r_{o8}$ represent the transconductance and output impedance of $M_1$ ~ $M_8$, respectively. (7%)\n(b) If $M_1$ ~ $M_8$ have the same (W/L) ratio of 40 and the cascode amplifier of Fig. P6 is fabricated with the following parameters: $\\mu_nC_{OX} = 2\\mu_pC_{OX} = 100\\,\\mu\\text{A/V}^2$, $\\lambda_n = 0.1\\text{V}^{-1}$, $\\lambda_p = 0.2\\text{V}^{-1}$, and $V_{tn} = |V_{tp}| = 1$V. Please find the voltage gain with a tail current ($I_s$) of 1mA. (4%)\n(c) Please try to modify the cascode amplifier in Fig. P6 to boost the voltage gain. (4%)",
+    "blanks": [
+      "(a) $A_d = g_{m1}\\left[(g_{m3}r_{o3}r_{o1})\\,\\|\\,(g_{m5}r_{o5}r_{o7})\\right]$（差動輸入、單端或差動輸出定義相同時）；(b) $g_{m1} = 2$ mA/V，$R_{down} = 800\\,\\text{k}$，$R_{up} \\approx 141\\,\\text{k}$，增益約 240；(c) 增益提升（regulated cascode）、加長 L 或降低電流、改用摺疊疊接加輔助放大器等"
+    ],
+    "explanation": "【套筒式疊接差動放大器】半電路：$M_1$（輸入）→ $M_3$（NMOS 疊接）→ 輸出 ← $M_5$（PMOS 疊接）← $M_7$（PMOS 電流源）。\n(a) 往下看：$R_{down} \\approx g_{m3}r_{o3}r_{o1}$（精確 $r_{o3} + r_{o1} + g_{m3}r_{o3}r_{o1}$）；往上看：$R_{up} \\approx g_{m5}r_{o5}r_{o7}$。\n短路轉導 ≈ $g_{m1}$，差動增益（差動輸出）$A_d = g_{m1}(R_{down}\\|R_{up})$。\n(b) 每邊 0.5 mA：$g_{m1} = g_{m3} = \\sqrt{2(0.1)(40)(0.5)} = 2$ mA/V；$g_{m5} = \\sqrt{2(0.05)(40)(0.5)} \\approx 1.41$ mA/V。\n$r_{on} = \\dfrac{1}{0.1(0.5)} = 20\\,\\text{k}$，$r_{op} = \\dfrac{1}{0.2(0.5)} = 10\\,\\text{k}$。\n$R_{down} = 2(20)(20) = 800\\,\\text{k}$，$R_{up} = 1.41(10)(10) \\approx 141\\,\\text{k}$，並聯約 120 kΩ，$A_d \\approx 2\\times 120 \\approx 240$。\n(c) 增益受 PMOS 疊接負載限制。可在 $M_3$、$M_5$ 的閘極加入輔助放大器（增益提升／調節式疊接），使輸出電阻再乘上輔助增益；或加長通道（降低 λ）、降低偏壓電流提高 $r_o$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中正）",
+    "id": "100-grad-ccuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A CMOS ring oscillator is designed as shown in Fig. P7. Do you think that the circuit in Fig. P7 will work properly? If your answer is \"yes\", please explain the reason in detail. Otherwise, redesign the circuit and describe the design principles in detail.",
+    "blanks": [
+      "不會振盪：單一反相器自接是單極點負回授，穩定在 $V_M$；應改用奇數個（≥3）反相器串成環，使迴路在某頻率有 180° 額外相移且增益 ≥ 1，振盪頻率 $f = \\dfrac{1}{2Nt_P}$"
+    ],
+    "explanation": "【環形振盪器的條件】\n單一反相器輸出接輸入：直流為負回授，每級只有一個主要極點（輸出電容），附加相移最多 90°，達不到振盪需要的 180°，所以輸出會穩定在切換點 $V_M$（約 $V_{DD}/2$），兩顆電晶體都導通、持續耗電，不會振盪。\n重新設計：用奇數 N 個（N ≥ 3）反相器串成環。\n- 直流上總共奇數次反相 ⇒ 沒有穩定的邏輯狀態；\n- 每級貢獻 $180°/N$ 以上的額外相移，在某頻率總相移 360°，且此時迴路增益 ≥ 1（每級增益 > $1/\\cos(180°/N)$，三級時每級需 > 2）。\n振盪週期 $T = 2Nt_P$（$t_P$ 為每級傳遞延遲），可用級數、負載電容或偏壓電流（電流飢餓式）調整頻率。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ccuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中正）",
+    "id": "100-grad-ccuee-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "An amplifier has a gain of $10^4$ at low-frequency and two poles at $10^3$ Hz and $10^5$ Hz. Now the amplifier is configured as a closed negative feedback loop with a frequency-independent feedback factor.\n(a) Find the value of feedback factor to result in two coincident close-loop poles, and also indicate the frequency. (5%)\n(b) What is the low-frequency gain corresponding to the situation in (a)? And what is the value of the closed-loop gain at the frequency of the coincident poles? (5%).",
+    "blanks": [
+      "(a) $\\beta \\approx 2.45\\times 10^{-3}$，重合極點在 50.5 kHz；(b) 低頻增益約 392，在該頻率增益約 196（下降 6 dB）"
+    ],
+    "explanation": "【兩極點系統的閉迴路極點】$A(s) = \\dfrac{A_0}{(1 + s/\\omega_1)(1 + s/\\omega_2)}$，閉迴路極點滿足\n$$s^2 + (\\omega_1 + \\omega_2)s + (1 + A_0\\beta)\\omega_1\\omega_2 = 0.$$\n(a) 重根：$(\\omega_1 + \\omega_2)^2 = 4(1 + A_0\\beta)\\omega_1\\omega_2$ ⇒ $1 + A_0\\beta = \\dfrac{(10^3 + 10^5)^2}{4\\times 10^8} \\approx 25.5$，$\\beta = \\dfrac{24.5}{10^4} \\approx 2.45\\times 10^{-3}$。\n極點在 $s = -\\dfrac{\\omega_1 + \\omega_2}{2}$，即 $f = \\dfrac{10^3 + 10^5}{2} = 50.5$ kHz（Q = 0.5）。\n(b) $A_f(0) = \\dfrac{10^4}{25.5} \\approx 392$。重合極點 $\\omega_0$ 處：$A_f(j\\omega_0) = \\dfrac{A_f(0)}{(1 + j)^2}$，大小為一半，約 196（−6 dB）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中正）",
+    "id": "101-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Please draw the cross section of the PMOS transistor operating in the saturation region. Please mark the depletion region and the induced channel. What is the major charge carrier in the induced channel?",
+    "blanks": [
+      "n 型基板（或 n 井）中 p⁺ 源汲極，閘極下方形成 p 型反轉通道並在汲極端夾止，空乏區包圍通道與接面（汲極端較寬）；通道中的載子是電洞"
+    ],
+    "explanation": "【PMOS 飽和區剖面】\n- n 型基板（CMOS 中為 n 井）接最高電位；兩個 p⁺ 區分別為源極（接高電位）與汲極；閘極氧化層上為閘極。\n- $V_{SG} > |V_{tp}|$ 時閘極下方表面反轉，形成 p 型通道（induced channel），導電載子為電洞。\n- 飽和區（$V_{SD} \\ge V_{SG} - |V_{tp}|$）：通道從源極延伸，越靠近汲極越薄，在汲極端夾止，夾止點到汲極之間為空乏區；源／汲接面與通道下方都有空乏區，汲極端因逆偏較大而較寬。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中正）",
+    "id": "101-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Design a non-inverting amplifier, shown in Fig. P2, for the following specifications: closed-loop gain = 4, gain error = 1%, closed-loop bandwidth = 100MHz.\n(a) Determine the required $R_1$, $R_2$, and open-loop gain and bandwidth of the op amp. (8%)\n(b) Explain what happens if op amp exhibits an offset of 20mV. (2%)",
+    "blanks": [
+      "(a) $R_1 = 3R_2$（例如 3 kΩ、1 kΩ），開迴路增益約 400（$A\\beta \\approx 100$），開迴路頻寬約 1 MHz（$f_t \\approx 400$ MHz）；(b) 輸出產生約 80 mV 的直流偏移"
+    ],
+    "explanation": "(a) $1 + \\dfrac{R_1}{R_2} = 4 \\Rightarrow R_1 = 3R_2$，$\\beta = \\tfrac14$。\n增益誤差 $\\dfrac{1}{1 + A\\beta} \\approx \\dfrac{1}{A\\beta} = 1\\% \\Rightarrow A\\beta = 100$，$A = 400$（精確 396）。\n單極點運放：閉迴路頻寬 $= (1 + A\\beta)f_{open}$ ⇒ $f_{open} = \\dfrac{100\\ \\text{MHz}}{100} = 1$ MHz（增益頻寬積 400 MHz）。\n(b) 輸入偏移電壓相當於在同相端串一個 20 mV 的直流源，被放大 $1/\\beta = 4$ 倍：輸出多出約 80 mV 的直流誤差（交流耦合或加歸零電路可消除）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中正）",
+    "id": "101-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Calculate the voltage gain of the circuit shown in Fig. P3. $M_1$ is identical with $M_2$, and given $V_{DD} = 3$V, $V_b = 2$V, $V_t = 0.6$V, $\\mu_nC_{OX}(W/L) = 240\\,\\mu\\text{A/V}^2$, $I_1 = 3$ mA, $R_D = 0.5\\,\\text{k}\\Omega$, and λ = 0.",
+    "blanks": [
+      "$\\dfrac{V_{out}}{V_{in}} = +\\dfrac{g_mR_D}{2} \\approx 0.21$（$g_m = \\sqrt{\\mu_nC_{ox}\\frac WL I_1} \\approx 0.85$ mA/V）"
+    ],
+    "explanation": "【源極耦合對，單端取出（相當於 CD–CG 串接）】$V_{in}$ 在 $M_1$ 閘極，$M_2$ 閘極接固定 $V_b$，輸出取自 $M_2$ 汲極。\n平衡時每管 $I_1/2 = 1.5$ mA：$g_m = \\sqrt{2\\mu_nC_{ox}\\frac WL\\cdot\\frac{I_1}{2}} = \\sqrt{2(0.24)(1.5)} \\approx 0.85$ mA/V。\n$M_1$ 源極看入 $M_2$ 為 $1/g_m$，源極電壓為 $v_{in}/2$，$M_2$ 電流減少 $g_mv_{in}/2$，輸出上升：\n$$\\frac{V_{out}}{V_{in}} = +\\frac{g_mR_D}{2} = \\frac{0.85\\times 0.5}{2} \\approx 0.21.$$\n注意：以題給數值，$V_{OV} = \\sqrt{2(1.5)/0.24} \\approx 3.5$ V 大於電源，偏壓並不自洽；題意可能是 $\\mu_nC_{ox}W/L$ 較大或 $I_1$ 較小，但小信號增益公式 $g_mR_D/2$ 不變。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ccuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中正）",
+    "id": "101-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "A CMOS op amp, shown in Fig. P4, is found to have a slew rate of 60 V/µs and a unity-gain bandwidth $f_t$ of 100 MHz.\n(a) Estimate the value of the overdrive voltage of $Q_1$ and $Q_2$. (5%)\n(b) Given $I_{D5} = 100\\,\\mu$A, calculate the value of $C_C$. (5%)\n(c) A resistance R = 300Ω is put in series with $C_C$ to place the zero at infinite frequency. Calculate the required $G_{m2}$, which is the equivalent transconductance of the 2nd stage. (5%)\n(d) What is the maximum allowed capacitance at $v_o$ to have a 75° phase margin? (5%)",
+    "blanks": [
+      "(a) $V_{OV} \\approx 0.095$ V；(b) $C_C \\approx 1.67$ pF；(c) $G_{m2} \\approx 3.33$ mA/V；(d) $C_L \\approx 1.4$ pF"
+    ],
+    "explanation": "【兩級 CMOS 運放】\n(a) $SR = \\dfrac{I}{C_C}$，$\\omega_t = \\dfrac{G_{m1}}{C_C}$，$G_{m1} = \\dfrac{2(I/2)}{V_{OV}} = \\dfrac{I}{V_{OV}}$ ⇒ $SR = \\omega_tV_{OV}$：\n$V_{OV} = \\dfrac{60\\times 10^6}{2\\pi\\times 10^8} \\approx 0.095$ V。\n(b) $C_C = \\dfrac{I}{SR} = \\dfrac{100\\,\\mu\\text{A}}{60\\ \\text{V/µs}} \\approx 1.67$ pF。\n(c) 零點 $\\dfrac{1}{C_C(1/G_{m2} - R)}$ 移到無窮遠 ⇒ $R = 1/G_{m2}$，$G_{m2} = \\dfrac{1}{300} \\approx 3.33$ mA/V。\n(d) 零點在無窮遠時相位裕度 $= 90° - \\tan^{-1}\\dfrac{\\omega_t}{\\omega_{P2}} = 75° \\Rightarrow \\omega_{P2} = \\dfrac{\\omega_t}{\\tan 15°} \\approx 3.73\\omega_t$。\n$\\omega_{P2} \\approx \\dfrac{G_{m2}}{C_L}$ ⇒ $C_L = \\dfrac{3.33\\times 10^{-3}}{3.73\\times 2\\pi\\times 10^8} \\approx 1.4$ pF。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中正）",
+    "id": "101-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Design of A Digital Logic Inverter. A digital logic inverter is shown in Fig. P5(a), and the transistor Q is fabricated with the following process parameters: $C_{ox}\\mu_n = 100\\,\\mu\\text{A/V}^2$, λ = 0, and $V_{tn} = 0.5$V.\n(a) Please determine the W/L value of Q and resistance $R_D$ to provide a 0.1V output low level ($V_{OL}$) and a static current of 100µA. (4%)\n(b) As the circuit designated in (a), find the low-to-high propagation time ($t_{PLH}$) if the load capacitance C in Fig. P5(a) is 100fF and $v_I$ has a zero fall time as shown in Fig. P5(b). (4%)\n(c) Please sketch the voltage transfer curve (VTC) of the circuit in Fig. P5(a) and use the VTC to explain the concept of noise margin. (4%)\n(d) Use the known parameters to derive the expressions of the output high level ($V_{OH}$), and the maximum value of input interpreted by the inverter as a logic 0 ($V_{IL}$). (4%)\n(e) How to improve the noise margin of the logic inverter shown in Fig. P5(a). (4%)",
+    "blanks": [
+      "(a) $R_D = 24\\,\\text{k}\\Omega$，$W/L \\approx 5.13$；(b) $t_{PLH} = R_DC\\ln 2 \\approx 1.66$ ns；(c) VTC：$v_I < V_t$ 時 $v_O = V_{OH}$，之後下降；雜訊邊限 $NM_L = V_{IL} - V_{OL}$、$NM_H = V_{OH} - V_{IH}$；(d) $V_{OH} = V_{DD} = 2.5$ V，$V_{IL} = V_t + \\dfrac{1}{k_nR_D} \\approx 0.58$ V；(e) 提高轉換區增益（增大 $k_nR_D$）、改用主動（CMOS）負載"
+    ],
+    "explanation": "【電阻負載 NMOS 反相器】\n(a) $R_D = \\dfrac{2.5 - 0.1}{0.1\\ \\text{mA}} = 24\\,\\text{k}\\Omega$；Q 在三極區：$100 = 100\\frac WL\\left[(2.5 - 0.5)(0.1) - \\tfrac12(0.1)^2\\right] \\Rightarrow \\frac WL = \\dfrac{1}{0.195} \\approx 5.13$。\n(b) 輸入瞬間降為 0，Q 截止，C 經 $R_D$ 由 0.1 V 充向 2.5 V；到 50% 點 $\\frac{0.1 + 2.5}{2} = 1.3$ V：\n$t_{PLH} = R_DC\\ln\\dfrac{2.5 - 0.1}{2.5 - 1.3} = 24\\,\\text{k}\\times 100\\,\\text{f}\\times\\ln 2 \\approx 1.66$ ns。\n(c) VTC：$v_I < V_t$ 時輸出 2.5 V；Q 進入飽和後 $v_O = V_{DD} - \\tfrac12k_nR_D(v_I - V_t)^2$ 下降，進入三極區後趨近 $V_{OL}$。斜率 −1 的兩點為 $V_{IL}$、$V_{IH}$；雜訊邊限為輸入在不改變邏輯判斷下可容忍的雜訊：$NM_L = V_{IL} - V_{OL}$、$NM_H = V_{OH} - V_{IH}$。\n(d) 輸出高時 Q 截止、無負載電流：$V_{OH} = V_{DD} = 2.5$ V。\n$V_{IL}$：Q 飽和，$\\dfrac{dv_O}{dv_I} = -k_nR_D(v_I - V_t) = -1 \\Rightarrow V_{IL} = V_t + \\dfrac{1}{k_nR_D} = 0.5 + \\dfrac{1}{0.513\\times 24} \\approx 0.58$ V。\n(e) 讓轉換區更陡（增大 $k_nR_D$，但面積與 $V_{OL}$、速度需取捨）；更好的做法是改用 CMOS 反相器（PMOS 主動負載，$V_{OL} = 0$、$V_{OH} = V_{DD}$、轉換區對稱且陡，雜訊邊限接近 $V_{DD}/2$）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中正）",
+    "id": "101-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "Assume that the circuit in Fig. P6 is designated to have a 200kΩ output resistance ($R_{out}$) and a bias current of 0.5mA with the following process parameters: $C_{ox}\\mu_n = 100\\,\\mu\\text{A/V}^2$, λ = 0.1V⁻¹, and $V_{tn} = 0.4$V.\n(a) If $Q_1$ and $Q_2$ are identical, find their W/L. (6%)\n(b) Find the required value of $V_{b1}$. (5%)\n(c) Complete a wide-swing current mirror circuit of Fig. P6 by exposing the possible circuitry in the Black Box and explain how the \"wide-swing\" is achieved. Note: wide-swing means that $V_o$ is permitted to swing as low as two overdrive voltage (2 $V_{OV}$). (7%)",
+    "blanks": [
+      "(a) $r_o = 20\\,\\text{k}$，$R_{out} = 2r_o + g_mr_o^2 = 200\\,\\text{k} \\Rightarrow g_m = 0.4$ mA/V，$W/L = 1.6$（近似 $g_mr_o^2$ 則 $g_m = 0.5$、$W/L = 2.5$）；(b) $V_{OV} = 2I/g_m = 2.5$ V，$V_{b1} = 2.9$ V；(c) 用一顆 W/L 為 1/4 的二極體接法電晶體產生 $V_{b2} = V_t + 2V_{OV}$，參考支路產生 $V_{b1} = V_t + V_{OV}$，使 $Q_1$ 剛好飽和、$V_o$ 可低到 $2V_{OV}$"
+    ],
+    "explanation": "【疊接電流源（寬擺幅電流鏡）】\n(a) $r_o = \\dfrac{1}{\\lambda I} = 20\\,\\text{k}\\Omega$。$R_{out} = r_{o1} + r_{o2} + g_{m2}r_{o2}r_{o1} = 40\\,\\text{k} + g_m(400\\,\\text{k}\\Omega^2) = 200\\,\\text{k} \\Rightarrow g_m = 0.4$ mA/V。\n$g_m = \\sqrt{2k'\\frac WLI} \\Rightarrow \\frac WL = \\dfrac{g_m^2}{2k'I} = \\dfrac{0.16}{2(0.1)(0.5)} = 1.6$。\n(b) $V_{OV} = \\dfrac{2I}{g_m} = 2.5$ V，$V_{b1} = V_t + V_{OV} = 2.9$ V。（數值偏大是因題目的 R_out 很小；若用近似 $R_{out} \\approx g_mr_o^2$，得 $g_m = 0.5$、W/L = 2.5、$V_{b1} = 2.4$ V。）\n(c) 黑盒子：兩條參考支路。\n- 一條讓參考電流流過二極體接法、與 $Q_1$ 相同尺寸的電晶體，產生 $V_{b1} = V_t + V_{OV}$；\n- 另一條讓同樣電流流過 W/L 為四分之一的二極體接法電晶體（過驅電壓加倍），產生 $V_{b2} = V_t + 2V_{OV}$。\n於是 $Q_2$ 的源極（$Q_1$ 汲極）為 $V_{b2} - V_{GS2} = V_{OV}$，$Q_1$ 恰在飽和邊界；$Q_2$ 飽和只需 $V_o \\ge V_{b2} - V_t = 2V_{OV}$。一般疊接電流鏡需要 $V_t + 2V_{OV}$，這裡省下一個 $V_t$，達成寬擺幅。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中正）",
+    "id": "101-grad-ccuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "(a) For the differential amplifier shown in Fig. P7, please derive the low-frequency common mode gain ($A_{cm}$). (7%)\n(b) If $R_{SS}$ = 100KΩ and $C_{SS}$ = 0.2pF. Find the 3-dB frequency of the CMRR. (5%)",
+    "blanks": [
+      "(a) $A_{cm} = \\dfrac{v_o}{v_{icm}} \\approx \\dfrac{\\Delta R_D}{2R_{SS}}$（精確 $\\dfrac{g_m\\Delta R_D}{1 + 2g_mR_{SS}}$）；(b) $f_{3dB} = \\dfrac{1}{2\\pi R_{SS}C_{SS}} \\approx 7.96$ MHz"
+    ],
+    "explanation": "【負載失配造成的共模增益】$v_o$ 取兩汲極之差（$Q_1$ 汲極 − $Q_2$ 汲極）。\n(a) 共模輸入 $v_{icm}$：兩管電流相同，$i = \\dfrac{g_mv_{icm}}{1 + 2g_mZ_{SS}}$；\n$v_{d1} = -iR_D$，$v_{d2} = -i(R_D + \\Delta R_D)$ ⇒ $v_o = v_{d1} - v_{d2} = i\\,\\Delta R_D$，\n$$A_{cm} = \\frac{g_m\\Delta R_D}{1 + 2g_mR_{SS}} \\approx \\frac{\\Delta R_D}{2R_{SS}}.$$\n(b) 高頻時 $Z_{SS} = R_{SS}\\|\\dfrac{1}{sC_{SS}}$ 變小，$A_{cm} \\approx \\dfrac{\\Delta R_D}{2}(1 + sR_{SS}C_{SS})/R_{SS}$ 上升，而 $A_d = g_mR_D$ 不變，所以 CMRR 在\n$$f = \\frac{1}{2\\pi R_{SS}C_{SS}} = \\frac{1}{2\\pi(10^5)(0.2\\times 10^{-12})} \\approx 7.96\\ \\text{MHz}$$\n開始以 −20 dB/dec 下降。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ccuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
