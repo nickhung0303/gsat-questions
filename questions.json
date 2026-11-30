@@ -346428,5 +346428,117 @@
       "(a) PDN：[(A∥B) 串 C] ∥ [D 串 ((E 串 F) ∥ G)]；PUN：[(A 串 B) ∥ C] 串 [D ∥ ((E ∥ F) 串 G)]；(b) 以基本反相器 n = 1、p = 2 為單位：NMOS A、B、C = 2，D、E、F = 3，G = 1.5；PMOS A、B、E、F、G = 8，C、D = 4；(c) $P = fC_LV_{DD}^2$"
     ],
     "explanation": "(a) 互補 CMOS：PDN 直接實現括號內函數（OR→並聯、AND→串聯）：\nPDN = [(A ∥ B) 串 C] ∥ [D 串 ((E 串 F) ∥ G)]；PUN 取對偶：PUN = [(A 串 B) ∥ C] 串 [D ∥ ((E ∥ F) 串 G)]。共 14 顆電晶體。\n(b) 等上升／下降時間：每條最差路徑等效於基本反相器（$\\mu_n = 2\\mu_p$ ⇒ n = 1、p = 2）。\n- NMOS：A–C 路徑兩顆串聯 ⇒ A、B、C 為 2；D–E–F 三顆串聯 ⇒ D、E、F 為 3；D–G 路徑：$\\frac13 + \\frac1G = 1 \\Rightarrow G = 1.5$。\n- PMOS：最長路徑 A–B–E–G、A–B–F–G 四顆串聯 ⇒ A、B、E、F、G 為 $4p = 8$；路徑 A–B–D：$\\frac18 + \\frac18 + \\frac1D = \\frac12 \\Rightarrow D = 4$；路徑 C–E–G：$C = 4$；路徑 C–D：$\\frac14 + \\frac14 = \\frac12$ ✓。\n(c) 輸出每次由 0 充到 $V_{DD}$，電源送出 $C_LV_{DD}^2$（一半存在電容、一半消耗在 PMOS），放電時電容存的 $\\tfrac12C_LV_{DD}^2$ 消耗在 NMOS；每週期一次充放電：\n$$P_D = fC_LV_{DD}^2.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電子學（中正）",
+    "id": "107-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "In each of the following statements, determine whether the statement is True or False. Describe your reasons to support your choices.\n(a) By using negative feedback, voltage amplifiers are less sensitive to variations in the amplifier's open-loop gain. (5%)\n(b) In amplifiers employing negative feedback, frequency compensation is a technique used to extend the closed-loop bandwidth. (5%)\n(c) For a single-pole operational amplifier, the gain bandwidth product is a constant. (5%)",
+    "blanks": [
+      "(a) True；(b) False（補償是為了穩定、確保相位裕度，通常會犧牲頻寬）；(c) True"
+    ],
+    "explanation": "(a) 對：$A_f = \\dfrac{A}{1 + A\\beta}$，$\\dfrac{dA_f}{A_f} = \\dfrac{1}{1 + A\\beta}\\cdot\\dfrac{dA}{A}$，開迴路增益的變動被壓低 $1 + A\\beta$ 倍（增益減敏）。\n(b) 錯：頻率補償（主極點、米勒補償等）的目的是讓迴路增益在相位達 −180° 前降到 1 以下，確保穩定與足夠的相位裕度，代價常是頻寬變窄。擴展頻寬是負回授本身的效果。\n(c) 對：$A(s) = \\dfrac{A_0}{1 + s/\\omega_b}$，閉迴路 $A_f = \\dfrac{A_0/(1 + A_0\\beta)}{1 + s/[\\omega_b(1 + A_0\\beta)]}$，增益 × 頻寬 $= A_0\\omega_b = \\omega_t$ 為常數。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電子學（中正）",
+    "id": "107-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Consider the amplifier shown in Fig. P2,\n(a) Draw the large signal behavior of $V_{out}$ versus $V_{in}$ (8%)\n(b) Draw the small signal equivalent circuit (8%)\n(c) Derive the voltage gain $V_{out}/V_{in}$ (2%)\n(d) How to maximize the voltage gain? (2%)",
+    "blanks": [
+      "(a) $V_{in} < V_{tn}$：$V_{out} = V_{DD} - V_{t2}$；之後隨 $V_{in}$ 近似線性下降（斜率 $-\\sqrt{(W/L)_1/(W/L)_2}$），$M_1$ 進入三極區後趨近 0；(c) $A_v = -\\dfrac{g_{m1}}{g_{m2} + g_{mb2}}$（計入 $r_o$ 再並聯 $r_{o1}\\|r_{o2}$）≈ $-\\sqrt{\\dfrac{(W/L)_1}{(W/L)_2}}\\cdot\\dfrac{1}{1 + \\chi}$；(d) 增大 $(W/L)_1/(W/L)_2$、消除 $M_2$ 基體效應（源極接基體）、或改用電流源負載"
+    ],
+    "explanation": "【二極體接法 NMOS 負載的 CS 放大器】\n(a) $V_{in} < V_t$：$M_1$ 截止，$M_2$ 只剩次臨界電流，$V_{out} \\approx V_{DD} - V_{t2}$（含基體效應）。\n$V_{in} > V_t$、$M_1$ 飽和：兩管電流相等 $k_1(V_{in} - V_t)^2 = k_2(V_{DD} - V_{out} - V_{t2})^2$，忽略基體效應時 $V_{out} = V_{DD} - V_t - \\sqrt{k_1/k_2}(V_{in} - V_t)$，為線性下降段。\n$V_{out} < V_{in} - V_t$ 後 $M_1$ 進入三極區，曲線趨緩、逼近 0。\n(b) 小信號：$M_1$：$g_{m1}v_{in}$ 由輸出流到地，並聯 $r_{o1}$；$M_2$（閘極接 $V_{DD}$ 交流地、源極為輸出）：從源極看入 $\\dfrac{1}{g_{m2} + g_{mb2}}\\|r_{o2}$。\n(c) $A_v = -g_{m1}\\left(\\dfrac{1}{g_{m2} + g_{mb2}}\\Big\\|r_{o1}\\|r_{o2}\\right) \\approx -\\dfrac{g_{m1}}{g_{m2}(1 + \\chi)} = -\\sqrt{\\dfrac{(W/L)_1}{(W/L)_2}}\\cdot\\dfrac{1}{1 + \\chi}$。\n(d) 增益只由尺寸比決定，而且很線性；要更大的增益可加大 $(W/L)_1/(W/L)_2$（代價是 $M_2$ 過驅電壓大、輸出擺幅小），或把 $M_2$ 做在獨立井中消除基體效應，或改用 PMOS 電流源負載（增益變成 $-g_mr_o$ 量級）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電子學（中正）",
+    "id": "107-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "For the amplifier described by the open-loop transfer function A(s) as below, where p1 = $10^5$ Hz, p2 = $10^6$ Hz, p3 = $10^7$ Hz, this amplifier is used with a frequency-independent feedback network β.\n$$A(s) = 10^5\\Big/\\left(1 + \\frac{s}{p1}\\right)\\left(1 + \\frac{s}{p2}\\right)\\left(1 + \\frac{s}{p3}\\right)$$\n(a) Draw the Bode plots (both magnitude and phase plots) of A(s) (8%)\n(b) What is the closed-loop voltage gain that can be obtained for phase margin of 72°? (7%)",
+    "blanks": [
+      "(a) 100 dB 平台，在 0.1、1、10 MHz 依序轉為 −20、−40、−60 dB/dec；相位由 0° 到 −270°；(b) 交越頻率約 0.5 MHz，$|A| \\approx 1.76\\times 10^4$，$\\beta \\approx 5.7\\times 10^{-5}$，閉迴路增益約 $1.5\\times 10^4$（約 83.5 dB）"
+    ],
+    "explanation": "(a) 大小：直流 100 dB，0.1 MHz 後 −20 dB/dec，1 MHz 後 −40 dB/dec，10 MHz 後 −60 dB/dec；相位：每個極點在十倍頻範圍內貢獻 0 到 −90°，三個合計由 0° 到 −270°，在各極點頻率分別約 −45°、−135°、−225°。\n(b) 相位裕度 72° ⇒ 交越處相位 −108°：$\\tan^{-1}\\dfrac{f}{10^5} + \\tan^{-1}\\dfrac{f}{10^6} + \\tan^{-1}\\dfrac{f}{10^7} = 108°$，數值解 $f \\approx 0.50$ MHz。\n此處 $|A| = \\dfrac{10^5}{\\sqrt{(1 + 25)(1 + 0.25)(1 + 0.0025)}} \\approx 1.76\\times 10^4$，$\\beta = 1/|A| \\approx 5.7\\times 10^{-5}$。\n閉迴路直流增益 $\\dfrac{10^5}{1 + 10^5\\beta} \\approx \\dfrac{10^5}{6.69} \\approx 1.5\\times 10^4$（約 83.5 dB，接近 $1/\\beta$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電子學（中正）",
+    "id": "107-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Find the close-loop gain of the feedback current amplifier shown in Fig. P4 in case the transconductance is 4 mA/V for $Q_1$ and $Q_2$ while ignoring channel length modulation.",
+    "blanks": [
+      "$|I_{out}/I_{in}| \\approx 4.3$（$A = 32$、$\\beta = 0.2$，$A_f = 32/7.4$；理想值 $1/\\beta = 5$）"
+    ],
+    "explanation": "【並-串回授電流放大器】$Q_1$ 共閘極（源極為輸入節點），$Q_2$ PMOS 共源輸出 $I_{out}$，$I_{out}$ 流經 1 kΩ 到節點 X，X 經 0.2 kΩ 接地、經 0.8 kΩ 回到輸入節點。\n回授係數：$I_{out}$ 在 0.2 kΩ 與 0.8 kΩ（輸入節點視為地）間分流，回到輸入的部分 $\\beta = \\dfrac{0.2}{0.2 + 0.8} = 0.2$。\n開迴路（負載效應：輸入節點並聯 $0.8 + 0.2 = 1\\,\\text{k}\\Omega$；$Q_2$ 為理想電流源輸出）：\n- 輸入電流分到 $Q_1$ 源極（看入 $1/g_m = 0.25\\,\\text{k}$）的比例：$\\dfrac{1}{1 + 0.25} = 0.8$；\n- 這個電流經 $Q_1$ 流過 10 kΩ：$|v_{d1}| = 0.8I_{in}\\times 10\\,\\text{k}$；\n- $Q_2$：$|I_{out}| = g_{m2}|v_{d1}| = 4\\times 8\\,|I_{in}| = 32|I_{in}|$。\n$A\\beta = 6.4$，$|A_f| = \\dfrac{32}{7.4} \\approx 4.3$。\n（方向：$I_{in}$ 注入源極使 $Q_1$ 電流減少、$v_{d1}$ 上升、$Q_2$ 電流減少，依圖中參考方向 $A_f \\approx -4.3$；回授確為負回授。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電子學（中正）",
+    "id": "107-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A piece of n-type silicon with uniform doping concentration $N_D = 10^{17}/\\text{cm}^3$ is fabricated. If we have a voltage of 1 V across it as shown in Fig. P5, using $n_i = 1.5\\times 10^{10}/\\text{cm}^3$, $\\mu_p = 480\\ \\text{cm}^2/\\text{V·s}$, and $\\mu_n = 1350\\ \\text{cm}^2/\\text{V·s}$ to answer the following questions:\n(a) What kind of current is produced? (3%)\n(b) Compute the total current density. (6%)\n(c) Compute the resistivity of this n-type silicon. (6%)",
+    "blanks": [
+      "(a) 漂移電流（以電子為主）；(b) $J \\approx 1.08\\times 10^5\\ \\text{A/cm}^2$；(c) $\\rho \\approx 0.046\\ \\Omega\\cdot\\text{cm}$"
+    ],
+    "explanation": "(a) 均勻摻雜、沒有濃度梯度，只有外加電場造成的漂移電流，主要由多數載子電子貢獻。\n$n \\approx N_D = 10^{17}$，$p = n_i^2/n = 2.25\\times 10^3\\ \\text{cm}^{-3}$（可忽略）。\n(b) $E = \\dfrac{1\\ \\text{V}}{2\\,\\mu\\text{m}} = 5\\times 10^3$ V/cm；$\\sigma = q(n\\mu_n + p\\mu_p) \\approx 1.6\\times 10^{-19}\\times 10^{17}\\times 1350 = 21.6$ S/cm；\n$J = \\sigma E \\approx 1.08\\times 10^5\\ \\text{A/cm}^2$。\n(c) $\\rho = 1/\\sigma \\approx 0.046\\ \\Omega\\cdot\\text{cm}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電子學（中正）",
+    "id": "107-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "For the circuits shown in Fig. P6, assume $V_{DD}$ = 1.8 V, $\\mu_nC_{ox}$ = 100 µA/V², $\\mu_pC_{ox}$ = 50 µA/V², $V_{tn} = |V_{tp}|$ = 0.4 V, λ = 0 V⁻¹, $(W/L)_{Q1}$ = 50, $(W/L)_{Q2}$ = 100, and $R_D$ = 1 KΩ.\n(a) Please sketch the voltage transfer characteristic (VTC) for each circuit in Fig. P6. (2%)\n(b) Assume that input ($V_i$) has zero rise/fall time and the output time constant is 50 ps for Fig. P6(a), compute the load capacitance and the corresponding low-to-high propagation delay. (6%)\n(c) Assume $V_i$ = 0 V for the circuit shown in Fig. P6(b), compute the output voltage level. (6%)\n(d) For the situation in (c), compute the static power consumption. (6%)",
+    "blanks": [
+      "(a) (a) 為反相器（輸入低時輸出 1.8 V）；(b) 為 PMOS 上拉反相器（輸入低時輸出高、輸入高時輸出 0）；(b) $C_L = 50$ fF，$t_{PLH} = 0.69\\tau \\approx 34.7$ ps；(c) $V_o \\approx 1.56$ V；(d) $P \\approx 2.8$ mW"
+    ],
+    "explanation": "(a) 圖 (a)：NMOS 下拉＋$R_D$ 上拉，$V_i < 0.4$ V 時 $V_o = 1.8$ V，之後下降，$V_i$ 高時 $V_o$ 接近 0（但不為 0）。\n圖 (b)：PMOS 上拉＋$R_D$ 下拉，$V_i > 1.4$ V 時 PMOS 截止、$V_o = 0$；$V_i$ 低時 $V_o$ 高（但達不到 1.8 V）。兩者都是反相器，各有一個邏輯準位不是滿擺幅，且導通時有靜態電流。\n(b) 低到高轉換時 $Q_1$ 截止，$C_L$ 經 $R_D$ 充電：$\\tau = R_DC_L = 50$ ps ⇒ $C_L = 50$ fF；$t_{PLH} = \\tau\\ln 2 \\approx 34.7$ ps。\n(c) $Q_2$：$V_{SG} = 1.8$、$|V_{OV}| = 1.4$ V，$k_p = 50\\times 100 = 5\\ \\text{mA/V}^2$，設三極區、$x = V_{SD}$：\n$I = 5(1.4x - \\tfrac12x^2)$ mA，$V_o = 1.8 - x = I\\times 1\\,\\text{k}$ ⇒ $2.5x^2 - 8x + 1.8 = 0$，$x \\approx 0.244$ V（三極區成立），$V_o \\approx 1.56$ V。\n(d) $I = V_o/R_D \\approx 1.56$ mA，$P = V_{DD}I \\approx 2.8$ mW。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
