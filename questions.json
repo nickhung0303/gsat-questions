@@ -356900,5 +356900,352 @@
     ],
     "explanation": "(a) $f_{101} = \\frac c2\\sqrt{\\frac1{a^2} + \\frac1{d^2}} = 8$ GHz：$\\left(\\frac{8}{15}\\right)^2 = 0.2844 = 0.04423 + \\frac1{d^2}$（以 cm 計）⇒ d ≈ 2.040 cm。\n(b) 三個尺寸 4.755 > 2.215 > 2.040，最低模態用最大的兩個尺寸 a、b：對 z 方向來說是 $TM_{110}$（$E_z$ 不需沿 z 變化）。\n$f_{110} = 15\\sqrt{\\frac1{4.755^2} + \\frac1{2.215^2}} = 15\\sqrt{0.04423 + 0.20383} \\approx 7.47$ GHz < 8 GHz。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-nckuem-10.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（成大）",
+    "id": "108-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "In time-domain the Poynting vector is defined as $\\vec P = \\vec E\\times\\vec H$, where $\\vec E$ and $\\vec H$ are (x, y, z) and time-varying functions. If all the fields are time-harmonic, it is convenient to use their phasor forms $\\vec E_s(x, y, z)$ and $\\vec H_s(x, y, z)$, which are complex fields. The relations between the phasors and time-varying fields are $\\vec E(x, y, z, t) = \\mathrm{Re}[\\vec E_se^{j\\omega t}]$ and $\\vec H(x, y, z, t) = \\mathrm{Re}[\\vec H_se^{j\\omega t}]$, respectively. Explain why the complex Poynting vector is defined as $\\vec P_c = \\frac12\\vec E_s\\times\\vec H_s^*$, where * denotes complex conjugate.",
+    "blanks": [
+      "瞬時 $\\vec P = \\frac12\\mathrm{Re}[\\vec E_s\\times\\vec H_s^*] + \\frac12\\mathrm{Re}[\\vec E_s\\times\\vec H_se^{j2\\omega t}]$，第二項時間平均為 0，所以 $\\langle\\vec P\\rangle = \\mathrm{Re}[\\vec P_c]$；$\\vec P_c$ 的虛部代表儲能（無功功率）"
+    ],
+    "explanation": "用 $\\mathrm{Re}[z] = \\frac12(z + z^*)$：$\\vec E = \\frac12(\\vec E_se^{j\\omega t} + \\vec E_s^*e^{-j\\omega t})$，H 同理。\n相乘：$\\vec E\\times\\vec H = \\frac14[\\vec E_s\\times\\vec H_s^* + \\vec E_s^*\\times\\vec H_s] + \\frac14[\\vec E_s\\times\\vec H_se^{j2\\omega t} + \\text{c.c.}] = \\frac12\\mathrm{Re}[\\vec E_s\\times\\vec H_s^*] + \\frac12\\mathrm{Re}[\\vec E_s\\times\\vec H_se^{j2\\omega t}]$。\n第二項以 2ω 振盪，一週期平均為 0；第一項與時間無關，正是時間平均功率密度。\n只用 $\\vec E_s\\times\\vec H_s$（不取共軛）會得到 2ω 項，不是平均功率；取共軛才能把相位差 $e^{j(\\theta_E - \\theta_H)}$ 留下，實部為有功、虛部對應電能與磁能平均值之差（複數 Poynting 定理）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（成大）",
+    "id": "108-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "For static fields, the Ampere's law is $\\nabla\\times\\vec H = \\vec J$, where $\\vec H$ is the magnetic intensity field and $\\vec J$ the conduction current density. Explain why it is necessary to include a displacement current density in the Ampere's law for time-varying conditions, i.e., $\\nabla\\times\\vec H = \\vec J + \\frac{\\partial\\vec D}{\\partial t}$, where $\\vec D$ is the displacement flux density field and $\\frac{\\partial\\vec D}{\\partial t}$ is the displacement current density.",
+    "blanks": [
+      "旋度的散度恆為 0，靜態式要求 $\\nabla\\cdot\\vec J = 0$，與時變時的電荷守恆 $\\nabla\\cdot\\vec J = -\\partial\\rho_v/\\partial t$ 矛盾；加入 $\\partial\\vec D/\\partial t$ 後，由高斯定律 $\\nabla\\cdot\\partial_t\\vec D = \\partial_t\\rho_v$ 恰好補足"
+    ],
+    "explanation": "對 $\\nabla\\times\\vec H = \\vec J$ 取散度：$0 = \\nabla\\cdot\\vec J$，只在穩態成立。時變時電荷會累積，例如電容器充電時，導線有電流、極板間卻沒有傳導電流；圍繞導線的同一個安培迴路取不同的曲面會得到不同結果。\n加上 $\\partial\\vec D/\\partial t$：$\\nabla\\cdot(\\vec J + \\partial_t\\vec D) = \\nabla\\cdot\\vec J + \\partial_t\\rho_v = 0$，與連續方程相容。極板間的位移電流等於導線電流，也正是電磁波能存在的原因（時變電場產生磁場）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（成大）",
+    "id": "108-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Describe the general characteristics of the following electromagnetic waves: (a) uniformly plane waves, (b) attenuated waves, (c) guided waves, (d) evanescent waves, and (e) radiated waves.",
+    "blanks": [
+      "(a) 等相位面為平面、面上振幅均勻，E、H、傳播方向兩兩垂直（TEM），$E/H = \\eta$；(b) 在有損介質中前進時振幅按 $e^{-\\alpha z}$ 衰減，能量轉成熱，E 與 H 有相位差；(c) 被導體或介質邊界侷限、沿特定方向傳播，有離散模態與截止頻率，有色散；(d) 沿某方向指數衰減、不傳送平均功率的場（如截止以下的波導、全反射的穿透側）；(e) 由時變電流（天線）向外輻射，遠場為球面波，振幅隨 1/r 衰減、功率密度隨 1/r²，帶走能量"
+    ],
+    "explanation": "(a) 理想化模型，無限大波前帶無限能量；局部可近似遠場球面波。\n(b) $\\gamma = \\alpha + j\\beta$，良導體中衰減極快（集膚深度 δ = 1/α）。\n(c) 例如矩形波導的 $TE_{mn}$、$TM_{mn}$，可看成平面波在牆間反射疊加，$u_pu_g = 1/\\mu\\varepsilon$。\n(d) 傳播常數為純實數或波阻抗為純虛數，只有儲能交換。\n(e) 近場以儲能為主（1/r²、1/r³ 項），遠場只剩 1/r 的橫向場，E/H = η。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（成大）",
+    "id": "108-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A conducting sphere of radius a has a total charge Q uniformly distributed on its surface. If the sphere is embedded in a medium with permittivity ε, find the energy stored.",
+    "blanks": [
+      "$W_e = \\dfrac{Q^2}{8\\pi\\varepsilon a}$"
+    ],
+    "explanation": "導體球外 $E = \\frac{Q}{4\\pi\\varepsilon r^2}$，球內 E = 0。\n$W_e = \\frac12\\int_a^\\infty\\varepsilon E^24\\pi r^2dr = \\frac{Q^2}{8\\pi\\varepsilon}\\int_a^\\infty\\frac{dr}{r^2} = \\frac{Q^2}{8\\pi\\varepsilon a}$；也等於 $\\frac12QV$，$V = \\frac{Q}{4\\pi\\varepsilon a}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（成大）",
+    "id": "108-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A metal bar of conductivity σ is bent to form a flat 90° sector of inner radius a, outer radius b, and thickness t as shown below. Find the resistance of the bar between the vertical curved surfaces at ρ = a and ρ = b if b/a = 6/5, σ = 4 × 10⁷ S·m⁻¹ and t = 0.5 cm.",
+    "blanks": [
+      "$R = \\dfrac{\\ln(b/a)}{\\sigma t\\pi/2} \\approx 5.80\\times10^{-7}\\,\\Omega$"
+    ],
+    "explanation": "電流沿徑向流，半徑 ρ 處截面為弧長 × 厚度 $= \\frac\\pi2\\rho t$。\n串聯薄殼 $R = \\int_a^b\\frac{d\\rho}{\\sigma\\frac\\pi2\\rho t} = \\frac{2\\ln(b/a)}{\\pi\\sigma t} = \\frac{2\\times0.1823}{\\pi\\times4\\times10^7\\times0.005}$。\n（或解 $\\nabla^2V = 0$：$V \\propto \\ln\\rho$，再求電流。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-nckuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（成大）",
+    "id": "108-grad-nckuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A planar boundary is formed by two regions. Region 1 (x < 0) is free space, while region 2 (x > 0) is a magnetic material with μ = 50μ₀. If magnetic flux density field in region 1 is given by $\\vec B_1 = 40\\hat a_x - 30\\hat a_y + 10\\hat a_z$ mWb/m², find the magnetic intensity field in region 2.",
+    "blanks": [
+      "$\\vec H_2 = \\dfrac{1}{\\mu_0}(0.8\\hat a_x - 30\\hat a_y + 10\\hat a_z)$ mA/m ≈ 637 $\\hat a_x$ − 23 873 $\\hat a_y$ + 7 958 $\\hat a_z$ A/m"
+    ],
+    "explanation": "界面法向為 x。法向 B 連續：$B_{2x} = 40$ ⇒ $H_{2x} = \\frac{40}{50\\mu_0}$。\n無面電流，切向 H 連續：$H_{2y} = \\frac{-30}{\\mu_0}$、$H_{2z} = \\frac{10}{\\mu_0}$。\n（mWb/m² 除以 μ₀ = 4π×10⁻⁷ 得 mA/m；例如 $30/\\mu_0 \\approx 2.39\\times10^7$ mA/m = 2.39×10⁴ A/m。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（成大）",
+    "id": "108-grad-nckuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A rectangular loop is located near an infinite line current, as illustrated below. If the loop moves with velocity v away from the linear conductor and the current in the linear conductor is $I_0\\cos(\\omega t)$, what is the induced voltage in the loop at x?",
+    "blanks": [
+      "$\\mathcal E = \\dfrac{\\mu_0aI_0}{2\\pi}\\left[\\omega\\sin\\omega t\\ln\\dfrac{x + b}{x} + \\dfrac{vb\\cos\\omega t}{x(x + b)}\\right]$（正方向使迴路電流與導線電流在近邊反向）"
+    ],
+    "explanation": "迴路高 a（平行導線）、寬 b，近邊距導線 x。$\\Phi = \\int_x^{x+b}\\frac{\\mu_0I}{2\\pi\\rho}a\\,d\\rho = \\frac{\\mu_0aI}{2\\pi}\\ln\\frac{x + b}{x}$。\n$\\mathcal E = -\\frac{d\\Phi}{dt}$，I 與 x 都隨時間變：$\\frac{dI}{dt} = -I_0\\omega\\sin\\omega t$；$\\frac{d}{dt}\\ln\\frac{x + b}{x} = v\\left(\\frac1{x + b} - \\frac1x\\right) = -\\frac{vb}{x(x + b)}$。\n第一項為變壓器電動勢，第二項為運動電動勢（遠離導線使磁通減少）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-nckuem-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:230px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（成大）",
+    "id": "108-grad-nckuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "In a source-free vacuum region, a magnetic field in cylindrical coordinates is given by $\\vec H = \\frac1\\rho\\cos(\\omega t - 3z)\\hat a_\\phi$ A/m. Find the associated electric field and numerical value of ω.",
+    "blanks": [
+      "ω = 9×10⁸ rad/s；$\\vec E = \\dfrac{\\eta_0}{\\rho}\\cos(\\omega t - 3z)\\hat a_\\rho \\approx \\dfrac{377}{\\rho}\\cos(9\\times10^8t - 3z)\\hat a_\\rho$ V/m"
+    ],
+    "explanation": "$\\nabla\\times\\vec H = -\\frac{\\partial H_\\phi}{\\partial z}\\hat a_\\rho + \\frac1\\rho\\frac{\\partial(\\rho H_\\phi)}{\\partial\\rho}\\hat a_z = -\\frac3\\rho\\sin(\\omega t - 3z)\\hat a_\\rho$（z 分量為 0）。\n$\\varepsilon_0\\frac{\\partial\\vec E}{\\partial t} = \\nabla\\times\\vec H$ ⇒ $\\vec E = \\frac{3}{\\omega\\varepsilon_0\\rho}\\cos(\\omega t - 3z)\\hat a_\\rho$。\n再代入法拉第定律 $\\nabla\\times\\vec E = -\\mu_0\\partial_t\\vec H$ 得 $\\frac{9}{\\omega\\varepsilon_0} = \\omega\\mu_0$ ⇒ $\\omega = 3c = 9\\times10^8$ rad/s，$\\frac{3}{\\omega\\varepsilon_0} = \\eta_0$。這是同軸線上的 TEM 波。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（成大）",
+    "id": "108-grad-nckuem-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A lossless transmission line, with characteristic impedance 50 Ω and electrical length of l = 0.27λ, is terminated by a load impedance 40 − j25 Ω. Determine reflection coefficient at load $\\Gamma_L$, standing-wave ratio (SWR), and input impedance $Z_{in}$.",
+    "blanks": [
+      "$\\Gamma_L \\approx -0.032 - j0.287 = 0.288\\angle-96.3^\\circ$；SWR ≈ 1.81；$Z_{in} \\approx 52.1 + j30.7\\,\\Omega$"
+    ],
+    "explanation": "$\\Gamma_L = \\frac{-10 - j25}{90 - j25}$。$S = \\frac{1 + 0.288}{1 - 0.288}$。\n$\\beta l = 2\\pi\\times0.27 = 97.2^\\circ$，$\\tan\\beta l \\approx -7.916$，$z_L = 0.8 - j0.5$。\n$z_{in} = \\frac{z_L + j\\tan\\beta l}{1 + jz_L\\tan\\beta l} = \\frac{0.8 - j8.416}{1 - 3.958 - j6.333}$ 整理得 1.042 + j0.613（Smith 圖上順時針轉 0.27λ 驗算一致）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（成大）",
+    "id": "108-grad-nckuem-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Determine the size of an air-filled cubic cavity made of copper that it will give a dominant resonant frequency of 12 GHz.",
+    "blanks": [
+      "邊長 a ≈ 1.77 cm"
+    ],
+    "explanation": "立方體 a = b = d，主模（$TE_{101}$ 與 $TE_{011}$、$TM_{110}$ 簡併）$f = \\frac{c}{2}\\sqrt{\\frac1{a^2} + \\frac1{a^2}} = \\frac{c}{\\sqrt2a}$。\n$a = \\frac{3\\times10^8}{\\sqrt2\\times12\\times10^9} \\approx 0.01768$ m（銅壁只影響 Q 值，不影響共振頻率）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（成大）",
+    "id": "107-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Charge is distributed with density $\\rho = \\rho_0(r/a)^2$, where $\\rho_0$ is a constant, in the sphere r < a. Find displacement field D everywhere and plot $D_r$ versus r. (10%)",
+    "blanks": [
+      "r < a：$D_r = \\dfrac{\\rho_0r^3}{5a^2}$；r > a：$D_r = \\dfrac{\\rho_0a^3}{5r^2}$；曲線在 0 到 a 以 r³ 上升，在 r = a 達最大 $\\rho_0a/5$，之後以 1/r² 下降"
+    ],
+    "explanation": "球對稱，高斯定律 $D_r4\\pi r^2 = Q_{enc}$。\n$Q(r) = \\int_0^r\\rho_0\\frac{r'^2}{a^2}4\\pi r'^2dr' = \\frac{4\\pi\\rho_0r^5}{5a^2}$（r ≤ a），總電荷 $\\frac{4\\pi\\rho_0a^3}{5}$。\n兩式在 r = a 相等，D 連續。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（成大）",
+    "id": "107-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A boundary separates free space from a perfect dielectric medium. At a point on the boundary, the electric field intensity on the free space side is $\\mathbf E_1 = E_0(4\\mathbf a_x + 2\\mathbf a_y + 5\\mathbf a_z)$, whereas on the dielectric side, it is $\\mathbf E_2 = 3E_0(\\mathbf a_x + \\mathbf a_z)$, where $E_0$ is a constant. Find the permittivity of the dielectric medium. (10%)",
+    "blanks": [
+      "ε = 2ε₀"
+    ],
+    "explanation": "切向 E 連續，所以 $\\vec E_1 - \\vec E_2 = E_0(1, 2, 2)$ 必定只有法向分量 ⇒ 法向單位向量 $\\hat n = \\frac13(1, 2, 2)$。\n法向分量：$E_{1n} = \\frac{4 + 4 + 10}{3}E_0 = 6E_0$，$E_{2n} = \\frac{3 + 0 + 6}{3}E_0 = 3E_0$。\n理想介質界面無自由電荷，$\\varepsilon_0E_{1n} = \\varepsilon E_{2n}$ ⇒ ε = 2ε₀。（切向分量 $\\vec E_1 - 6E_0\\hat n = E_0(2, -2, 1) = \\vec E_2 - 3E_0\\hat n$ ✓。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（成大）",
+    "id": "107-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A spherical shell has inner and outer radii a and b, respectively. Assume that the shells has a uniform conductivity σ and that it has copper electrodes plated on the inner and outer surfaces. Find the resistance if a = 0.2 mm, b = 2 cm and σ = 5 S/m. (10%)",
+    "blanks": [
+      "$R = \\dfrac{1}{4\\pi\\sigma}\\left(\\dfrac1a - \\dfrac1b\\right) \\approx 78.8\\,\\Omega$"
+    ],
+    "explanation": "徑向電流，串聯球殼 $R = \\int_a^b\\frac{dr}{\\sigma4\\pi r^2}$。\n$\\frac1a - \\frac1b = 5000 - 50 = 4950$ m⁻¹，$R = \\frac{4950}{4\\pi\\times5} \\approx 78.8\\,\\Omega$（幾乎全由內電極附近決定）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nckuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（成大）",
+    "id": "107-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A grounded metal sheet is located in the z = 0 plane, while a point charge Q is located at (0, 0, a). Find the force acting on a point charge −Q placed at (a, 0, a) if a = 2 cm and $Q = 0.1\\sqrt{\\pi\\varepsilon_0}$ C. (10%)",
+    "blanks": [
+      "$\\vec F \\approx -5.69\\hat a_x - 0.444\\hat a_z$ N"
+    ],
+    "explanation": "鏡像：Q 的像 −Q 在 (0, 0, −a)；−Q 的像 +Q 在 (a, 0, −a)。令 $k = \\frac{Q^2}{4\\pi\\varepsilon_0a^2} = \\frac{0.01\\pi\\varepsilon_0}{4\\pi\\varepsilon_0(0.02)^2} = 6.25$ N。\n對 (a, 0, a) 的 −Q：\nQ 在 (0, 0, a)：相吸，$-k(1, 0, 0)$；\n−Q 在 (0, 0, −a)：相斥，距離 $\\sqrt5a$，$k\\frac{(1, 0, 2)}{5\\sqrt5}$；\n+Q 在 (a, 0, −a)：相吸，距離 2a，$-k\\frac{(0, 0, 2)}{8} = -k(0, 0, \\frac14)$。\n合計 $k(-0.9106, 0, -0.0711)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（成大）",
+    "id": "107-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Transverse electric modes are excited in an air dielectric parallel-plate waveguide of dimension a = 5 cm by setting up its mouth a field distribution having\n$$\\mathbf E = 10(\\sin20\\pi x + 0.5\\sin60\\pi x)\\sin10^{10}\\pi t\\,\\mathbf a_y$$\nDetermine the propagating mode(s) and obtain the expression for the electric field of the propagating wave. (10%)",
+    "blanks": [
+      "f = 5 GHz；只有 $TE_1$（截止 3 GHz）能傳播，$TE_3$（9 GHz）截止；$\\mathbf E = 10\\sin(20\\pi x)\\sin(10^{10}\\pi t - 83.8z)\\mathbf a_y$ V/m"
+    ],
+    "explanation": "板間 0 < x < 5 cm，$TE_n$ 的 $E_y \\propto \\sin\\frac{n\\pi x}{a}$：$\\frac{n\\pi}{0.05} = 20\\pi \\Rightarrow n = 1$；$60\\pi \\Rightarrow n = 3$。\n$f = \\frac{10^{10}\\pi}{2\\pi} = 5$ GHz，$f_{c,n} = \\frac{nc}{2a} = 3n$ GHz：$TE_1$ 3 GHz 可傳，$TE_3$ 9 GHz 為消逝模。\n$\\beta_1 = \\sqrt{k^2 - (20\\pi)^2}$，$k = \\frac{10^{10}\\pi}{3\\times10^8} = 104.7$，$\\beta_1 = \\sqrt{10966 - 3948} \\approx 83.8$ rad/m。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（成大）",
+    "id": "107-grad-nckuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A uniform plane wave in air is normally incident on an infinite lossless dielectric material occupying z > 0 and having ε = 3ε₀ and μ = μ₀. If the incident wave is $\\mathbf E_i = 10\\cos(\\omega t - z)\\mathbf a_y$ V/m, find ω and the total electric field and the time average power in both regions. (15%)",
+    "blanks": [
+      "ω = 3×10⁸ rad/s；z < 0：$\\mathbf E_1 = [10\\cos(\\omega t - z) - 2.68\\cos(\\omega t + z)]\\mathbf a_y$；z > 0：$\\mathbf E_2 = 7.32\\cos(\\omega t - \\sqrt3z)\\mathbf a_y$ V/m；兩區淨平均功率密度都約 0.123 W/m²（+z），入射 0.133、反射 0.0095 W/m²"
+    ],
+    "explanation": "空氣 k = 1 ⇒ ω = c = 3×10⁸ rad/s。介質 $n = \\sqrt3$，$\\eta_2 = \\eta_0/\\sqrt3$。\n$\\Gamma = \\frac{\\eta_2 - \\eta_0}{\\eta_2 + \\eta_0} = \\frac{1 - \\sqrt3}{1 + \\sqrt3} \\approx -0.268$，$\\tau = 1 + \\Gamma \\approx 0.732$。\n功率：入射 $\\frac{10^2}{2\\times377} \\approx 0.1326$；反射 $0.268^2\\times0.1326 \\approx 0.0095$；\n介質中 $\\frac{7.32^2}{2\\eta_2} = \\frac{53.6\\sqrt3}{754} \\approx 0.123$，等於 0.1326 − 0.0095 ✓（能量守恆）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（成大）",
+    "id": "107-grad-nckuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Two conducting bars slide over two stationary rails, as illustrated in the figure shown below. If $\\mathbf B = 0.2\\mathbf a_z$ Wb/m², determine the induced emf in the loop thus formed. (10%)",
+    "blanks": [
+      "|emf| = 2.4 V"
+    ],
+    "explanation": "兩桿都向 +x，速度差 10 m/s，迴路寬度每秒增加 10 m。\n$\\frac{d\\Phi}{dt} = B\\cdot1.2\\cdot\\frac{d(x_2 - x_1)}{dt} = 0.2\\times1.2\\times10 = 2.4$ V；也可看成兩桿各自的運動電動勢 $Blv$ 相減：0.2×1.2×(15 − 5)。\n磁通增加，感應電流方向使迴路內磁場向 −z（俯視順時針）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nckuem-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（成大）",
+    "id": "107-grad-nckuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A 50 Ω air-filled slotted line is applied in measuring a load impedance $Z_L$. Adjacent minima are found at 14 cm and 22.5 cm from the load when the unknown load is connected, and the measured maximum and minimum voltages are $V_{max}$ = 0.95V and $V_{min}$ = 0.45V, respectively. When the load is replaced by a short circuit, the minima is 3.2 cm shift to the load. Determine $Z_L$. (15%)",
+    "blanks": [
+      "λ = 17 cm，S ≈ 2.11，$d_{min} = 3.2$ cm，$Z_L \\approx 70.6 - j40.5\\,\\Omega$"
+    ],
+    "explanation": "相鄰極小相距 λ/2 = 8.5 cm ⇒ λ = 17 cm；$S = 0.95/0.45 = 2.11$，$|\\Gamma| = \\frac{S - 1}{S + 1} \\approx 0.357$。\n短路時極小點都在負載（等效位置）的 λ/2 整數倍處；接負載時極小點往電源方向偏 3.2 cm，所以從負載到第一個電壓極小的距離 $d_{min} = 3.2$ cm。\n$z_L = \\frac{1 - jS\\tan\\beta d_{min}}{S - j\\tan\\beta d_{min}}$，$\\beta d_{min} = \\frac{2\\pi\\times3.2}{17} = 67.8^\\circ$，$\\tan = 2.446$。\n$z_L = \\frac{1 - j5.164}{2.111 - j2.446} \\approx 1.412 - j0.810$，乘 50 Ω。也可由 $\\Gamma = 0.357\\angle(2\\beta d_{min} - 180^\\circ) = 0.357\\angle-44.5^\\circ$ 驗算。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（成大）",
+    "id": "107-grad-nckuem-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A magnetic circuit is given in the figure ($\\mu_1 = 8\\mu_0$). A single turn of wire carrying a current I is placed in the gap. Assume all flux is contained within the magnetic circuit and the magnetic path length is the average length of the corresponding sections. Assume e = 2b, a = 24b, d = 12b, c = 4b, g = 0.5b and calculate the flux and magnetic field in the central leg of the magnetic circuit. (10%)",
+    "blanks": [
+      "（依圖：外柱與上下軛寬 b、中柱寬 e、深度 c，右柱含氣隙 g 並為磁動勢 I 所在處）$\\Phi_c \\approx 0.652\\mu_0bI$，$H_c = \\dfrac{\\Phi_c}{\\mu_1ec} \\approx 0.0102\\dfrac Ib$"
+    ],
+    "explanation": "依題給 e = 2b：窗口寬 $h = \\frac{a - 2b - e}{2} = 10b$。\n平均路徑：每個外迴圈的上下軛各 $\\frac a2 - \\frac b2 = 11.5b$，柱高 $d - b = 11b$。截面積：外柱與軛 $bc = 4b^2$，中柱 $ec = 8b^2$。\n磁阻（以 $\\frac{1}{\\mu_0b}$ 為單位，$\\mu_1 = 8\\mu_0$）：\n右支路（鐵 33.5b + 氣隙 0.5b）：$\\frac{33.5}{8\\times4} + \\frac{0.5}{4} = 1.172$；左支路（鐵 34b）：$\\frac{34}{32} = 1.0625$；中柱（11b）：$\\frac{11}{8\\times8} = 0.172$。\n磁動勢 I 在右柱：$\\mathcal R_{tot} = 1.172 + \\frac{1.0625\\times0.172}{1.0625 + 0.172} = 1.320$，$\\Phi = \\frac{\\mu_0bI}{1.320} = 0.758\\mu_0bI$。\n中柱與左支路分流：$\\Phi_c = \\Phi\\frac{1.0625}{1.0625 + 0.172} = 0.758\\times0.861 \\approx 0.652\\mu_0bI$。\n$B_c = \\frac{\\Phi_c}{8b^2}$，$H_c = \\frac{B_c}{8\\mu_0} = \\frac{0.652}{64}\\frac Ib \\approx 0.0102\\frac Ib$。\n（假設：磁動勢在右柱、只考慮平均路徑、忽略邊緣效應；鐵心 μ 只有 8μ₀，所以鐵心磁阻與氣隙同量級，不能忽略。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nckuem-09.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
