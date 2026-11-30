@@ -358798,5 +358798,189 @@
       "$V = \\dfrac{Q_1}{4\\pi\\varepsilon_0}\\cdot\\dfrac23 = \\dfrac{Q_1}{6\\pi\\varepsilon_0}$，$\\mathbf E = \\dfrac{Q_1}{4\\pi\\varepsilon_0}\\cdot\\dfrac89\\mathbf a_x = \\dfrac{2Q_1}{9\\pi\\varepsilon_0}\\mathbf a_x$（只有 Q₁ 有影響）"
     ],
     "explanation": "接地的 yz 平面把 x > 0 與 x < 0 兩側隔開，Q₂ 在另一側，其場被導體屏蔽，對 x > 0 沒有影響；Q₃ 在接地導體上，等於導體本身的電荷，會被大地吸走（其像電荷與本身抵消），也沒有影響。\nx > 0 區域：Q₁ 與其像 −Q₁（在 (−1, 0, 0)）。觀察點距 Q₁ 為 1、距像電荷為 3：\n$V = \\frac{Q_1}{4\\pi\\varepsilon_0}\\left(1 - \\frac13\\right)$，$E_x = \\frac{Q_1}{4\\pi\\varepsilon_0}\\left(\\frac1{1^2} - \\frac1{3^2}\\right)$（兩者都沿 +x）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中央）",
+    "id": "102-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. A microwave signal generator with $V_g$ = 1∠0° (V) and internal resistance 50 (Ω) is connected to a lossless 50-Ω air transmission line that is 2-λ long and terminated in a 30 + j40 (Ω) load. Find (a) (4%) voltage reflection coefficient at the load, (b) (4%) the voltage standing-wave ratio on the line, and (c) (4%) the average power delivered to the load. (d) (8%) Based on the single-stub method for matching the load to the 50-Ω line, and determine the position and length of the short-circuited stub using the Smith chart. (please provide two possible solutions, and also draw all the results in your answer sheets)",
+    "blanks": [
+      "(a) $\\Gamma_L = j0.5 = 0.5\\angle90^\\circ$；(b) VSWR = 3；(c) 1.875 mW；(d) 解一：距負載 0.292λ 並聯長 0.114λ 的短路短截線；解二：距負載 0.458λ 並聯長 0.386λ 的短路短截線"
+    ],
+    "explanation": "(a) $z_L = 0.6 + j0.8$，$\\Gamma_L = \\frac{-0.4 + j0.8}{1.6 + j0.8} = j0.5$。(b) $S = \\frac{1.5}{0.5}$。\n(c) 線長 2λ，輸入阻抗等於負載：$|I| = \\frac{1}{|80 + j40|}$，$P = \\frac12|I|^2\\times30 = \\frac{30}{2\\times8000}$ W。\n(d) $y_L = 0.6 - j0.8$；沿 |Γ| = 0.5 圓往電源方向，與 g = 1 圓交於 $y = 1 + j1.155$（d ≈ 0.292λ）及 $y = 1 - j1.155$（d ≈ 0.458λ）。\n短路短截線導納 $-j\\cot\\beta l$ 要抵消電納：$\\cot\\beta l = 1.155$ ⇒ l ≈ 0.114λ；$\\cot\\beta l = -1.155$ ⇒ l ≈ 0.386λ。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中央）",
+    "id": "102-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "2. (a) (2%) Can the TEM waves exist in a semicircular waveguide? Why? (b) (2%) What is meant by the dominant mode of a waveguide? (c) (2%) What are cavity resonators? What are their most desirable properties? (d) (2%) Which design parameter limits the maximum time-average power through the rectangular waveguide at the dominant mode? (e) (7%) A air-filled rectangular waveguide has cross section of sides a (x-direction) and b (y-direction) (a > b). Assuming the electromagnetic waves propagate in the +z-direction, and the appropriate time-harmonic solution for $H_z^0(x, y)$ is $H_z^0(x, y) = H_0\\cos\\left(\\frac{m\\pi}{a}x\\right)\\cos\\left(\\frac{n\\pi}{b}y\\right)$, where m and n are integers for the possible mode. Find the instantaneous surface currents on the guide walls for the dominant mode.",
+    "blanks": [
+      "(a) 不行，半圓形波導是單一封閉導體，TEM 需兩個分離導體；(b) 截止頻率最低的模態；(c) 由導體壁封閉的空腔，只在離散共振頻率存在電磁駐波；優點為高 Q 值（低損耗、選頻性好）；(d) 窄邊 b（電場跨過 b 方向，b 越小越容易崩潰）與介質的崩潰場強；(e) $TE_{10}$：x = 0 與 x = a 兩側壁 $\\mathbf J_s = -H_0\\cos(\\omega t - \\beta z)\\mathbf a_y$；y = 0 底壁 $\\mathbf J_s = H_0\\left[\\cos\\frac{\\pi x}{a}\\cos(\\omega t - \\beta z)\\mathbf a_x + \\frac{\\beta a}{\\pi}\\sin\\frac{\\pi x}{a}\\sin(\\omega t - \\beta z)\\mathbf a_z\\right]$；y = b 頂壁為其負值"
+    ],
+    "explanation": "(d) TE₁₀ 的 $P_{max} = \\frac{E_{max}^2ab}{4Z_{TE}}$，最大電場出現在寬邊中央、跨越 b；同樣電場下 b 越小、截面越小，功率越低。\n(e) TE₁₀（m = 1、n = 0）：$H_z = H_0\\cos\\frac{\\pi x}{a}\\cos(\\omega t - \\beta z)$，$H_x = -\\frac{\\beta a}{\\pi}H_0\\sin\\frac{\\pi x}{a}\\sin(\\omega t - \\beta z)$（由 $H_x = -\\frac{j\\beta}{k_c^2}\\partial_xH_z$ 轉成時域），$H_y = 0$。\n$\\mathbf J_s = \\hat{\\mathbf n}\\times\\mathbf H$（$\\hat{\\mathbf n}$ 由牆指向波導內部）：x = 0 時 $\\mathbf a_x\\times H_z\\mathbf a_z = -H_z\\mathbf a_y$；x = a 時 $-\\mathbf a_x\\times H_z\\mathbf a_z = H_z\\mathbf a_y$，而該處 $H_z = -H_0\\cos(\\cdot)$，結果相同；y = 0 時 $\\mathbf a_y\\times(H_x\\mathbf a_x + H_z\\mathbf a_z) = H_z\\mathbf a_x - H_x\\mathbf a_z$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中央）",
+    "id": "102-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "3. There are two grounded perpendicular conducting half-planes in the Figures shown below:\n(a). (14%) As in Fig. (A), there is a positive static point charge Q at (1, 2). Please determine the electric field intensity at arbitrary point P(x,y) in the first quadrant by using the method of images.\n(b). (8%) Explain how the method of images works based on the uniqueness theorem.\n(c). (8%) In Fig. (B), there is a positive static point charge Q at (−1, 2). Can you still use the method of images to determine the electric field intensity at arbitrary point P(x,y) in the second, third, and fourth quadrants? State your reasons.",
+    "blanks": [
+      "(a) 像電荷 −Q(−1, 2)、+Q(−1, −2)、−Q(1, −2)：$\\mathbf E = \\dfrac{Q}{4\\pi\\varepsilon_0}\\left[\\dfrac{\\mathbf R_1}{R_1^3} - \\dfrac{\\mathbf R_2}{R_2^3} + \\dfrac{\\mathbf R_3}{R_3^3} - \\dfrac{\\mathbf R_4}{R_4^3}\\right]$，$\\mathbf R_1 = (x - 1, y - 2)$、$\\mathbf R_2 = (x + 1, y - 2)$、$\\mathbf R_3 = (x + 1, y + 2)$、$\\mathbf R_4 = (x - 1, y + 2)$；(b) 在所求區域中，原系統與「點電荷 + 像電荷」系統滿足相同的 Poisson 方程（區域內電荷相同）與相同的邊界條件（導體面 V = 0），由唯一性定理兩者的解相同；(c) 不能用有限個像電荷：所求區域為 270° 的角域，像電荷法只適用於夾角為 180°/n（n 為整數）的導體角，270° 不符合，有限個鏡像無法使兩個導體面同時為零電位"
+    ],
+    "explanation": "(a) 對 x = 0 鏡射得 −Q(−1, 2)，對 y = 0 鏡射得 −Q(1, −2)，兩者再對另一面鏡射得 +Q(−1, −2)，四者使兩平面都是等電位 0。\n（三維時 $R^3$ 要用 $[\\,(x - x_i)^2 + (y - y_i)^2 + z^2]^{3/2}$。）\n(b) 像電荷都放在所求區域之外，不改變區域內的電荷分布。\n(c) 若對 270° 角域硬做鏡射，像電荷會落到所求區域內，或反覆鏡射無法封閉。此問題要用保角映射或角域的特殊函數級數解。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-ncuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中央）",
+    "id": "102-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. (a) (3%) Write down the differential form of the equation of continuity.\n(b) (4%) Write down the Lorenz gauge condition for potentials.\n(c) (7%) Using Maxwell's equations and the Lorenz condition, derive the nonhomogeneous wave equations for vector magnetic potential A and scalar electric potential V, namely, $\\nabla^2\\mathbf A - \\mu\\varepsilon\\frac{\\partial^2}{\\partial t^2}\\mathbf A = -\\mu\\mathbf J$, and $\\nabla^2V - \\mu\\varepsilon\\frac{\\partial^2}{\\partial t^2}V = -\\frac\\rho\\varepsilon$.\n(d) (6%) Derive the equation of continuity by using the nonhomogeneous wave equations and the Lorenz condition. This, in a way, proves that the Lorenz condition is consistent with the equation of continuity.",
+    "blanks": [
+      "(a) $\\nabla\\cdot\\mathbf J = -\\dfrac{\\partial\\rho}{\\partial t}$；(b) $\\nabla\\cdot\\mathbf A + \\mu\\varepsilon\\dfrac{\\partial V}{\\partial t} = 0$；(c) 由 $\\mathbf B = \\nabla\\times\\mathbf A$、$\\mathbf E = -\\nabla V - \\partial_t\\mathbf A$ 代入安培–馬克士威定律與高斯定律並用 Lorenz 條件消去交叉項；(d) 對 A 的方程取散度、對 V 的方程取 ∂/∂t 乘 με，相加後用 Lorenz 條件使左邊為 0，得 $\\nabla\\cdot\\mathbf J + \\partial_t\\rho = 0$"
+    ],
+    "explanation": "(c) 安培：$\\nabla\\times\\nabla\\times\\mathbf A = \\mu\\mathbf J + \\mu\\varepsilon\\partial_t(-\\nabla V - \\partial_t\\mathbf A)$，展開 $\\nabla(\\nabla\\cdot\\mathbf A) - \\nabla^2\\mathbf A$，移項後 $\\nabla(\\nabla\\cdot\\mathbf A + \\mu\\varepsilon\\partial_tV)$ 由 Lorenz 條件為 0。\n高斯：$-\\nabla^2V - \\partial_t(\\nabla\\cdot\\mathbf A) = \\rho/\\varepsilon$，把 $\\nabla\\cdot\\mathbf A = -\\mu\\varepsilon\\partial_tV$ 代入。\n(d) $\\nabla\\cdot$(A 方程)：$(\\nabla^2 - \\mu\\varepsilon\\partial_t^2)(\\nabla\\cdot\\mathbf A) = -\\mu\\nabla\\cdot\\mathbf J$；$\\mu\\varepsilon\\partial_t$(V 方程)：$(\\nabla^2 - \\mu\\varepsilon\\partial_t^2)(\\mu\\varepsilon\\partial_tV) = -\\mu\\partial_t\\rho$。\n兩式相加，左邊作用在 $\\nabla\\cdot\\mathbf A + \\mu\\varepsilon\\partial_tV = 0$ 上，故 $\\nabla\\cdot\\mathbf J + \\partial_t\\rho = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中央）",
+    "id": "102-grad-ncuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "5. Consider a plane wave obliquely impinging upon a boundary between two different materials as illustrated in the figure below. Both materials are lossless. The relative permittivities of medium 1 and medium 2 are 3 and 7, respectively. The relative permeabilities of medium 1 and medium 2 are 9 and 1, respectively. The E field of the incident wave is as follows. $\\mathbf E_i(x, z, t) = 36\\mathbf a_y\\cos\\left(\\omega t - \\beta_1\\left(\\frac12x + \\frac{\\sqrt3}{2}z\\right)\\right)$ (V/m), where $\\mathbf a_x$ and $\\mathbf a_z$ are unit vectors pointing in x and z directions, respectively, and $\\beta_1$ is the phase constant of medium 1.\n(a) (3%) Calculate the intrinsic impedance of medium 1. Express it in Ω and round the number to the nearest integer.\n(b) (5%) Calculate the time-average power density of the incident wave.\n(c) (3%) Calculate the Brewster angle for perpendicular polarization. Express it in degree.\n(d) (4%) Find the time-average power density of the reflected wave.",
+    "blanks": [
+      "(a) $\\eta_1 = 120\\pi\\sqrt3 \\approx 653\\,\\Omega$；(b) $\\dfrac{36^2}{2\\eta_1} \\approx 0.99$ W/m²，方向 $\\frac12\\mathbf a_x + \\frac{\\sqrt3}{2}\\mathbf a_z$；(c) 30°；(d) 0（入射角正好是垂直極化的布魯斯特角）"
+    ],
+    "explanation": "(a) $\\eta_1 = \\eta_0\\sqrt{\\mu_{r1}/\\varepsilon_{r1}} = 120\\pi\\sqrt{9/3}$。\n(c) 垂直極化（E 沿 y，垂直入射面 xz）$\\sin\\theta_{B\\perp} = \\sqrt{\\frac{1 - \\mu_1\\varepsilon_2/(\\mu_2\\varepsilon_1)}{1 - (\\mu_1/\\mu_2)^2}} = \\sqrt{\\frac{1 - 21}{1 - 81}} = \\frac12$。\n入射方向與 z 軸夾角：$\\cos\\theta_i = \\frac{\\sqrt3}{2} \\Rightarrow \\theta_i = 30^\\circ$，等於布魯斯特角，$\\Gamma_\\perp = 0$，沒有反射。\n驗算：$n_1 = \\sqrt{27}$、$n_2 = \\sqrt7$，$\\sin\\theta_t = \\frac{\\sqrt{27}}{2\\sqrt7}$，$\\cos\\theta_t = \\frac{1}{2\\sqrt7}$；$\\eta_2 = \\frac{120\\pi}{\\sqrt7}$，$\\eta_2\\cos\\theta_i = \\eta_1\\cos\\theta_t$ 兩邊都等於 $\\frac{60\\pi\\sqrt3}{\\sqrt7}$ ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-ncuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中央）",
+    "id": "101-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "1. (a) (2%) Write down the differential form of Ampère-Maxwell equation (i.e. Ampère's circuital law incorporating Maxwell's displacement current term).\n(b) (2%) Write down the differential form of the equation of continuity.\n(c) (2%) Write down the differential form of Gauss's law.\n(d) (4%) Derive Gauss's law from Ampère-Maxwell equation and the equation of continuity.",
+    "blanks": [
+      "(a) $\\nabla\\times\\mathbf H = \\mathbf J + \\dfrac{\\partial\\mathbf D}{\\partial t}$；(b) $\\nabla\\cdot\\mathbf J = -\\dfrac{\\partial\\rho_v}{\\partial t}$；(c) $\\nabla\\cdot\\mathbf D = \\rho_v$；(d) 對 (a) 取散度：$0 = \\nabla\\cdot\\mathbf J + \\partial_t(\\nabla\\cdot\\mathbf D) = \\partial_t(\\nabla\\cdot\\mathbf D - \\rho_v)$，所以 $\\nabla\\cdot\\mathbf D - \\rho_v$ 不隨時間變；若場由起初為零的狀態建立，則 $\\nabla\\cdot\\mathbf D = \\rho_v$"
+    ],
+    "explanation": "關鍵恆等式 $\\nabla\\cdot(\\nabla\\times\\mathbf H) = 0$。嚴格來說只推得兩者之差為時間常數，需加上初始條件才能得到高斯定律。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中央）",
+    "id": "101-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "2. Consider a plane wave obliquely impinging upon a boundary between two lossless dielectric materials with different permittivities as illustrated in the figure below. Both medium 1 and medium 2 are nonmagnetic, i.e. their permeabilities are both μ₀. The relative permittivities of medium 1 and medium 2 are 12 and 4, respectively.\nThe E field of the incident wave is as follows. $\\vec E_i(x, z, t) = 5(\\vec a_x\\cos\\theta_i - \\vec a_z\\sin\\theta_i)\\cos(\\omega t - \\beta_1x\\sin\\theta_i - \\beta_1z\\cos\\theta_i)$ (V/m), where $\\vec a_x$ and $\\vec a_z$ are unit vectors pointing in x and z directions, respectively, and $\\beta_1$ is the phase constant of medium 1.\n(a) (4%) Write down the phasor expression for the E-field of the incident wave, i.e. $\\vec E_i(x, z)$.\n(b) (2%) What is the polarization of the incident wave?\n(c) (2%) Calculate the intrinsic impedance of medium 2.\n(d) (2%) Calculate the Brewster angle for parallel polarization. Express it in degree.\n(e) (2%) Calculate the Brewster angle for perpendicular polarization. Express it in degree.\n(f) (2%) If the angle of incidence $\\theta_i$ is 30°, determine the angle of refraction $\\theta_t$. Express it in degree.\n(g) (4%) If $\\theta_i$ is 30°, find the phasor expression for the E-field of the reflected wave, i.e. $\\vec E_r(x, z)$.\n(h) (2%) Let $\\beta_2$ be the phase constant of medium 2. Express $\\beta_2$ in terms of $\\beta_1$.\n(i) (5%) If $\\theta_i$ is 30°, find the phasor expression for the E-field of the transmitted wave, i.e. $\\vec E_t(x, z)$.",
+    "blanks": [
+      "(a) $\\vec E_i = 5(\\vec a_x\\cos\\theta_i - \\vec a_z\\sin\\theta_i)e^{-j\\beta_1(x\\sin\\theta_i + z\\cos\\theta_i)}$；(b) 線極化（平行極化，E 在入射面 xz 內）；(c) $\\eta_2 = 60\\pi \\approx 188.5\\,\\Omega$；(d) 30°；(e) 不存在（非磁性介質）；(f) 60°；(g) $\\vec E_r = 0$（入射角等於布魯斯特角）；(h) $\\beta_2 = \\beta_1/\\sqrt3$；(i) $\\vec E_t = 5\\sqrt3\\left(\\frac12\\vec a_x - \\frac{\\sqrt3}{2}\\vec a_z\\right)e^{-j\\beta_2\\left(\\frac{\\sqrt3}{2}x + \\frac12z\\right)}$"
+    ],
+    "explanation": "(c) $\\eta_2 = \\frac{120\\pi}{\\sqrt4}$；$\\eta_1 = \\frac{120\\pi}{\\sqrt{12}} \\approx 108.8\\,\\Omega$。\n(d) $\\tan\\theta_{B\\parallel} = \\sqrt{\\varepsilon_2/\\varepsilon_1} = \\frac1{\\sqrt3}$。\n(f) Snell：$\\sqrt{12}\\sin30^\\circ = 2\\sin\\theta_t \\Rightarrow \\sin\\theta_t = \\frac{\\sqrt3}{2}$。$\\theta_i + \\theta_t = 90^\\circ$ 正是布魯斯特條件。\n(h) $\\beta \\propto \\sqrt{\\varepsilon_r}$：$\\beta_2 = \\beta_1\\sqrt{4/12}$。檢查切向相位匹配 $\\beta_2\\sin60^\\circ = \\beta_1\\sin30^\\circ$ ✓。\n(i) $\\tau_\\parallel = \\frac{2\\eta_2\\cos\\theta_i}{\\eta_2\\cos\\theta_t + \\eta_1\\cos\\theta_i} = \\frac{2(188.5)(0.866)}{94.25 + 94.25} = \\sqrt3$，振幅 $5\\sqrt3$；方向在 xz 面內、垂直 $\\hat{\\mathbf k}_t = (\\sin60^\\circ, 0, \\cos60^\\circ)$，與入射場同樣的符號慣例取 $(\\cos\\theta_t, 0, -\\sin\\theta_t)$。\n功率驗算：入射法向功率 $\\frac{25}{2\\eta_1}\\cos30^\\circ \\approx 0.0995$，穿透 $\\frac{75}{2\\eta_2}\\cos60^\\circ \\approx 0.0995$ W/m² ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ncuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中央）",
+    "id": "101-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "3. For a transmission line with four distributed parameters R, L, G, and C. The line is in the medium with constitutive parameters (ε, μ, σ).\n(a) (10%) Explain why G/C = σ/ε.\n(b) (10%) Explain why LC = με.\n(c) (10%) Assume there is such a transmission line of very short length Δz. Draw its equivalent circuit.",
+    "blanks": [
+      "(a) 對同一組導體，電容 $C = \\varepsilon\\frac{\\oint\\mathbf E\\cdot d\\mathbf s}{\\int\\mathbf E\\cdot d\\mathbf l}$、漏電導 $G = \\sigma\\frac{\\oint\\mathbf E\\cdot d\\mathbf s}{\\int\\mathbf E\\cdot d\\mathbf l}$，場分布相同（同一個靜電場問題），相除得 σ/ε；(b) TEM 波沿線以 $u = 1/\\sqrt{\\mu\\varepsilon}$ 傳播，而傳輸線理論給 $u = 1/\\sqrt{LC}$（無損時）；或由幾何：外電感 L 與 C 的幾何因子互為倒數；(c) 串聯 $R\\Delta z$ 與 $L\\Delta z$，並聯 $G\\Delta z$ 與 $C\\Delta z$（接在下游端，或對稱的 T／Π 型）"
+    ],
+    "explanation": "(a) 例如同軸線 $C = \\frac{2\\pi\\varepsilon}{\\ln(b/a)}$、$G = \\frac{2\\pi\\sigma}{\\ln(b/a)}$；平行板 $C = \\frac{\\varepsilon w}{d}$、$G = \\frac{\\sigma w}{d}$。\n(b) 同軸線 $L = \\frac{\\mu}{2\\pi}\\ln\\frac ba$，$LC = \\mu\\varepsilon$。成立條件：TEM、只計外電感（導體為完美導體，或忽略內電感）。\n(c) 由 KVL、KCL 取 Δz → 0 即得電報方程 $-\\frac{\\partial v}{\\partial z} = Ri + L\\frac{\\partial i}{\\partial t}$、$-\\frac{\\partial i}{\\partial z} = Gv + C\\frac{\\partial v}{\\partial t}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中央）",
+    "id": "101-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "4. (a) (2%) What is the dominant mode of the rectangular waveguide? What is the dominant mode of a parallel-plate waveguide?\n(b) (3%) Why the TEM waves cannot exist in the rectangular waveguide?\n(c) (5%) What should be the size of an air-filled cubic cavity made of copper in order for it to have a dominant frequency of $f_0$ GHz?\n(d) (5%) Define the quality factor of the cavity resonator. Assuming the copper conductivity is σ, find the quality factor at that frequency.",
+    "blanks": [
+      "(a) 矩形波導 $TE_{10}$（a > b）；平行板波導 TEM；(b) 只有一個導體，TEM 的橫向場要滿足二維拉普拉斯方程且邊界等電位，唯一解為零；也無法有軸向電流支撐環狀磁場；(c) 邊長 $a = \\dfrac{c}{\\sqrt2f_0} \\approx \\dfrac{21.2}{f_0\\text{(GHz)}}$ cm；(d) $Q = \\omega_0\\dfrac{\\text{儲存能量}}{\\text{平均功率損耗}}$；立方腔主模 $Q = \\dfrac{a}{3\\delta}$，$\\delta = \\dfrac{1}{\\sqrt{\\pi f_0\\mu_0\\sigma}}$"
+    ],
+    "explanation": "(c) 立方腔主模 $TE_{101}$（與 $TE_{011}$、$TM_{110}$ 簡併）：$f_0 = \\frac c2\\sqrt{\\frac2{a^2}}$。\n(d) 計算 $W = 2W_e$（共振時電、磁平均能量相等），牆損耗 $P = \\frac{R_s}{2}\\oint|\\mathbf H_t|^2ds$，$R_s = \\frac{1}{\\sigma\\delta}$。對立方體 TE₁₀₁ 整理得 $Q = \\frac{a}{3\\delta}$（也可寫成 $\\frac{\\pi\\eta_0}{6R_s}$ 的同義形式，代入 $a = \\lambda/\\sqrt2$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中央）",
+    "id": "101-grad-ncuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. (20%) A signal generator is to feed equal power through a lossless air transmission line with a characteristic impedance 50 Ω to two separate loads, $Z_{LA}$ = 100 + j100 (Ω), and $Z_{LB}$ = 200 − j100 (Ω). As shown in Fig. 1, a single-stub method is used to match the loads to the line. Use the Smith Chart as shown in next page to determine the required lengths, $l_A$, $l_B$, and $l_C$ of the transmission lines. (You should provide 4 possible solutions, and draw all your results in your answer sheets.)",
+    "blanks": [
+      "（各分支與短路短截線為 $2R_0 = 100\\,\\Omega$ 線）四組解：① $l_A = 0.25\\lambda$、$l_B = 0.125\\lambda$、$l_C = 0.0738\\lambda$；② $l_A = 0.25\\lambda$、$l_B = 0.3012\\lambda$、$l_C = 0.25\\lambda$；③ $l_A = 0.4262\\lambda$、$l_B = 0.125\\lambda$、$l_C = 0.25\\lambda$；④ $l_A = 0.4262\\lambda$、$l_B = 0.3012\\lambda$、$l_C = 0.4262\\lambda$"
+    ],
+    "explanation": "以 100 Ω 正規化：$z_{LA} = 1 + j1$、$z_{LB} = 2 - j1$。\n等功率且匹配：兩分支在接點的輸入導納實部都要等於 1/100 S（正規化 g = 1），並聯後 2/100 = 1/50 S 正好匹配 50 Ω 主線；兩者電壓相同、電導相同 ⇒ 功率相同。剩下的電納由短路短截線抵消。\nA 分支：沿 |Γ| 圓轉到 g = 1：$l_A = 0.25\\lambda$（$y = 1 + j1$）或 $0.4262\\lambda$（$y = 1 - j1$）。\nB 分支：$l_B = 0.125\\lambda$（$y = 1 + j1$）或 $0.3012\\lambda$（$y = 1 - j1$）。\n短截線正規化導納 $-j\\cot\\beta l_C$ 要等於 $-j(b_A + b_B)$：總電納 +2 ⇒ $\\cot\\beta l_C = 2$ ⇒ $l_C = 0.0738\\lambda$；總電納 0 ⇒ $l_C = \\lambda/4$（短路變開路，等於沒有）；總電納 −2 ⇒ $l_C = 0.4262\\lambda$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ncuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
