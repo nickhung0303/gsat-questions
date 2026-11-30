@@ -332823,5 +332823,773 @@
     "selfGrade": true,
     "explanation": "【含局部回授的輸出電阻】\n$V_i$ 交流接地。上方電晶體 $M_1$ 汲極節點 $A$ 經 $6\\,\\text{k}$ 接電源、並經 $3\\,\\text{k} + 3\\,\\text{k}$ 分壓接地，下方 $M_2$ 閘極接分壓中點 $B$。在 $R_o$ 節點（$M_1$ 源極、$M_2$ 汲極）加 $v_x$：\n$M_1$ 由 $A$ 流向該節點的電流 $i_1 = g_m(0 - v_x) = -v_x$（mA，$v$ 以 V、電阻以 k$\\Omega$ 計）。\n節點 $A$ 對地等效 $6\\,\\|\\,6 = 3\\,\\text{k}$，$v_A = -3i_1 = 3v_x$，$v_B = 1.5v_x$。\n$M_2$ 由節點流向地的電流 $g_mv_B = 1.5v_x$。測試電流\n$$i_x = 1.5v_x - i_1 = 2.5v_x \\Rightarrow R_o = \\frac{1}{2.5\\,\\text{mA/V}} = 400\\ \\Omega.$$",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-tcuee-20.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-01",
+    "type": "multiple",
+    "question": "對一個雙極性接面電晶體 (BJT)，令 $I_B$ 與 $I_C$ 分別表示基極電流與集極電流，請問下列哪些製程改變可增加電流增益 ($\\beta = I_C/I_B$)？（複選）",
+    "options": [
+      "增加射極 (Emitter) 的雜質摻雜濃度",
+      "減少基極的雜質摻雜濃度",
+      "增加集極的雜質摻雜濃度 $N_C$",
+      "減少基極的寬度"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "【影響 BJT 電流增益的製程參數】\n$\\beta$ 主要由兩件事決定：射極注入效率（射極摻雜遠高於基極越好）與基極傳輸（基極越窄、越少復合越好）。\n(A) 正確：提高射極注入效率。(B) 正確：基極摻雜降低，基極注入射極的電洞電流（$I_B$ 主要部分）變小。\n(C) 錯誤：集極摻雜對 $\\beta$ 沒有直接幫助（反而使集–基空乏區更多伸入基極、崩潰電壓降低）。\n(D) 正確：基極越窄，載子在基極復合越少、擴散電流越大。\n\n故選 (A)(B)(D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-02",
+    "type": "multiple",
+    "question": "於下圖的電路中，$v_{sig}$ 為一正弦波小訊號且平均值為零。假設電晶體操作於主動區 (Active region)，請問下列哪些改變會使得電壓增益 $v_o/v_{sig}$ 增加？（複選）",
+    "options": [
+      "減小 $R_{sig}$",
+      "增加 $R_C$",
+      "增加 $R_L$",
+      "減小 $R_E$"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "【射極旁路的共射極放大器】\n$R_E$ 被旁路電容交流短路，\n$$\\frac{v_o}{v_{sig}} = -\\frac{\\beta(R_C\\|R_L)}{R_{sig} + r_\\pi}.$$\n(A) 正確：分母變小。(B)(C) 正確：$R_C\\|R_L$ 變大。\n(D) 正確：$R_E$ 只影響直流偏壓；$R_E$ 減小使 $I_C$ 增大、$r_\\pi = \\beta V_T/I_C$ 變小，增益變大（仍在主動區的前提下）。\n\n故選 (A)(B)(C)(D)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-03",
+    "type": "fill",
+    "question": "如以下電路，其中的運算放大器 (Operational Amplifier) 為理想。令 $V1 = 2V$，$V2 = 2V$，$V3 = 4V$。求其輸出電壓 $V_o$ (V)。",
+    "options": [],
+    "blanks": [
+      "$V_o = -1$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【加減法器】\n非反相端：$V1$ 經 $R$ 再經 $R$ 接地，$V_+ = 1$ V，所以 $V_- = 1$ V。\n反相端 KCL（$V3$、$V2$ 各經 $2R$，回授 $R$）：\n$$\\frac{4 - 1}{2R} + \\frac{2 - 1}{2R} = \\frac{1 - V_o}{R} \\Rightarrow 2 = 1 - V_o \\Rightarrow V_o = -1\\ \\text{V}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-04",
+    "type": "fill",
+    "question": "如以下所示之整流電路，假設二極體之導通電壓為 0.7 V，二極體導通電阻為 0。若輸入電源 $V_i$ 為頻率 60Hz、振幅 4 V 之交流電壓，求電壓 $V_o$ (V)。",
+    "options": [],
+    "blanks": [
+      "$V_o = 9.9$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【倍壓（三倍壓）電路，穩態分析】\n以 $V_i$ 負端為參考 0 V，左上節點為 $V_i$。由左而右：$C_1$ 接到節點 $B$（與中間二極體上端相連），$B$ 經 $C_2$ 接右上節點 $D$；下方 $C_3$ 接左下（參考點）與節點 $F$。\n1. 左二極體（$B \\to$ 參考點）使 $B \\le 0.7$ V：$C_1$ 充到 $4 - 0.7 = 3.3$ V，$B = V_i - 3.3$，在 $-7.3 \\sim 0.7$ V 之間擺動。\n2. 中二極體（$F \\to B$）使 $F \\le B + 0.7$：$F$ 被 $C_3$ 保持為定值，取 $B$ 的最低點，$F = -6.6$ V。\n3. 右二極體（$D \\to F$）使 $D \\le F + 0.7 = -5.9$ V；$D = B + V_{C2}$，$B$ 最高 0.7 V 時 $D = -5.9$，故 $V_{C2} = -6.6$ V，$D = V_i - 3.3 - 6.6$。\n$$V_o = V_i - D = 3.3 + 6.6 = 9.9\\ \\text{V}\\quad(= 3\\times 4 - 3\\times 0.7).$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-05",
+    "type": "fill",
+    "question": "如以下電路圖所示。其中的運算放大器 (Operational Amplifier) 為理想且 $R1 = 50\\,\\text{k}\\Omega$，$R2 = 100\\,\\text{k}\\Omega$。D1，D2 兩個二極體 (Diode) 當順向偏壓 (Forward Bias) 時，其 $V_{D(on)} = 0.7$ V。請求出當 $V_S = -2$ V 時，$V_o$ 的電壓。",
+    "options": [],
+    "blanks": [
+      "$V_o = 4$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【精密整流器】\n$V_S = -2$ V，反相端虛接地，電流 $\\dfrac{0 - (-2)}{50\\,\\text{k}} = 40\\,\\mu$A 由反相端流向 $V_S$。這個電流只能由 $V_o$ 經 $R2$ 供應（D1 方向是由反相端流向運放輸出，不能提供），所以運放輸出經 D2 推高 $V_o$：\n$$V_o = 40\\,\\mu\\text{A}\\times 100\\,\\text{k}\\Omega = 4\\ \\text{V}.$$\n運放輸出 $= 4.7$ V，D1 逆偏截止，結果一致。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-06",
+    "type": "fill",
+    "question": "如以下電路圖所示。所有電晶體 $\\beta_F$ 是無限大，$V_{BE(ON)} = 0.7$V。請算出 $V_o$ 的電壓值 (V)。",
+    "options": [],
+    "blanks": [
+      "$V_o = 9.5$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【二極體接法 BJT 偏壓】\n$Q_1$、$Q_2$ 為二極體接法串聯，$V_B = 1.4$ V，$V_E = 0.7$ V。\n$$I_E = \\frac{0.7}{560} = 1.25\\ \\text{mA} = I_C\\ (\\beta \\to \\infty),\\qquad V_o = 12 - 2\\,\\text{k}\\Omega\\times 1.25\\,\\text{mA} = 9.5\\ \\text{V}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-07",
+    "type": "fill",
+    "question": "如以下電路。MOSFET 之 $V_t = 1$ V，$\\mu_nC_{ox} = 100\\,\\mu\\text{A/V}^2$，$r_o = \\infty$，不考慮 Body effect。$L_1 = L_2 = L_3 = L_4 = 1$um，$W_1 = 8$um，$W_2 = W_3 = W_4 = 32$um。請找出 V3 的電壓。",
+    "options": [],
+    "blanks": [
+      "$V3 = 3.5$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【電流鏡與二極體負載】\n$Q_1$、$Q_2$ 都是二極體接法，串聯流 $100\\,\\mu$A。$Q_1$：$100 = \\tfrac12(100)(8)(V_1 - 1)^2 \\Rightarrow V_1 = 1.5$ V。\n$Q_3$ 閘極也是 $V_1$，$W = 32$：$I_3 = \\tfrac12(100)(32)(0.5)^2 = 400\\,\\mu$A。\n$Q_4$ 二極體接法（閘、汲接 VDD），源極為 $V3$：\n$$400 = \\tfrac12(100)(32)(5 - V3 - 1)^2 \\Rightarrow 4 - V3 = 0.5 \\Rightarrow V3 = 3.5\\ \\text{V}.$$\n（$Q_3$：$V_{DS} = 3.5 > 0.5$，飽和。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-08",
+    "type": "fill",
+    "question": "如以下電路圖所示，nMOS 操作於飽和區其小訊號參數如下：$g_m = 1$ mA/V、$r_o = \\infty$、$g_{mb} = 0.1g_m$ (Body Effect)、和 $R_L = 10\\,\\text{k}\\Omega$。請求出電壓增益 $A_v = v_o/v_i$ 的值。答案請四捨五入至小數點下第二位。",
+    "options": [],
+    "blanks": [
+      "$A_v \\approx 0.83$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【含基體效應的源極隨耦器】\n基體接地，$v_{bs} = -v_o$；$I_B$ 交流開路：\n$$g_m(v_i - v_o) - g_{mb}v_o = \\frac{v_o}{R_L} \\Rightarrow A_v = \\frac{g_mR_L}{1 + (g_m + g_{mb})R_L} = \\frac{10}{1 + 11} \\approx 0.83.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-09",
+    "type": "fill",
+    "question": "如以下電路圖所示。BJT 電晶體的 $\\beta_F$ 是無限大，$r_o$ 是無限大。$C_1$ 及 $C_2$ 是無限大。$V_T = kT/q = 25$ mV。請算出 $v_o/v_{sig}$。",
+    "options": [],
+    "blanks": [
+      "$v_o/v_{sig} = 15$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【共基極放大器】\n信號經 $C_1$ 由射極輸入、基極接地。$I_E = 0.25$ mA，$r_e = 25/0.25 = 100\\,\\Omega$。\n$$\\frac{v_o}{v_{sig}} = \\frac{\\alpha(R_C\\|R_L)}{R_{sig} + r_e} = \\frac{3\\,\\text{k}\\Omega}{100 + 100} = 15.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-09.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-10",
+    "type": "fill",
+    "question": "如以下電路圖所示。其中的 MOSFET 電晶體全部偏壓在飽和區 (Saturation Region)。Transconductance 分別為 $g_{m1} = \\infty$，$g_{m2} = \\infty$。假設沒有 Channel-Length Modulation 效應與 Body Effect。請找出此電路的共模電壓增益 (Common-Mode Voltage Gain)，$A_{cm} = (v_{o1} + v_{o2})/(v_{i1} + v_{i2})$，其中 $v_{i1} = v_{i2}$。",
+    "options": [],
+    "blanks": [
+      "$A_{cm} = -1$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【共模增益（$g_m \\to \\infty$）】\n$g_m$ 無窮大時 $v_{gs} = 0$，共源節點跟著閘極：$v_s = v_{i1} = v_{i2} = v_i$。$R_3$ 電流 $v_i/1\\,\\text{k}$，兩管平分，各 $v_i/2\\,\\text{k}$。\n$$v_{o1} = v_{o2} = -2\\,\\text{k}\\times\\frac{v_i}{2\\,\\text{k}} = -v_i,\\qquad A_{cm} = \\frac{-2v_i}{2v_i} = -1.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-10.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-11",
+    "type": "fill",
+    "question": "如以下電路圖所示，設定 $I_E = 1$mA。BJT 電晶體之 $\\beta_F = 30$，$V_{BE(ON)} = 0.7$V。請算出 $R_E$ ($\\Omega$)。",
+    "options": [],
+    "blanks": [
+      "$R_E = 5200\\,\\Omega$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【集極回授偏壓】\n$I_B = \\dfrac{I_E}{\\beta + 1} = \\dfrac{1}{31}\\ \\text{mA} \\approx 32.3\\,\\mu$A。$R_B$ 接在集極（6 V）與基極之間：\n$$V_B = 6 - 3.1\\,\\text{k}\\Omega\\times\\frac{1}{31}\\,\\text{mA} = 5.9\\ \\text{V},\\quad V_E = 5.2\\ \\text{V},\\quad R_E = \\frac{5.2\\ \\text{V}}{1\\ \\text{mA}} = 5200\\ \\Omega.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-11.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-12",
+    "type": "fill",
+    "question": "分析以下之電流鏡電路。其中 $(W/L)_{M1} : (W/L)_{M2} : (W/L)_{M3} : (W/L)_{M4} = 1 : 1 : 16 : 4$。所有元件皆操作於飽和區，臨界電壓 ($V_t$) 皆為 0.6V。忽略通道調變效應 (Channel Length Modulation Effect) 與基底效應 (Body Effect)。$M_2$ 之 $(V_{GS} - V_t)$ 電壓為 0.2 V。試找出最低之輸出電壓 $V_{o(min)}$ 使所有元件維持於飽和區。",
+    "options": [],
+    "blanks": [
+      "$V_{o(\\min)} = 1.0$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【疊接電流鏡的輸出擺幅】\n$M_1$、$M_2$ 二極體接法串聯，各 $V_{GS} = 0.8$ V，$M_1$ 閘極 $= 1.6$ V。\n$M_4$（4 倍寬、$V_{GS4} = V_{GS2}$）電流 $= 4I_{REF}$；$M_3$ 尺寸 16 倍、流 $4I_{REF}$，$V_{OV3} = 0.2\\sqrt{4/16} = 0.1$ V，$V_{GS3} = 0.7$ V，$M_4$ 汲極 $= 1.6 - 0.7 = 0.9$ V（$\\ge 0.2$，$M_4$ 飽和）。\n$M_3$ 飽和需 $V_o \\ge V_{G3} - V_t = 1.6 - 0.6 = 1.0$ V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-12.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-13",
+    "type": "fill",
+    "question": "有一放大器，其 Open-Loop Gain 之頻率響應為：\n$$A_v = \\frac{10^5}{\\left(1 + j\\frac{f}{10^5}\\right)\\left(1 + j\\frac{f}{10^6}\\right)\\left(1 + j\\frac{f}{10^7}\\right)}$$\n其中 $f$ 代表頻率 (Hz)，$j = \\sqrt{-1}$。接成負回授放大器時，$A_v$ 不改變，而 Feedback Factor $\\beta > 0$ 是實數。求 $\\beta$ 值為何時，該回授放大器有 $45^\\circ$ 之 Phase Margin。答案必需是如以下的形式：$\\beta = 1.234\\times 10^{-2}$。",
+    "options": [],
+    "blanks": [
+      "$\\beta \\approx 1.428\\times 10^{-4}$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【相位裕度 45° 的回授因子】\n需要在 $|\\beta A| = 1$ 的頻率上，相位 $= -135°$：\n$$\\tan^{-1}\\frac{f}{10^5} + \\tan^{-1}\\frac{f}{10^6} + \\tan^{-1}\\frac{f}{10^7} = 135°.$$\n試 $f = 10^6$：$84.29° + 45° + 5.71° = 135°$，恰好成立。\n$$|A_v(10^6)| = \\frac{10^5}{\\sqrt{101}\\sqrt2\\sqrt{1.01}} \\approx 7001,\\qquad \\beta = \\frac{1}{7001} \\approx 1.428\\times 10^{-4}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-14",
+    "type": "fill",
+    "question": "以下電路是一個高通濾波器 (High-Pass Filter)。其中的 M1 電晶體偏壓在飽和區 (Saturation Region)，Transconductance 為 $g_{m1} = 1$mA/V。假設沒有 Channel-Length Modulation 效應與 Body Effect。請找出此濾波器的 $-3$dB 頻率，$\\omega_{-3dB}$。頻率單位為 Radian/Sec.",
+    "options": [],
+    "blanks": [
+      "$\\omega_{-3dB} = 2500$ rad/s"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【耦合電容的低頻極點】\n無通道調變，$M_1$ 汲極看入電阻無限大。$C_1$ 看到的電阻為 $R_1 + R_2 = 4\\,\\text{k}\\Omega$：\n$$\\omega_{-3dB} = \\frac{1}{(4\\,\\text{k}\\Omega)(100\\,\\text{nF})} = 2500\\ \\text{rad/s}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-14.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-15",
+    "type": "fill",
+    "question": "如以下電路圖所示。其中的運算放大器 (Operational Amplifier) 之差動輸入阻抗 (Differential Input Impedance) 為 $100\\,\\text{k}\\Omega$，輸出阻抗為 $0\\Omega$，而且其開路差動電壓增益 (Open-Loop Differential Gain) 為 10。令 $R1 = R2 = 50\\,\\text{k}\\Omega$，求其閉迴路 (close-loop) 電壓增益 $A_v \\equiv V_O/V_S$。",
+    "options": [],
+    "blanks": [
+      "$A_v = -0.8$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【非理想運放的反相放大器】\n反相端電壓 $v$，非反相端接地，$V_O = -10v$；輸入阻抗 $100\\,\\text{k}$ 跨在 $v$ 與地之間。反相端 KCL（單位 k$\\Omega$）：\n$$\\frac{V_S - v}{50} = \\frac{v}{100} + \\frac{v - V_O}{50},\\qquad V_O = -10v.$$\n整理：$\\dfrac{V_S}{50} = v\\left(\\dfrac{1}{50} + \\dfrac{1}{100} + \\dfrac{1}{50} + \\dfrac{10}{50}\\right) = 0.25v$，$v = 0.08V_S$，\n$$A_v = \\frac{V_O}{V_S} = -0.8.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-15.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-16",
+    "type": "fill",
+    "question": "分析以下之放大器電路。若所有 MOSFET 皆操作於飽和區，轉導增益值為 $g_{m1} = g_{m2} = 1$ mA/V。不考慮 Channel-Length Modulation 效應。試求放大器之輸入阻抗 $R_{in}$ ($\\Omega$)。",
+    "options": [],
+    "blanks": [
+      "$R_{in} = 500\\,\\Omega$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【回授電阻的米勒效應】\n$M_1$、$M_2$ 構成 CMOS 反相器（無通道調變，輸出端只有 $R_1$ 當負載）。輸出 KCL：\n$$-(g_{m1} + g_{m2})v_i = \\frac{v_o - v_i}{R_1} \\Rightarrow v_o = v_i - 2\\times 100\\,v_i = -199v_i.$$\n$$i_{in} = \\frac{v_i - v_o}{R_1} = \\frac{200v_i}{100\\,\\text{k}\\Omega} \\Rightarrow R_{in} = 500\\ \\Omega.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-16.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-17",
+    "type": "fill",
+    "question": "如以下電路圖所示。其中的 MOSFET 電晶體全部偏壓在飽和區 (Saturation Region)。Transconductance 分別為 $g_{m1} = 2$mA/V，$g_{m2} = 2$mA/V，$g_{m3} = 1$mA/V，$g_{m4} = 2$mA/V。假設沒有 Channel-Length Modulation 效應與 Body Effect。請找出此電路的差動電壓增益 (Differential-Mode Voltage Gain)，$A_{dm} = v_o/(v_{i1} - v_{i2})$。假設 $v_{i1} + v_{i2} = 0$。",
+    "options": [],
+    "blanks": [
+      "$A_{dm} = 3$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【比例電流鏡負載的差動對】\n差動輸入、兩管 $g_m$ 相同，源極為虛接地：$i_1 = g_{m1}\\dfrac{v_d}{2}$、$i_2 = -g_{m2}\\dfrac{v_d}{2}$（$v_d = v_{i1} - v_{i2}$）。\n$M_3$ 二極體接法，$M_4$ 鏡射比 $g_{m4}/g_{m3} = 2$，把 $2i_1$ 推入輸出；$M_2$ 從輸出抽走 $i_2$。流入 $R_2$ 的電流：\n$$2i_1 - i_2 = 2\\cdot 1\\cdot v_d + 1\\cdot v_d = 3v_d\\ \\text{(mA)}\\Rightarrow v_o = 3v_d\\times 1\\,\\text{k}\\Omega\\ \\Rightarrow A_{dm} = 3.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-17.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-18",
+    "type": "fill",
+    "question": "如以下電路圖所示。其中的 MOSFET 電晶體全部偏壓在飽和區 (Saturation Region)。Transconductance 分別為 $g_{m1} = 1$mA/V，$g_{m2} = 1$mA/V。假設沒有 Channel-Length Modulation 效應與 Body Effect。請找出此電路的電壓增益 (Voltage Gain)，$A_v = v_o/v_i$。",
+    "options": [],
+    "blanks": [
+      "$A_v = -1$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【有分流電阻的疊接放大器】\n$M_1$ 的信號電流 $g_{m1}v_i$ 在 $R_2$ 與 $M_2$ 源極（$1/g_{m2} = 1\\,\\text{k}$）之間分流，流經 $M_2$ 的比例 $\\dfrac{1}{1 + 1} = \\dfrac12$：\n$$A_v = -\\frac12g_{m1}R_1 = -\\frac12\\times 1\\times 2 = -1.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-18.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-19",
+    "type": "fill",
+    "question": "如以下所示之電路，假設二極體之導通電壓為 0.7 V，二極體導通電阻為 0，求電流 $I$。",
+    "options": [],
+    "blanks": [
+      "$I = 2.3$ mA"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【戴維寧等效＋二極體】\n左節點：$2$ V 經 $1\\,\\text{k}$、$1\\,\\text{k}$ 接地、$2$ mA 往下抽：開路電壓 $\\dfrac{2 - 2}{2} = 0$ V，等效電阻 $0.5\\,\\text{k}$。\n右節點：$4$ V 經 $1\\,\\text{k}$、$1\\,\\text{k}$ 接地、$2$ mA 往上注入：開路電壓 $\\dfrac{4 + 2}{2} = 3$ V，等效電阻 $0.5\\,\\text{k}$。\n二極體陽極在右、陰極在左，順向導通：\n$$I = \\frac{3 - 0 - 0.7}{0.5 + 0.5} = 2.3\\ \\text{mA}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-19.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "98-grad-tcuee-20",
+    "type": "fill",
+    "question": "如以下電路圖所示。假設 BJT 之導通電壓 $V_{BE(on)} = 0.7$ V，$\\beta = \\infty$，不考慮 Early Effect，$V_T = kT/q = 25$ mV。$v_{B1} = v_d/2$ 且 $v_{B2} = -v_d/2$，$v_d$ 是一個小訊號且平均電壓為零，求電壓增益 $v_o/v_d$。",
+    "options": [],
+    "blanks": [
+      "$v_o/v_d = 20$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【單端輸出差動對】\n直流：射極 $-0.7$ V，尾電流 $\\dfrac{-0.7 + 5}{4.3\\,\\text{k}} = 1$ mA，每管 0.5 mA，$g_m = 20$ mA/V。\n差動輸入時射極為虛接地，$Q_2$ 集極電流變化 $g_m\\cdot\\left(-\\dfrac{v_d}{2}\\right)$：\n$$v_o = -2\\,\\text{k}\\times g_m\\left(-\\frac{v_d}{2}\\right) = g_m(1\\,\\text{k})v_d \\Rightarrow \\frac{v_o}{v_d} = 20.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-tcuee-20.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-01",
+    "type": "fill",
+    "question": "於下圖的電路中，其中的運算放大器 (Operational Amplifier) 為理想。求電壓增益 $A_v = v_O/v_I$。",
+    "options": [],
+    "blanks": [
+      "$A_v = 2$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【非反相放大器】\n$V_+ = v_I\\cdot\\dfrac{R4}{R3 + R4} = \\dfrac{v_I}{2}$，增益 $1 + \\dfrac{R2}{R1} = 4$：\n$$A_v = \\frac12\\times 4 = 2.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-02",
+    "type": "fill",
+    "question": "如以下所示之電路，假設二極體 ($D_1$, $D_2$) 之逆向飽和電流 ($I_s$) 為 $5\\times 10^{-16}$ A 及 $V_T = kT/q = 0.026$ Volt，請問 $R_1$ 電阻值為何才可使通過此電阻之電流達 0.5 mA?",
+    "options": [],
+    "blanks": [
+      "$R_1 \\approx 2.95\\,\\text{k}\\Omega$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【二極體指數模型】\n$R_1$ 分到 0.5 mA，兩個二極體串聯流 1 mA：\n$$V_D = V_T\\ln\\frac{1\\,\\text{mA}}{5\\times 10^{-16}} = 0.026\\times 28.32 = 0.736\\ \\text{V}.$$\n$$R_1 = \\frac{2\\times 0.736}{0.5\\,\\text{mA}} \\approx 2.95\\ \\text{k}\\Omega.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-03",
+    "type": "fill",
+    "question": "如以下所示之整流電路，假設兩個二極體之導通電壓皆為 0.7 V，且兩個二極體導通電阻為 $0\\Omega$，求電壓 $V_o$(V)。",
+    "options": [],
+    "blanks": [
+      "$V_o \\approx 5.23$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【二極體狀態判斷】\nD1 陽極接地、陰極接中間節點 $N$；D2 陽極接 $V_o$、陰極接 $N$。\n若兩者都導通，$N = -0.7$ V、$V_o = 0$，則 $5\\,\\text{k}$ 供 3 mA，而 $10\\,\\text{k}$ 只吸 1.43 mA，D1 電流為負，矛盾。\n所以 D1 截止：$15\\,\\text{V} \\to 5\\,\\text{k} \\to$ D2 $\\to 10\\,\\text{k} \\to -15\\,\\text{V}$，\n$$I = \\frac{30 - 0.7}{15\\,\\text{k}} = 1.953\\ \\text{mA},\\quad V_o = 15 - 5\\times 1.953 \\approx 5.23\\ \\text{V}.$$\n驗證：$N = 4.53$ V，D1 逆偏。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-04",
+    "type": "fill",
+    "question": "如以下電路圖所示。該二極體 (Diodes) 為理想。當 t=0 時 Vo=0V。令 $V_i$ 的波形如下圖所示。請算出 $V_o$ 在 t=2 時的電壓值 (V)。",
+    "options": [],
+    "blanks": [
+      "$V_o = 6$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【箝位電路】\n二極體陽極接地、陰極接 $V_o$，只在 $V_o$ 要低於 0 時導通，所以 $V_o \\ge 0$。\n$t = 0$ 時 $V_o = 0$、$V_i = 2$ V，電容電壓 $V_C = V_i - V_o = 2$ V。$t = 1$ 時 $V_i$ 跳到 8 V，二極體逆偏、電容電壓不變：\n$$V_o = 8 - 2 = 6\\ \\text{V}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-05",
+    "type": "fill",
+    "question": "於下圖的電路中，令 $V_{BE(on)} = 0.7$ V，$V_{CE(sat)} = 0.2$ V。$V_1$ 由 0 V 逐漸增加，請問電晶體開始進入飽和區 (saturation region) 時，$V_1$ 的值為？(V)",
+    "options": [],
+    "blanks": [
+      "$V_1 = 4.9$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【飽和邊緣】\n（$\\beta$ 未給，取 $I_C \\approx I_E$。）飽和開始時 $V_{CE} = 0.2$ V：\n$$10 - 4I - 3I = 0.2 \\Rightarrow I = 1.4\\ \\text{mA},\\qquad V_1 = 0.7 + 3\\,\\text{k}\\times 1.4\\,\\text{mA} = 4.9\\ \\text{V}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:160px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-06",
+    "type": "fill",
+    "question": "如以下電路圖所示，MOSFET 之 $V_t = 1$ V，$\\mu_nC_{ox} = 100\\,\\mu\\text{A/V}^2$，L = 1 µm，W = 10 µm。忽略通道調變效應 (Channel Length Modulation Effect) 與基底效應 (Body Effect)。請找出 $V_o$ 的電壓。",
+    "options": [],
+    "blanks": [
+      "$V_o \\approx 1.77$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【二極體接法 MOSFET】\n閘、汲極相連（$V_o$），$k = \\mu_nC_{ox}\\dfrac WL = 1\\ \\text{mA/V}^2$。$V_o$ 節點 KCL：\n$$\\frac{5 - V_o}{5} = \\frac{V_o}{5} + \\tfrac12(V_o - 1)^2 \\Rightarrow V_o^2 - 1.2V_o - 1 = 0 \\Rightarrow V_o = \\frac{1.2 + \\sqrt{5.44}}{2} \\approx 1.77\\ \\text{V}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:180px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-07",
+    "type": "fill",
+    "question": "如以下電路圖所示，MOSFET 操作於飽和區且其 $g_m = 1$ mA/V。忽略通道調變效應 (Channel Length Modulation Effect) 與基底效應 (Body Effect)。請求出電壓增益 $A_v = V_o/V_i$ 的值。",
+    "options": [],
+    "blanks": [
+      "$A_v = 2.5$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【共閘極＋分壓回授到閘極】\n閘極電壓 $v_g = v_o\\cdot\\dfrac{2}{8 + 2} = 0.2v_o$；信號由源極輸入（1 mA 電流源交流開路）。\n汲極 KCL（流入汲極節點的電流等於電晶體電流 $i_d = g_m(v_g - v_i)$）：\n$$\\frac{0 - v_o}{10} + \\frac{0 - v_o}{10} = 1\\times(0.2v_o - v_i) \\Rightarrow v_i = 0.4v_o \\Rightarrow A_v = 2.5.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-08",
+    "type": "fill",
+    "question": "如以下電路圖所示，MOSFET 之 $V_t = 1$ V，$\\mu_nC_{ox} = 100\\,\\mu\\text{A/V}^2$，$L_1 = L_2 = 1$ µm，$W_1 = W_2 = 2$ µm。忽略通道調變效應 (Channel Length Modulation Effect) 與基底效應 (Body Effect)。請找出 $V_o$ 的電壓。",
+    "options": [],
+    "blanks": [
+      "$V_o = \\sqrt2 - 1 \\approx 0.414$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【同閘極的兩個 MOSFET：下管進入三極區】\n兩管閘極都接在 $M_2$ 汲極（電流源端）$V_G$，$k = 0.2\\ \\text{mA/V}^2$。若兩管都飽和，電流、尺寸相同會得到 $V_o = 0$，與 $M_1$ 飽和矛盾，所以 $M_1$ 在三極區。\n$M_2$ 飽和：$0.1 = 0.1(V_G - V_o - 1)^2 \\Rightarrow V_G = V_o + 2$。\n$M_1$ 三極：$0.1 = 0.2\\left[(V_G - 1)V_o - \\tfrac12V_o^2\\right] = 0.2\\left[V_o + \\tfrac12V_o^2\\right]$\n$$V_o^2 + 2V_o - 1 = 0 \\Rightarrow V_o = \\sqrt2 - 1 \\approx 0.414\\ \\text{V}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:180px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-09",
+    "type": "fill",
+    "question": "如以下電路圖所示，其中的 MOSFETs 操作於飽和區且其小訊號參數如下：$g_m = 1$ mA/V、$r_o = 10\\,\\text{k}\\Omega$、$g_{mb} = 0.1g_m$ (Body Effect)。請找出電壓增益 $A_v = V_o/V_i$ 的 $-3$dB 頻率，$\\omega_{-3dB}$。頻率單位為 Radian/sec。",
+    "options": [],
+    "blanks": [
+      "$\\omega_{-3dB} = 1.5\\times 10^9$ rad/s"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【源極隨耦器的輸出極點】\n輸出節點對地電導：$g_m + g_{mb}$（上管看入）$+ \\dfrac{1}{r_{o1}} + \\dfrac{1}{r_{o2}} + \\dfrac{1}{5\\,\\text{k}}$ $= 1 + 0.1 + 0.1 + 0.1 + 0.2 = 1.5$ mS，等效電阻 $0.667\\,\\text{k}\\Omega$。\n$$\\omega_{-3dB} = \\frac{1}{0.667\\,\\text{k}\\Omega\\times 1\\,\\text{pF}} = 1.5\\times 10^9\\ \\text{rad/s}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-09.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-10",
+    "type": "fill",
+    "question": "如以下電路圖所示，MOSFETs 之 $V_{tn} = 1$ V，$V_{tp} = -1$ V，$k_n = 2.5k_p$。若其輸入與輸出電壓之轉移曲線如右圖所示，且原來之轉態電壓 $V_{th}$ 為 2.5 V。此時若將 $M_1$ 之通道寬度增加為原先之兩倍且 $M_2$ 之通道寬度減為一半，試求其轉態電壓 $V_{th}$。忽略通道調變效應 (Channel Length Modulation Effect) 與基底效應 (Body Effect)。",
+    "options": [],
+    "blanks": [
+      "$V_{th} = 2$ V"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【CMOS 反相器的轉態電壓】\n轉態時兩管都飽和、電流相等：$\\sqrt{K_n}(V_{th} - 1) = \\sqrt{K_p}(5 - V_{th} - 1)$（$K$ 含尺寸）。\n原本 $V_{th} = 2.5$ V，代表 $\\sqrt{K_n/K_p} = 1$。$M_1$ 寬度變 2 倍、$M_2$ 減半，比值 $K_n/K_p$ 變為 4 倍，$\\sqrt{\\ } = 2$：\n$$2(V_{th} - 1) = 4 - V_{th} \\Rightarrow V_{th} = 2\\ \\text{V}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-10.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-11",
+    "type": "multiple",
+    "question": "於下圖的電路中，假設 M1 與 M2 皆操作於飽和區，且其轉導值不相等，在忽略通道長度調變效應 (Channel-length Modulation) 時，請問下列哪些改變會使得電壓增益 $|v_o/v_i|$ 增加？（複選）",
+    "options": [
+      "增加兩個電晶體的直流偏流",
+      "增加 M1 的 W/L 比",
+      "減少 M2 的 W/L 比",
+      "同時增加兩個電晶體的 W/L 比為兩倍"
+    ],
+    "answerIndices": [
+      1,
+      2
+    ],
+    "explanation": "【二極體負載共源極放大器】\n$|A_v| = \\dfrac{g_{m1}}{g_{m2}} = \\sqrt{\\dfrac{\\mu_n(W/L)_1}{\\mu_p(W/L)_2}}$（兩管電流相同）。\n(A) 錯誤：電流同時變大，比值不變。(B)(C) 正確：比值變大。(D) 錯誤：比值不變。\n\n故選 (B)(C)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-11.png\" alt=\"題目附圖\" style=\"width:100%;max-width:180px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-12",
+    "type": "fill",
+    "question": "於下圖的電路中，Vb1-Vb6 為適當之直流偏壓，使每個電晶體皆操作於飽和區且其轉導值 ($g_m$) 與輸出阻抗 ($r_o$) 皆相等，在忽略基底效應 (Body Effect) 時，請比較 (a)(b)(c) 三個電路圖的電壓增益 $|v_o/v_i|$ 大小順序。答案請將 a, b, c 依其由大至小順序，由左至右排列，並以 $>$ 或 $=$ 表示 a, b, c 間的大小關係即可。",
+    "options": [],
+    "blanks": [
+      "a = c > b"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【令 $A = g_mr_o$；三個 $M_3$ 都是 NMOS，汲極接 $V_{DD}$】\n(a) $M_3$ 閘極接偏壓、源極是輸出，從輸出往上看是 $dfrac{r_o}{1 + A}$（約 $1/g_m$），往下看是疊接 $(A + 2)r_o$：\n$$|A_v| = g_mleft[\frac{r_o}{1 + A},Big|,(A + 2)r_o\night] = \frac{A(A + 2)}{A^2 + 3A + 3} approx 1.$$\n(b) $M_2$ 共源極、源極退化 $r_o$（$M_1$），負載為 $dfrac{r_o}{1 + A}$：\n$$|A_v| = \frac{Acdot\frac{r_o}{1+A}}{\frac{r_o}{1+A} + r_o + r_o + Ar_o} = \frac{A}{A^2 + 3A + 3} ll 1.$$\n(c) $M_3$ 源極隨耦器，負載為自身 $r_o$ 並聯疊接 $(A + 2)r_o$：\n$$|A_v| = \frac{g_m\big(r_o|(A + 2)r_o\big)}{1 + g_m\big(r_o|(A + 2)r_o\big)} = \frac{A(A + 2)}{A^2 + 3A + 3},$$\n與 (a) 完全相同。\n所以 a = c > b。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-12.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-13",
+    "type": "multiple",
+    "question": "請考慮下圖的電路，Vb1, Vb2, Vb3 為直流偏壓，在電晶體皆操作於飽和區的情況下，假設 $v_o/v_i$ 的頻率響應之高頻 3dB($f_H$) 主要由 M1 的閘極端 x 節點產生的極點 (pole) 決定，請問下列哪些改變會使得 $f_H$ 增加？（複選）",
+    "options": [
+      "增加所有電晶體的直流偏流",
+      "增加 M1 的通道寬度 ($W_1$)",
+      "增加 M3 的通道寬度 ($W_3$)",
+      "移去電晶體 M4 將 $V_{DD}$ 接至 M3 的源極 (Source)"
+    ],
+    "answerIndices": [
+      3
+    ],
+    "explanation": "【輸入極點與米勒效應】\n$$\\omega_x = \\frac{1}{R_s\\big[C_{gs1} + C_{gd1}(1 + |A_x|)\\big]},$$\n$A_x$ 是 x 到 $M_1$ 汲極的增益，等於 $g_{m1}\\times$（從 $M_2$ 源極看進去的電阻）。\n(A) 錯誤：$R_s$、電容不變，$g_{m1}/g_{m2}$ 比值也不變，$f_H$ 基本不變。\n(B) 錯誤：$C_{gs1}$、$C_{gd1}$ 變大，$f_H$ 下降。\n(C) 錯誤：只影響 $M_3$，對 x 節點幾乎無影響。\n(D) 正確：上方由疊接負載變成單一電晶體，負載電阻由 $\\sim g_mr_o^2$ 降到 $\\sim r_o$，從 $M_2$ 源極看進去的電阻變小，$|A_x|$ 變小，米勒電容減小，$f_H$ 增加。\n\n故選 (D)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-13.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-14",
+    "type": "fill",
+    "question": "一個差動放大器如下圖所示。若 MOSFET 電晶體皆操作於飽和區，其轉導值 ($g_m$) 皆為 10 mA/V，且忽略通道調變 (channel length modulation) 及基底效應 (body effect)。試求 $A_v = (v_{o1} - v_{o2})/(v_{i1} - v_{i2})$ 之低頻增益。",
+    "options": [],
+    "blanks": [
+      "$A_v \\approx 167$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【源極退化差動對】\n差動信號下 $1\\,\\text{k}\\Omega$ 的中點為虛接地，每邊源極電阻 $500\\,\\Omega$：\n$$G_m = \\frac{g_m}{1 + g_m(0.5\\,\\text{k})} = \\frac{10}{6}\\ \\text{mA/V},\\qquad A_v = G_mR_D = \\frac{10}{6}\\times 100 \\approx 167.$$\n（$v_{o1}$ 在右側汲極、$v_{o2}$ 在左側汲極：$v_{i1}$ 上升使左側電流增加、$v_{o2}$ 下降，所以 $v_{o1} - v_{o2}$ 同號，增益為正。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-14.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-15",
+    "type": "fill",
+    "question": "一個差動放大器如下圖所示。若 MOSFET 電晶體皆操作於飽和區，其轉導值 ($g_m$) 皆為 1 mA/V，且忽略通道調變 (Channel-Length Modulation) 及基底效應 (Body Effect)。試求 $A_v = (v_{o1} - v_{o2})/(v_{i1} - v_{i2})$ 之 $-3$dB 頻率，$\\omega_{-3dB}$。頻率單位為 Radian/sec。",
+    "options": [],
+    "blanks": [
+      "$\\omega_{-3dB} = 5\\times 10^7$ rad/s"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【跨接在差動輸出間的電容】\n差動信號下，跨在兩輸出之間的電容 $C$ 中點為虛接地，等效每邊對地 $2C = 0.2$ pF：\n$$\\omega_{-3dB} = \\frac{1}{R_D\\cdot 2C} = \\frac{1}{100\\,\\text{k}\\Omega\\times 0.2\\,\\text{pF}} = 5\\times 10^7\\ \\text{rad/s}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-15.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-16",
+    "type": "fill",
+    "question": "如圖所示在一個單增益緩衝器 (unity-gain buffer) 中，放大器 A 的輸入阻抗是 $\\infty$，輸出阻抗是 0。試決定開迴路電壓增益 A 的最小值，使得在實際迴授電路中的閉迴路增益跟理想值 ($v_o/v_i = 1$) 相較之下可以有小於 0.02% 的誤差值。答案不要做任何四捨五入。",
+    "options": [],
+    "blanks": [
+      "$A = 4999$（嚴格說 $A > 4999$）"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【有限增益的電壓隨耦器誤差】\n$$\\frac{v_o}{v_i} = \\frac{A}{1 + A},\\qquad \\text{誤差} = \\frac{1}{1 + A} < 0.0002 \\Rightarrow A > 4999.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-16.png\" alt=\"題目附圖\" style=\"width:100%;max-width:180px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-17",
+    "type": "fill",
+    "question": "如圖所示的迴授電路，假設電晶體的參數是 $V_{tn} = 2$V，$K_n = 0.20\\,\\text{mA/V}^2$ 且忽略通道調變 (Channel-Length Modulation)。請決定 $A_v = v_o/v_s$。",
+    "options": [],
+    "blanks": [
+      "$A_v \\approx -3.41$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【並聯–並聯回授（汲極到閘極）】\n（取 $I_D = K_n(V_{GS} - V_{tn})^2$。）直流：$R_f$ 無電流，$V_G = V_D$。\n$$\\frac{10 - V_D}{8} = 0.2(V_D - 2)^2 \\Rightarrow 1.6V_D^2 - 5.4V_D - 3.6 = 0 \\Rightarrow V_D = 3.945\\ \\text{V}.$$\n$g_m = 2K_n(V_{GS} - V_{tn}) = 0.778$ mA/V。\n小訊號（k$\\Omega$、mA）：汲極 $\\dfrac{v_g - v_o}{100} = g_mv_g + \\dfrac{v_o}{8} \\Rightarrow v_g = -0.1758\\,v_o$；\n閘極 $\\dfrac{v_s - v_g}{10} = \\dfrac{v_g - v_o}{100} \\Rightarrow \\dfrac{v_s}{10} = 0.11v_g - 0.01v_o = -0.0293\\,v_o$。\n$$A_v = \\frac{v_o}{v_s} \\approx -3.41.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-17.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-18",
+    "type": "fill",
+    "question": "如下圖電路所示。Q1 電晶體偏壓在主動區 (Active Region)，$g_m = \\infty$。B1 是一個反相放大器，電壓增益是 $-1$，輸入阻抗是 $\\infty$，輸出阻抗是 0。求電壓增益 $A_v = v_o/v_i$。",
+    "options": [],
+    "blanks": [
+      "$A_v = 0.8$"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【$g_m \\to \\infty$：射極跟隨基極】\n$v_e = v_i$。電流源交流開路，射極電流全部經 $R_2$ 流到 $v_o$：$i = \\dfrac{v_i - v_o}{1\\,\\text{k}}$，集極電流同樣是 $i$：\n$$v_c = -4\\,\\text{k}\\cdot i,\\qquad v_o = -v_c = 4(v_i - v_o) \\Rightarrow \\frac{v_o}{v_i} = 0.8.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-18.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-19",
+    "type": "fill",
+    "question": "如下圖電路所示。Q1 電晶體偏壓在主動區 (Active Region)，$g_m = \\infty$。B1 是一個反相放大器，電壓增益是 $-1$，輸入阻抗是 $\\infty$，輸出阻抗是 0。求電壓增益 $A_v = v_o/v_i$ 的 $-3$ dB 頻寬，$\\omega_c$ (rad/sec)。",
+    "options": [],
+    "blanks": [
+      "$\\omega_c = 1.25\\times 10^6$ rad/s"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【承上題，集極加電容】\n集極負載變成 $Z = R_1\\,\\|\\,\\dfrac{1}{sC_1}$：\n$$\\frac{v_o}{v_i} = \\frac{Z}{R_2 + Z} = \\frac{R_1}{R_1 + R_2 + sR_1R_2C_1}.$$\n$$\\omega_c = \\frac{R_1 + R_2}{R_1R_2C_1} = \\frac{5\\,\\text{k}}{4\\,\\text{k}\\times 1\\,\\text{k}\\times 1\\,\\text{nF}} = 1.25\\times 10^6\\ \\text{rad/s}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-19.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（台聯大）",
+    "points": 5,
+    "id": "99-grad-tcuee-20",
+    "type": "fill",
+    "question": "如下圖所示的回授系統。其中 $a(s)$ 和 $b(s)$ 分別是兩個放大器的移轉函數 (Transfer Function)。其中\n$$a(s) = \\frac{4}{1 + s/p_1},\\quad b(s) = \\frac{4}{1 + s/p_2},\\quad p_1 = 1\\times 10^6\\ \\text{rad/sec},\\ p_2 = 1\\times 10^6\\ \\text{rad/sec},\\ \\beta = 0.5$$\n求降低 $p_1$ 至何值時，此系統有 $45^\\circ$ 的 Phase Margin。請用 Bode Plot 的方法求解。",
+    "options": [],
+    "blanks": [
+      "$p_1 \\approx 4.2\\times 10^5$ rad/s"
+    ],
+    "blankLabels": [
+      "參考答案"
+    ],
+    "selfGrade": true,
+    "explanation": "【兩極點系統的相位裕度】\n迴路增益 $T(s) = \\dfrac{8}{(1 + s/p_1)(1 + s/p_2)}$。相位裕度 45° 需在 $|T(j\\omega_c)| = 1$ 時\n$$\\tan^{-1}\\frac{\\omega_c}{p_1} + \\tan^{-1}\\frac{\\omega_c}{10^6} = 135°.$$\n同時解兩式（數值求解）：$\\omega_c \\approx 1.67\\times 10^6$ rad/s，$p_1 \\approx 4.19\\times 10^5$ rad/s。\n（用漸近 Bode 圖估算也會得到約 $4\\times 10^5$ rad/s 的量級；原本 $p_1 = 10^6$ 時相位裕度只有約 41°。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-20.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
