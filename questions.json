@@ -346071,5 +346071,118 @@
     ],
     "explanation": "(a) $k_n = 300\\times 1.5 = 450\\,\\mu\\text{A/V}^2$，$k_p = 75\\times 6 = 450\\,\\mu\\text{A/V}^2$，匹配反相器：\n$V_{IL} = \\dfrac{3V_{DD} + 2V_t}{8} = \\dfrac{5.4 + 1}{8} = 0.8$ V，$V_{IH} = \\dfrac{5V_{DD} - 2V_t}{8} = 1.0$ V；\n$NM_L = V_{IL} - 0 = 0.8$ V，$NM_H = 1.8 - 1.0 = 0.8$ V。\n(b) 每個週期輸出由 0 充到 $V_{DD}$ 再放電，電源送出 $C_LV_{DD}^2$ 的能量（一半存在電容、一半消耗在 PMOS，放電時存的那半消耗在 NMOS）：$P_D = fC_LV_{DD}^2$。\n(c) 兩個反相器串接為非反相緩衝器，切換點由第一級決定：\n- A→B：$V_{in} < V_1$ 時 A 輸出 $V_{DD}$、B 輸出 0；$V_{in} > V_1$ 時輸出 $V_{DD}$ ⇒ 在 $V_1$ 由 0 跳到 $V_{DD}$。\n- B→A：同理在 $V_2$ 由 0 跳到 $V_{DD}$。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中正）",
+    "id": "104-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Consider the amplifier shown in Fig. P1, for which $V_t = 1$ V, $k_n'(W/L) = 600\\,\\mu\\text{A/V}^2$, $V_{GS} = 3$ V, $V_{DD} = 5$ V, and $R_D = 2\\,\\text{k}\\Omega$.\n(a) Find the dc quantities $I_D$ and $V_D$. (6%)\n(b) Calculate the value of $g_m$ at the bias point. (4%)\n(c) Calculate the value of the voltage gain. (5%)\n(d) If the MOSFET has λ = 0.01V⁻¹, find $r_o$ at the bias point and calculate the voltage gain. (5%)",
+    "blanks": [
+      "(a) $I_D = 1.2$ mA，$V_D = 2.6$ V；(b) $g_m = 1.2$ mA/V；(c) $A_v = -2.4$ V/V；(d) $r_o \\approx 83\\,\\text{k}\\Omega$，$A_v \\approx -2.34$ V/V"
+    ],
+    "explanation": "(a) $V_{OV} = 2$ V：$I_D = \\tfrac12(0.6)(2)^2 = 1.2$ mA，$V_D = 5 - 1.2\\times 2 = 2.6$ V（$V_{DS} = 2.6 > V_{OV}$，飽和）。\n(b) $g_m = k_n'\\tfrac WLV_{OV} = 0.6\\times 2 = 1.2$ mA/V。\n(c) $A_v = -g_mR_D = -2.4$ V/V。\n(d) $r_o = \\dfrac{1}{\\lambda I_D} = \\dfrac{1}{0.01\\times 1.2\\,\\text{m}} \\approx 83.3\\,\\text{k}\\Omega$（含 $(1 + \\lambda V_{DS})$ 修正時 $I_D \\approx 1.23$ mA，差異很小）；\n$A_v = -g_m(R_D\\|r_o) = -1.2\\times 1.95 \\approx -2.34$ V/V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中正）",
+    "id": "104-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "For the NMOS amplifier shown in Fig. P2, assume the capacitances of $C_{C1}$, $C_{C2}$, and $C_s$ are infinite.\n(a) Specify the input resistance $R_{in}$ and the output resistance $R_{out}$. (8%)\n(b) Draw the high-frequency equivalent circuit of the amplifier. (4%)\n(c) Considering the internal capacitances $C_{gs}$ and $C_{gd}$, derive the high 3-dB frequency $f_H$ using Miller's theorem. (8%)",
+    "blanks": [
+      "(a) $R_{in} = R_G$，$R_{out} = R_D\\|r_o$；(c) $f_H \\approx \\dfrac{1}{2\\pi(R_{sig}\\|R_G)[C_{gs} + C_{gd}(1 + g_mR_L')]}$，$R_L' = r_o\\|R_D\\|R_L$"
+    ],
+    "explanation": "【電流源偏壓、源極旁路的 CS 放大器】\n(a) 閘極不吃電流：$R_{in} = R_G$；源極交流接地，從汲極看入：$R_{out} = R_D\\|r_o$（不含 $R_L$）。\n(b) 高頻等效：$v_{sig}$ 經 $R_{sig}$ 到閘極，閘極經 $R_G$ 接地；閘源之間 $C_{gs}$，閘汲之間 $C_{gd}$；汲極到地為 $g_mv_{gs}$、$r_o$、$R_D$、$R_L$ 並聯（耦合電容與 $C_S$ 視為短路）。\n(c) 米勒：$C_{gd}$ 兩端增益 $K = -g_mR_L'$，在輸入端等效 $C_{gd}(1 + g_mR_L')$：\n$C_{in} = C_{gs} + C_{gd}(1 + g_mR_L')$，輸入節點電阻 $R'_{sig} = R_{sig}\\|R_G$：\n$$f_H \\approx \\frac{1}{2\\pi R'_{sig}C_{in}}.$$\n（中頻增益 $A_M = -\\dfrac{R_G}{R_G + R_{sig}}g_mR_L'$。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中正）",
+    "id": "104-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A two-stage CMOS opamp shown in Fig. P3 is designed to provide a slew rate of 75 V/µs and a unity-gain bandwidth $f_t$ of 80 MHz.\n(a) Estimate the value of the overdrive voltage of the input-stage transistors. (3%)\n(b) If the first-stage bias current I = 100 µA, find the value of $C_C$. (3%)\n(c) For a process for which $\\mu_pC_{OX} = 50\\,\\mu\\text{A/V}^2$, what W/L ratio applies for $Q_1$ and $Q_2$? (4%)",
+    "blanks": [
+      "(a) $V_{OV} \\approx 0.149$ V；(b) $C_C \\approx 1.33$ pF；(c) $W/L \\approx 90$"
+    ],
+    "explanation": "(a) $SR = \\omega_tV_{OV}$ ⇒ $V_{OV} = \\dfrac{75\\times 10^6}{2\\pi(80\\times 10^6)} \\approx 0.149$ V。\n(b) $C_C = \\dfrac{I}{SR} = \\dfrac{100\\,\\mu}{75\\times 10^6} \\approx 1.33$ pF。\n(c) 每顆輸入管 50 µA：$\\dfrac WL = \\dfrac{2I_D}{\\mu_pC_{ox}V_{OV}^2} = \\dfrac{100}{50\\times 0.0222} \\approx 90$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-ccuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中正）",
+    "id": "104-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "In each of the following statements, determine whether the statement is \"True (T)\" or \"False (F)\".\na) Junction breakdown is a destructive phenomenon if the junction diode induces a current beyond the maximum allowable reverse current. (2%)\nb) A MOSFET can be biased at saturation region to form a voltage-dependent resistor. (2%)\nc) A common source stage is a good voltage amplifier. (2%)\nd) When the process technology (CMOS) migrates from 0.18 µm to 45 nm, we can design a high gain amplifier more easily. (2%)\ne) Applying negative feedback on an amplifier design possibly reduces the nonlinear distortion, with paying the price of gain reduction. (2%)",
+    "blanks": [
+      "a) T；b) F；c) T；d) F；e) T"
+    ],
+    "explanation": "a) 對：崩潰本身可逆（稽納二極體即工作在崩潰區），但電流超過容許值時功率過大會燒毀接面。\nb) 錯：當壓控電阻要用三極（線性）區，$r_{DS} \\approx \\dfrac{1}{k_n(V_{GS} - V_t)}$；飽和區近似電流源。\nc) 對：輸入電阻極高、可提供較大的電壓增益 $-g_m(r_o\\|R_D)$（缺點是輸出電阻較大，需要時再接源極隨耦器）。\nd) 錯：先進製程通道短，$V_A$（輸出電阻）小、本質增益 $g_mr_o$ 下降，電源電壓也較低，要做高增益放大器反而更困難（需疊接、多級等技巧）。\ne) 對：負回授使非線性被 $1 + A\\beta$ 壓低，代價是增益同比例下降。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中正）",
+    "id": "104-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "The feedback amplifier shown in Fig. P5 has two identical MOS transistors ($Q_1$ and $Q_2$) biased by ideal current sources (0.5 mA), where the overdrive voltage ($V_{OV}$), threshold voltage ($V_{th}$), and Early voltage ($V_A$) are 0.2 V, 0.5 V and 10 V for both $Q_1$ and $Q_2$. Please evaluate the gain ($A_f$), input resistance ($R_{if}$) and output resistance ($R_{of}$) of this feedback amplifier.",
+    "blanks": [
+      "$A_f = V_o/I_i \\approx -9.9\\,\\text{k}\\Omega$，$R_{if} \\approx 102\\,\\Omega$，$R_{of} \\approx 2\\,\\Omega$"
+    ],
+    "explanation": "【並-並回授的轉阻放大器】$Q_1$ 共源（閘極為輸入節點）→ $Q_2$ 源極隨耦器 → 輸出；10 kΩ 由輸出回授到輸入節點。\n$g_m = \\dfrac{2I_D}{V_{OV}} = 5$ mA/V，$r_o = \\dfrac{10}{0.5} = 20\\,\\text{k}\\Omega$；$\\beta = -\\dfrac{1}{10\\,\\text{k}}$。\n開迴路（負載效應：輸入節點、輸出節點各並聯 10 kΩ）：\n- 輸入：$v_{g1} = I_i(10\\,\\text{k})$；\n- $Q_1$（負載為理想電流源）：$v_{d1} = -g_mr_ov_{g1} = -100v_{g1}$；\n- $Q_2$ 源極隨耦，負載 $r_o\\|10\\,\\text{k} = 6.67\\,\\text{k}$：增益 $\\dfrac{5\\times 6.67}{1 + 33.3} \\approx 0.971$。\n$A = 10\\,\\text{k}\\times(-100)\\times 0.971 \\approx -971\\,\\text{k}\\Omega$，$A\\beta \\approx 97.1$，$1 + A\\beta \\approx 98.1$。\n$A_f = \\dfrac{-971}{98.1} \\approx -9.9\\,\\text{k}\\Omega$（接近 $-R_F$）；\n$R_{if} = \\dfrac{10\\,\\text{k}}{98.1} \\approx 102\\,\\Omega$；\n開迴路輸出電阻 $\\dfrac{1}{g_m}\\|6.67\\,\\text{k} \\approx 194\\,\\Omega$，$R_{of} = \\dfrac{194}{98.1} \\approx 2.0\\,\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中正）",
+    "id": "104-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "We first design a basic matched CMOS inverter with W/L ratio of 1 µm/0.18 µm and 3 µm/0.18 µm for NMOS and PMOS, respectively. Assume the input and output parasitic capacitances of the basic matched inverter are both 4fF. Then a six input CMOS OR gate is realized in Fig. P6.\n(a) Please sketch the circuit diagram of Fig. P6. (8%)\n(b) If the transistors in (a) are sized to provide each gate with a current-driving capability equal to that of the basic matched inverter, please give the relative area of this six input OR gate and the basic matched inverter. (5%)\n(c) In case the six input OR gate is powered by 1.8 V, and has signal switching frequency of 50 MHz, and 10 MHz at nodes $N_1$($N_2$) and Y. Please estimate the power dissipation. (7%)",
+    "blanks": [
+      "(a) $G_1, G_2$ 為 3 輸入 NOR、$G_3$ 為 2 輸入 NAND：$Y = \\overline{N_1N_2} = X_1 + \\cdots + X_6$；(b) NOR3：NMOS 1 µm ×3、PMOS 9 µm ×3；NAND2：NMOS 2 µm ×2、PMOS 3 µm ×2；總閘寬 70 µm，約為基本反相器（4 µm）的 17.5 倍；(c) 以電容與閘寬成正比（1 fF/µm）估計，$C_{N1} = C_{N2} \\approx 17$ fF、$C_Y \\approx 8$ fF，$P \\approx 2(50\\,\\text{M})(17\\,\\text{f})(1.8)^2 + (10\\,\\text{M})(8\\,\\text{f})(1.8)^2 \\approx 5.8\\,\\mu$W"
+    ],
+    "explanation": "(a) 圖中 $G_1$、$G_2$ 為 OR 形加反相圈 ⇒ 3 輸入 NOR；$G_3$ 為 AND 形加反相圈 ⇒ 2 輸入 NAND。\n$Y = \\overline{\\overline{X_1 + X_2 + X_3}\\cdot\\overline{X_4 + X_5 + X_6}} = X_1 + \\cdots + X_6$。\n電晶體層級：NOR3 = 三顆 NMOS 並聯（下拉）＋三顆 PMOS 串聯（上拉）；NAND2 = 兩顆 NMOS 串聯＋兩顆 PMOS 並聯。\n(b) 最差路徑與基本反相器（NMOS 1 µm、PMOS 3 µm）等強度，串聯 k 顆每顆寬 k 倍（L 都是 0.18 µm）：\n- NOR3：NMOS 1 µm ×3、PMOS 9 µm ×3 → 30 µm，每個約 7.5 倍；\n- NAND2：NMOS 2 µm ×2、PMOS 3 µm ×2 → 10 µm，2.5 倍。\n總閘寬 $2\\times 30 + 10 = 70\\,\\mu$m，面積約為基本反相器（4 µm）的 17.5 倍。\n(c) 以電容與相連電晶體閘寬成正比估計（基本反相器 4 µm ↔ 4 fF，即 1 fF/µm）：\n- $N_1$：$G_1$ 輸出端汲極（三顆 NMOS 3 µm＋一顆 PMOS 9 µm）≈ 12 fF，加上 $G_3$ 一個輸入（2 + 3 µm）≈ 5 fF，共 17 fF；$N_2$ 相同。\n- Y：$G_3$ 輸出（一顆 NMOS 2 µm＋兩顆 PMOS 6 µm）≈ 8 fF（題目未給外接負載）。\n$P = \\sum fCV_{DD}^2 = 2(50\\times 10^6)(17\\times 10^{-15})(3.24) + (10\\times 10^6)(8\\times 10^{-15})(3.24) \\approx 5.5 + 0.26 \\approx 5.8\\,\\mu$W。\n（若 f 定義為每秒 0→1 轉換次數，結果相同；若為每秒切換次數，再乘 ½。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
