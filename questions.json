@@ -1215,7 +1215,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "【選填題】13. 某高中聘用的全體教師 $\\dfrac{1}{4}$ 只有學士學位，$\\dfrac{3}{4}$ 有碩士學位。只有學士學位的教師中有 $\\dfrac{1}{5}$ 通過英聽檢定，有碩士學位的教師中有 $\\dfrac{3}{5}$ 通過英聽檢定。已知每位教師被抽到的機會相等，若隨機抽選一位通過英聽檢定的教師，則該教師有碩士學位的條件機率為 $\\dfrac{\\text{⑬-1}}{\\text{⑬-2}\\,\\text{⑬-3}}$。（化為最簡分數）",
+    "question": "【選填題】13. 某高中聘用的全體教師 $\\dfrac{1}{4}$ 只有學士學位，$\\dfrac{3}{4}$ 有碩士學位。只有學士學位的教師中有 $\\dfrac{1}{5}$ 通過英聽檢定，有碩士學位的教師中有 $\\dfrac{3}{5}$ 通過英聽檢定。已知每位教師被抽到的機會相等，若隨機抽選一位通過英聽檢定的教師，則該教師有碩士學位的條件機率為 $\\dfrac{\\boxed{13\\text{-}1}}{\\boxed{13\\text{-}2}\\,\\boxed{13\\text{-}3}}$。（化為最簡分數）",
     "blankLabels": [
       "13-1",
       "13-2",
@@ -1226,7 +1226,7 @@
       "1",
       "0"
     ],
-    "explanation": "【貝氏定理與條件機率計算解析】\n設事件 $A$ 為「教師只有學士學位」，事件 $B$ 為「教師有碩士學位」，事件 $E$ 為「教師通過英聽檢定」。\n\n1. 計算各類教師通過英聽檢定的聯合機率：\n• 只有學士學位且通過英聽：\n$$P(A \\cap E) = P(A) \\cdot P(E \\mid A) = \\frac{1}{4} \\times \\frac{1}{5} = \\frac{1}{20}$$\n• 有碩士學位且通過英聽：\n$$P(B \\cap E) = P(B) \\cdot P(E \\mid B) = \\frac{3}{4} \\times \\frac{3}{5} = \\frac{9}{20}$$\n\n2. 計算全體教師通過英聽檢定的總機率 $P(E)$：\n$$P(E) = P(A \\cap E) + P(B \\cap E) = \\frac{1}{20} + \\frac{9}{20} = \\frac{10}{20}$$\n\n3. 求在「通過英聽檢定」的條件下，該教師「有碩士學位」的條件機率：\n$$P(B \\mid E) = \\frac{P(B \\cap E)}{P(E)} = \\frac{\\frac{9}{20}}{\\frac{10}{20}} = \\frac{9}{10}$$\n\n故 ⑬-1 $= 9$，⑬-2 $= 1$，⑬-3 $= 0$。",
+    "explanation": "【貝氏定理與條件機率計算解析】\n設事件 $A$ 為「教師只有學士學位」，事件 $B$ 為「教師有碩士學位」，事件 $E$ 為「教師通過英聽檢定」。\n\n1. 計算各類教師通過英聽檢定的聯合機率：\n• 只有學士學位且通過英聽：\n$$P(A \\cap E) = P(A) \\cdot P(E \\mid A) = \\frac{1}{4} \\times \\frac{1}{5} = \\frac{1}{20}$$\n• 有碩士學位且通過英聽：\n$$P(B \\cap E) = P(B) \\cdot P(E \\mid B) = \\frac{3}{4} \\times \\frac{3}{5} = \\frac{9}{20}$$\n\n2. 計算全體教師通過英聽檢定的總機率 $P(E)$：\n$$P(E) = P(A \\cap E) + P(B \\cap E) = \\frac{1}{20} + \\frac{9}{20} = \\frac{10}{20}$$\n\n3. 求在「通過英聽檢定」的條件下，該教師「有碩士學位」的條件機率：\n$$P(B \\mid E) = \\frac{P(B \\cap E)}{P(E)} = \\frac{\\frac{9}{20}}{\\frac{10}{20}} = \\frac{9}{10}$$\n\n故 $\\boxed{13\\text{-}1}$ $= 9$，$\\boxed{13\\text{-}2}$ $= 1$，$\\boxed{13\\text{-}3}$ $= 0$。",
     "explanationSvg": "<svg viewBox=\"0 0 400 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:440px;height:auto;display:block;\"><text x=\"200\" y=\"22\" fill=\"#ffeb3b\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\">全體教師學位與通過英聽檢定機率樹狀圖</text><circle cx=\"36\" cy=\"92\" r=\"4.5\" fill=\"#ffffff\"/><line x1=\"36\" y1=\"92\" x2=\"125\" y2=\"52\" stroke=\"#ffffff\" stroke-width=\"1.8\"/><text x=\"75\" y=\"63\" fill=\"#ffffff\" font-size=\"12\" font-weight=\"bold\">1/4</text><text x=\"132\" y=\"56\" fill=\"#ffffff\" font-size=\"13\" font-weight=\"bold\">學士</text><line x1=\"36\" y1=\"92\" x2=\"125\" y2=\"132\" stroke=\"#80deea\" stroke-width=\"1.8\"/><text x=\"75\" y=\"126\" fill=\"#80deea\" font-size=\"12\" font-weight=\"bold\">3/4</text><text x=\"132\" y=\"136\" fill=\"#80deea\" font-size=\"13\" font-weight=\"bold\">碩士</text><line x1=\"166\" y1=\"52\" x2=\"248\" y2=\"52\" stroke=\"#ffffff\" stroke-width=\"1.8\"/><text x=\"207\" y=\"44\" fill=\"#ffffff\" font-size=\"12\" text-anchor=\"middle\">通過 1/5</text><text x=\"256\" y=\"56\" fill=\"#ffffff\" font-size=\"12\">P(學士∩通過) = 1/20</text><line x1=\"166\" y1=\"132\" x2=\"248\" y2=\"132\" stroke=\"#ffeb3b\" stroke-width=\"2\"/><text x=\"207\" y=\"124\" fill=\"#ffeb3b\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\">通過 3/5</text><text x=\"256\" y=\"136\" fill=\"#ffeb3b\" font-size=\"12\" font-weight=\"bold\">P(碩士∩通過) = 9/20</text><line x1=\"18\" y1=\"154\" x2=\"382\" y2=\"154\" stroke=\"rgba(255,255,255,0.3)\" stroke-width=\"1.2\"/><text x=\"200\" y=\"174\" fill=\"#ffeb3b\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\">P(碩士 | 通過) = (9/20) ÷ (1/20 + 9/20) = 9/10</text></svg>"
   },
   {
@@ -1236,7 +1236,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "【選填題】14. 坐標平面上，向量 $(a, b)$ 與直線 $y = bx - 1$ 垂直，則 $a + b$ 的最大可能值為 $\\dfrac{\\text{⑭-1}}{\\text{⑭-2}}$。（化為最簡分數）",
+    "question": "【選填題】14. 坐標平面上，向量 $(a, b)$ 與直線 $y = bx - 1$ 垂直，則 $a + b$ 的最大可能值為 $\\dfrac{\\boxed{14\\text{-}1}}{\\boxed{14\\text{-}2}}$。（化為最簡分數）",
     "blankLabels": [
       "14-1",
       "14-2"
@@ -1245,7 +1245,7 @@
       "1",
       "4"
     ],
-    "explanation": "【直線方向向量、內積為零與二次函數極值解析】\n1. 利用垂直條件找出 $a$ 與 $b$ 的關係式：\n• 直線 $y = bx - 1$（即 $bx - y - 1 = 0$）的斜率為 $b$，其一方向向量為 $\\vec{v} = (1, b)$。\n• 因為向量 $(a, b)$ 與直線垂直，所以 $(a, b) \\perp (1, b)$，兩向量內積為 $0$：\n$$(a, b) \\cdot (1, b) = a \\cdot 1 + b \\cdot b = a + b^2 = 0 \\implies a = -b^2$$\n\n2. 將 $a + b$ 化為 $b$ 的二次函數並配方法求最大值：\n$$a + b = -b^2 + b = -\\left(b^2 - b + \\frac{1}{4}\\right) + \\frac{1}{4} = -\\left(b - \\frac{1}{2}\\right)^2 + \\frac{1}{4}$$\n• 當 $b = \\frac{1}{2}$ 時，$a = -\\left(\\frac{1}{2}\\right)^2 = -\\frac{1}{4}$（此時向量 $\\left(-\\frac{1}{4}, \\frac{1}{2}\\right)$ 為非零向量，合乎題意），$a + b$ 有最大值 $\\frac{1}{4}$。\n\n故 ⑭-1 $= 1$，⑭-2 $= 4$。",
+    "explanation": "【直線方向向量、內積為零與二次函數極值解析】\n1. 利用垂直條件找出 $a$ 與 $b$ 的關係式：\n• 直線 $y = bx - 1$（即 $bx - y - 1 = 0$）的斜率為 $b$，其一方向向量為 $\\vec{v} = (1, b)$。\n• 因為向量 $(a, b)$ 與直線垂直，所以 $(a, b) \\perp (1, b)$，兩向量內積為 $0$：\n$$(a, b) \\cdot (1, b) = a \\cdot 1 + b \\cdot b = a + b^2 = 0 \\implies a = -b^2$$\n\n2. 將 $a + b$ 化為 $b$ 的二次函數並配方法求最大值：\n$$a + b = -b^2 + b = -\\left(b^2 - b + \\frac{1}{4}\\right) + \\frac{1}{4} = -\\left(b - \\frac{1}{2}\\right)^2 + \\frac{1}{4}$$\n• 當 $b = \\frac{1}{2}$ 時，$a = -\\left(\\frac{1}{2}\\right)^2 = -\\frac{1}{4}$（此時向量 $\\left(-\\frac{1}{4}, \\frac{1}{2}\\right)$ 為非零向量，合乎題意），$a + b$ 有最大值 $\\frac{1}{4}$。\n\n故 $\\boxed{14\\text{-}1}$ $= 1$，$\\boxed{14\\text{-}2}$ $= 4$。",
     "explanationSvg": "<svg viewBox=\"0 0 380 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:420px;height:auto;display:block;\"><text x=\"190\" y=\"22\" fill=\"#ffeb3b\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\">a + b = -b² + b = -(b - 1/2)² + 1/4</text><line x1=\"45\" y1=\"130\" x2=\"335\" y2=\"130\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"36\" x2=\"140\" y2=\"172\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.5\"/><text x=\"328\" y=\"124\" fill=\"rgba(255,255,255,0.75)\" font-size=\"12\">b</text><text x=\"146\" y=\"44\" fill=\"rgba(255,255,255,0.75)\" font-size=\"12\">a+b</text><path d=\"M 112 168 Q 190 -8 268 168\" fill=\"none\" stroke=\"#80deea\" stroke-width=\"2.5\"/><line x1=\"190\" y1=\"80\" x2=\"190\" y2=\"130\" stroke=\"#ffeb3b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"140\" y1=\"80\" x2=\"190\" y2=\"80\" stroke=\"#ffeb3b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><circle cx=\"190\" cy=\"80\" r=\"4.5\" fill=\"#ffeb3b\"/><text x=\"198\" y=\"74\" fill=\"#ffeb3b\" font-size=\"13\" font-weight=\"bold\">頂點 (1/2, 1/4)</text><text x=\"190\" y=\"146\" fill=\"#ffffff\" font-size=\"12\" text-anchor=\"middle\">1/2</text><text x=\"134\" y=\"84\" fill=\"#ffeb3b\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"end\">1/4</text><text x=\"240\" y=\"146\" fill=\"rgba(255,255,255,0.7)\" font-size=\"12\" text-anchor=\"middle\">1</text></svg>"
   },
   {
@@ -1255,7 +1255,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "【選填題】15. 已知三正數 $a, b, c$ 成一等差數列，其中 $a < b < c$，且坐標平面上三點 $(a, \\log 3a)$、$(b, \\log 4b)$、$(c, \\log 6c)$ 在同一直線上，則 $\\dfrac{b}{a}$ 之值為 $\\dfrac{\\text{⑮-1}}{\\text{⑮-2}}$。（化為最簡分數）",
+    "question": "【選填題】15. 已知三正數 $a, b, c$ 成一等差數列，其中 $a < b < c$，且坐標平面上三點 $(a, \\log 3a)$、$(b, \\log 4b)$、$(c, \\log 6c)$ 在同一直線上，則 $\\dfrac{b}{a}$ 之值為 $\\dfrac{\\boxed{15\\text{-}1}}{\\boxed{15\\text{-}2}}$。（化為最簡分數）",
     "blankLabels": [
       "15-1",
       "15-2"
@@ -1264,7 +1264,7 @@
       "3",
       "2"
     ],
-    "explanation": "【等差數列、三點共線斜率與對數運算解析】\n1. 利用等差中項與三點共線條件：\n• 因為 $a, b, c$ 成等差數列，所以 $2b = a + c$，且公差 $b - a = c - b = d > 0$。\n• 又 $(a, \\log 3a)$、$(b, \\log 4b)$、$(c, \\log 6c)$ 三點共線，故任兩點連線斜率相等：\n$$\\frac{\\log 4b - \\log 3a}{b - a} = \\frac{\\log 6c - \\log 4b}{c - b}$$\n• 由於分母 $b - a = c - b = d \\ne 0$，兩邊分母消去得：\n$$2\\log 4b = \\log 3a + \\log 6c \\implies \\log(16b^2) = \\log(18ac)$$\n$$16b^2 = 18ac \\implies 8b^2 = 9ac$$\n\n2. 消去 $c$ 並求解 $\\dfrac{b}{a}$：\n• 將 $c = 2b - a$ 代入 $8b^2 = 9ac$：\n$$8b^2 = 9a(2b - a) = 18ab - 9a^2 \\implies 9a^2 - 18ab + 8b^2 = 0$$\n• 因式分解得：\n$$(3a - 2b)(3a - 4b) = 0 \\implies \\frac{b}{a} = \\frac{3}{2} \\text{ 或 } \\frac{3}{4}$$\n• 因為題目已知 $0 < a < b < c$，所以 $\\dfrac{b}{a} > 1$，故 $\\dfrac{b}{a} = \\dfrac{3}{2}$。\n\n故 ⑮-1 $= 3$，⑮-2 $= 2$。",
+    "explanation": "【等差數列、三點共線斜率與對數運算解析】\n1. 利用等差中項與三點共線條件：\n• 因為 $a, b, c$ 成等差數列，所以 $2b = a + c$，且公差 $b - a = c - b = d > 0$。\n• 又 $(a, \\log 3a)$、$(b, \\log 4b)$、$(c, \\log 6c)$ 三點共線，故任兩點連線斜率相等：\n$$\\frac{\\log 4b - \\log 3a}{b - a} = \\frac{\\log 6c - \\log 4b}{c - b}$$\n• 由於分母 $b - a = c - b = d \\ne 0$，兩邊分母消去得：\n$$2\\log 4b = \\log 3a + \\log 6c \\implies \\log(16b^2) = \\log(18ac)$$\n$$16b^2 = 18ac \\implies 8b^2 = 9ac$$\n\n2. 消去 $c$ 並求解 $\\dfrac{b}{a}$：\n• 將 $c = 2b - a$ 代入 $8b^2 = 9ac$：\n$$8b^2 = 9a(2b - a) = 18ab - 9a^2 \\implies 9a^2 - 18ab + 8b^2 = 0$$\n• 因式分解得：\n$$(3a - 2b)(3a - 4b) = 0 \\implies \\frac{b}{a} = \\frac{3}{2} \\text{ 或 } \\frac{3}{4}$$\n• 因為題目已知 $0 < a < b < c$，所以 $\\dfrac{b}{a} > 1$，故 $\\dfrac{b}{a} = \\dfrac{3}{2}$。\n\n故 $\\boxed{15\\text{-}1}$ $= 3$，$\\boxed{15\\text{-}2}$ $= 2$。",
     "explanationSvg": "<svg viewBox=\"0 0 400 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:440px;height:auto;display:block;\"><text x=\"200\" y=\"22\" fill=\"#ffeb3b\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\">等距三點共線 ⇒ y 坐標亦成等差數列</text><line x1=\"45\" y1=\"138\" x2=\"345\" y2=\"48\" stroke=\"#80deea\" stroke-width=\"2.2\"/><line x1=\"75\" y1=\"129\" x2=\"195\" y2=\"129\" stroke=\"rgba(255,255,255,0.4)\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"195\" y1=\"129\" x2=\"195\" y2=\"93\" stroke=\"rgba(255,255,255,0.4)\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"195\" y1=\"93\" x2=\"315\" y2=\"93\" stroke=\"rgba(255,255,255,0.4)\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"315\" y1=\"93\" x2=\"315\" y2=\"57\" stroke=\"rgba(255,255,255,0.4)\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"135\" y=\"144\" fill=\"#ffffff\" font-size=\"12\" text-anchor=\"middle\">b - a = d</text><text x=\"255\" y=\"108\" fill=\"#ffffff\" font-size=\"12\" text-anchor=\"middle\">c - b = d</text><circle cx=\"75\" cy=\"129\" r=\"4.5\" fill=\"#ffeb3b\"/><text x=\"75\" y=\"114\" fill=\"#ffeb3b\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\">(a, log 3a)</text><circle cx=\"195\" cy=\"93\" r=\"4.5\" fill=\"#ffeb3b\"/><text x=\"190\" y=\"78\" fill=\"#ffeb3b\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\">(b, log 4b)</text><circle cx=\"315\" cy=\"57\" r=\"4.5\" fill=\"#ffeb3b\"/><text x=\"315\" y=\"42\" fill=\"#ffeb3b\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\">(c, log 6c)</text><text x=\"200\" y=\"172\" fill=\"#80deea\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\">(4b)² = (3a)(6c) 且 c = 2b - a  ⇒  b / a = 3 / 2</text></svg>"
   },
   {
@@ -1274,7 +1274,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "【選填題】16. 坐標平面上，已知二次函數圖形 $\\Gamma : y = f(x)$ 的頂點 $P$ 在直線 $y = 1 + 2x$ 上，且交 $x$ 軸於點 $A\\left(-\\dfrac{1}{2}, 0\\right), B\\left(\\dfrac{1}{2}, 0\\right)$。將 $\\Gamma$ 平移使得平移後圖形的頂點 $Q$ 仍在直線 $y = 1 + 2x$ 上，且亦通過點 $B\\left(\\dfrac{1}{2}, 0\\right)$，此時 $P$、$Q$ 為兩相異點，則 $\\overline{PQ} = \\dfrac{\\text{⑯-1}\\sqrt{\\text{⑯-2}}}{\\text{⑯-3}}$。（化為最簡根式）",
+    "question": "【選填題】16. 坐標平面上，已知二次函數圖形 $\\Gamma : y = f(x)$ 的頂點 $P$ 在直線 $y = 1 + 2x$ 上，且交 $x$ 軸於點 $A\\left(-\\dfrac{1}{2}, 0\\right), B\\left(\\dfrac{1}{2}, 0\\right)$。將 $\\Gamma$ 平移使得平移後圖形的頂點 $Q$ 仍在直線 $y = 1 + 2x$ 上，且亦通過點 $B\\left(\\dfrac{1}{2}, 0\\right)$，此時 $P$、$Q$ 為兩相異點，則 $\\overline{PQ} = \\dfrac{\\boxed{16\\text{-}1}\\sqrt{\\boxed{16\\text{-}2}}}{\\boxed{16\\text{-}3}}$。（化為最簡根式）",
     "blankLabels": [
       "16-1",
       "16-2",
@@ -1285,7 +1285,7 @@
       "5",
       "2"
     ],
-    "explanation": "【二次函數頂點式、圖形平移與兩點距離公式解析】\n1. 求原拋物線 $\\Gamma$ 的方程式與頂點 $P$：\n• 因為 $\\Gamma$ 交 $x$ 軸於對稱兩點 $A\\left(-\\frac{1}{2}, 0\\right)$ 與 $B\\left(\\frac{1}{2}, 0\\right)$，故對稱軸為 $x = \\frac{-\\frac{1}{2} + \\frac{1}{2}}{2} = 0$。\n• 頂點 $P$ 在直線 $y = 1 + 2x$ 上，代入 $x = 0$ 得 $y = 1$，即 $P(0, 1)$。\n• 設 $\\Gamma : y = a(x - 0)^2 + 1 = ax^2 + 1$，將 $B\\left(\\frac{1}{2}, 0\\right)$ 代入得：\n$$0 = a\\left(\\frac{1}{2}\\right)^2 + 1 \\implies \\frac{1}{4}a = -1 \\implies a = -4$$\n  因此 $\\Gamma : y = -4x^2 + 1$。\n\n2. 求平移後的頂點 $Q$ 坐標：\n• 設頂點 $Q(t, 1 + 2t)$（$t \\ne 0$），平移不改變開口大小（首項係數仍為 $a = -4$），故平移後方程式為：\n$$y = -4(x - t)^2 + (1 + 2t)$$\n• 因平移後仍通過點 $B\\left(\\frac{1}{2}, 0\\right)$，代入得：\n$$0 = -4\\left(\\frac{1}{2} - t\\right)^2 + 1 + 2t = -4\\left(\\frac{1}{4} - t + t^2\\right) + 1 + 2t = -4t^2 + 6t$$\n• 解得 $-2t(2t - 3) = 0$。因 $t \\ne 0$，故 $t = \\frac{3}{2}$，得 $Q\\left(\\frac{3}{2}, 4\\right)$。\n\n3. 計算線段 $\\overline{PQ}$ 長度：\n• 由 $P(0, 1)$ 與 $Q\\left(\\frac{3}{2}, 4\\right)$，利用兩點距離公式：\n$$\\overline{PQ} = \\sqrt{\\left(\\frac{3}{2} - 0\\right)^2 + (4 - 1)^2} = \\sqrt{\\frac{9}{4} + 9} = \\sqrt{\\frac{45}{4}} = \\frac{3\\sqrt{5}}{2}$$\n\n故 ⑯-1 $= 3$，⑯-2 $= 5$，⑯-3 $= 2$。",
+    "explanation": "【二次函數頂點式、圖形平移與兩點距離公式解析】\n1. 求原拋物線 $\\Gamma$ 的方程式與頂點 $P$：\n• 因為 $\\Gamma$ 交 $x$ 軸於對稱兩點 $A\\left(-\\frac{1}{2}, 0\\right)$ 與 $B\\left(\\frac{1}{2}, 0\\right)$，故對稱軸為 $x = \\frac{-\\frac{1}{2} + \\frac{1}{2}}{2} = 0$。\n• 頂點 $P$ 在直線 $y = 1 + 2x$ 上，代入 $x = 0$ 得 $y = 1$，即 $P(0, 1)$。\n• 設 $\\Gamma : y = a(x - 0)^2 + 1 = ax^2 + 1$，將 $B\\left(\\frac{1}{2}, 0\\right)$ 代入得：\n$$0 = a\\left(\\frac{1}{2}\\right)^2 + 1 \\implies \\frac{1}{4}a = -1 \\implies a = -4$$\n  因此 $\\Gamma : y = -4x^2 + 1$。\n\n2. 求平移後的頂點 $Q$ 坐標：\n• 設頂點 $Q(t, 1 + 2t)$（$t \\ne 0$），平移不改變開口大小（首項係數仍為 $a = -4$），故平移後方程式為：\n$$y = -4(x - t)^2 + (1 + 2t)$$\n• 因平移後仍通過點 $B\\left(\\frac{1}{2}, 0\\right)$，代入得：\n$$0 = -4\\left(\\frac{1}{2} - t\\right)^2 + 1 + 2t = -4\\left(\\frac{1}{4} - t + t^2\\right) + 1 + 2t = -4t^2 + 6t$$\n• 解得 $-2t(2t - 3) = 0$。因 $t \\ne 0$，故 $t = \\frac{3}{2}$，得 $Q\\left(\\frac{3}{2}, 4\\right)$。\n\n3. 計算線段 $\\overline{PQ}$ 長度：\n• 由 $P(0, 1)$ 與 $Q\\left(\\frac{3}{2}, 4\\right)$，利用兩點距離公式：\n$$\\overline{PQ} = \\sqrt{\\left(\\frac{3}{2} - 0\\right)^2 + (4 - 1)^2} = \\sqrt{\\frac{9}{4} + 9} = \\sqrt{\\frac{45}{4}} = \\frac{3\\sqrt{5}}{2}$$\n\n故 $\\boxed{16\\text{-}1}$ $= 3$，$\\boxed{16\\text{-}2}$ $= 5$，$\\boxed{16\\text{-}3}$ $= 2$。",
     "explanationSvg": "<svg viewBox=\"0 0 380 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:420px;height:auto;display:block;\"><line x1=\"20\" y1=\"175\" x2=\"360\" y2=\"175\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"14\" x2=\"130\" y2=\"208\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.5\"/><text x=\"352\" y=\"168\" fill=\"rgba(255,255,255,0.75)\" font-size=\"12\">x</text><text x=\"136\" y=\"22\" fill=\"rgba(255,255,255,0.75)\" font-size=\"12\">y</text><path d=\"M 88 189 Q 130 97 172 189\" fill=\"none\" stroke=\"#80deea\" stroke-width=\"2.2\"/><text x=\"78\" y=\"136\" fill=\"#80deea\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"end\">原圖形 Γ</text><path d=\"M 158 202 Q 235 -108 312 202\" fill=\"none\" stroke=\"rgba(255,235,59,0.65)\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><text x=\"298\" y=\"118\" fill=\"#ffeb3b\" font-size=\"12\" font-weight=\"bold\">平移後 Γ'</text><line x1=\"74\" y1=\"194\" x2=\"263\" y2=\"21\" stroke=\"#ffffff\" stroke-width=\"1.8\"/><text x=\"268\" y=\"26\" fill=\"#ffffff\" font-size=\"12\" font-weight=\"bold\">y = 1 + 2x</text><circle cx=\"95\" cy=\"175\" r=\"4\" fill=\"#80deea\"/><text x=\"88\" y=\"192\" fill=\"#80deea\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"end\">A(-1/2,0)</text><circle cx=\"165\" cy=\"175\" r=\"4.5\" fill=\"#ffeb3b\"/><text x=\"174\" y=\"192\" fill=\"#ffeb3b\" font-size=\"11\" font-weight=\"bold\">B(1/2,0)</text><circle cx=\"130\" cy=\"143\" r=\"4.5\" fill=\"#80deea\"/><text x=\"122\" y=\"147\" fill=\"#80deea\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"end\">P(0,1)</text><circle cx=\"235\" cy=\"47\" r=\"4.5\" fill=\"#ffeb3b\"/><text x=\"226\" y=\"42\" fill=\"#ffeb3b\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"end\">Q(3/2,4)</text></svg>"
   },
   {
@@ -1295,7 +1295,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "【選填題】17. 直角 $\\triangle ABC$ 中，$\\angle CAB$ 為直角，$\\overline{AB}$ 邊上一點 $D$，滿足 $\\angle BCD = 2\\angle ACD$，且 $\\overline{BC} = 2\\overline{BD}$。若 $\\vec{AD} = k\\vec{AB}$，則 $k = \\dfrac{\\text{⑰-1}}{\\text{⑰-2}\\,\\text{⑰-3}}$。（化為最簡分數）",
+    "question": "【選填題】17. 直角 $\\triangle ABC$ 中，$\\angle CAB$ 為直角，$\\overline{AB}$ 邊上一點 $D$，滿足 $\\angle BCD = 2\\angle ACD$，且 $\\overline{BC} = 2\\overline{BD}$。若 $\\vec{AD} = k\\vec{AB}$，則 $k = \\dfrac{\\boxed{17\\text{-}1}}{\\boxed{17\\text{-}2}\\,\\boxed{17\\text{-}3}}$。（化為最簡分數）",
     "blankLabels": [
       "17-1",
       "17-2",
@@ -1306,7 +1306,7 @@
       "1",
       "1"
     ],
-    "explanation": "【正弦定理、二倍角與三倍角正切公式解析】\n1. 利用正弦定理求出 $\\sin\\theta$：\n• 令 $\\angle ACD = \\theta$，則 $\\angle BCD = 2\\theta$。\n• 在直角 $\\triangle ACD$ 中，外角 $\\angle BDC = \\angle CAD + \\angle ACD = 90^\\circ + \\theta$。\n• 在 $\\triangle BCD$ 中，由正弦定理可得：\n$$\\frac{\\overline{BC}}{\\sin\\angle BDC} = \\frac{\\overline{BD}}{\\sin\\angle BCD}$$\n• 將 $\\overline{BC} = 2\\overline{BD}$、$\\angle BDC = 90^\\circ + \\theta$ 與 $\\angle BCD = 2\\theta$ 代入：\n$$\\frac{2\\overline{BD}}{\\sin(90^\\circ + \\theta)} = \\frac{\\overline{BD}}{\\sin 2\\theta} \\implies \\frac{2}{\\cos\\theta} = \\frac{1}{2\\sin\\theta\\cos\\theta}$$\n• 因為 $\\cos\\theta \\ne 0$，兩邊消去 $\\cos\\theta$ 得：\n$$4\\sin\\theta = 1 \\implies \\sin\\theta = \\frac{1}{4}$$\n\n2. 計算 $\\tan^2\\theta$ 與比例 $k = \\dfrac{\\overline{AD}}{\\overline{AB}}$：\n• 由 $\\sin\\theta = \\frac{1}{4}$，可得 $\\cos\\theta = \\sqrt{1 - \\left(\\frac{1}{4}\\right)^2} = \\frac{\\sqrt{15}}{4}$，故 $\\tan^2\\theta = \\frac{1}{15}$。\n• 在直角 $\\triangle ACD$ 與直角 $\\triangle ABC$ 中，$\\overline{AD} = \\overline{AC}\\tan\\theta$ 且 $\\overline{AB} = \\overline{AC}\\tan 3\\theta$，因此：\n$$k = \\frac{\\overline{AD}}{\\overline{AB}} = \\frac{\\tan\\theta}{\\tan 3\\theta} = \\frac{\\tan\\theta}{\\dfrac{3\\tan\\theta - \\tan^3\\theta}{1 - 3\\tan^2\\theta}} = \\frac{1 - 3\\tan^2\\theta}{3 - \\tan^2\\theta}$$\n• 將 $\\tan^2\\theta = \\frac{1}{15}$ 代入計算：\n$$k = \\frac{1 - 3 \\times \\frac{1}{15}}{3 - \\frac{1}{15}} = \\frac{1 - \\frac{1}{5}}{\\frac{44}{15}} = \\frac{\\frac{4}{5}}{\\frac{44}{15}} = \\frac{4}{5} \\times \\frac{15}{44} = \\frac{3}{11}$$\n\n故 ⑰-1 $= 3$，⑰-2 $= 1$，⑰-3 $= 1$。",
+    "explanation": "【正弦定理、二倍角與三倍角正切公式解析】\n1. 利用正弦定理求出 $\\sin\\theta$：\n• 令 $\\angle ACD = \\theta$，則 $\\angle BCD = 2\\theta$。\n• 在直角 $\\triangle ACD$ 中，外角 $\\angle BDC = \\angle CAD + \\angle ACD = 90^\\circ + \\theta$。\n• 在 $\\triangle BCD$ 中，由正弦定理可得：\n$$\\frac{\\overline{BC}}{\\sin\\angle BDC} = \\frac{\\overline{BD}}{\\sin\\angle BCD}$$\n• 將 $\\overline{BC} = 2\\overline{BD}$、$\\angle BDC = 90^\\circ + \\theta$ 與 $\\angle BCD = 2\\theta$ 代入：\n$$\\frac{2\\overline{BD}}{\\sin(90^\\circ + \\theta)} = \\frac{\\overline{BD}}{\\sin 2\\theta} \\implies \\frac{2}{\\cos\\theta} = \\frac{1}{2\\sin\\theta\\cos\\theta}$$\n• 因為 $\\cos\\theta \\ne 0$，兩邊消去 $\\cos\\theta$ 得：\n$$4\\sin\\theta = 1 \\implies \\sin\\theta = \\frac{1}{4}$$\n\n2. 計算 $\\tan^2\\theta$ 與比例 $k = \\dfrac{\\overline{AD}}{\\overline{AB}}$：\n• 由 $\\sin\\theta = \\frac{1}{4}$，可得 $\\cos\\theta = \\sqrt{1 - \\left(\\frac{1}{4}\\right)^2} = \\frac{\\sqrt{15}}{4}$，故 $\\tan^2\\theta = \\frac{1}{15}$。\n• 在直角 $\\triangle ACD$ 與直角 $\\triangle ABC$ 中，$\\overline{AD} = \\overline{AC}\\tan\\theta$ 且 $\\overline{AB} = \\overline{AC}\\tan 3\\theta$，因此：\n$$k = \\frac{\\overline{AD}}{\\overline{AB}} = \\frac{\\tan\\theta}{\\tan 3\\theta} = \\frac{\\tan\\theta}{\\dfrac{3\\tan\\theta - \\tan^3\\theta}{1 - 3\\tan^2\\theta}} = \\frac{1 - 3\\tan^2\\theta}{3 - \\tan^2\\theta}$$\n• 將 $\\tan^2\\theta = \\frac{1}{15}$ 代入計算：\n$$k = \\frac{1 - 3 \\times \\frac{1}{15}}{3 - \\frac{1}{15}} = \\frac{1 - \\frac{1}{5}}{\\frac{44}{15}} = \\frac{\\frac{4}{5}}{\\frac{44}{15}} = \\frac{4}{5} \\times \\frac{15}{44} = \\frac{3}{11}$$\n\n故 $\\boxed{17\\text{-}1}$ $= 3$，$\\boxed{17\\text{-}2}$ $= 1$，$\\boxed{17\\text{-}3}$ $= 1$。",
     "explanationSvg": "<svg viewBox=\"0 0 380 215\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:420px;height:auto;display:block;\"><polygon points=\"75,25 75,185 226,185\" fill=\"rgba(255,255,255,0.06)\" stroke=\"#ffffff\" stroke-width=\"2.2\"/><line x1=\"75\" y1=\"25\" x2=\"116\" y2=\"185\" stroke=\"#80deea\" stroke-width=\"2\"/><polyline points=\"75,171 89,171 89,185\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><circle cx=\"116\" cy=\"185\" r=\"3.5\" fill=\"#ffeb3b\"/><text x=\"68\" y=\"20\" fill=\"#ffffff\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"end\">C</text><text x=\"64\" y=\"192\" fill=\"#ffffff\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"end\">A</text><text x=\"116\" y=\"203\" fill=\"#ffeb3b\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\">D</text><text x=\"234\" y=\"192\" fill=\"#ffffff\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"start\">B</text><text x=\"83\" y=\"82\" fill=\"#80deea\" font-size=\"12\" font-weight=\"bold\">θ</text><text x=\"103\" y=\"72\" fill=\"#ffeb3b\" font-size=\"12\" font-weight=\"bold\">2θ</text><text x=\"122\" y=\"176\" fill=\"#80deea\" font-size=\"11\">90°+θ</text><text x=\"255\" y=\"48\" fill=\"#ffeb3b\" font-size=\"13\" font-weight=\"bold\">解題關鍵：</text><text x=\"255\" y=\"72\" fill=\"#ffffff\" font-size=\"12.5\">• ∠ACD = θ, ∠BCD = 2θ</text><text x=\"255\" y=\"94\" fill=\"#80deea\" font-size=\"12.5\">• 正弦定理 ⇒ sinθ = 1/4</text><text x=\"255\" y=\"116\" fill=\"#ffffff\" font-size=\"12.5\">• tan²θ = 1/15</text><text x=\"255\" y=\"138\" fill=\"#ffffff\" font-size=\"12.5\">• k = tanθ / tan3θ</text><text x=\"255\" y=\"162\" fill=\"#ffeb3b\" font-size=\"13\" font-weight=\"bold\">• k = 3 / 11</text></svg>"
   },
   {
@@ -1352,7 +1352,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 8,
-    "question": "【混合題／非選】20. 承第 18、19 題，坐標空間中平行六面體 $PQRS - ABCD$ 滿足 $\\vec{AB} \\times \\vec{AD} = (-5, 5, 5)$、$\\vec{AD} \\times \\vec{AP} = (-2, 0, -4)$、$\\vec{AP} \\times \\vec{AB} = (6, -10, -8)$ 且 $\\overline{AP} = 6$。試求平行六面體的體積，並求平行六面體上（含邊界）距點 $A$ 的最長距離 $\\sqrt{\\text{⑳-2}}$（請填入根號內整數）。",
+    "question": "【混合題／非選】20. 承第 18、19 題，坐標空間中平行六面體 $PQRS - ABCD$ 滿足 $\\vec{AB} \\times \\vec{AD} = (-5, 5, 5)$、$\\vec{AD} \\times \\vec{AP} = (-2, 0, -4)$、$\\vec{AP} \\times \\vec{AB} = (6, -10, -8)$ 且 $\\overline{AP} = 6$。試求平行六面體的體積，並求平行六面體上（含邊界）距點 $A$ 的最長距離 $\\sqrt{\\boxed{20\\text{-}2}}$（請填入根號內整數）。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-gsat-math-18.png\" alt=\"原試卷附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "blankLabels": [
       "平行六面體體積",
@@ -52851,7 +52851,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "13. 已知實係數三次多項式 $f(x)$ 除以 $x + 6$ 得商式 $q(x)$ 和餘式 3。若 $q(x)$ 在 $x = -6$ 有最大值 8，則 $y = f(x)$ 圖形的對稱中心坐標為（⑬-1 ⑬-2 ，⑬-3）。",
+    "question": "13. 已知實係數三次多項式 $f(x)$ 除以 $x + 6$ 得商式 $q(x)$ 和餘式 3。若 $q(x)$ 在 $x = -6$ 有最大值 8，則 $y = f(x)$ 圖形的對稱中心坐標為（$\\boxed{13\\text{-}1}$ $\\boxed{13\\text{-}2}$ ，$\\boxed{13\\text{-}3}$）。",
     "blanks": [
       "-",
       "6",
@@ -52871,7 +52871,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "14. 坐標空間中，已知點 $A$ 的坐標為 $(a, b, c)$，其中 $a, b, c$ 皆為小於 0 的實數，且知點 $A$ 與三平面 $E_1: 4y + 3z = 2$、$E_2: 3y + 4z = -5$、$E_3: x + 2y + 2z = -2$ 的距離都是 6，則 $a + b + c =$ ⑭-1 ⑭-2 ⑭-3。",
+    "question": "14. 坐標空間中，已知點 $A$ 的坐標為 $(a, b, c)$，其中 $a, b, c$ 皆為小於 0 的實數，且知點 $A$ 與三平面 $E_1: 4y + 3z = 2$、$E_2: 3y + 4z = -5$、$E_3: x + 2y + 2z = -2$ 的距離都是 6，則 $a + b + c =$ $\\boxed{14\\text{-}1}$ $\\boxed{14\\text{-}2}$ $\\boxed{14\\text{-}3}$。",
     "blanks": [
       "-",
       "1",
@@ -52891,7 +52891,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "15. 假日市集有個攤位推出「試試手氣，定價 480 元的可愛玩偶最低只要 240 元」。規則為：顧客投擲一枚均勻硬幣至多 5 次，前 3 次連續擲得 3 個正面者則只能以 240 元購得一個玩偶，擲到第 4 次才累積得 3 個正面者則只能以 320 元購得一個，擲到第 5 次才累積得 3 個正面者則只能以 400 元購得一個；5 次投完仍未累積 3 個正面者則只能以 480 元購得一個。參與此遊戲的顧客購得一個玩偶所花金額的期望值為 ⑮-1 ⑮-2 ⑮-3 元。",
+    "question": "15. 假日市集有個攤位推出「試試手氣，定價 480 元的可愛玩偶最低只要 240 元」。規則為：顧客投擲一枚均勻硬幣至多 5 次，前 3 次連續擲得 3 個正面者則只能以 240 元購得一個玩偶，擲到第 4 次才累積得 3 個正面者則只能以 320 元購得一個，擲到第 5 次才累積得 3 個正面者則只能以 400 元購得一個；5 次投完仍未累積 3 個正面者則只能以 480 元購得一個。參與此遊戲的顧客購得一個玩偶所花金額的期望值為 $\\boxed{15\\text{-}1}$ $\\boxed{15\\text{-}2}$ $\\boxed{15\\text{-}3}$ 元。",
     "blanks": [
       "4",
       "0",
@@ -52911,7 +52911,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "16. 坐標平面上，設 $L_1$、$L_2$ 為通過點 $(3, 1)$ 且斜率分別為 $m$、$-m$ 的兩條直線，其中 $m$ 為一實數。另設 $\\Gamma$ 為圓心在原點的一個圓。已知 $\\Gamma$ 與 $L_1$ 交於相異兩點 $A$、$B$，且知圓心到 $L_1$ 的距離為 1，又 $\\Gamma$ 與 $L_2$ 相切，則弦 $\\overline{AB}$ 的長度為 $\\dfrac{⑯\\text{-}1\\ ⑯\\text{-}2}{⑯\\text{-}3}$。（化為最簡分數）",
+    "question": "16. 坐標平面上，設 $L_1$、$L_2$ 為通過點 $(3, 1)$ 且斜率分別為 $m$、$-m$ 的兩條直線，其中 $m$ 為一實數。另設 $\\Gamma$ 為圓心在原點的一個圓。已知 $\\Gamma$ 與 $L_1$ 交於相異兩點 $A$、$B$，且知圓心到 $L_1$ 的距離為 1，又 $\\Gamma$ 與 $L_2$ 相切，則弦 $\\overline{AB}$ 的長度為 $\\dfrac{\\boxed{16\\text{-}1}\\ \\boxed{16\\text{-}2}}{\\boxed{16\\text{-}3}}$。（化為最簡分數）",
     "blanks": [
       "2",
       "4",
@@ -52931,7 +52931,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "17. $\\triangle ABC$ 中，已知 $\\overline{AB} = \\overline{BC} = 3$，$\\cos\\angle ABC = -\\dfrac18$。在 $\\triangle ABC$ 的外接圓上有一點 $D$ 滿足 $\\overline{BD} = 4$，且 $\\overline{AD} \\le \\overline{CD}$，則 $\\overline{CD} =$ ⑰-1 $+\\sqrt{⑰\\text{-}2}$。（化為最簡根式）",
+    "question": "17. $\\triangle ABC$ 中，已知 $\\overline{AB} = \\overline{BC} = 3$，$\\cos\\angle ABC = -\\dfrac18$。在 $\\triangle ABC$ 的外接圓上有一點 $D$ 滿足 $\\overline{BD} = 4$，且 $\\overline{AD} \\le \\overline{CD}$，則 $\\overline{CD} =$ $\\boxed{17\\text{-}1}$ $+\\sqrt{\\boxed{17\\text{-}2}}$。（化為最簡根式）",
     "blanks": [
       "3",
       "2"
@@ -53232,7 +53232,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "13. 某景點旁邊有兩個停車場，假設某日任一停車場沒有空位的機率皆為 0.7，且這兩個停車場是否有空位互不影響。若一輛車子在當天來到這兩個停車場外面，則至少有一個停車場內有空位的機率為 0.⑬-1 ⑬-2。",
+    "question": "13. 某景點旁邊有兩個停車場，假設某日任一停車場沒有空位的機率皆為 0.7，且這兩個停車場是否有空位互不影響。若一輛車子在當天來到這兩個停車場外面，則至少有一個停車場內有空位的機率為 0.$\\boxed{13\\text{-}1}$ $\\boxed{13\\text{-}2}$。",
     "blanks": [
       "5",
       "1"
@@ -53250,7 +53250,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "14. 坐標平面上，給定三點 $A(0, 2)$、$B(-1, 0)$、$C(4, 0)$。若直線 $y = mx$ 將三角形 $ABC$ 分成面積相等的兩部分，則 $m = \\dfrac{⑭\\text{-}1}{⑭\\text{-}2}$。（化為最簡分數）",
+    "question": "14. 坐標平面上，給定三點 $A(0, 2)$、$B(-1, 0)$、$C(4, 0)$。若直線 $y = mx$ 將三角形 $ABC$ 分成面積相等的兩部分，則 $m = \\dfrac{\\boxed{14\\text{-}1}}{\\boxed{14\\text{-}2}}$。（化為最簡分數）",
     "blanks": [
       "5",
       "6"
@@ -53268,7 +53268,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "15. 某公司聘請 8 名新進員工，其中含 2 名翻譯、3 名工程師與 3 名助理。將此 8 人分派給研發、測試兩個部門，其中每個部門各分派 4 人，且各需含 1 名翻譯與至少 1 名工程師。依此共有 ⑮-1 ⑮-2 種分配方法。",
+    "question": "15. 某公司聘請 8 名新進員工，其中含 2 名翻譯、3 名工程師與 3 名助理。將此 8 人分派給研發、測試兩個部門，其中每個部門各分派 4 人，且各需含 1 名翻譯與至少 1 名工程師。依此共有 $\\boxed{15\\text{-}1}$ $\\boxed{15\\text{-}2}$ 種分配方法。",
     "blanks": [
       "3",
       "6"
@@ -53286,7 +53286,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "16. 教室的某牆角是由牆面和地面兩兩互相垂直所構成。設牆角為點 $O$，現有一個三角形擋板 $ABC$，其中頂點 $A$、$B$、$C$ 位在牆面間或牆面與地面間的交界線上，並與牆角 $O$ 的距離分別為 20、20、10 公分；$\\overline{AB}$、$\\overline{BC}$、$\\overline{CA}$ 三邊與牆面或地面貼合，如圖所示。則 $\\tan\\angle CAB = \\dfrac{\\sqrt{⑯\\text{-}1}}{⑯\\text{-}2}$。（化為最簡根式）",
+    "question": "16. 教室的某牆角是由牆面和地面兩兩互相垂直所構成。設牆角為點 $O$，現有一個三角形擋板 $ABC$，其中頂點 $A$、$B$、$C$ 位在牆面間或牆面與地面間的交界線上，並與牆角 $O$ 的距離分別為 20、20、10 公分；$\\overline{AB}$、$\\overline{BC}$、$\\overline{CA}$ 三邊與牆面或地面貼合，如圖所示。則 $\\tan\\angle CAB = \\dfrac{\\sqrt{\\boxed{16\\text{-}1}}}{\\boxed{16\\text{-}2}}$。（化為最簡根式）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/114-gsat-mathB-16.png\" alt=\"牆角 O 與三角形擋板 ABC\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "blanks": [
       "6",
@@ -53305,7 +53305,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "17. 某液晶面板由紅、綠、藍三種顏色的 LED 燈泡組成。已知各色燈泡亮燈的循環規律如下：紅色「亮 3 秒，再暗 1 秒，再亮 2 秒」；綠色「亮 6 秒，再暗 2 秒」；藍色「亮 $k$ 秒，再暗 $(15 - k)$ 秒」，其中 $k$ 為正整數。若在某時刻三種顏色的燈泡同時各自開始作上述循環，面板上都一直有燈亮著，並設各燈泡亮、暗切換的時間極短可被忽略，則 $k$ 的最小值為 ⑰-1 ⑰-2。",
+    "question": "17. 某液晶面板由紅、綠、藍三種顏色的 LED 燈泡組成。已知各色燈泡亮燈的循環規律如下：紅色「亮 3 秒，再暗 1 秒，再亮 2 秒」；綠色「亮 6 秒，再暗 2 秒」；藍色「亮 $k$ 秒，再暗 $(15 - k)$ 秒」，其中 $k$ 為正整數。若在某時刻三種顏色的燈泡同時各自開始作上述循環，面板上都一直有燈亮著，並設各燈泡亮、暗切換的時間極短可被忽略，則 $k$ 的最小值為 $\\boxed{17\\text{-}1}$ $\\boxed{17\\text{-}2}$。",
     "blanks": [
       "1",
       "3"
@@ -53605,7 +53605,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "13. 某銷售站銷售甲、乙、丙三型手機，甲手機每支利潤 100 元，乙手機每支利潤 400 元，丙手機每支利潤 240 元。上年度甲、乙、丙手機各賣出 A, B, C 支，平均每支利潤為 260 元；且知銷售甲、乙兩型手機共 A + B 支的平均每支利潤為 280 元。則該站上年度售出的三型手機數量比為 A：B：C = ⑬-1：⑬-2：⑬-3。（化為最簡整數比）",
+    "question": "13. 某銷售站銷售甲、乙、丙三型手機，甲手機每支利潤 100 元，乙手機每支利潤 400 元，丙手機每支利潤 240 元。上年度甲、乙、丙手機各賣出 A, B, C 支，平均每支利潤為 260 元；且知銷售甲、乙兩型手機共 A + B 支的平均每支利潤為 280 元。則該站上年度售出的三型手機數量比為 A：B：C = $\\boxed{13\\text{-}1}$：$\\boxed{13\\text{-}2}$：$\\boxed{13\\text{-}3}$。（化為最簡整數比）",
     "blanks": [
       "2",
       "3",
@@ -53625,7 +53625,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "14. 已知 $f(x)$、$g(x)$、$h(x)$ 皆為實係數三次多項式，且除以 $x^2 - 2x + 3$ 的餘式分別為 $x + 1$、$x - 3$、$-2$。若 $xf(x) + ag(x) + bh(x)$ 可以被 $x^2 - 2x + 3$ 整除，其中 $a, b$ 為實數，則 $a =$ ⑭-1 ⑭-2，$b =$ ⑭-3。",
+    "question": "14. 已知 $f(x)$、$g(x)$、$h(x)$ 皆為實係數三次多項式，且除以 $x^2 - 2x + 3$ 的餘式分別為 $x + 1$、$x - 3$、$-2$。若 $xf(x) + ag(x) + bh(x)$ 可以被 $x^2 - 2x + 3$ 整除，其中 $a, b$ 為實數，則 $a =$ $\\boxed{14\\text{-}1}$ $\\boxed{14\\text{-}2}$，$b =$ $\\boxed{14\\text{-}3}$。",
     "blanks": [
       "-",
       "3",
@@ -53645,7 +53645,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "15. 某商場舉辦現場報名的摸彩箱抽獎活動，報名截止後，主持人依報名人數置入同數量的摸彩球，其中有 10 顆被標示為幸運獎，其獎項為 5000 元禮券及 8000 元禮券各 5 顆，每顆球被抽中的機率皆相同，抽後不放回。抽獎前，主辦單位依獎項個數與報名人數，主持人公告中獎機率為 0.4%。開始抽獎後，每人依序抽球，每個人只有一次抽獎機會。若前 100 位參加抽獎者，恰有 1 人抽中 5000 元禮券且沒有人抽中 8000 元禮券，則抽獎順序為第 101 號者可獲禮券金額的期望值為 ⑮-1 ⑮-2 元。",
+    "question": "15. 某商場舉辦現場報名的摸彩箱抽獎活動，報名截止後，主持人依報名人數置入同數量的摸彩球，其中有 10 顆被標示為幸運獎，其獎項為 5000 元禮券及 8000 元禮券各 5 顆，每顆球被抽中的機率皆相同，抽後不放回。抽獎前，主辦單位依獎項個數與報名人數，主持人公告中獎機率為 0.4%。開始抽獎後，每人依序抽球，每個人只有一次抽獎機會。若前 100 位參加抽獎者，恰有 1 人抽中 5000 元禮券且沒有人抽中 8000 元禮券，則抽獎順序為第 101 號者可獲禮券金額的期望值為 $\\boxed{15\\text{-}1}$ $\\boxed{15\\text{-}2}$ 元。",
     "blanks": [
       "2",
       "5"
@@ -53663,7 +53663,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "16. 坐標平面上，已知向量 $\\vec v$ 在向量 $(2, -3)$ 方向的正射影長比原長少 1，而在向量 $(3, 2)$ 方向的正射影長比原長少 2。若 $\\vec v$ 與兩向量 $(2, -3)$、$(3, 2)$ 的夾角皆為銳角，則 $\\vec v$ 在向量 $(4, 7)$ 方向的正射影長為 $\\dfrac{⑯\\text{-}1\\sqrt{⑯\\text{-}2}}{⑯\\text{-}3}$。（化為最簡根式）",
+    "question": "16. 坐標平面上，已知向量 $\\vec v$ 在向量 $(2, -3)$ 方向的正射影長比原長少 1，而在向量 $(3, 2)$ 方向的正射影長比原長少 2。若 $\\vec v$ 與兩向量 $(2, -3)$、$(3, 2)$ 的夾角皆為銳角，則 $\\vec v$ 在向量 $(4, 7)$ 方向的正射影長為 $\\dfrac{\\boxed{16\\text{-}1}\\sqrt{\\boxed{16\\text{-}2}}}{\\boxed{16\\text{-}3}}$。（化為最簡根式）",
     "blanks": [
       "2",
       "5",
@@ -53683,7 +53683,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "17. 坐標平面上，在以 $O(0,0)$、$A(0,1)$、$B(1,1)$、$C(1,0)$ 為頂點的正方形（含邊界）內，令 $R$ 為滿足下述條件的點 $P(x, y)$ 所成區域：與點 $P(x, y)$ 的距離為 $|x - y|$ 之所有點所成圖形完全落在正方形 $OABC$（含邊界）內。則區域 $R$ 的面積為 $\\dfrac{⑰\\text{-}1}{⑰\\text{-}2}$。（化為最簡分數）",
+    "question": "17. 坐標平面上，在以 $O(0,0)$、$A(0,1)$、$B(1,1)$、$C(1,0)$ 為頂點的正方形（含邊界）內，令 $R$ 為滿足下述條件的點 $P(x, y)$ 所成區域：與點 $P(x, y)$ 的距離為 $|x - y|$ 之所有點所成圖形完全落在正方形 $OABC$（含邊界）內。則區域 $R$ 的面積為 $\\dfrac{\\boxed{17\\text{-}1}}{\\boxed{17\\text{-}2}}$。（化為最簡分數）",
     "blanks": [
       "1",
       "3"
@@ -53984,7 +53984,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "13. 已知 $a, b, c, d$ 為實數，且 $\\begin{bmatrix} 1 & -1 \\\\ 3 & -2 \\end{bmatrix}\\begin{bmatrix} a \\\\ b \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix}$。若 $\\begin{bmatrix} 1 & -1 \\\\ 3 & -2 \\end{bmatrix}\\begin{bmatrix} 2a + 1 \\\\ 2b + 1 \\end{bmatrix} = \\begin{bmatrix} c \\\\ d \\end{bmatrix}$，則 $c - 3d$ 的值為 ⑬-1 ⑬-2。",
+    "question": "13. 已知 $a, b, c, d$ 為實數，且 $\\begin{bmatrix} 1 & -1 \\\\ 3 & -2 \\end{bmatrix}\\begin{bmatrix} a \\\\ b \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix}$。若 $\\begin{bmatrix} 1 & -1 \\\\ 3 & -2 \\end{bmatrix}\\begin{bmatrix} 2a + 1 \\\\ 2b + 1 \\end{bmatrix} = \\begin{bmatrix} c \\\\ d \\end{bmatrix}$，則 $c - 3d$ 的值為 $\\boxed{13\\text{-}1}$ $\\boxed{13\\text{-}2}$。",
     "blanks": [
       "-",
       "1"
@@ -54002,7 +54002,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "14. 某校全體高三學生都有報考學測數學 $A$ 或數學 $B$，在這些學生中只報考數學 $A$ 的學生占全體高三學生的 $\\dfrac{3}{10}$。報考數學 $A$ 的學生中有 $\\dfrac58$ 的學生同時也報考數學 $B$。則只報考數學 $B$ 的學生在該校所有報考數學 $B$ 的學生中所占的比例為 $\\dfrac{⑭\\text{-}1}{⑭\\text{-}2}$。（化為最簡分數）",
+    "question": "14. 某校全體高三學生都有報考學測數學 $A$ 或數學 $B$，在這些學生中只報考數學 $A$ 的學生占全體高三學生的 $\\dfrac{3}{10}$。報考數學 $A$ 的學生中有 $\\dfrac58$ 的學生同時也報考數學 $B$。則只報考數學 $B$ 的學生在該校所有報考數學 $B$ 的學生中所占的比例為 $\\dfrac{\\boxed{14\\text{-}1}}{\\boxed{14\\text{-}2}}$。（化為最簡分數）",
     "blanks": [
       "2",
       "7"
@@ -54020,7 +54020,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "15. 已知 $P_1$、$P_2$、$Q_1$、$Q_2$、$R$ 為平面上相異五點，其中 $P_1$、$P_2$、$R$ 三點不共線，且滿足 $\\overrightarrow{P_1R} = 4\\overrightarrow{P_1Q_1}$，$\\overrightarrow{P_2R} = 7\\overrightarrow{P_2Q_2}$，則 $\\overrightarrow{Q_1Q_2} =$ ⑮-1 $\\overrightarrow{P_1Q_1}$ + ⑮-2 ⑮-3 $\\overrightarrow{P_2Q_2}$。",
+    "question": "15. 已知 $P_1$、$P_2$、$Q_1$、$Q_2$、$R$ 為平面上相異五點，其中 $P_1$、$P_2$、$R$ 三點不共線，且滿足 $\\overrightarrow{P_1R} = 4\\overrightarrow{P_1Q_1}$，$\\overrightarrow{P_2R} = 7\\overrightarrow{P_2Q_2}$，則 $\\overrightarrow{Q_1Q_2} =$ $\\boxed{15\\text{-}1}$ $\\overrightarrow{P_1Q_1}$ + $\\boxed{15\\text{-}2}$ $\\boxed{15\\text{-}3}$ $\\overrightarrow{P_2Q_2}$。",
     "blanks": [
       "3",
       "-",
@@ -54040,7 +54040,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "16. 在空間坐標系中，有一球心坐標在 $O(0,0,0)$ 且北極點在 $N(0,0,2)$ 的地球儀。已知球面上點 $A$ 坐標為 $\\left(\\dfrac{\\sqrt3}{2}, \\dfrac12, \\sqrt3\\right)$，赤道上距離點 $A$ 最遠的點為點 $P$，則在通過點 $A$、點 $P$ 的大圓上這兩點的劣弧長為 $\\dfrac{⑯\\text{-}1\\ \\pi}{⑯\\text{-}2}$。（化為最簡分數）",
+    "question": "16. 在空間坐標系中，有一球心坐標在 $O(0,0,0)$ 且北極點在 $N(0,0,2)$ 的地球儀。已知球面上點 $A$ 坐標為 $\\left(\\dfrac{\\sqrt3}{2}, \\dfrac12, \\sqrt3\\right)$，赤道上距離點 $A$ 最遠的點為點 $P$，則在通過點 $A$、點 $P$ 的大圓上這兩點的劣弧長為 $\\dfrac{\\boxed{16\\text{-}1}\\ \\pi}{\\boxed{16\\text{-}2}}$。（化為最簡分數）",
     "blanks": [
       "4",
       "3"
@@ -54058,7 +54058,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "17. 在一圓的圓周上取 12 個等分點並以順時針方向依序編 1 號至 12 號。由這 12 個點任取 3 點為頂點所形成的三角形中，三個內角的角度由小到大會成等差數列的三角形有 ⑰-1 ⑰-2 個。",
+    "question": "17. 在一圓的圓周上取 12 個等分點並以順時針方向依序編 1 號至 12 號。由這 12 個點任取 3 點為頂點所形成的三角形中，三個內角的角度由小到大會成等差數列的三角形有 $\\boxed{17\\text{-}1}$ $\\boxed{17\\text{-}2}$ 個。",
     "blanks": [
       "7",
       "6"
@@ -54365,7 +54365,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "13. 某間新開幕飲料專賣店推出果汁、奶茶、咖啡三種飲料，前 3 天各種飲料的銷售數量（單位：杯）與收入總金額（單位：元）如下：第 1 天果汁 60、奶茶 80、咖啡 50，收入 12900；第 2 天 30、40、30，收入 6850；第 3 天 50、70、40，收入 10800。已知同一種飲料每天的售價皆相同，則咖啡每杯的售價為 ⑬-1 ⑬-2 元。",
+    "question": "13. 某間新開幕飲料專賣店推出果汁、奶茶、咖啡三種飲料，前 3 天各種飲料的銷售數量（單位：杯）與收入總金額（單位：元）如下：第 1 天果汁 60、奶茶 80、咖啡 50，收入 12900；第 2 天 30、40、30，收入 6850；第 3 天 50、70、40，收入 10800。已知同一種飲料每天的售價皆相同，則咖啡每杯的售價為 $\\boxed{13\\text{-}1}$ $\\boxed{13\\text{-}2}$ 元。",
     "blanks": [
       "8",
       "0"
@@ -54383,7 +54383,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "14. 設 $a, b$ 為實數（其中 $a > 0$），若多項式 $ax^2 + (2a + b)x - 12$ 除以 $x^2 + (2 - a)x - 2a$ 所得餘式為 6，則數對 $(a, b) =$（⑭-1，⑭-2 ⑭-3）。",
+    "question": "14. 設 $a, b$ 為實數（其中 $a > 0$），若多項式 $ax^2 + (2a + b)x - 12$ 除以 $x^2 + (2 - a)x - 2a$ 所得餘式為 6，則數對 $(a, b) =$（$\\boxed{14\\text{-}1}$，$\\boxed{14\\text{-}2}$ $\\boxed{14\\text{-}3}$）。",
     "blanks": [
       "3",
       "-",
@@ -54403,7 +54403,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "15. 設 $O$、$A$、$B$ 為坐標平面上不共線三點，其中向量 $\\overrightarrow{OA}$ 垂直 $\\overrightarrow{OB}$。若 $C$、$D$ 兩點在直線 $AB$ 上，滿足 $\\overrightarrow{OC} = \\dfrac35\\overrightarrow{OA} + \\dfrac25\\overrightarrow{OB}$、$3\\overline{AD} = 8\\overline{BD}$，且 $\\overrightarrow{OC}$ 垂直 $\\overrightarrow{OD}$，則 $\\dfrac{\\overline{OB}}{\\overline{OA}} = \\dfrac{⑮\\text{-}1}{⑮\\text{-}2}$。（化為最簡分數）",
+    "question": "15. 設 $O$、$A$、$B$ 為坐標平面上不共線三點，其中向量 $\\overrightarrow{OA}$ 垂直 $\\overrightarrow{OB}$。若 $C$、$D$ 兩點在直線 $AB$ 上，滿足 $\\overrightarrow{OC} = \\dfrac35\\overrightarrow{OA} + \\dfrac25\\overrightarrow{OB}$、$3\\overline{AD} = 8\\overline{BD}$，且 $\\overrightarrow{OC}$ 垂直 $\\overrightarrow{OD}$，則 $\\dfrac{\\overline{OB}}{\\overline{OA}} = \\dfrac{\\boxed{15\\text{-}1}}{\\boxed{15\\text{-}2}}$。（化為最簡分數）",
     "blanks": [
       "3",
       "4"
@@ -54421,7 +54421,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "16. 令 $E: x + z = 2$ 為坐標空間中過三點 $A(2, -1, 0)$、$B(0, 1, 2)$、$C(-2, 1, 4)$ 的平面。另有一點 $P$ 在平面 $z = 1$ 上且其於 $E$ 之投影點與 $A$、$B$、$C$ 三點等距離。則點 $P$ 與平面 $E$ 的距離為 ⑯-1 $\\sqrt{⑯\\text{-}2}$。（化為最簡根式）",
+    "question": "16. 令 $E: x + z = 2$ 為坐標空間中過三點 $A(2, -1, 0)$、$B(0, 1, 2)$、$C(-2, 1, 4)$ 的平面。另有一點 $P$ 在平面 $z = 1$ 上且其於 $E$ 之投影點與 $A$、$B$、$C$ 三點等距離。則點 $P$ 與平面 $E$ 的距離為 $\\boxed{16\\text{-}1}$ $\\sqrt{\\boxed{16\\text{-}2}}$。（化為最簡根式）",
     "blanks": [
       "2",
       "2"
@@ -54439,7 +54439,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "17. 坐標空間中有兩不相交直線 $L_1: \\begin{cases} x = 1 + t \\\\ y = 1 - t \\\\ z = 2 + t \\end{cases}$（$t$ 為實數）、$L_2: \\begin{cases} x = 2 + 2s \\\\ y = 5 + s \\\\ z = 6 - s \\end{cases}$（$s$ 為實數），另一直線 $L_3$ 與 $L_1$、$L_2$ 皆相交且垂直。若 $P$、$Q$ 兩點分別在 $L_1$、$L_2$ 上且與 $L_3$ 之距離皆為 3，則 $P$、$Q$ 兩點的距離為 ⑰-1 $\\sqrt{⑰\\text{-}2}$。（化為最簡根式）",
+    "question": "17. 坐標空間中有兩不相交直線 $L_1: \\begin{cases} x = 1 + t \\\\ y = 1 - t \\\\ z = 2 + t \\end{cases}$（$t$ 為實數）、$L_2: \\begin{cases} x = 2 + 2s \\\\ y = 5 + s \\\\ z = 6 - s \\end{cases}$（$s$ 為實數），另一直線 $L_3$ 與 $L_1$、$L_2$ 皆相交且垂直。若 $P$、$Q$ 兩點分別在 $L_1$、$L_2$ 上且與 $L_3$ 之距離皆為 3，則 $P$、$Q$ 兩點的距離為 $\\boxed{17\\text{-}1}$ $\\sqrt{\\boxed{17\\text{-}2}}$。（化為最簡根式）",
     "blanks": [
       "5",
       "2"
@@ -54742,7 +54742,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "13. 有兩個正實數 $a$、$b$，已知 $ab^2 = 10^5$，$a^2b = 10^3$，則 $\\log b = \\dfrac{⑬\\text{-}1}{⑬\\text{-}2}$。（化為最簡分數）",
+    "question": "13. 有兩個正實數 $a$、$b$，已知 $ab^2 = 10^5$，$a^2b = 10^3$，則 $\\log b = \\dfrac{\\boxed{13\\text{-}1}}{\\boxed{13\\text{-}2}}$。（化為最簡分數）",
     "blanks": [
       "7",
       "3"
@@ -54760,7 +54760,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "14. 從 1 到 20 的 20 個整數中，取出相異的 3 個數 $a$、$b$、$c$，使其成為等差數列，且 $a < b < c$，則 $(a, b, c)$ 的取法有 ⑭-1 ⑭-2 種。",
+    "question": "14. 從 1 到 20 的 20 個整數中，取出相異的 3 個數 $a$、$b$、$c$，使其成為等差數列，且 $a < b < c$，則 $(a, b, c)$ 的取法有 $\\boxed{14\\text{-}1}$ $\\boxed{14\\text{-}2}$ 種。",
     "blanks": [
       "9",
       "0"
@@ -54778,7 +54778,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "15. 如圖所示，平面上有一點 $P_0$ 先朝某方向前進 2 個單位長到達點 $P_1$ 後，依前進方向左轉 15 度；朝新方向前進 2 個單位長到達點 $P_2$ 後，然後再依前進方向左轉 15 度；再朝新方向前進 2 個單位長到達點 $P_3$ 後，…依此類推。則向量 $\\overrightarrow{P_2P_3}$ 與 $\\overrightarrow{P_5P_6}$ 的內積為 ⑮-1 $\\sqrt{⑮\\text{-}2}$。（化為最簡根式）",
+    "question": "15. 如圖所示，平面上有一點 $P_0$ 先朝某方向前進 2 個單位長到達點 $P_1$ 後，依前進方向左轉 15 度；朝新方向前進 2 個單位長到達點 $P_2$ 後，然後再依前進方向左轉 15 度；再朝新方向前進 2 個單位長到達點 $P_3$ 後，…依此類推。則向量 $\\overrightarrow{P_2P_3}$ 與 $\\overrightarrow{P_5P_6}$ 的內積為 $\\boxed{15\\text{-}1}$ $\\sqrt{\\boxed{15\\text{-}2}}$。（化為最簡根式）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-gsat-mathB-15.png\" alt=\"P₀ 出發每走 2 單位左轉 15°\" style=\"width:100%;max-width:160px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "blanks": [
       "2",
@@ -54797,7 +54797,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "16. 正方形紙張上有一點 $P$，$P$ 點距離紙張左邊界 6 公分，距離下邊界 8 公分。今將紙張的左下角 $O$ 點往內摺至 $P$ 點，如圖所示。則摺進去的三角形面積是 $\\dfrac{⑯\\text{-}1\\ ⑯\\text{-}2\\ ⑯\\text{-}3}{24}$ 平方公分。",
+    "question": "16. 正方形紙張上有一點 $P$，$P$ 點距離紙張左邊界 6 公分，距離下邊界 8 公分。今將紙張的左下角 $O$ 點往內摺至 $P$ 點，如圖所示。則摺進去的三角形面積是 $\\dfrac{\\boxed{16\\text{-}1}\\ \\boxed{16\\text{-}2}\\ \\boxed{16\\text{-}3}}{24}$ 平方公分。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-gsat-mathB-16.png\" alt=\"左：紙上一點 P（距左 6、距下 8）；右：左下角 O 摺到 P\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "blanks": [
       "6",
@@ -54818,7 +54818,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "17. 考慮所有只用 0, 1, 2 三種數字組成的序列，序列長度 $n$ 是指該序列由 $n$ 個數字組成（可重複出現）。令 $a(n)$ 為在所有長度 $n$ 的序列中連續兩個零（即 00）出現的次數總和。例如長度 3 的序列中含有連續兩個零的有 000、001、002、100、200，其中 000 貢獻 2 次 00，其餘各貢獻 1 次 00，故 $a(3) = 6$。則 $a(5)$ 的值為 ⑰-1 ⑰-2 ⑰-3。",
+    "question": "17. 考慮所有只用 0, 1, 2 三種數字組成的序列，序列長度 $n$ 是指該序列由 $n$ 個數字組成（可重複出現）。令 $a(n)$ 為在所有長度 $n$ 的序列中連續兩個零（即 00）出現的次數總和。例如長度 3 的序列中含有連續兩個零的有 000、001、002、100、200，其中 000 貢獻 2 次 00，其餘各貢獻 1 次 00，故 $a(3) = 6$。則 $a(5)$ 的值為 $\\boxed{17\\text{-}1}$ $\\boxed{17\\text{-}2}$ $\\boxed{17\\text{-}3}$。",
     "blanks": [
       "1",
       "0",
@@ -54838,7 +54838,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 3,
-    "question": "【第 18-20 題為題組】空地上有三根與地面垂直且等高的電線桿，其底座在一直線上且間距相等。某甲以單點透視法在畫布上畫這三根電線桿。在畫布上設坐標系，使得電線桿皆與 $y$ 軸平行，三根底座的點分別為 $A_1(0, 0)$、$A_2$、$A_3$，都在直線 $L: x + 3y = 0$ 上；三根頂端的點分別為 $B_1(0, 3)$、$B_2$、$B_3$，都在直線 $M: 2x - 3y + 9 = 0$ 上，如圖所示。已知 $\\overline{A_3B_3} = 2\\overline{A_1B_1}$，且由單點透視法可知直線 $A_1B_3$ 與直線 $A_3B_1$ 的交點在直線 $A_2B_2$ 上。設 $L$ 和 $M$ 相交於 $P$ 點（此點又稱為「消失點」）。\n18. 若向量 $\\overrightarrow{PA_1} = k\\overrightarrow{PA_3}$，則 $k$ 的值為 $\\dfrac{⑱\\text{-}1}{⑱\\text{-}2}$。（化為最簡分數）（選填題，3 分）",
+    "question": "【第 18-20 題為題組】空地上有三根與地面垂直且等高的電線桿，其底座在一直線上且間距相等。某甲以單點透視法在畫布上畫這三根電線桿。在畫布上設坐標系，使得電線桿皆與 $y$ 軸平行，三根底座的點分別為 $A_1(0, 0)$、$A_2$、$A_3$，都在直線 $L: x + 3y = 0$ 上；三根頂端的點分別為 $B_1(0, 3)$、$B_2$、$B_3$，都在直線 $M: 2x - 3y + 9 = 0$ 上，如圖所示。已知 $\\overline{A_3B_3} = 2\\overline{A_1B_1}$，且由單點透視法可知直線 $A_1B_3$ 與直線 $A_3B_1$ 的交點在直線 $A_2B_2$ 上。設 $L$ 和 $M$ 相交於 $P$ 點（此點又稱為「消失點」）。\n18. 若向量 $\\overrightarrow{PA_1} = k\\overrightarrow{PA_3}$，則 $k$ 的值為 $\\dfrac{\\boxed{18\\text{-}1}}{\\boxed{18\\text{-}2}}$。（化為最簡分數）（選填題，3 分）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-gsat-mathB-18.png\" alt=\"透視圖：L、M 兩線交於左方消失點，三根直立線段 A₁B₁、A₂B₂、A₃B₃\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "blanks": [
       "1",
@@ -55126,7 +55126,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "13. 有一款線上遊戲推出「十連抽」的抽卡機制，「十連抽」意思為系統自動做十次的抽卡動作。若每次「十連抽」需用 1500 枚代幣，抽中金卡的機率在前九次皆為 2%，在第十次為 10%。今某生有代幣 23000 枚，且不斷使用「十連抽」，抽到不能再抽為止。則某生抽到金卡張數的期望值為 ⑬-1．⑬-2 張。",
+    "question": "13. 有一款線上遊戲推出「十連抽」的抽卡機制，「十連抽」意思為系統自動做十次的抽卡動作。若每次「十連抽」需用 1500 枚代幣，抽中金卡的機率在前九次皆為 2%，在第十次為 10%。今某生有代幣 23000 枚，且不斷使用「十連抽」，抽到不能再抽為止。則某生抽到金卡張數的期望值為 $\\boxed{13\\text{-}1}$．$\\boxed{13\\text{-}2}$ 張。",
     "blanks": [
       "4",
       "2"
@@ -55144,7 +55144,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "14. 已知 $a$、$b$ 為實數，且方程組 $\\begin{cases} ax + 5y + 12z = 4 \\\\ x + ay + \\dfrac83z = 7 \\\\ 3x + 8y + az = 1 \\end{cases}$ 恰有一組解，又此方程組經過一系列的高斯消去法運算後，原來的增廣矩陣可化為 $\\left[\\begin{array}{ccc|c} 1 & 2 & b & 7 \\\\ 0 & b & 5 & -5 \\\\ 0 & 0 & b & 0 \\end{array}\\right]$。則 $a =$ ⑭-1，$b = \\dfrac{⑭\\text{-}2}{⑭\\text{-}3}$。",
+    "question": "14. 已知 $a$、$b$ 為實數，且方程組 $\\begin{cases} ax + 5y + 12z = 4 \\\\ x + ay + \\dfrac83z = 7 \\\\ 3x + 8y + az = 1 \\end{cases}$ 恰有一組解，又此方程組經過一系列的高斯消去法運算後，原來的增廣矩陣可化為 $\\left[\\begin{array}{ccc|c} 1 & 2 & b & 7 \\\\ 0 & b & 5 & -5 \\\\ 0 & 0 & b & 0 \\end{array}\\right]$。則 $a =$ $\\boxed{14\\text{-}1}$，$b = \\dfrac{\\boxed{14\\text{-}2}}{\\boxed{14\\text{-}3}}$。",
     "blanks": [
       "2",
       "1",
@@ -55164,7 +55164,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "15. 如圖，王家有塊三角形土地 $\\triangle ABC$，其中 $\\overline{BC} = 16$ 公尺。政府擬徵收其中梯形 $DBCE$ 部分，開闢以直線 $DE, BC$ 為邊線的馬路，其路寬為 $h$ 公尺，這讓王家土地只剩原有面積的 $\\dfrac{9}{16}$。經協商，改以開闢平行直線 $BE, FC$ 為邊線的馬路，且路寬不變，其中 $\\angle EBC = 30^\\circ$，則只需徵收 $\\triangle BCE$ 區域。依此協商，王家剩餘的土地 $\\triangle ABE$ 有 ⑮-1 ⑮-2 ⑮-3 平方公尺。",
+    "question": "15. 如圖，王家有塊三角形土地 $\\triangle ABC$，其中 $\\overline{BC} = 16$ 公尺。政府擬徵收其中梯形 $DBCE$ 部分，開闢以直線 $DE, BC$ 為邊線的馬路，其路寬為 $h$ 公尺，這讓王家土地只剩原有面積的 $\\dfrac{9}{16}$。經協商，改以開闢平行直線 $BE, FC$ 為邊線的馬路，且路寬不變，其中 $\\angle EBC = 30^\\circ$，則只需徵收 $\\triangle BCE$ 區域。依此協商，王家剩餘的土地 $\\triangle ABE$ 有 $\\boxed{15\\text{-}1}$ $\\boxed{15\\text{-}2}$ $\\boxed{15\\text{-}3}$ 平方公尺。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-gsat-mathA-15.png\" alt=\"三角形 ABC，DE ∥ BC，BE 與 FC 平行\" style=\"width:100%;max-width:160px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "blanks": [
       "1",
@@ -55185,7 +55185,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "16. 坐標空間中，平面 $x - y + 2z = 3$ 上有兩相異直線 $L: \\dfrac x2 - 1 = y + 1 = -2z$ 與 $L'$。已知 $L$ 也在另一平面 $E$ 上，且 $L'$ 在 $E$ 的投影與 $L$ 重合。則 $E$ 的方程式為 $x +$ ⑯-1 ⑯-2 $y +$ ⑯-3 ⑯-4 $z =$ ⑯-5。",
+    "question": "16. 坐標空間中，平面 $x - y + 2z = 3$ 上有兩相異直線 $L: \\dfrac x2 - 1 = y + 1 = -2z$ 與 $L'$。已知 $L$ 也在另一平面 $E$ 上，且 $L'$ 在 $E$ 的投影與 $L$ 重合。則 $E$ 的方程式為 $x +$ $\\boxed{16\\text{-}1}$ $\\boxed{16\\text{-}2}$ $y +$ $\\boxed{16\\text{-}3}$ $\\boxed{16\\text{-}4}$ $z =$ $\\boxed{16\\text{-}5}$。",
     "blanks": [
       "-",
       "3",
@@ -55209,7 +55209,7 @@
     "subject": "數學A",
     "type": "fill",
     "points": 5,
-    "question": "17. 坐標空間中一平行六面體，某一底面的其中三頂點為 $(-1, 2, 1)$、$(-4, 1, 3)$、$(2, 0, -3)$，另一面之一頂點在 $xy$ 平面上且與原點距離為 1。滿足前述條件之平行六面體中，最大體積為 ⑰-1 ⑰-2。",
+    "question": "17. 坐標空間中一平行六面體，某一底面的其中三頂點為 $(-1, 2, 1)$、$(-4, 1, 3)$、$(2, 0, -3)$，另一面之一頂點在 $xy$ 平面上且與原點距離為 1。滿足前述條件之平行六面體中，最大體積為 $\\boxed{17\\text{-}1}$ $\\boxed{17\\text{-}2}$。",
     "blanks": [
       "2",
       "1"
@@ -55511,7 +55511,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "13. 若 $x, y$ 為兩正實數，且滿足 $x^{-\\frac13}y^2 = 1$ 及 $2\\log y = 1$，則 $\\dfrac{x - y^2}{10} =$ ⑬-1 ⑬-2。",
+    "question": "13. 若 $x, y$ 為兩正實數，且滿足 $x^{-\\frac13}y^2 = 1$ 及 $2\\log y = 1$，則 $\\dfrac{x - y^2}{10} =$ $\\boxed{13\\text{-}1}$ $\\boxed{13\\text{-}2}$。",
     "blanks": [
       "9",
       "9"
@@ -55529,7 +55529,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "14. 坐標平面上有一個半徑為 7 的圓，其圓心為 $O$ 點。已知圓上有 $A, B$ 兩點，且 $\\overline{AB} = 8$，則內積 $\\overrightarrow{OA}\\cdot\\overrightarrow{OB} =$ ⑭-1 ⑭-2。",
+    "question": "14. 坐標平面上有一個半徑為 7 的圓，其圓心為 $O$ 點。已知圓上有 $A, B$ 兩點，且 $\\overline{AB} = 8$，則內積 $\\overrightarrow{OA}\\cdot\\overrightarrow{OB} =$ $\\boxed{14\\text{-}1}$ $\\boxed{14\\text{-}2}$。",
     "blanks": [
       "1",
       "7"
@@ -55547,7 +55547,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "15. 根據某國對失蹤輕航機的調查得知：失蹤輕航機中有 70% 後來會被找到，在被找到的輕航機當中，有 60% 裝設緊急定位傳送器；而沒被找到的失蹤輕航機當中，則有 90% 未裝設緊急定位傳送器。緊急定位傳送器會在飛機失事墜毀時發送訊號，讓搜救人員可以定位。現有一架輕航機失蹤，若已知該機有裝設緊急定位傳送器，則它會被找到的機率為 $\\dfrac{⑮\\text{-}1\\ ⑮\\text{-}2}{⑮\\text{-}3\\ ⑮\\text{-}4}$。（化為最簡分數）",
+    "question": "15. 根據某國對失蹤輕航機的調查得知：失蹤輕航機中有 70% 後來會被找到，在被找到的輕航機當中，有 60% 裝設緊急定位傳送器；而沒被找到的失蹤輕航機當中，則有 90% 未裝設緊急定位傳送器。緊急定位傳送器會在飛機失事墜毀時發送訊號，讓搜救人員可以定位。現有一架輕航機失蹤，若已知該機有裝設緊急定位傳送器，則它會被找到的機率為 $\\dfrac{\\boxed{15\\text{-}1}\\ \\boxed{15\\text{-}2}}{\\boxed{15\\text{-}3}\\ \\boxed{15\\text{-}4}}$。（化為最簡分數）",
     "blanks": [
       "1",
       "4",
@@ -55569,7 +55569,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "16. 袋中有藍、綠、黃三種顏色的球共 10 顆。今從袋中隨機抽取兩顆球（每顆球被抽中的機率相等），若抽出的兩顆球皆為藍色的機率為 $\\dfrac{1}{15}$，皆為綠色的機率為 $\\dfrac29$，則從袋中隨機抽出兩球，此兩球為相異顏色的機率為 $\\dfrac{⑯\\text{-}1\\ ⑯\\text{-}2}{⑯\\text{-}3\\ ⑯\\text{-}4}$。（化為最簡分數）",
+    "question": "16. 袋中有藍、綠、黃三種顏色的球共 10 顆。今從袋中隨機抽取兩顆球（每顆球被抽中的機率相等），若抽出的兩顆球皆為藍色的機率為 $\\dfrac{1}{15}$，皆為綠色的機率為 $\\dfrac29$，則從袋中隨機抽出兩球，此兩球為相異顏色的機率為 $\\dfrac{\\boxed{16\\text{-}1}\\ \\boxed{16\\text{-}2}}{\\boxed{16\\text{-}3}\\ \\boxed{16\\text{-}4}}$。（化為最簡分數）",
     "blanks": [
       "3",
       "1",
@@ -55591,7 +55591,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "17. 有三女三男共六位在校時和老師常有互動的同學，畢業後老師邀聚餐，餐後七人站一橫排照相留念。已知同學中有一女一男兩位曾有過不愉快，照相時不想相鄰，而老師站在正中間且三位男生不完全站在老師的同一側，則可能的排列方式共有 ⑰-1 ⑰-2 ⑰-3 種。",
+    "question": "17. 有三女三男共六位在校時和老師常有互動的同學，畢業後老師邀聚餐，餐後七人站一橫排照相留念。已知同學中有一女一男兩位曾有過不愉快，照相時不想相鄰，而老師站在正中間且三位男生不完全站在老師的同一側，則可能的排列方式共有 $\\boxed{17\\text{-}1}$ $\\boxed{17\\text{-}2}$ $\\boxed{17\\text{-}3}$ 種。",
     "blanks": [
       "4",
       "5",
@@ -223798,7 +223798,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "13. 坐標平面上，$L_1$ 為通過原點 $O$ 且斜角為 $75^\\circ$ 的直線；$L_2$ 為通過點 $(-20, 0)$ 且斜角為 $30^\\circ$ 的直線，如圖所示。則 $L_1$、$L_2$ 的交點到原點的距離為 ⑬-1 ⑬-2。（四捨五入至整數）",
+    "question": "13. 坐標平面上，$L_1$ 為通過原點 $O$ 且斜角為 $75^\\circ$ 的直線；$L_2$ 為通過點 $(-20, 0)$ 且斜角為 $30^\\circ$ 的直線，如圖所示。則 $L_1$、$L_2$ 的交點到原點的距離為 $\\boxed{13\\text{-}1}$ $\\boxed{13\\text{-}2}$。（四捨五入至整數）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-gsat-mathB-13.png\" alt=\"L2 過 (-20,0)、L1 過原點，兩線相交於 x 軸上方\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "blanks": [
       "1",
@@ -223817,7 +223817,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "14. 將 1, 2, 3, 4, 5, 6, 7 七個數字排成一個七位數。若要求排出的數字 3, 4 相鄰、5, 6 相鄰以及 6, 7 相鄰，則共可排出 ⑭-1 ⑭-2 個七位數。",
+    "question": "14. 將 1, 2, 3, 4, 5, 6, 7 七個數字排成一個七位數。若要求排出的數字 3, 4 相鄰、5, 6 相鄰以及 6, 7 相鄰，則共可排出 $\\boxed{14\\text{-}1}$ $\\boxed{14\\text{-}2}$ 個七位數。",
     "blanks": [
       "9",
       "6"
@@ -223835,7 +223835,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "15. 某校健康檢查：全體學生中有近視的占 $\\dfrac12$、有蛀牙的占 $\\dfrac13$。設 $p$ 為全體學生中無近視且無蛀牙的學生所占比例。將部分資料依所占比例以列聯表呈現如下。已知有近視的學生中，有蛀牙的占少數；有蛀牙的學生中，有近視的占多數。則 $p$ 的範圍為 $\\dfrac{⑮\\text{-}1}{⑮\\text{-}2} < p < \\dfrac{⑮\\text{-}3}{⑮\\text{-}4\\ ⑮\\text{-}5}$。（化為最簡分數）",
+    "question": "15. 某校健康檢查：全體學生中有近視的占 $\\dfrac12$、有蛀牙的占 $\\dfrac13$。設 $p$ 為全體學生中無近視且無蛀牙的學生所占比例。將部分資料依所占比例以列聯表呈現如下。已知有近視的學生中，有蛀牙的占少數；有蛀牙的學生中，有近視的占多數。則 $p$ 的範圍為 $\\dfrac{\\boxed{15\\text{-}1}}{\\boxed{15\\text{-}2}} < p < \\dfrac{\\boxed{15\\text{-}3}}{\\boxed{15\\text{-}4}\\ \\boxed{15\\text{-}5}}$。（化為最簡分數）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-gsat-mathB-15.png\" alt=\"原試卷附圖\" style=\"width:100%;max-width:412px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "blanks": [
       "1",
@@ -223860,7 +223860,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "16. 坐標平面上，$L$ 為一次函數 $y = f(x)$ 的圖形，$\\Gamma$ 為二次函數 $y = g(x)$ 的圖形。已知 $L$ 與 $\\Gamma$ 交於 $(1, 0)$、$(5, 4)$ 兩點，且點 $(2, 2)$ 在 $\\Gamma$ 上。則 $g(x) - f(x)$ 的最大值為 $\\dfrac{⑯\\text{-}1}{⑯\\text{-}2}$。（化為最簡分數）",
+    "question": "16. 坐標平面上，$L$ 為一次函數 $y = f(x)$ 的圖形，$\\Gamma$ 為二次函數 $y = g(x)$ 的圖形。已知 $L$ 與 $\\Gamma$ 交於 $(1, 0)$、$(5, 4)$ 兩點，且點 $(2, 2)$ 在 $\\Gamma$ 上。則 $g(x) - f(x)$ 的最大值為 $\\dfrac{\\boxed{16\\text{-}1}}{\\boxed{16\\text{-}2}}$。（化為最簡分數）",
     "blanks": [
       "4",
       "3"
@@ -223878,7 +223878,7 @@
     "subject": "數學B",
     "type": "fill",
     "points": 5,
-    "question": "17. 利用單點透視法將坐標空間的點繪製在畫布的坐標平面上。已知（一）空間中與 $y$ 軸平行的直線，在畫布上的消失點為 $(0, 15)$；（二）空間中與 $z$ 軸平行的直線，在畫布上都與 $y$ 軸平行。若點 $(0, 0, 0)$、$(3, 4, 0)$、$(3, 0, 3)$ 繪在畫布上分別為 $(0, 0)$、$\\left(\\dfrac{13}{5}, 2\\right)$、$(3, 3)$，則點 $(3, 4, 3)$ 繪在畫布上的 $y$ 坐標為 $\\dfrac{⑰\\text{-}1\\ ⑰\\text{-}2}{⑰\\text{-}3}$。（化為最簡分數）（註：右圖為三點 $(3, 4, 0)$、$(3, 0, 3)$、$(3, 4, 3)$ 於坐標空間的位置關係）",
+    "question": "17. 利用單點透視法將坐標空間的點繪製在畫布的坐標平面上。已知（一）空間中與 $y$ 軸平行的直線，在畫布上的消失點為 $(0, 15)$；（二）空間中與 $z$ 軸平行的直線，在畫布上都與 $y$ 軸平行。若點 $(0, 0, 0)$、$(3, 4, 0)$、$(3, 0, 3)$ 繪在畫布上分別為 $(0, 0)$、$\\left(\\dfrac{13}{5}, 2\\right)$、$(3, 3)$，則點 $(3, 4, 3)$ 繪在畫布上的 $y$ 坐標為 $\\dfrac{\\boxed{17\\text{-}1}\\ \\boxed{17\\text{-}2}}{\\boxed{17\\text{-}3}}$。（化為最簡分數）（註：右圖為三點 $(3, 4, 0)$、$(3, 0, 3)$、$(3, 4, 3)$ 於坐標空間的位置關係）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-gsat-mathB-17.png\" alt=\"長方體上的點 (3,0,3)、(3,4,3)、(3,4,0)\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "blanks": [
       "2",
@@ -224119,7 +224119,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "9. 某甲到菜市場買蓮霧、草莓與葡萄共三種水果，每斤的價格依序為 110、190 與 160 元。已知某甲共買了 11 斤半的水果，共花費 1945 元，且草莓比葡萄多買了 2 斤。設蓮霧、草莓與葡萄依序分別買了 $x$、$y$ 與 $z$ 斤，將以上訊息寫成三元一次聯立方程式，再利用高斯消去法化簡得到增廣矩陣 $\\left[\\begin{array}{ccc|c} 1 & 1 & 1 & \\frac{23}{2} \\\\ 0 & 8 & a & 68 \\\\ 0 & 0 & 1 & b \\end{array}\\right]$，則 $a =$ ⑨-1，$b =$ ⑨-2。",
+    "question": "9. 某甲到菜市場買蓮霧、草莓與葡萄共三種水果，每斤的價格依序為 110、190 與 160 元。已知某甲共買了 11 斤半的水果，共花費 1945 元，且草莓比葡萄多買了 2 斤。設蓮霧、草莓與葡萄依序分別買了 $x$、$y$ 與 $z$ 斤，將以上訊息寫成三元一次聯立方程式，再利用高斯消去法化簡得到增廣矩陣 $\\left[\\begin{array}{ccc|c} 1 & 1 & 1 & \\frac{23}{2} \\\\ 0 & 8 & a & 68 \\\\ 0 & 0 & 1 & b \\end{array}\\right]$，則 $a =$ $\\boxed{9\\text{-}1}$，$b =$ $\\boxed{9\\text{-}2}$。",
     "blanks": [
       "5",
       "4"
@@ -224137,7 +224137,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "10. 坐標平面上，一圓 $C$ 的圓心在 $x$ 軸上，且圓 $C$ 與兩直線 $L_1: y = \\dfrac43x$、$L_2: y = -\\dfrac34x$ 皆不相交。設圓 $C$ 上的點到 $L_1$ 之最短距離為 $d_1$，圓 $C$ 上的點到 $L_2$ 之最短距離為 $d_2$。若 $d_1$ 是 $d_2$ 的三倍，則過原點 $(0, 0)$ 且與圓 $C$ 相切的直線，其斜率為 $\\dfrac{⑩\\text{-}1\\sqrt{⑩\\text{-}2}}{⑩\\text{-}3}$。（化為最簡根式）",
+    "question": "10. 坐標平面上，一圓 $C$ 的圓心在 $x$ 軸上，且圓 $C$ 與兩直線 $L_1: y = \\dfrac43x$、$L_2: y = -\\dfrac34x$ 皆不相交。設圓 $C$ 上的點到 $L_1$ 之最短距離為 $d_1$，圓 $C$ 上的點到 $L_2$ 之最短距離為 $d_2$。若 $d_1$ 是 $d_2$ 的三倍，則過原點 $(0, 0)$ 且與圓 $C$ 相切的直線，其斜率為 $\\dfrac{\\boxed{10\\text{-}1}\\sqrt{\\boxed{10\\text{-}2}}}{\\boxed{10\\text{-}3}}$。（化為最簡根式）",
     "blanks": [
       "±",
       "3",
@@ -224170,7 +224170,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "11. 某甲參加一遊戲，其規則如下：在第一階段連續投擲一公正骰子五次，設隨機變數 $X$ 為出現點數大於 4 點的次數，若 $X \\ge 3$ 才可進入第二階段，否則就淘汰。第二階段仍然連續投擲一公正骰子五次，設隨機變數 $Y$ 為出現偶數點數的次數，若 $Y = X - 1$ 才可獲獎，否則就淘汰。則在某甲獲獎的條件下，$X = 3$ 的機率為 $\\dfrac{⑪\\text{-}1\\ ⑪\\text{-}2}{⑪\\text{-}3\\ ⑪\\text{-}4\\ ⑪\\text{-}5}$。（化為最簡分數）",
+    "question": "11. 某甲參加一遊戲，其規則如下：在第一階段連續投擲一公正骰子五次，設隨機變數 $X$ 為出現點數大於 4 點的次數，若 $X \\ge 3$ 才可進入第二階段，否則就淘汰。第二階段仍然連續投擲一公正骰子五次，設隨機變數 $Y$ 為出現偶數點數的次數，若 $Y = X - 1$ 才可獲獎，否則就淘汰。則在某甲獲獎的條件下，$X = 3$ 的機率為 $\\dfrac{\\boxed{11\\text{-}1}\\ \\boxed{11\\text{-}2}}{\\boxed{11\\text{-}3}\\ \\boxed{11\\text{-}4}\\ \\boxed{11\\text{-}5}}$。（化為最簡分數）",
     "blanks": [
       "8",
       "0",
@@ -224247,7 +224247,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 2,
-    "question": "【第 15-17 題為題組】考慮坐標空間中兩平面 $E_1: x + y + 2z = 2$、$E_2: 2x - y + z = 1$，並設其交線為 $L$。根據上述，試回答下列問題。\n15. 點 $(1, 0, 0)$ 到 $E_1$ 的距離為 $\\dfrac{\\sqrt{⑮\\text{-}1}}{⑮\\text{-}2}$。（化為最簡根式）（選填題，2 分）",
+    "question": "【第 15-17 題為題組】考慮坐標空間中兩平面 $E_1: x + y + 2z = 2$、$E_2: 2x - y + z = 1$，並設其交線為 $L$。根據上述，試回答下列問題。\n15. 點 $(1, 0, 0)$ 到 $E_1$ 的距離為 $\\dfrac{\\sqrt{\\boxed{15\\text{-}1}}}{\\boxed{15\\text{-}2}}$。（化為最簡根式）（選填題，2 分）",
     "blanks": [
       "6",
       "6"
@@ -224468,7 +224468,7 @@
     "subject": "數學乙",
     "type": "fill",
     "points": 6,
-    "question": "10. 設二階實數方陣 $I = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$、$A = \\begin{bmatrix} a & 1 \\\\ 0 & 1 \\end{bmatrix}$。已知 $A^2 + 2A = 3I$，則 $a =$ ⑩-1 ⑩-2。",
+    "question": "10. 設二階實數方陣 $I = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$、$A = \\begin{bmatrix} a & 1 \\\\ 0 & 1 \\end{bmatrix}$。已知 $A^2 + 2A = 3I$，則 $a =$ $\\boxed{10\\text{-}1}$ $\\boxed{10\\text{-}2}$。",
     "blanks": [
       "-",
       "3"
@@ -224496,7 +224496,7 @@
     "subject": "數學乙",
     "type": "fill",
     "points": 6,
-    "question": "11. 坐標平面上有四邊形 $\\Gamma$，其四個頂點分別為 $(6, 1)$、$(5, 5)$、$(2, 7)$ 和 $(-1, 8)$。若點 $P(x, y)$ 在 $\\Gamma$ 的內部（含邊界），則 $x + 4y$ 的最大值為 ⑪-1 ⑪-2。",
+    "question": "11. 坐標平面上有四邊形 $\\Gamma$，其四個頂點分別為 $(6, 1)$、$(5, 5)$、$(2, 7)$ 和 $(-1, 8)$。若點 $P(x, y)$ 在 $\\Gamma$ 的內部（含邊界），則 $x + 4y$ 的最大值為 $\\boxed{11\\text{-}1}$ $\\boxed{11\\text{-}2}$。",
     "blanks": [
       "3",
       "1"
@@ -224514,7 +224514,7 @@
     "subject": "數學乙",
     "type": "fill",
     "points": 6,
-    "question": "12. 箱中有編號分別為 1, 2, 3, …, 10 的卡片各一張，共 10 張卡片。從箱子中一次取出 6 張卡片，此 6 張卡片編號的中位數恰為 5 的組合共有 ⑫-1 ⑫-2 種。",
+    "question": "12. 箱中有編號分別為 1, 2, 3, …, 10 的卡片各一張，共 10 張卡片。從箱子中一次取出 6 張卡片，此 6 張卡片編號的中位數恰為 5 的組合共有 $\\boxed{12\\text{-}1}$ $\\boxed{12\\text{-}2}$ 種。",
     "blanks": [
       "2",
       "1"
@@ -224800,7 +224800,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "9. 令 $A$ 為以原點為中心逆時針旋轉 $\\theta$ 角的旋轉矩陣，且令 $B$ 為以 $x$ 軸為鏡射軸（對稱軸）的鏡射矩陣。令 $A = \\begin{bmatrix} a_1 & a_2 \\\\ a_3 & a_4 \\end{bmatrix}$、$BA = \\begin{bmatrix} c_1 & c_2 \\\\ c_3 & c_4 \\end{bmatrix}$。已知 $a_1 + a_2 + a_3 + a_4 = 2(c_1 + c_2 + c_3 + c_4)$，則 $\\tan\\theta = \\dfrac{⑨\\text{-}1\\ ⑨\\text{-}2}{⑨\\text{-}3}$。（化為最簡分數）",
+    "question": "9. 令 $A$ 為以原點為中心逆時針旋轉 $\\theta$ 角的旋轉矩陣，且令 $B$ 為以 $x$ 軸為鏡射軸（對稱軸）的鏡射矩陣。令 $A = \\begin{bmatrix} a_1 & a_2 \\\\ a_3 & a_4 \\end{bmatrix}$、$BA = \\begin{bmatrix} c_1 & c_2 \\\\ c_3 & c_4 \\end{bmatrix}$。已知 $a_1 + a_2 + a_3 + a_4 = 2(c_1 + c_2 + c_3 + c_4)$，則 $\\tan\\theta = \\dfrac{\\boxed{9\\text{-}1}\\ \\boxed{9\\text{-}2}}{\\boxed{9\\text{-}3}}$。（化為最簡分數）",
     "blanks": [
       "-",
       "1",
@@ -224833,7 +224833,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "10. 坐標空間中一平面與平面 $x = 0$、平面 $z = 0$ 分別交於直線 $L_1$、$L_2$。已知 $L_1$、$L_2$ 互相平行，且 $L_1$ 通過點 $(0, 2, -11)$、$L_2$ 通過點 $(8, 21, 0)$，則 $L_1$、$L_2$ 的距離為 $\\sqrt{⑩\\text{-}1\\ ⑩\\text{-}2\\ ⑩\\text{-}3}$。（化為最簡根式）",
+    "question": "10. 坐標空間中一平面與平面 $x = 0$、平面 $z = 0$ 分別交於直線 $L_1$、$L_2$。已知 $L_1$、$L_2$ 互相平行，且 $L_1$ 通過點 $(0, 2, -11)$、$L_2$ 通過點 $(8, 21, 0)$，則 $L_1$、$L_2$ 的距離為 $\\sqrt{\\boxed{10\\text{-}1}\\ \\boxed{10\\text{-}2}\\ \\boxed{10\\text{-}3}}$。（化為最簡根式）",
     "blanks": [
       "1",
       "8",
@@ -224853,7 +224853,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "11. 坐標平面上有一平行四邊形 $\\Gamma$，其中兩邊所在的直線與 $5x - y = 0$ 平行、另兩邊所在的直線與 $3x - 2y = 0$ 垂直。令 $\\Gamma$ 的兩對角線交點為 $Q$。已知 $\\Gamma$ 有一頂點 $P$，滿足 $\\overrightarrow{PQ} = (10, -1)$，則 $\\Gamma$ 的面積為 ⑪-1 ⑪-2 ⑪-3。",
+    "question": "11. 坐標平面上有一平行四邊形 $\\Gamma$，其中兩邊所在的直線與 $5x - y = 0$ 平行、另兩邊所在的直線與 $3x - 2y = 0$ 垂直。令 $\\Gamma$ 的兩對角線交點為 $Q$。已知 $\\Gamma$ 有一頂點 $P$，滿足 $\\overrightarrow{PQ} = (10, -1)$，則 $\\Gamma$ 的面積為 $\\boxed{11\\text{-}1}$ $\\boxed{11\\text{-}2}$ $\\boxed{11\\text{-}3}$。",
     "blanks": [
       "2",
       "0",
@@ -225152,7 +225152,7 @@
     "subject": "數學乙",
     "type": "fill",
     "points": 6,
-    "question": "10. 設 $i = \\sqrt{-1}$。已知複數 $\\dfrac{1 - 7i}{-1 + i} = a + bi$，其中 $a$、$b$ 為實數。則 $a =$ ⑩-1 ⑩-2，$b =$ ⑩-3。",
+    "question": "10. 設 $i = \\sqrt{-1}$。已知複數 $\\dfrac{1 - 7i}{-1 + i} = a + bi$，其中 $a$、$b$ 為實數。則 $a =$ $\\boxed{10\\text{-}1}$ $\\boxed{10\\text{-}2}$，$b =$ $\\boxed{10\\text{-}3}$。",
     "blanks": [
       "-",
       "4",
@@ -225185,7 +225185,7 @@
     "subject": "數學乙",
     "type": "fill",
     "points": 6,
-    "question": "11. 某洗衣機的行程必須從一、二、三、四、五共 5 種不同衣料擇一，搭配甲、乙、丙、丁共 4 種不同模式擇一，另有 A、B、C 共 3 種附加功能，每種附加功能可以自由選擇是否開啟，但是「第一種衣料」不可以與附加功能「A」同時使用。例如「第二種衣料」搭配「甲模式」，且同時開啟「A」、「B」兩種附加功能為一個可以的行程；但「第一種衣料」搭配「甲模式」，且同時開啟「A」、「B」兩種附加功能為一個不可以的行程。根據上述，此洗衣機共有 ⑪-1 ⑪-2 ⑪-3 個可以的行程。",
+    "question": "11. 某洗衣機的行程必須從一、二、三、四、五共 5 種不同衣料擇一，搭配甲、乙、丙、丁共 4 種不同模式擇一，另有 A、B、C 共 3 種附加功能，每種附加功能可以自由選擇是否開啟，但是「第一種衣料」不可以與附加功能「A」同時使用。例如「第二種衣料」搭配「甲模式」，且同時開啟「A」、「B」兩種附加功能為一個可以的行程；但「第一種衣料」搭配「甲模式」，且同時開啟「A」、「B」兩種附加功能為一個不可以的行程。根據上述，此洗衣機共有 $\\boxed{11\\text{-}1}$ $\\boxed{11\\text{-}2}$ $\\boxed{11\\text{-}3}$ 個可以的行程。",
     "blanks": [
       "1",
       "4",
@@ -225205,7 +225205,7 @@
     "subject": "數學乙",
     "type": "fill",
     "points": 6,
-    "question": "12. 平面上有不共線的三點 $A$、$B$、$C$，已知向量 $\\overrightarrow{AB}$ 與 $\\overrightarrow{AC}$ 的內積為 16，$\\overrightarrow{CB}$ 與 $\\overrightarrow{AC}$ 的內積為 3，則 $\\overline{AC} = \\sqrt{⑫\\text{-}1\\ ⑫\\text{-}2}$。（化為最簡根式）",
+    "question": "12. 平面上有不共線的三點 $A$、$B$、$C$，已知向量 $\\overrightarrow{AB}$ 與 $\\overrightarrow{AC}$ 的內積為 16，$\\overrightarrow{CB}$ 與 $\\overrightarrow{AC}$ 的內積為 3，則 $\\overline{AC} = \\sqrt{\\boxed{12\\text{-}1}\\ \\boxed{12\\text{-}2}}$。（化為最簡根式）",
     "blanks": [
       "1",
       "3"
@@ -225487,7 +225487,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "9. 設 $a, b, c, d$ 為實數。已知兩聯立方程組 $\\begin{cases} ax + by = 2 \\\\ cx + dy = 1 \\end{cases}$、$\\begin{cases} ax + by = -1 \\\\ cx + dy = -1 \\end{cases}$ 的增廣矩陣經過相同的列運算後，分別得到 $\\left[\\begin{array}{cc|c} 1 & -1 & 3 \\\\ 0 & 1 & 2 \\end{array}\\right]$、$\\left[\\begin{array}{cc|c} 1 & -1 & 2 \\\\ 0 & 1 & -1 \\end{array}\\right]$，則聯立方程組 $\\begin{cases} ax + by = 0 \\\\ cx + dy = 1 \\end{cases}$ 的解為 $x =$ ⑨-1 ⑨-2，$y =$ ⑨-3。",
+    "question": "9. 設 $a, b, c, d$ 為實數。已知兩聯立方程組 $\\begin{cases} ax + by = 2 \\\\ cx + dy = 1 \\end{cases}$、$\\begin{cases} ax + by = -1 \\\\ cx + dy = -1 \\end{cases}$ 的增廣矩陣經過相同的列運算後，分別得到 $\\left[\\begin{array}{cc|c} 1 & -1 & 3 \\\\ 0 & 1 & 2 \\end{array}\\right]$、$\\left[\\begin{array}{cc|c} 1 & -1 & 2 \\\\ 0 & 1 & -1 \\end{array}\\right]$，則聯立方程組 $\\begin{cases} ax + by = 0 \\\\ cx + dy = 1 \\end{cases}$ 的解為 $x =$ $\\boxed{9\\text{-}1}$ $\\boxed{9\\text{-}2}$，$y =$ $\\boxed{9\\text{-}3}$。",
     "blanks": [
       "-",
       "7",
@@ -225520,7 +225520,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "10. 坐標平面上，設 $\\Gamma$ 為以原點為圓心的圓，$P$ 為 $\\Gamma$ 與 $x$ 軸的其中一個交點。已知通過 $P$ 點且斜率為 $\\dfrac12$ 的直線交 $\\Gamma$ 於另一點 $Q$，且 $\\overline{PQ} = 1$，則 $\\Gamma$ 的半徑為 $\\dfrac{\\sqrt{⑩\\text{-}1}}{⑩\\text{-}2}$。（化為最簡根式）",
+    "question": "10. 坐標平面上，設 $\\Gamma$ 為以原點為圓心的圓，$P$ 為 $\\Gamma$ 與 $x$ 軸的其中一個交點。已知通過 $P$ 點且斜率為 $\\dfrac12$ 的直線交 $\\Gamma$ 於另一點 $Q$，且 $\\overline{PQ} = 1$，則 $\\Gamma$ 的半徑為 $\\dfrac{\\sqrt{\\boxed{10\\text{-}1}}}{\\boxed{10\\text{-}2}}$。（化為最簡根式）",
     "blanks": [
       "5",
       "4"
@@ -225538,7 +225538,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "11. 設實數 $a_1, a_2, \\dots, a_9$ 是公差為 2 的等差數列，其中 $a_1 \\ne 0$ 且 $a_3 > 0$。若 $\\log_2a_3, \\log_2b, \\log_2a_9$ 三數依序也成等差數列，其中 $b$ 為 $a_4, a_5, a_6, a_7, a_8$ 其中一數，則 $a_9 = \\dfrac{⑪\\text{-}1\\ ⑪\\text{-}2}{⑪\\text{-}3}$。（化為最簡分數）",
+    "question": "11. 設實數 $a_1, a_2, \\dots, a_9$ 是公差為 2 的等差數列，其中 $a_1 \\ne 0$ 且 $a_3 > 0$。若 $\\log_2a_3, \\log_2b, \\log_2a_9$ 三數依序也成等差數列，其中 $b$ 為 $a_4, a_5, a_6, a_7, a_8$ 其中一數，則 $a_9 = \\dfrac{\\boxed{11\\text{-}1}\\ \\boxed{11\\text{-}2}}{\\boxed{11\\text{-}3}}$。（化為最簡分數）",
     "blanks": [
       "2",
       "5",
@@ -225818,7 +225818,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "9. 已知平面上直角 $\\triangle ABC$ 的三邊長 $\\overline{AB} = \\sqrt7$、$\\overline{AC} = \\sqrt3$、$\\overline{BC} = 2$。若分別以 $\\overline{AB}$ 與 $\\overline{AC}$ 為底邊在 $\\triangle ABC$ 的外部作頂角等於 $120^\\circ$ 的等腰三角形 $\\triangle MAB$ 與 $\\triangle NAC$，則 $\\overline{MN}^2 = \\dfrac{⑨\\text{-}1\\ ⑨\\text{-}2}{⑨\\text{-}3}$。（化為最簡分數）",
+    "question": "9. 已知平面上直角 $\\triangle ABC$ 的三邊長 $\\overline{AB} = \\sqrt7$、$\\overline{AC} = \\sqrt3$、$\\overline{BC} = 2$。若分別以 $\\overline{AB}$ 與 $\\overline{AC}$ 為底邊在 $\\triangle ABC$ 的外部作頂角等於 $120^\\circ$ 的等腰三角形 $\\triangle MAB$ 與 $\\triangle NAC$，則 $\\overline{MN}^2 = \\dfrac{\\boxed{9\\text{-}1}\\ \\boxed{9\\text{-}2}}{\\boxed{9\\text{-}3}}$。（化為最簡分數）",
     "blanks": [
       "1",
       "3",
@@ -225838,7 +225838,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "10. 坐標空間中有方向向量為 $(1, -2, 2)$ 的直線 $L$、平面 $E_1: 2x + 3y + 6z = 10$ 與平面 $E_2: 2x + 3y + 6z = -4$。則 $L$ 被 $E_1$、$E_2$ 所截線段的長度為 $\\dfrac{⑩\\text{-}1\\ ⑩\\text{-}2}{⑩\\text{-}3}$。（化為最簡分數）",
+    "question": "10. 坐標空間中有方向向量為 $(1, -2, 2)$ 的直線 $L$、平面 $E_1: 2x + 3y + 6z = 10$ 與平面 $E_2: 2x + 3y + 6z = -4$。則 $L$ 被 $E_1$、$E_2$ 所截線段的長度為 $\\dfrac{\\boxed{10\\text{-}1}\\ \\boxed{10\\text{-}2}}{\\boxed{10\\text{-}3}}$。（化為最簡分數）",
     "blanks": [
       "2",
       "1",
@@ -225858,7 +225858,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "11. 百貨公司舉辦父親節抽牌送獎品活動，規則如下：主辦單位準備編號 1、2、…、9 的牌卡十張，其中編號 8 的牌卡有兩張，其他編號的牌卡均只有一張。從這十張牌隨機抽出四張，且抽出不放回，依抽出順序由左至右排列成一個四位數。若排成的四位數滿足下列任一個條件，就可獲得獎品：(1) 此四位數大於 6400；(2) 此四位數含有兩個數字 8。例如：若抽出四張牌編號依序為 5、8、2、8，則此四位數為 5828，可獲得獎品。依上述規則，共有 ⑪-1 ⑪-2 ⑪-3 ⑪-4 個抽出排成的四位數可獲得獎品。",
+    "question": "11. 百貨公司舉辦父親節抽牌送獎品活動，規則如下：主辦單位準備編號 1、2、…、9 的牌卡十張，其中編號 8 的牌卡有兩張，其他編號的牌卡均只有一張。從這十張牌隨機抽出四張，且抽出不放回，依抽出順序由左至右排列成一個四位數。若排成的四位數滿足下列任一個條件，就可獲得獎品：(1) 此四位數大於 6400；(2) 此四位數含有兩個數字 8。例如：若抽出四張牌編號依序為 5、8、2、8，則此四位數為 5828，可獲得獎品。依上述規則，共有 $\\boxed{11\\text{-}1}$ $\\boxed{11\\text{-}2}$ $\\boxed{11\\text{-}3}$ $\\boxed{11\\text{-}4}$ 個抽出排成的四位數可獲得獎品。",
     "blanks": [
       "1",
       "5",
@@ -225931,7 +225931,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 2,
-    "question": "【第 15-17 題為題組】坐標平面上，設 $\\Gamma$ 為中心在原點且長軸落在 $y$ 軸上的橢圓。已知對原點逆時針旋轉 $\\theta$ 角（其中 $0 < \\theta < \\pi$）的線性變換將 $\\Gamma$ 變換到新橢圓 $\\Gamma': 40x^2 + 4\\sqrt5xy + 41y^2 = 180$，點 $\\left(-\\dfrac53, \\dfrac{2\\sqrt5}{3}\\right)$ 為 $\\Gamma'$ 上離原點最遠的兩點之一。根據上述，試回答下列問題。\n15. 橢圓 $\\Gamma'$ 的長軸長為 $⑮\\text{-}1\\sqrt{⑮\\text{-}2}$。（化為最簡根式）（選填題，2 分）",
+    "question": "【第 15-17 題為題組】坐標平面上，設 $\\Gamma$ 為中心在原點且長軸落在 $y$ 軸上的橢圓。已知對原點逆時針旋轉 $\\theta$ 角（其中 $0 < \\theta < \\pi$）的線性變換將 $\\Gamma$ 變換到新橢圓 $\\Gamma': 40x^2 + 4\\sqrt5xy + 41y^2 = 180$，點 $\\left(-\\dfrac53, \\dfrac{2\\sqrt5}{3}\\right)$ 為 $\\Gamma'$ 上離原點最遠的兩點之一。根據上述，試回答下列問題。\n15. 橢圓 $\\Gamma'$ 的長軸長為 $\\boxed{15\\text{-}1}\\sqrt{\\boxed{15\\text{-}2}}$。（化為最簡根式）（選填題，2 分）",
     "blanks": [
       "2",
       "5"
@@ -226143,7 +226143,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "9. 大吉百貨春節期間準備許多紅包讓顧客抽籤得紅包，並宣稱活動會一直持續到送出所有的紅包。抽籤的籤筒內有 5 支籤、其中只有 1 支籤有標示「大吉」，且每支籤被抽中的機會均等。每位顧客從籤筒中抽取一支籤記錄後，將籤放回籤筒再抽下一回，最多抽取 3 回。當抽取過程中出現連續兩回抽中「大吉」，則該顧客停止抽籤並得到紅包。我們可將每位顧客抽籤是否得到紅包視為一次伯努力試驗。設整個活動第一個得到紅包的顧客是第 $X$ 位抽籤的顧客，並以 $E(X)$ 表示隨機變數 $X$ 的期望值，則 $E(X) =$ ⑨-1 ⑨-2。（四捨五入到整數位）",
+    "question": "9. 大吉百貨春節期間準備許多紅包讓顧客抽籤得紅包，並宣稱活動會一直持續到送出所有的紅包。抽籤的籤筒內有 5 支籤、其中只有 1 支籤有標示「大吉」，且每支籤被抽中的機會均等。每位顧客從籤筒中抽取一支籤記錄後，將籤放回籤筒再抽下一回，最多抽取 3 回。當抽取過程中出現連續兩回抽中「大吉」，則該顧客停止抽籤並得到紅包。我們可將每位顧客抽籤是否得到紅包視為一次伯努力試驗。設整個活動第一個得到紅包的顧客是第 $X$ 位抽籤的顧客，並以 $E(X)$ 表示隨機變數 $X$ 的期望值，則 $E(X) =$ $\\boxed{9\\text{-}1}$ $\\boxed{9\\text{-}2}$。（四捨五入到整數位）",
     "blanks": [
       "1",
       "4"
@@ -226161,7 +226161,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "10. 老師要求班上學藝安排在下週一、二、三、四這 4 天，發完國、英、數、社、自共 5 張複習卷，每天至少發其中一科的卷子給同學帶回家練習，隔天繳交。由於週二有國、英兩門課，國文老師要求國文的卷子一定要在週一發出以便檢討；而英文老師因為當天另有指派作業，所以要求英文的卷子不要在週二發出。依此要求，學藝共有 ⑩-1 ⑩-2 種安排方式。",
+    "question": "10. 老師要求班上學藝安排在下週一、二、三、四這 4 天，發完國、英、數、社、自共 5 張複習卷，每天至少發其中一科的卷子給同學帶回家練習，隔天繳交。由於週二有國、英兩門課，國文老師要求國文的卷子一定要在週一發出以便檢討；而英文老師因為當天另有指派作業，所以要求英文的卷子不要在週二發出。依此要求，學藝共有 $\\boxed{10\\text{-}1}$ $\\boxed{10\\text{-}2}$ 種安排方式。",
     "blanks": [
       "4",
       "2"
@@ -226179,7 +226179,7 @@
     "subject": "數學甲",
     "type": "fill",
     "points": 6,
-    "question": "11. 在複數平面上，複數 $z$ 在第一象限且滿足 $|z| = 1$ 以及 $\\left|\\dfrac{-3 + 4i}{5} - z^3\\right| = \\left|\\dfrac{-3 + 4i}{5} - z\\right|$，其中 $i = \\sqrt{-1}$。若 $z$ 的實部為 $a$、虛部為 $b$，則 $a = \\dfrac{\\sqrt{⑪\\text{-}1}}{⑪\\text{-}2}$、$b = \\dfrac{⑪\\text{-}3\\sqrt{⑪\\text{-}4}}{⑪\\text{-}5}$。（化為最簡根式）",
+    "question": "11. 在複數平面上，複數 $z$ 在第一象限且滿足 $|z| = 1$ 以及 $\\left|\\dfrac{-3 + 4i}{5} - z^3\\right| = \\left|\\dfrac{-3 + 4i}{5} - z\\right|$，其中 $i = \\sqrt{-1}$。若 $z$ 的實部為 $a$、虛部為 $b$，則 $a = \\dfrac{\\sqrt{\\boxed{11\\text{-}1}}}{\\boxed{11\\text{-}2}}$、$b = \\dfrac{\\boxed{11\\text{-}3}\\sqrt{\\boxed{11\\text{-}4}}}{\\boxed{11\\text{-}5}}$。（化為最簡根式）",
     "blanks": [
       "5",
       "5",
