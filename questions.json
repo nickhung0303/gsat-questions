@@ -361458,5 +361458,462 @@
     ],
     "explanation": "匹配後主線上沒有反射，z = −ℓ 處電壓就是入射電壓 $V_i$。\n段內負載反射係數 $\\Gamma_L = \\frac{R_L - Z_1}{R_L + Z_1}$，$V^- = \\Gamma_LV^+$。\nz = −λ/4：$V(-\\ell) = V^+e^{j\\pi/2} + V^-e^{-j\\pi/2} = jV^+(1 - \\Gamma_L) = V_i$ ⇒ $V^+ = \\frac{V_i}{j(1 - \\Gamma_L)} = -jV_i\\frac{R_L + Z_1}{2Z_1}$。\n代 $Z_1 = \\sqrt{Z_0R_L}$：$\\frac{R_L}{Z_1} = \\sqrt{\\frac{R_L}{Z_0}}$。\n檢查功率：$\\frac{|V(0)|^2}{2R_L} = \\frac{V_i^2}{2Z_0}$，入射功率全部送到負載 ✓。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nsysuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電磁學（中山）",
+    "id": "96-grad-nsysuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. (20pts) A charge Q (C) distributes uniformly in a ball of radius 1 m in air. Find\n(a) the distribution of the electric field intensity $\\vec E$. (10pts)\n(b) the electric potential at a distance r = 1/2 m from the center, assuming zero potential at infinity. (5pts)\n(c) the work required to assemble such a charge distribution. (5pts)",
+    "blanks": [
+      "(a) r ≤ 1 m：$\\vec E = \\mathbf a_r\\dfrac{Qr}{4\\pi\\varepsilon_0}$；r ≥ 1 m：$\\vec E = \\mathbf a_r\\dfrac{Q}{4\\pi\\varepsilon_0r^2}$；(b) $V\\left(\\tfrac12\\right) = \\dfrac{11Q}{32\\pi\\varepsilon_0}$ V；(c) $W = \\dfrac{3Q^2}{20\\pi\\varepsilon_0}$ J"
+    ],
+    "explanation": "(a) 高斯定律，球內包圍電荷 $Q\\frac{r^3}{R^3}$（R = 1 m）。\n(b) $V(r) = \\frac{Q}{4\\pi\\varepsilon_0R} + \\int_r^R\\frac{Qr'}{4\\pi\\varepsilon_0R^3}dr' = \\frac{Q}{8\\pi\\varepsilon_0R}\\left(3 - \\frac{r^2}{R^2}\\right)$，代 r = 1/2：$\\frac{Q}{8\\pi\\varepsilon_0}\\cdot\\frac{11}{4}$。\n(c) $W = \\frac{\\varepsilon_0}2\\int E^2dv$：球內 $\\frac{Q^2}{40\\pi\\varepsilon_0R}$、球外 $\\frac{Q^2}{8\\pi\\varepsilon_0R}$，合計 $\\frac{3Q^2}{20\\pi\\varepsilon_0R}$（也可用 $\\frac12\\int\\rho V\\,dv$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電磁學（中山）",
+    "id": "96-grad-nsysuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. (20pts) Maxwell generalized the Ampere's law.\n(a) Write the differential form of the time-varying generalized Ampere's law. (5pts)\n(b) Derive the dimension of the displacement current density term. (5pts)\n(c) If the displacement current vanishes, derive Kirchhoff's current law. (5pts)\n(d) Copper has a conductivity of 5.8×10⁷ S/m and permittivity of 10⁻⁹/(36π) F/m. If the frequency is 900 MHz, what is the amplitude ratio between the displacement current and conduction current?",
+    "blanks": [
+      "(a) $\\nabla\\times\\vec H = \\vec J + \\dfrac{\\partial\\vec D}{\\partial t}$；(b) $\\dfrac{\\partial\\vec D}{\\partial t}$ 的單位 $\\dfrac{\\text{C/m}^2}{\\text{s}} = \\text{A/m}^2$，與電流密度相同；(c) 取散度：$\\nabla\\cdot(\\nabla\\times\\vec H) = 0 = \\nabla\\cdot\\vec J$，積分得 $\\oint_S\\vec J\\cdot d\\vec s = 0$，流入節點（閉曲面）的電流總和為零 ⇒ $\\sum I = 0$；(d) $\\dfrac{\\omega\\varepsilon}{\\sigma} = \\dfrac{2\\pi\\times9\\times10^8\\times10^{-9}/36\\pi}{5.8\\times10^7} \\approx 8.6\\times10^{-10}$"
+    ],
+    "explanation": "(b) D = εE：(F/m)(V/m) = C/m²；除以時間 s 得 A/m²。\n(c) 一般情形下 $\\nabla\\cdot\\vec J = -\\partial\\rho/\\partial t$（電荷守恆）；忽略位移電流即忽略電荷累積，電路節點滿足 KCL。\n(d) 時諧場傳導電流 σE、位移電流 jωεE，比值 ωε/σ = 0.05/5.8×10⁷。銅在微波頻段仍然是極好的導體，位移電流可忽略。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電磁學（中山）",
+    "id": "96-grad-nsysuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. (20pts) Electric field intensity $\\vec E = \\vec a_xE_0e^{-j(\\beta_xx + \\beta_yy)}$ V/m of 900 MHz exists in free space.\n(a) Find $\\beta_x$ and $\\beta_y$ (including dimension). (10pts)\n(b) Calculate the corresponding magnetic field intensity $\\vec H$. (5pts)\n(c) If an infinite perfect conductor lies on the xz plane, find the reflected field, $\\vec E_r$. (5pts)",
+    "blanks": [
+      "(a) $\\beta_x = 0$，$\\beta_y = k_0 = 6\\pi \\approx 18.85$ rad/m；(b) $\\vec H = -\\vec a_z\\dfrac{E_0}{120\\pi}e^{-j6\\pi y}$ A/m；(c) $\\vec E_r = -\\vec a_xE_0e^{j6\\pi y}$ V/m（往 −y 傳播）"
+    ],
+    "explanation": "(a) 無源自由空間 $\\nabla\\cdot\\vec E = 0$：$\\frac{\\partial E_x}{\\partial x} = -j\\beta_xE_x = 0$ ⇒ $\\beta_x = 0$（E 必須垂直於傳播方向）；又 $\\beta_x^2 + \\beta_y^2 = k_0^2$，$k_0 = \\frac{2\\pi\\times9\\times10^8}{3\\times10^8} = 6\\pi$ rad/m。\n(b) $\\vec H = \\frac{1}{\\eta_0}\\vec a_k\\times\\vec E = \\frac{1}{\\eta_0}\\vec a_y\\times\\vec a_xE_0e^{-j6\\pi y}$，$\\vec a_y\\times\\vec a_x = -\\vec a_z$。\n(c) 導體面 y = 0 處切向 E 必須為零 ⇒ 反射波振幅 −E₀、傳播方向反向。合成為駐波 $-j2E_0\\sin(6\\pi y)\\vec a_x$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電磁學（中山）",
+    "id": "96-grad-nsysuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. (20pts) A lossless transmission line of characteristic impedance 50 Ω is terminated with a load $Z_L$ = (50 − j100) Ω. A 100-MHz TEM wave of amplitude 1 V travels at a speed of c/2 toward the load, where c is the speed of light in free space. Determine\n(a) the amplitude of the current at the load. (5pts)\n(b) the position of voltage minimum before the load. (5pts)\n(c) the reflection coefficient and the input impedance at the voltage minimum. (10pts)",
+    "blanks": [
+      "(a) $|I_L| = \\dfrac{\\sqrt2}{100} \\approx 14.1$ mA；(b) 距負載 $d_{min} = \\dfrac{3\\lambda}{16} \\approx 0.281$ m（λ = 1.5 m，之後每隔 λ/2 = 0.75 m 一個）；(c) $\\Gamma(d_{min}) = -\\dfrac{1}{\\sqrt2} \\approx -0.707$，$Z_{in} = \\dfrac{Z_0}{S} = 50\\dfrac{1 - 0.707}{1 + 0.707} \\approx 8.58\\,\\Omega$"
+    ],
+    "explanation": "λ = u/f = 1.5×10⁸/10⁸ = 1.5 m，β = 4π/3 rad/m。\n$\\Gamma_L = \\frac{-j100}{100 - j100} = \\frac{1 - j}{2} = 0.707\\angle-45^\\circ$。\n(a) $I_L = \\frac{V^+}{Z_0}(1 - \\Gamma_L) = \\frac{1}{50}(0.5 + j0.5)$；或 $V_L = 1 + \\Gamma_L = 1.5 - j0.5$，$|V_L|/|Z_L| = 1.581/111.8$。\n(b) 電壓極小：$\\theta_\\Gamma - 2\\beta d = -\\pi$ ⇒ $2\\beta d = \\frac{3\\pi}{4}$ ⇒ $d = \\frac{3\\pi/4}{2\\beta} = \\frac{3\\lambda}{16}$。\n(c) 極小處 Γ 為負實數、大小 |Γ_L|；SWR $S = \\frac{1 + 0.707}{1 - 0.707} = 5.83$，該處阻抗為純電阻 $Z_0/S$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電磁學（中山）",
+    "id": "96-grad-nsysuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. (20pts) The axis of a long cylindrical conductor of radius a (m) is along the z axis. The conductivity is σ (S/m). A dc source connected to both ends of the conductor results in a current I (A). Find\n(a) the electric field intensity E inside the conductor. (5pts)\n(b) the magnetic field intensity H at ρ = a⁻ (ρ < a, ρ → a, where $\\rho = \\sqrt{x^2 + y^2}$). (5pts)\n(c) the direction of the Poynting vector at ρ = a⁻. (5pts)\n(d) the length of the conductor if a power of P (W) is dissipated. (5pts)",
+    "blanks": [
+      "(a) $\\vec E = \\vec a_z\\dfrac{I}{\\sigma\\pi a^2}$；(b) $\\vec H = \\vec a_\\phi\\dfrac{I}{2\\pi a}$；(c) $\\vec E\\times\\vec H$ 沿 $-\\vec a_\\rho$，徑向指向導體內部（能量從外部場流入導體並轉成熱）；(d) $L = \\dfrac{P\\sigma\\pi a^2}{I^2}$"
+    ],
+    "explanation": "(a) 直流均勻電流 $J = \\frac{I}{\\pi a^2}$，$E = J/\\sigma$。\n(b) 安培定律，ρ → a 包圍全部電流。\n(c) $\\vec a_z\\times\\vec a_\\phi = -\\vec a_\\rho$。表面的坡印廷向量大小 $\\frac{I^2}{2\\sigma\\pi^2a^3}$，乘上側面積 2πaL 正好等於 $I^2R$。\n(d) $P = I^2R = \\frac{I^2L}{\\sigma\\pi a^2}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電磁學（中山）",
+    "id": "95-grad-nsysuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. A conducting cone is separated from a ground plane by an infinitesimal insulating gap, as shown in Fig. P1. The axis of the cone is perpendicular to the conducting ground plane. The potential of the cone is maintained at $V_0$ while the potential of the ground is 0. Solve Laplace equation in the spherical coordinates for the potential distribution Φ in the region $\\theta_1 < \\theta < 90^\\circ$ and the surface charge density on the cone. Hint: You may need the integral formula $\\int(1/\\sin\\theta)d\\theta = \\ln(\\tan\\theta/2)$. (20%)（錐頂在原點、軸為 z 軸，錐面為 θ = θ₁）",
+    "blanks": [
+      "$\\Phi(\\theta) = V_0\\dfrac{\\ln\\tan(\\theta/2)}{\\ln\\tan(\\theta_1/2)}$（θ₁ ≤ θ ≤ 90°）；錐面電荷 $\\rho_s = -\\dfrac{\\varepsilon_0V_0}{r\\sin\\theta_1\\ln\\tan(\\theta_1/2)}$（θ₁ < 90° 時 ln tan(θ₁/2) < 0，故 ρs > 0，並隨 1/r 增大往錐頂集中）"
+    ],
+    "explanation": "Φ 只與 θ 有關：$\\frac{1}{r^2\\sin\\theta}\\frac{d}{d\\theta}\\left(\\sin\\theta\\frac{d\\Phi}{d\\theta}\\right) = 0$ ⇒ $\\sin\\theta\\frac{d\\Phi}{d\\theta} = A$ ⇒ $\\Phi = A\\ln\\tan\\frac\\theta2 + B$。\nθ = 90° 時 tan 45° = 1，ln = 0，故 B = 0；θ = θ₁ 時 Φ = V₀ 得 A。\n$\\mathbf E = -\\frac1r\\frac{d\\Phi}{d\\theta}\\mathbf a_\\theta = -\\frac{A}{r\\sin\\theta}\\mathbf a_\\theta$。錐面外法向（指向場區）為 $+\\mathbf a_\\theta$，$\\rho_s = \\varepsilon_0E_\\theta(\\theta_1)$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/95-grad-nsysuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電磁學（中山）",
+    "id": "95-grad-nsysuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. A constant current source of 10 A along the z-direction is placed at the corner of two perfectly conducting plates, as shown in Fig. P2. The material filling the region between the two plates has a conductivity of σ = 0.01 mho/m. Find the potential at point B shown in the figure. (20%)（兩導體板夾角 60°；電流源與 B 點都在角平分線上，分別距兩板 20 cm 與 10 cm，即距角頂 40 cm 與 20 cm）",
+    "blanks": [
+      "把電流源視為沿 z 的線電流源（每單位長度 10 A/m）：$V_B = \\dfrac{I}{2\\pi\\sigma}\\ln\\dfrac97 = \\dfrac{500}{\\pi}\\ln\\dfrac97 \\approx 40$ V；（若視為點電流源 10 A：$V_B = \\dfrac{I}{4\\pi\\sigma}\\left(\\dfrac1{0.2} + \\dfrac2{0.529} - \\dfrac2{0.346} - \\dfrac1{0.6}\\right) \\approx 107$ V）"
+    ],
+    "explanation": "導體板為零電位，60° 夾角可用 360°/60° = 6 個源（原源 + 5 個鏡像）：+I 在 30°、150°、270°，−I 在 −30°、90°、210°，都距角頂 0.4 m。\nB 在 30°、0.2 m：到 +I 的距離 0.2、√0.28 = 0.529、0.529 m；到 −I 的距離 √0.12 = 0.346、0.346、0.6 m。\n線電流源在導電介質中 $V = -\\frac{I'}{2\\pi\\sigma}\\ln\\rho + C$，鏡像組合使板上電位為 0：$V_B = \\frac{I'}{2\\pi\\sigma}\\ln\\frac{0.346^2\\times0.6}{0.2\\times0.529^2} = \\frac{10}{2\\pi\\times0.01}\\ln\\frac{0.072}{0.056}$。\n（題目「10 A along the z-direction」單位不明確，兩種解讀都列出。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/95-grad-nsysuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電磁學（中山）",
+    "id": "95-grad-nsysuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. A transmission line with characteristic impedance $Z_0$ is terminated with an unknown load impedance $Z_L$. Through measurements it is known that the standing wave ratio S and the first voltage minimum nearest to the load is located at $z_m/\\lambda$. Express $Z_L$ in terms of S and $z_m/\\lambda$. (20%)",
+    "blanks": [
+      "$Z_L = Z_0\\dfrac{1 - jS\\tan\\beta z_m}{S - j\\tan\\beta z_m}$，$\\beta z_m = 2\\pi\\dfrac{z_m}{\\lambda}$"
+    ],
+    "explanation": "電壓極小處阻抗為純電阻 $Z_{min} = Z_0/S$。從該點往負載方向移動 $z_m$（反向轉換）：$Z_L = Z_0\\frac{Z_{min} - jZ_0\\tan\\beta z_m}{Z_0 - jZ_{min}\\tan\\beta z_m}$，代 $Z_{min} = Z_0/S$ 並分子分母乘 S。\n或由反射係數：$|\\Gamma| = \\frac{S - 1}{S + 1}$，$\\theta_\\Gamma = 2\\beta z_m - \\pi$，$Z_L = Z_0\\frac{1 + \\Gamma}{1 - \\Gamma}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電磁學（中山）",
+    "id": "95-grad-nsysuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. Find the polarization (linear, circular, or elliptical and left-handed or right-handed) of the following fields: (4% each)\n(a) $\\mathbf E = (j\\hat{\\mathbf a}_x + \\hat{\\mathbf a}_y)e^{-jkz}$\n(b) $\\mathbf E = (\\hat{\\mathbf a}_x - j\\hat{\\mathbf a}_y)e^{+jkz}$\n(c) $\\mathbf E = [(1 + j)\\hat{\\mathbf a}_y + (1 - j)\\hat{\\mathbf a}_z]e^{-jkx}$\n(d) $\\mathbf E = [(2 + j)\\hat{\\mathbf a}_x + (3 - j)\\hat{\\mathbf a}_z]e^{-jky}$\n(e) $\\mathbf E = (j\\hat{\\mathbf a}_x + j2\\hat{\\mathbf a}_y)e^{+jkz}$",
+    "blanks": [
+      "(a) 右旋圓極化；(b) 左旋圓極化；(c) 右旋圓極化；(d) 左旋橢圓極化；(e) 線極化"
+    ],
+    "explanation": "（IEEE 定義）寫成 $\\mathbf a_1 + e^{-j\\delta}\\mathbf a_2$，$\\mathbf a_1\\times\\mathbf a_2$ 為傳播方向：0 < δ < π 右旋、−π < δ < 0 左旋；等幅且 δ = ±90° 為圓。\n(a) $j(\\mathbf a_x - j\\mathbf a_y)$，+z 傳播 ⇒ 右旋圓。\n(b) $\\mathbf a_x - j\\mathbf a_y$ 但往 −z 傳播 ⇒ 左旋圓。\n(c) $\\sqrt2e^{j45^\\circ}[\\mathbf a_y + e^{-j90^\\circ}\\mathbf a_z]$，$\\mathbf a_y\\times\\mathbf a_z = \\mathbf a_x$ ⇒ 右旋圓。\n(d) +y 傳播，$\\mathbf a_z\\times\\mathbf a_x = \\mathbf a_y$：$(3 - j)\\left[\\mathbf a_z + \\frac{2 + j}{3 - j}\\mathbf a_x\\right]$，$\\frac{2 + j}{3 - j} = 0.5 + j0.5 = 0.707\\angle45^\\circ$，δ = −45°，振幅不等 ⇒ 左旋橢圓。\n(e) 兩分量同相 ⇒ 線極化（沿 $\\mathbf a_x + 2\\mathbf a_y$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電磁學（中山）",
+    "id": "95-grad-nsysuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. Consider a rectangular waveguide with cross section a × b, shown in Fig. P5. The region z < 0 is air and the region z > 0 is filled with lossless material characterized by ε₂ and μ₂. A TE₁₀ mode with amplitude $E_0$ is incident from z < 0 on the boundary at z = 0. Assume that the reflected wave is TE₁₀ with amplitude $E_1$ and the transmitted wave is also TE₁₀ with amplitude $E_2$. Find the ratio $E_1/E_0$ in terms of a, ε₀ and μ₀, ε₂ and μ₂. (20%)",
+    "blanks": [
+      "$\\dfrac{E_1}{E_0} = \\dfrac{Z_2 - Z_1}{Z_2 + Z_1} = \\dfrac{\\mu_2\\beta_1 - \\mu_0\\beta_2}{\\mu_2\\beta_1 + \\mu_0\\beta_2}$，$\\beta_1 = \\sqrt{\\omega^2\\mu_0\\varepsilon_0 - (\\pi/a)^2}$，$\\beta_2 = \\sqrt{\\omega^2\\mu_2\\varepsilon_2 - (\\pi/a)^2}$（$Z_i = \\omega\\mu_i/\\beta_i$ 為 TE₁₀ 波阻抗）"
+    ],
+    "explanation": "TE₁₀ 橫向場 $E_y = E\\sin\\frac{\\pi x}{a}$、$H_x = -\\frac{E_y}{Z_{TE}}$，兩區 x 方向分布相同，所以只需在 z = 0 讓橫向 E、H 連續：\n$E_0 + E_1 = E_2$；$\\frac{E_0 - E_1}{Z_1} = \\frac{E_2}{Z_2}$ ⇒ $\\frac{E_1}{E_0} = \\frac{Z_2 - Z_1}{Z_2 + Z_1}$，$\\frac{E_2}{E_0} = \\frac{2Z_2}{Z_2 + Z_1}$。\n與平面波正向入射相同的形式，只是用波阻抗 $Z_{TE} = \\frac{\\omega\\mu}{\\beta} = \\frac{\\eta}{\\sqrt{1 - (f_c/f)^2}}$ 取代本質阻抗。若介質區頻率低於其截止頻率，β₂ 為虛數，|E₁/E₀| = 1（全反射）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/95-grad-nsysuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 94,
+    "subject": "電磁學（中山）",
+    "id": "94-grad-nsysuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. A spherical capacitor is filled with a dielectric material of ε₁ in half of the space and with another material ε₂ in the remaining space, as shown in Fig.P1.\n(10%) (a) Find the potential distribution in the region a < r < b assuming the potential at r = a is $V_0$ and at r = b is 0.\n(5%) (b) Find the electric field in the region a < r < b.\n(5%) (c) Find the electric flux density in the region a < r < b.",
+    "blanks": [
+      "(a) $V(r) = V_0\\dfrac{1/r - 1/b}{1/a - 1/b} = \\dfrac{V_0a(b - r)}{r(b - a)}$（兩半相同）；(b) $\\mathbf E = \\mathbf a_r\\dfrac{V_0ab}{(b - a)r^2}$（兩半相同）；(c) ε₁ 區 $\\mathbf D = \\mathbf a_r\\dfrac{\\varepsilon_1V_0ab}{(b - a)r^2}$，ε₂ 區 $\\mathbf D = \\mathbf a_r\\dfrac{\\varepsilon_2V_0ab}{(b - a)r^2}$"
+    ],
+    "explanation": "介質分界面是通過球心的平面，徑向電場與分界面平行，切向 E 連續的條件自動滿足，所以兩半的 V、E 都和單一介質時相同：在每一半中 $\\nabla^2V = 0$ 的球對稱解 $V = A/r + B$，代邊界條件。\nD 的法向（徑向）在兩區不同，對應的內外導體表面電荷密度也不同。總電荷 $Q = 2\\pi r^2(D_1 + D_2)$ ⇒ 電容 $C = \\frac{2\\pi(\\varepsilon_1 + \\varepsilon_2)ab}{b - a}$（兩個半球電容並聯）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/94-grad-nsysuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 94,
+    "subject": "電磁學（中山）",
+    "id": "94-grad-nsysuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. (20%) A rectangular loop is located in the vicinity of an infinitely long wire carrying a direct current I as shown in Fig. P2. Center of the rectangular loop is located at x = d + a/2. Find the voltage induced in the loop if it is rotating about the axis parallel to the z-axis with an angular frequency ω.（導線沿 z 軸；迴路寬 a、高 b，t = 0 時與導線在同一平面）",
+    "blanks": [
+      "令 c = d + a/2、h = a/2：$\\mathcal V(t) = \\dfrac{\\mu_0Ib\\omega ch(c^2 + h^2)\\sin\\omega t}{\\pi\\left[(c^2 + h^2)^2 - 4c^2h^2\\cos^2\\omega t\\right]}$"
+    ],
+    "explanation": "迴路平行 z 的兩邊（長 b）在旋轉時距導線 $\\rho_\\pm = \\sqrt{c^2 + h^2 \\pm 2ch\\cos\\omega t}$；平行 x 的兩邊對磁通沒有額外貢獻。\n穿過迴路的磁通等於兩條長邊之間、以導線為中心的徑向「帶」：$\\Phi = \\frac{\\mu_0Ib}{2\\pi}\\ln\\frac{\\rho_+}{\\rho_-} = \\frac{\\mu_0Ib}{4\\pi}\\ln\\frac{c^2 + h^2 + 2ch\\cos\\omega t}{c^2 + h^2 - 2ch\\cos\\omega t}$。\n$\\mathcal V = -\\frac{d\\Phi}{dt} = \\frac{\\mu_0Ib}{4\\pi}2ch\\omega\\sin\\omega t\\left(\\frac1{\\rho_+^2} + \\frac1{\\rho_-^2}\\right)$，通分即得。\nt = 0（共平面）時磁通最大、電動勢為 0；正負號依迴路參考方向而定。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/94-grad-nsysuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 94,
+    "subject": "電磁學（中山）",
+    "id": "94-grad-nsysuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. (20%) A light ray is obliquely incident from one side of a prism at an angle $\\theta_i$ as shown in Fig P3. The angle $\\theta_i$ is adjusted to a specific angle $\\psi_c$ such that the incident angle on the other side of the prism is equal to the critical angle of incidence $\\theta_{ic}$. Derive the expression for refractive index of the prism in terms of the angles A and $\\psi_c$.",
+    "blanks": [
+      "$n = \\sqrt{1 + \\left(\\dfrac{\\sin\\psi_c + \\cos A}{\\sin A}\\right)^2}$"
+    ],
+    "explanation": "第一面折射 $\\sin\\psi_c = n\\sin\\theta_t$；稜鏡內兩面的入射角滿足 $\\theta_t + \\theta_{ic} = A$（A 為兩面夾角）；第二面恰為臨界角 $\\sin\\theta_{ic} = 1/n$。\n$\\sin\\psi_c = n\\sin(A - \\theta_{ic}) = n\\sin A\\cos\\theta_{ic} - n\\cos A\\sin\\theta_{ic} = \\sin A\\sqrt{n^2 - 1} - \\cos A$。\n所以 $\\sqrt{n^2 - 1} = \\frac{\\sin\\psi_c + \\cos A}{\\sin A}$。量出 ψc 即可求 n（臨界角法量折射率）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/94-grad-nsysuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 94,
+    "subject": "電磁學（中山）",
+    "id": "94-grad-nsysuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. (10%)(a) What is a microstrip line? How to control the characteristic impedance of a microstrip line?\n(10%)(b) A 100 Ω microstrip line has an effective dielectric constant of 1.65. Find the shortest open-circuited length of this line that appears at its input as a capacitor of 5 pF at 2.5 GHz. Also find the shortest short-circuited length for an inductor of 5 nH at 2.5 GHz.",
+    "blanks": [
+      "(a) 在介質基板上方的一條導體帶、基板背面為接地面所構成的平面傳輸線（準 TEM），特性阻抗由帶寬 W 與基板厚度 h 的比值以及基板 εr 決定：W/h 越大（帶越寬、基板越薄）或 εr 越大，$Z_0$ 越小；(b) λ ≈ 9.34 cm；開路線 $l \\approx 2.15$ cm（0.230λ）；短路線 $l \\approx 0.99$ cm（0.106λ）"
+    ],
+    "explanation": "(b) $\\lambda = \\frac{c}{f\\sqrt{\\varepsilon_{eff}}} = \\frac{3\\times10^8}{2.5\\times10^9\\times1.285}$。\n開路線 $Z_{in} = -jZ_0\\cot\\beta l$，要等於電容 $\\frac{1}{j\\omega C} = -j12.73\\,\\Omega$：$\\cot\\beta l = 0.1273$ ⇒ βl = 1.444 rad。\n短路線 $Z_{in} = jZ_0\\tan\\beta l = j\\omega L = j78.5\\,\\Omega$ ⇒ $\\tan\\beta l = 0.785$，βl = 0.666 rad。\nl = βl·λ/(2π)。最短長度都在 λ/4 以內。"
+  },
+  {
+    "examType": "研究所",
+    "year": 94,
+    "subject": "電磁學（中山）",
+    "id": "94-grad-nsysuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. A standard air-filled K-band rectangular waveguide has dimensions a = 1.07 cm and b = 0.43 cm.\n(10%)(a) Determine the first two propagating modes and their cutoff frequencies.\n(10%)(b) If this rectangular waveguide is made from perfect conductor and filled with a dielectric material having $\\varepsilon_r$ = 2.2 and tanδ = 0.002, compute the TE₁₀ mode attenuation in dB/m at 20 GHz.",
+    "blanks": [
+      "(a) TE₁₀：$f_c \\approx 14.0$ GHz；TE₂₀：$f_c \\approx 28.0$ GHz（TE₀₁ 為 34.9 GHz）；(b) $\\alpha_d \\approx 0.705$ Np/m ≈ 6.1 dB/m"
+    ],
+    "explanation": "(a) $f_{c,mn} = \\frac c2\\sqrt{(m/a)^2 + (n/b)^2}$；a > 2b，所以 TE₂₀ 低於 TE₀₁。\n(b) 填介質後 $k = \\frac{2\\pi f\\sqrt{\\varepsilon_r}}{c} = 621.7$ rad/m，TE₁₀ 截止降為 9.45 GHz，$\\beta = \\sqrt{k^2 - (\\pi/a)^2} = 548$ rad/m。\n介質損耗 $\\alpha_d = \\frac{k^2\\tan\\delta}{2\\beta} = \\frac{621.7^2\\times0.002}{2\\times548}$；導體為理想導體，沒有導體損耗。× 8.686 換成 dB/m。"
+  },
+  {
+    "examType": "研究所",
+    "year": 93,
+    "subject": "電磁學（中山）",
+    "id": "93-grad-nsysuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. Consider a sphere of radius b having uniform charge of volume density ρ in free space. Determine the electrostatic energy of this charge configuration. (20%)",
+    "blanks": [
+      "$W_e = \\dfrac{4\\pi\\rho^2b^5}{15\\varepsilon_0} = \\dfrac{3Q^2}{20\\pi\\varepsilon_0b}$（$Q = \\frac43\\pi b^3\\rho$）"
+    ],
+    "explanation": "高斯定律：r < b，$E = \\frac{\\rho r}{3\\varepsilon_0}$；r > b，$E = \\frac{\\rho b^3}{3\\varepsilon_0r^2}$。\n$W_e = \\frac{\\varepsilon_0}{2}\\int E^2dv$：球內 $\\frac{\\varepsilon_0}{2}\\frac{\\rho^2}{9\\varepsilon_0^2}\\int_0^b r^2\\,4\\pi r^2dr = \\frac{2\\pi\\rho^2b^5}{45\\varepsilon_0}$；球外 $\\frac{\\varepsilon_0}{2}\\frac{\\rho^2b^6}{9\\varepsilon_0^2}\\int_b^\\infty\\frac{4\\pi}{r^2}dr = \\frac{2\\pi\\rho^2b^5}{9\\varepsilon_0}$。\n相加 $\\frac{2\\pi\\rho^2b^5}{45\\varepsilon_0}(1 + 5) = \\frac{4\\pi\\rho^2b^5}{15\\varepsilon_0}$。也可由「逐層堆積電荷」$\\int_0^b\\frac{q(r)}{4\\pi\\varepsilon_0r}\\rho4\\pi r^2dr$ 得到。"
+  },
+  {
+    "examType": "研究所",
+    "year": 93,
+    "subject": "電磁學（中山）",
+    "id": "93-grad-nsysuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. The electric field component of an electromagnetic wave in air used by an aircraft to communicate with the air traffic control tower can be represented by $\\vec E(z, t) = \\hat y0.02\\cos(7.5\\times10^8t - \\beta z)$. Find the corresponding wave magnetic field $\\vec H(z, t)$ and constant β. (20%)",
+    "blanks": [
+      "$\\beta = \\dfrac{\\omega}{c} = 2.5$ rad/m；$\\vec H(z, t) = -\\hat x\\dfrac{0.02}{120\\pi}\\cos(7.5\\times10^8t - 2.5z) \\approx -\\hat x\\,5.3\\times10^{-5}\\cos(7.5\\times10^8t - 2.5z)$ A/m"
+    ],
+    "explanation": "空氣中 $\\beta = \\omega\\sqrt{\\mu_0\\varepsilon_0} = \\frac{7.5\\times10^8}{3\\times10^8}$（f ≈ 119 MHz，λ ≈ 2.5 m，屬航空 VHF 頻段）。\n往 +z 傳播：$\\vec H = \\frac{1}{\\eta_0}\\hat z\\times\\vec E$，$\\hat z\\times\\hat y = -\\hat x$。也可由法拉第定律 $\\nabla\\times\\vec E = -\\mu_0\\partial_t\\vec H$ 驗證。"
+  },
+  {
+    "examType": "研究所",
+    "year": 93,
+    "subject": "電磁學（中山）",
+    "id": "93-grad-nsysuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. Consider a uniform plane wave propagating in air incident normally on a large copper block. Find the percentage time-average power absorbed by the copper block at 1, 10, 100MHz and 1GHz. (hint: conductivity of copper is 5.8×10⁷ S/m) (20%)",
+    "blanks": [
+      "吸收比例 ≈ $\\dfrac{4R_s}{\\eta_0}$：1 MHz 約 2.77×10⁻⁴ %；10 MHz 約 8.76×10⁻⁴ %；100 MHz 約 2.77×10⁻³ %；1 GHz 約 8.76×10⁻³ %（與 $\\sqrt f$ 成正比）"
+    ],
+    "explanation": "良導體 $\\eta_c = (1 + j)R_s$，$R_s = \\sqrt{\\frac{\\pi f\\mu_0}{\\sigma}}$：1 MHz 時 $R_s = 2.61\\times10^{-4}\\,\\Omega$。\n吸收比例 $1 - |\\Gamma|^2$，$\\Gamma = \\frac{\\eta_c - \\eta_0}{\\eta_c + \\eta_0}$；因 $R_s \\ll \\eta_0$，$1 - |\\Gamma|^2 \\approx \\frac{4R_s}{\\eta_0}$。\n頻率每乘 10，Rs 乘 √10。銅幾乎全反射，這也是金屬可作屏蔽與反射面的原因。"
+  },
+  {
+    "examType": "研究所",
+    "year": 93,
+    "subject": "電磁學（中山）",
+    "id": "93-grad-nsysuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. (20%)\na. Please describe the meaning of the homogeneous and inhomogeneous transmission lines.\nb. Please compare their characteristic impedance and propagation velocity for the following transmission line structures. And explain why（Case 1：兩條導體帶並排在基板上表面〔共平面帶線〕；case 2：上下表面各一條導體帶〔寬面耦合／平行帶線〕；case 3：上表面導體帶、下表面整面接地〔微帶線〕）",
+    "blanks": [
+      "a. 均勻（homogeneous）傳輸線：導體周圍的介質處處相同（如填滿介質的同軸線、帶狀線），可傳純 TEM 波，相速 $u = c/\\sqrt{\\varepsilon_r}$，與頻率無關；不均勻（inhomogeneous）傳輸線：場同時分布在兩種以上介質（如基板與空氣），不能傳純 TEM，只能傳準 TEM（quasi-TEM），以有效介電常數 $1 < \\varepsilon_{eff} < \\varepsilon_r$ 描述，略有色散。b. 三者都是不均勻線。case 2 的場大多集中在兩帶之間的基板內，$\\varepsilon_{eff}$ 最接近 εr ⇒ 相速最慢、單位長度電容最大 ⇒ $Z_0$ 最低；case 1 的場有很大部分在上方空氣中，$\\varepsilon_{eff} \\approx (\\varepsilon_r + 1)/2$ 最小 ⇒ 相速最快、電容最小 ⇒ $Z_0$ 最高；case 3（微帶線）介於兩者之間"
+    ],
+    "explanation": "TEM 線的 $u = \\frac{1}{\\sqrt{L'C'}}$、$Z_0 = \\sqrt{L'/C'} = \\frac{1}{uC'}$：L' 只與幾何有關，介質增加 C'。場越多在介質中，$\\varepsilon_{eff}$ 越大、u 越小；導體越靠近、面對面面積越大，C' 越大、Z₀ 越小。\n不均勻線的相速 $u = c/\\sqrt{\\varepsilon_{eff}}$，$\\varepsilon_{eff}$ 隨頻率升高逐漸趨向 εr（場往介質集中），所以有色散。\n實際數值要看帶寬、間距、基板厚度；以上是相同尺寸下的定性比較。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/93-grad-nsysuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 93,
+    "subject": "電磁學（中山）",
+    "id": "93-grad-nsysuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. Please derive the approximate expressions for γ and Z₀ for a lossy transmission line at very low frequencies such that ωL ≪ R and ωC ≪ G. (20%)",
+    "blanks": [
+      "$\\gamma \\approx \\sqrt{RG}\\left[1 + j\\dfrac\\omega2\\left(\\dfrac LR + \\dfrac CG\\right)\\right]$，即 $\\alpha \\approx \\sqrt{RG}$、$\\beta \\approx \\dfrac{\\omega\\sqrt{RG}}{2}\\left(\\dfrac LR + \\dfrac CG\\right)$；$Z_0 \\approx \\sqrt{\\dfrac RG}\\left[1 + j\\dfrac\\omega2\\left(\\dfrac LR - \\dfrac CG\\right)\\right]$"
+    ],
+    "explanation": "$\\gamma = \\sqrt{(R + j\\omega L)(G + j\\omega C)} = \\sqrt{RG}\\left(1 + j\\frac{\\omega L}{R}\\right)^{1/2}\\left(1 + j\\frac{\\omega C}{G}\\right)^{1/2}$，用 $(1 + x)^{1/2} \\approx 1 + x/2$。\n$Z_0 = \\sqrt{\\frac{R + j\\omega L}{G + j\\omega C}} = \\sqrt{\\frac RG}\\left(1 + j\\frac{\\omega L}{R}\\right)^{1/2}\\left(1 + j\\frac{\\omega C}{G}\\right)^{-1/2}$。\n極低頻（ω → 0）時 γ → $\\sqrt{RG}$（純衰減、不傳播），$Z_0 \\to \\sqrt{R/G}$ 純電阻，等同直流的分佈電阻網路。"
+  },
+  {
+    "examType": "研究所",
+    "year": 92,
+    "subject": "電磁學（中山）",
+    "id": "92-grad-nsysuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. Consider two infinite plane current sheets of uniform current densities given by\n$\\mathbf J_{s1} = -\\mathbf a_xJ_0\\cos\\omega t$, at the z = 0 plane\n$\\mathbf J_{s2} = -\\mathbf a_xpJ_0\\sin\\omega t$, at the z = d plane\nwith f = 10⁶ MHz and p a constant, located in a medium characterized by σ = 10⁻³ S/m, $\\varepsilon_r$ = 6 and $\\mu_r$ = 1.\n(a) Find the minimum value of d (> 0) and the corresponding value of p for which the fields in the region z < 0 are zero.\n(b) For the values of d and p found in (a), obtain the electric field intensity in the z > d region. (20%)",
+    "blanks": [
+      "一般解：$\\beta d = \\dfrac\\pi2$、$p = e^{\\alpha d}$，即 $d = \\dfrac{\\pi}{2\\beta}$（四分之一波長）；z > d：$\\mathbf E = \\mathbf a_x\\dfrac{|\\eta|J_0}{2}(1 + p^2)e^{-\\alpha z}\\cos(\\omega t - \\beta z + \\theta_\\eta)$。依題給 f = 10⁶ MHz（1 THz），σ/ωε ≈ 3×10⁻⁶ 幾乎無損：d ≈ 30.6 μm，p ≈ 1，$\\mathbf E \\approx \\mathbf a_xJ_0\\eta e^{-\\alpha z}\\cos(\\omega t - \\beta z)$，η ≈ 154 Ω；（若 f 為 10⁶ Hz：α = 0.0533 Np/m、β = 0.0740 rad/m，d ≈ 21.2 m，p ≈ 3.10，|η| ≈ 86.5 Ω、θη ≈ 35.8°，1 + p² ≈ 10.6）"
+    ],
+    "explanation": "每片面電流 $\\mathbf J_s$ 向兩側輻射 $\\mathbf E = -\\frac{\\eta}{2}\\mathbf J_se^{-\\gamma|z - z_0|}$。相量：$J_{s1x} = -J_0$，$J_{s2x} = -pJ_0(-j) = jpJ_0$。\nz < 0：$E_x = \\frac\\eta2J_0e^{\\gamma z} - \\frac\\eta2jpJ_0e^{\\gamma(z - d)} = \\frac\\eta2J_0e^{\\gamma z}\\left(1 - jpe^{-\\gamma d}\\right)$，要為零 ⇒ $pe^{-\\alpha d}e^{-j\\beta d} = -j$ ⇒ $\\beta d = \\frac\\pi2$（最小）、$p = e^{\\alpha d}$。\nz > d：$E_x = \\frac\\eta2J_0e^{-\\gamma z}\\left(1 - jpe^{\\gamma d}\\right) = \\frac\\eta2J_0e^{-\\gamma z}(1 + e^{2\\alpha d})$（因 $-jpe^{\\gamma d} = -j\\cdot e^{2\\alpha d}\\cdot j = e^{2\\alpha d}$），再取實部。\nγ、η 用有損介質完整式 $\\gamma = \\sqrt{j\\omega\\mu_0(\\sigma + j\\omega\\varepsilon)}$、$\\eta = \\sqrt{j\\omega\\mu_0/(\\sigma + j\\omega\\varepsilon)}$。（相當於端射陣列：往 −z 的兩波相消、往 +z 相加。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 92,
+    "subject": "電磁學（中山）",
+    "id": "92-grad-nsysuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. A space-charge density distribution is given by\nρ = −ρ₀(1 + x/d) for −d < x < 0；ρ₀(1 − x/d) for 0 < x < d；0 otherwise\nwhere ρ₀ is a constant. Obtain the solution for the potential V for all regions, assuming V = 0 for x = 0. (20%)",
+    "blanks": [
+      "（介電常數 ε）0 ≤ x ≤ d：$V = \\dfrac{\\rho_0}{6\\varepsilon d}\\left[d^3 - (d - x)^3\\right]$；x ≥ d：$V = \\dfrac{\\rho_0d^2}{6\\varepsilon}$；−d ≤ x ≤ 0：$V = -\\dfrac{\\rho_0}{6\\varepsilon d}\\left[d^3 - (d + x)^3\\right]$；x ≤ −d：$V = -\\dfrac{\\rho_0d^2}{6\\varepsilon}$"
+    ],
+    "explanation": "總電荷為零（正負各半），所以 |x| > d 處 E = 0。\n0 < x < d：$\\frac{dE}{dx} = \\frac\\rho\\varepsilon$，由 E(d) = 0 往回積分：$E(x) = -\\frac{\\rho_0}{\\varepsilon}\\int_x^d\\left(1 - \\frac{x'}{d}\\right)dx' = -\\frac{\\rho_0(d - x)^2}{2\\varepsilon d}$（指向 −x，從正電荷指向負電荷）。\nρ 為奇函數，E 為偶函數：−d < x < 0 時 $E = -\\frac{\\rho_0(d + x)^2}{2\\varepsilon d}$。\n$V(x) = -\\int_0^xE\\,dx'$，V 為奇函數。兩端電位差 $\\frac{\\rho_0d^2}{3\\varepsilon}$（類似 pn 接面的內建電位）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 92,
+    "subject": "電磁學（中山）",
+    "id": "92-grad-nsysuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. A magnetic field is given in the xz-plane by $\\mathbf B = \\mathbf a_yB_0\\cos\\pi(x - v_0t)$ Wb/m². Consider a rigid square loop located in the xz-plane with its vertices at (x, 0, 1), (x, 0, 2), (x + 1, 0, 2), and (x + 1, 0, 1).\n(a) Find the expression for the emf induced around the loop.\n(b) What would be the induced emf if the loop is moving with the velocity $\\mathbf v = \\mathbf a_xv_0$ m/s instead of being stationary? (20%)",
+    "blanks": [
+      "(a) $\\Phi = -\\dfrac{2B_0}{\\pi}\\sin\\pi(x - v_0t)$，$\\mathcal V = -\\dfrac{d\\Phi}{dt} = -2B_0v_0\\cos\\pi(x - v_0t)$ V（以 $\\mathbf a_y$ 為迴路面法向、依右手定則取繞向）；(b) 0"
+    ],
+    "explanation": "(a) $\\Phi = \\int_1^2\\int_x^{x + 1}B_0\\cos\\pi(x' - v_0t)dx'dz = \\frac{B_0}{\\pi}\\left[\\sin\\pi(x + 1 - v_0t) - \\sin\\pi(x - v_0t)\\right]$，$\\sin(\\theta + \\pi) = -\\sin\\theta$。\n迴路寬 1 只有半個空間週期（週期為 2），所以磁通會隨時間變化。\n(b) 迴路與場以相同速度移動，x = x₀ + v₀t，$x - v_0t$ 為常數 ⇒ Φ 不變 ⇒ emf = 0。也可分開算：變壓器電動勢 $-\\int\\partial_t\\mathbf B\\cdot d\\mathbf s$ 與運動電動勢 $\\oint(\\mathbf v\\times\\mathbf B)\\cdot d\\mathbf l$ 大小相等、方向相反。"
+  },
+  {
+    "examType": "研究所",
+    "year": 92,
+    "subject": "電磁學（中山）",
+    "id": "92-grad-nsysuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. An electromagnetic wave from an underwater source with perpendicular polarization is incident on a water-air interface at $\\theta_i$ = 30°. Using $\\varepsilon_r$ = 81 and $\\mu_r$ = 1 for water, find\n(a) critical angle $\\theta_c$,\n(b) reflection coefficient $\\Gamma_\\perp$,\n(c) transmission coefficient $\\tau_\\perp$,\n(d) attenuation for each wavelength into the air. (20%)",
+    "blanks": [
+      "(a) $\\theta_c = \\sin^{-1}\\dfrac19 \\approx 6.38^\\circ$（30° 超過臨界角，全反射）；(b) $\\Gamma_\\perp \\approx 1\\angle58.8^\\circ$；(c) $\\tau_\\perp \\approx 1.74\\angle29.4^\\circ$；(d) 空氣中為消逝波，每深入一個空氣中波長衰減 $2\\pi\\sqrt{4.5^2 - 1} \\approx 27.6$ Np ≈ 239 dB"
+    ],
+    "explanation": "$n_1 = 9$，$\\eta_1 = \\eta_0/9$。$\\sin\\theta_t = 9\\sin30^\\circ = 4.5$，$\\cos\\theta_t = -j\\sqrt{19.25} = -j4.387$。\n$\\Gamma_\\perp = \\frac{\\eta_2\\cos\\theta_i - \\eta_1\\cos\\theta_t}{\\eta_2\\cos\\theta_i + \\eta_1\\cos\\theta_t} = \\frac{0.866 + j0.4875}{0.866 - j0.4875}$，大小 1。\n$\\tau_\\perp = 1 + \\Gamma_\\perp = \\frac{2\\times0.866}{0.866 - j0.4875}$。\n(d) $\\alpha = \\beta_0\\sqrt{\\sin^2\\theta_t - 1}$，乘 λ₀ 得 $2\\pi\\times4.387$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 92,
+    "subject": "電磁學（中山）",
+    "id": "92-grad-nsysuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. Briefly answer the following questions. (5% each)\n(a) What is the skin effect of conductors? Describe your knowledge about it.\n(b) Describe a Smith Chart as best as you can. Why is it still useful when we can just use computers to do the transmission line calculations?\n(c) What is the meaning of the polarization of a plane wave?\n(d) What is the dispersion effect for electromagnetic wave propagation? As far as you know, what are the factors that can cause the dispersion effect?",
+    "blanks": [
+      "(a) 時變電流集中於導體表面，場與電流密度隨深度 $e^{-z/\\delta}$ 衰減，$\\delta = 1/\\sqrt{\\pi f\\mu\\sigma}$；頻率越高越淺，交流電阻 $R_s = 1/(\\sigma\\delta)$ 增大、內電感減小，也是金屬屏蔽的原理；(b) 把反射係數 Γ 的極座標平面與正規化阻抗（導納）對應、畫出等電阻圓與等電抗圓的圖；可直接讀出阻抗沿線轉換、SWR、極大極小位置、阻抗導納互換，並用來設計匹配網路（短截線、L 網路）、放大器穩定圓與增益／雜訊圓；它把複數運算變成幾何旋轉，提供直覺與設計方向，網路分析儀也以它顯示量測結果；(c) 在固定位置觀察電場向量尖端隨時間描出的軌跡（線、圓、橢圓）與其旋轉方向；(d) 相速隨頻率改變，使不同頻率成分走得不一樣快、訊號展開變形；成因：材料參數隨頻率變化（材料色散）、介質損耗（良導體 $u_p \\propto \\sqrt\\omega$）、波導或傳輸結構的幾何（截止頻率造成的波導色散）、多模傳播、不均勻介質（如微帶線的 $\\varepsilon_{eff}(f)$）"
+    ],
+    "explanation": "(a) 例：銅 60 Hz 約 8.5 mm、1 GHz 約 2 μm。\n(d) 群速 $u_g = d\\omega/d\\beta$ 與相速 $u_p = \\omega/\\beta$ 不同即有色散；空心波導 $u_pu_g = c^2$。"
   }
 ]
