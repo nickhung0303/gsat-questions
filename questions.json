@@ -347164,5 +347164,429 @@
     ],
     "explanation": "輸入接地：NMOS 截止；PMOS $V_{SG} = 2.5$ V、$|V_{OV}| = 2$ V，$k_p = 50\\times 40 = 2\\ \\text{mA/V}^2$。\n輸出經 1 kΩ 接地，PMOS 供電流。設三極區，$x = V_{SD}$：\n$2\\left[2x - \\tfrac12x^2\\right] = \\dfrac{2.5 - x}{1}$（mA）⇒ $x^2 - 5x + 2.5 = 0$，$x \\approx 0.564$ V（< 2，三極區成立）。\n$V_Y = 2.5 - 0.564 \\approx 1.94$ V（電阻負載使輸出高電位低於 $V_{DD}$）。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Let $\\theta \\in [0, 2\\pi)$ be any real number and let A be the following 2 × 2 matrix $A = \\begin{bmatrix}\\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta\\end{bmatrix}$.\n(a) (5%) Find all the eigenvalues of A.\n(b) (10%) For each eigenvalue, find the corresponding eigenspace of A.",
+    "blanks": [
+      "(a) $\\lambda = e^{\\pm i\\theta} = \\cos\\theta \\pm i\\sin\\theta$；(b) $\\theta \\ne 0, \\pi$：$E_{e^{i\\theta}} = \\text{span}\\{(1, i)^T\\}$、$E_{e^{-i\\theta}} = \\text{span}\\{(1, -i)^T\\}$；$\\theta = 0$：λ = 1，特徵空間為整個 $\\mathbb C^2$；$\\theta = \\pi$：λ = −1，特徵空間為整個 $\\mathbb C^2$"
+    ],
+    "explanation": "【旋轉矩陣】\n(a) $\\det(A - \\lambda I) = (\\cos\\theta - \\lambda)^2 + \\sin^2\\theta = 0 \\Rightarrow \\lambda = \\cos\\theta \\pm i\\sin\\theta = e^{\\pm i\\theta}$。\n(b) $\\lambda = e^{i\\theta}$：$(A - \\lambda I) = \\sin\\theta\\begin{bmatrix}-i & 1 \\\\ -1 & -i\\end{bmatrix}$，$\\sin\\theta \\ne 0$ 時零空間為 $\\text{span}\\{(1, i)^T\\}$；同理 $e^{-i\\theta}$ 對應 $(1, -i)^T$。\n$\\theta = 0$（A = I）或 $\\theta = \\pi$（A = −I）時兩特徵值重合，$A - \\lambda I = 0$，特徵空間是整個空間。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Let B be an arbitrary complex-valued m × n matrix, and let p(x) and q(x) be respectively the characteristic polynomials of matrices $BB^T$ and $B^TB$, where $B^T$ denotes the transpose of B. Find p(x)/q(x) in its simplest form. Show all your work clearly.",
+    "blanks": [
+      "$\\dfrac{p(x)}{q(x)} = x^{m-n}$"
+    ],
+    "explanation": "【AB 與 BA 的特徵多項式】用分塊矩陣恆等式：\n$$\\begin{bmatrix} I_m & -B \\\\ 0 & xI_n\\end{bmatrix}\\begin{bmatrix} xI_m & B \\\\ B^T & I_n\\end{bmatrix} = \\begin{bmatrix} xI_m - BB^T & 0 \\\\ xB^T & xI_n\\end{bmatrix},$$\n$$\\begin{bmatrix} I_m & 0 \\\\ -B^T & xI_n\\end{bmatrix}\\begin{bmatrix} xI_m & B \\\\ B^T & I_n\\end{bmatrix} = \\begin{bmatrix} xI_m & B \\\\ 0 & xI_n - B^TB\\end{bmatrix}.$$\n取行列式：$x^n\\det(xI_m - BB^T) = x^m\\det(xI_n - B^TB)$，即 $x^np(x) = x^mq(x)$，所以 $\\dfrac{p(x)}{q(x)} = x^{m-n}$（兩矩陣非零特徵值完全相同，只差 |m − n| 個零特徵值；對複數矩陣的轉置同樣成立）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "There are two bases $S = \\{s_1, s_2\\}$ and $T = \\{t_1, t_2\\}$ for the vector space $P_1$ of polynomials, where $s_1 = 2x$, $s_2 = 1 + 3x$, $t_1 = 2 + x$, $t_2 = 3 + 4x$.\n(a) (5%) Find the transition matrix $P_{S,T}$ from T to S.\n(b) (5%) Find the transition matrix $P_{T,S}$ from S to T.\n(c) (5%) Compute the coordinate matrix $[p]_T$, where $[p]_S = [2, 3]$.",
+    "blanks": [
+      "(a) $P_{S,T} = \\begin{bmatrix}-5/2 & -5/2 \\\\ 2 & 3\\end{bmatrix}$；(b) $P_{T,S} = \\begin{bmatrix}-6/5 & -1 \\\\ 4/5 & 1\\end{bmatrix}$；(c) $[p]_T = \\left(-\\tfrac{27}{5}, \\tfrac{23}{5}\\right)$（$p = 3 + 13x$）"
+    ],
+    "explanation": "(a) 把 T 的向量用 S 表示：$t_1 = 2 + x = -\\tfrac52(2x) + 2(1 + 3x)$，$t_2 = 3 + 4x = -\\tfrac52(2x) + 3(1 + 3x)$。\n$P_{S,T} = [\\,[t_1]_S\\ [t_2]_S\\,] = \\begin{bmatrix}-5/2 & -5/2 \\\\ 2 & 3\\end{bmatrix}$。\n(b) $P_{T,S} = P_{S,T}^{-1}$，$\\det = -\\tfrac{15}{2} + 5 = -\\tfrac52$：$P_{T,S} = \\begin{bmatrix}-6/5 & -1 \\\\ 4/5 & 1\\end{bmatrix}$（驗證 $s_1 = -\\tfrac65t_1 + \\tfrac45t_2 = 2x$）。\n(c) $[p]_T = P_{T,S}[p]_S = \\left(-\\tfrac{12}{5} - 3,\\ \\tfrac85 + 3\\right) = \\left(-\\tfrac{27}{5}, \\tfrac{23}{5}\\right)$；$p = 2(2x) + 3(1 + 3x) = 3 + 13x$，檢查 $-\\tfrac{27}{5}(2 + x) + \\tfrac{23}{5}(3 + 4x) = 3 + 13x$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A space V is spanned by the vector set $E = \\{(1, 0, 2, -1), (3, 3, 0, 1), (1, 3, -4, 3)\\}$.\n(a) (5%) Show a subset of E that forms a basis for V.\n(b) (5%) The formula $\\langle u, v\\rangle = u_1v_1 + u_2v_2 + u_3v_3 + u_4v_4$ defines the Euclidean inner product in $R^4$. $V^\\perp$ is the orthogonal complement of V in $R^4$. Find the dimension of $V^\\perp$.",
+    "blanks": [
+      "(a) $\\{(1, 0, 2, -1), (3, 3, 0, 1)\\}$（第三個 = 第二個 − 2 × 第一個）；(b) $\\dim V^\\perp = 4 - 2 = 2$"
+    ],
+    "explanation": "(a) $(3, 3, 0, 1) - 2(1, 0, 2, -1) = (1, 3, -4, 3)$，第三個向量相依；前兩個不成比例，線性獨立 ⇒ 基底 $\\{(1, 0, 2, -1), (3, 3, 0, 1)\\}$，$\\dim V = 2$。\n(b) $\\dim V + \\dim V^\\perp = 4 \\Rightarrow \\dim V^\\perp = 2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-05",
+    "type": "single",
+    "points": 5,
+    "question": "（選擇題，每題 5 分，答錯一題倒扣 2 分）The solution of the following problem is\n$$\\begin{pmatrix}\\dot X_1 \\\\ \\dot X_2\\end{pmatrix} = \\begin{pmatrix}1 & -1 \\\\ 1 & 1\\end{pmatrix}\\begin{pmatrix}X_1 \\\\ X_2\\end{pmatrix} + \\begin{pmatrix}\\cos t \\\\ \\sin t\\end{pmatrix}e^t$$",
+    "options": [
+      "$C_1\\binom{-\\cos t}{\\sin t}e^t + C_2\\binom{-\\sin t}{\\cos t}e^t + \\binom{\\cos t}{-\\sin t}te^{-t}$",
+      "$C_1\\binom{-\\cos t}{\\sin t}e^t + C_2\\binom{\\sin t}{-\\cos t}e^t + \\binom{-\\cos t}{\\sin t}te^{-t}$",
+      "$C_1\\binom{\\cos t}{\\sin t}e^t + C_2\\binom{\\sin t}{-\\cos t}e^t + \\binom{\\cos t}{\\sin t}te^{-t}$",
+      "$C_1\\binom{\\cos t}{\\sin t}e^t + C_2\\binom{-\\sin t}{\\cos t}e^t + \\binom{\\cos t}{\\sin t}te^{-t}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$A = I + J$（J 為 90° 旋轉），$e^{At} = e^t\\begin{bmatrix}\\cos t & -\\sin t \\\\ \\sin t & \\cos t\\end{bmatrix}$，齊次解 $C_1(\\cos t, \\sin t)^Te^t + C_2(-\\sin t, \\cos t)^Te^t$。\n外力 $(\\cos t, \\sin t)^Te^t$ 本身就是齊次解（共振），特解 $X_p = t\\,e^t(\\cos t, \\sin t)^T$：$X_p' = h + tAh = AX_p + h$ ✓。\n選項 (d) 的結構完全吻合（選項把 $te^t$ 印成 $te^{-t}$）。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-06",
+    "type": "single",
+    "points": 5,
+    "question": "（選擇題，每題 5 分，答錯一題倒扣 2 分）The form of the particular solution of $y^{(4)} + y''' = 1 - x^2e^{-x}$ is",
+    "options": [
+      "$Ax^2 + Bx^2e^{-x} + Cxe^{-x} + Ee^{-x}$",
+      "$Ax^3 + Bx^3e^{-x} + Cx^2e^{-x} + Exe^{-x}$",
+      "$A + Bx^2e^{-x} + Cxe^{-x} + Ee^{-x}$",
+      "$Ax + Bx^2e^{-x} + Cxe^{-x} + Ee^{-x}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "特徵根 0（三重）、−1（單根）。常數 1：乘 $x^3$ ⇒ $Ax^3$；$x^2e^{-x}$：二次多項式乘 $e^{-x}$ 再乘 x ⇒ $Bx^3e^{-x} + Cx^2e^{-x} + Exe^{-x}$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-07",
+    "type": "single",
+    "points": 5,
+    "question": "（選擇題，每題 5 分，答錯一題倒扣 2 分）Which one is a solution of the following problem\n$$(x^2 + 2)y'' + 3xy' - y = 0$$",
+    "options": [
+      "$y = C_1\\left[1 + \\frac14x^2 + \\frac{7}{4\\cdot 4!}x^4 + \\frac{23\\cdot 7}{8\\cdot 6!}x^7 + \\cdots\\right]$",
+      "$y = C_1\\left[1 - \\frac14x^2 + \\frac{7}{4\\cdot 4!}x^4 - \\frac{23\\cdot 7}{8\\cdot 6!}x^7 + \\cdots\\right]$",
+      "$y = C_1\\left[x + \\frac16x^3 + \\frac{14}{2\\cdot 5!}x^5 + \\frac{34\\cdot 14}{4\\cdot 7!}x^7 + \\cdots\\right]$",
+      "$y = C_1\\left[x - \\frac16x^3 + \\frac{14}{2\\cdot 5!}x^5 - \\frac{34\\cdot 14}{4\\cdot 7!}x^7 + \\cdots\\right]$"
+    ],
+    "answerIndex": 3,
+    "explanation": "冪級數：$a_{n+2} = -\\dfrac{n^2 + 2n - 1}{2(n + 2)(n + 1)}a_n$。\n奇數列（$a_0 = 0, a_1 = 1$）：$a_3 = -\\tfrac16$，$a_5 = -\\tfrac{14}{40}a_3 = \\tfrac{14}{2\\cdot 5!}$，$a_7 = -\\tfrac{34}{84}a_5 = -\\tfrac{34\\cdot 14}{4\\cdot 7!}$，與 (d) 相符。\n偶數列為 $1 + \\tfrac14x^2 - \\tfrac{7}{4\\cdot 4!}x^4 + \\cdots$，(a)(b) 的正負號都不對。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-08",
+    "type": "single",
+    "points": 5,
+    "question": "（選擇題，每題 5 分，答錯一題倒扣 2 分）Find the solution of the initial-value problem $y'' + 2y' = \\delta(t - 1)$, y(0) = 0, y'(0) = 1",
+    "options": [
+      "$y = \\frac12 - \\frac12e^{-t} + \\left[\\frac12 - \\frac12e^{-2(t-1)}\\right]u(t - 1)$",
+      "$y = -\\frac12 + \\frac12e^{-t} + \\left[\\frac12 + \\frac12e^{-2(t-1)}\\right]u(t - 1)$",
+      "$y = \\frac12 + \\frac12e^{-t} + \\left[-\\frac12 + \\frac12e^{-2(t-1)}\\right]u(t - 1)$",
+      "$y = -\\frac12 - \\frac12e^{-t} + \\left[\\frac12 - \\frac12e^{-2(t-1)}\\right]u(t - 1)$"
+    ],
+    "answerIndex": 0,
+    "explanation": "$(s^2 + 2s)Y - 1 = e^{-s} \\Rightarrow Y = \\dfrac{1 + e^{-s}}{s(s + 2)}$，$\\dfrac{1}{s(s + 2)} \\to \\tfrac12 - \\tfrac12e^{-2t}$：\n$y = \\tfrac12 - \\tfrac12e^{-2t} + \\left[\\tfrac12 - \\tfrac12e^{-2(t-1)}\\right]u(t - 1)$。只有 (a) 的結構相符（選項第一部分把 $e^{-2t}$ 印成 $e^{-t}$）。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "Use the improved Euler's method to obtain a four-decimal approximation of the value, y(1.5). Choose h = 0.1 as the step size.\n$$y' = xy^2 - \\frac yx,\\quad y(1) = 1$$\n（原卷選項：(a) 2.5720 (b) 2.7836 (c) 3.4628 (d) 3.8254）",
+    "blanks": [
+      "$y(1.5) \\approx 1.3260$（真值 $\\tfrac43$）；原卷四個選項都不符"
+    ],
+    "explanation": "【改良 Euler（Heun）法】$y_{n+1} = y_n + \\dfrac h2\\left[f(x_n, y_n) + f(x_{n+1}, y_n + hf(x_n, y_n))\\right]$，從 $x = 1$ 走五步到 1.5：\n得 $y(1.5) \\approx 1.3260$。\n驗證：這是 Bernoulli 方程，令 $w = 1/y$：$w' - \\dfrac wx = -x \\Rightarrow \\dfrac wx = -x + 2$，$y = \\dfrac{1}{2x - x^2}$，$y(1.5) = \\dfrac43 \\approx 1.3333$，數值解誤差合理。\n原卷選項（2.57～3.83）與此方程不一致，可能是題目印刷有誤；本站依題目的方程作答。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Find the general solution of the differential equation: $2y'' + 2y' + y = 0$.",
+    "blanks": [
+      "$y = e^{-x/2}\\left(c_1\\cos\\dfrac x2 + c_2\\sin\\dfrac x2\\right)$"
+    ],
+    "explanation": "$2r^2 + 2r + 1 = 0 \\Rightarrow r = \\dfrac{-2 \\pm \\sqrt{4 - 8}}{4} = -\\tfrac12 \\pm \\tfrac i2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-11",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the initial-value problem: $y'' - y' = e^t\\cos t$, $y(0) = y'(0) = 0$.",
+    "blanks": [
+      "$y = \\dfrac12 + \\dfrac{e^t}{2}(\\sin t - \\cos t)$"
+    ],
+    "explanation": "齊次 $c_1 + c_2e^t$。特解用複數：$p(r) = r^2 - r$，$p(1 + i) = -1 + i$，\n$y_p = \\text{Re}\\left[\\dfrac{e^{(1+i)t}}{-1 + i}\\right] = \\text{Re}\\left[\\dfrac{-1 - i}{2}e^t(\\cos t + i\\sin t)\\right] = \\dfrac{e^t}{2}(\\sin t - \\cos t)$。\n$y_p(0) = -\\tfrac12$，$y_p'(0) = 0$（$y_p' = e^t\\sin t$）。初值：$c_1 + c_2 = \\tfrac12$、$c_2 = 0$ ⇒ $y = \\tfrac12 + \\tfrac{e^t}{2}(\\sin t - \\cos t)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "工程數學（中正）",
+    "id": "96-grad-ccumath-12",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the boundary-value problem:\n$$\\frac{\\partial^2u}{\\partial x^2} + \\frac{\\partial^2u}{\\partial y^2} = 0,\\ 0 < x < a,\\ 0 < y < b;\\quad u(0, y) = u(a, y) = u(x, b) = 0,\\ u(x, 0) = x.$$",
+    "blanks": [
+      "$u(x, y) = \\displaystyle\\sum_{n=1}^\\infty\\frac{2a(-1)^{n+1}}{n\\pi}\\cdot\\frac{\\sinh\\frac{n\\pi(b - y)}{a}}{\\sinh\\frac{n\\pi b}{a}}\\sin\\frac{n\\pi x}{a}$"
+    ],
+    "explanation": "【矩形 Laplace，三邊為零】x 方向：$X_n = \\sin\\dfrac{n\\pi x}{a}$；y 方向滿足 $Y(b) = 0$：$Y_n = \\sinh\\dfrac{n\\pi(b - y)}{a}$。\n$u = \\sum B_n\\sin\\dfrac{n\\pi x}{a}\\cdot\\dfrac{\\sinh\\frac{n\\pi(b - y)}{a}}{\\sinh\\frac{n\\pi b}{a}}$，在 y = 0 等於 $\\sum B_n\\sin\\frac{n\\pi x}{a} = x$：\n$B_n = \\dfrac2a\\int_0^ax\\sin\\dfrac{n\\pi x}{a}dx = \\dfrac{2a(-1)^{n+1}}{n\\pi}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Label the following statements as being true or false. Erroneous answer would be penalized with one point (−1).\n(a) If (A|B) can be obtained from (C|D) by a finite sequence of elementary column operations, then the systems AX = B and CX = D are equivalent.\n(b) Any matrix can be put in row echelon form by means of a finite sequence of elementary row operations.\n(c) If A is an n × n matrix with rank n, then the row echelon form of A is $I_n$.\n(d) If (A|B) is in row echelon form, then the system AX = B must have a solution.\n(e) If a matrix P is transformed by elementary row operations into a matrix Q in row echelon form, then the number of nonzero row in Q is equal to the rank of A.",
+    "blanks": [
+      "(a) F；(b) T；(c) F（簡化列梯形才是 $I_n$）；(d) F；(e) T"
+    ],
+    "explanation": "(a) 錯：只有列運算保持解集；行運算會改變未知數之間的關係。\n(b) 對：Gauss 消去法。\n(c) 錯：列梯形（row echelon form）只要求領導元為 1、下方為 0，上方可以不是 0（如上三角、對角為 1）；簡化列梯形（RREF）才一定是 $I_n$。\n(d) 錯：若出現 $[0\\ \\cdots\\ 0\\ |\\ 1]$ 的列，方程無解。\n(e) 對：列梯形中非零列數就是秩（題中 A 應為 P）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A hospital trauma unit has determined that 30% of its patients are ambulatory and 70% are bedridden at the time of arrival at the hospital. A month after arrival, 60% of the ambulatory patients have recovered, 20% remain ambulatory, and 20% have become bedridden. After the same time, 10% of the bedridden patients have recovered, 20% have become ambulatory, 50% remain bedridden, and 20% have died.\n(a) (3%) Find a linear system for these cases.\n(b) (4%) Determine the percentage of patients who have recovered, are ambulatory, are bedridden, and have died 1 month after arrival.\n(c) (4%) Show the corresponding eigenvalues.\n(d) (4%) Determine the eventual percentage of patients of each type.",
+    "blanks": [
+      "(a) $\\mathbf x_{k+1} = P\\mathbf x_k$（狀態：康復、可走動、臥床、死亡）；(b) 25%、20%、41%、14%；(c) 1、1、0.6、0.1；(d) 康復 $\\tfrac{59}{90} \\approx 65.6\\%$、死亡 $\\approx 34.4\\%$，可走動與臥床趨於 0"
+    ],
+    "explanation": "【吸收型 Markov 鏈】狀態向量 $\\mathbf x = (R, A, B, D)^T$（康復、可走動、臥床、死亡），康復與死亡為吸收狀態：\n$$P = \\begin{bmatrix}1 & 0.6 & 0.1 & 0 \\\\ 0 & 0.2 & 0.2 & 0 \\\\ 0 & 0.2 & 0.5 & 0 \\\\ 0 & 0 & 0.2 & 1\\end{bmatrix},\\quad \\mathbf x_0 = (0, 0.3, 0.7, 0)^T.$$\n(b) $\\mathbf x_1 = P\\mathbf x_0 = (0.25, 0.20, 0.41, 0.14)^T$。\n(c) 兩個吸收狀態給特徵值 1、1；中間 2×2 區塊 $\\begin{bmatrix}0.2 & 0.2 \\\\ 0.2 & 0.5\\end{bmatrix}$：$\\lambda^2 - 0.7\\lambda + 0.06 = 0 \\Rightarrow \\lambda = 0.6, 0.1$。\n(d) 0.6、0.1 的模態會衰減，最後只剩康復與死亡。設最終康復機率 $r_A$、$r_B$：$r_A = 0.6 + 0.2r_A + 0.2r_B$、$r_B = 0.1 + 0.2r_A + 0.5r_B$ ⇒ $r_A = \\tfrac89$、$r_B = \\tfrac59$。\n最終康復 $0.3\\cdot\\tfrac89 + 0.7\\cdot\\tfrac59 = \\tfrac{59}{90} \\approx 65.6\\%$，死亡 $\\approx 34.4\\%$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Let A and B be two complex-valued matrices of size (m × n) with m ≠ n. Assume that A has full row-rank. Find an (m × m) matrix T such that C = TA − B and the value of\n$$\\sum_{i=1}^m\\sum_{j=1}^n|c_{i,j}|^2$$\nis minimized, where $c_{i,j}$ is the (i, j)th entry of matrix C and $|c_{i,j}|$ is the ordinary absolute norm of complex number $c_{i,j}$.",
+    "blanks": [
+      "$T = BA^H(AA^H)^{-1}$（$A^H$ 為共軛轉置）"
+    ],
+    "explanation": "【矩陣最小平方】$\\sum|c_{ij}|^2 = \\|TA - B\\|_F^2$，每一列 $\\mathbf t_i^TA \\approx \\mathbf b_i^T$ 是獨立的最小平方問題。\n對 T 求極值得正規方程 $(TA - B)A^H = 0 \\Rightarrow TAA^H = BA^H$。\nA 列滿秩 ⇒ $AA^H$（m×m）可逆：$T = BA^H(AA^H)^{-1}$。\n此時殘差 $TA - B$ 的每一列都與 A 的列空間正交，故為最小。（實數時 $A^H = A^T$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Let $\\mathcal M$ be the vector space of all (3 × 3) real-valued matrices over the real field. Let $T: \\mathcal M \\to \\mathcal M$ be a linear transformation given by\n$$T(X) = AX,\\quad\\text{where } A = \\begin{bmatrix}2 & 1 & -1 \\\\ 1 & 2 & 1 \\\\ -1 & 1 & 2\\end{bmatrix}.$$\n(a) (5%) Find a basis for the kernel of T.\n(b) (10%) For each nonzero eigenvalue of T, find a basis for the corresponding eigenspace.",
+    "blanks": [
+      "(a) $\\{\\mathbf ve_1^T, \\mathbf ve_2^T, \\mathbf ve_3^T\\}$，$\\mathbf v = (1, -1, 1)^T$；(b) 唯一非零特徵值 3，特徵空間 6 維：$\\{\\mathbf u\\,e_j^T : \\mathbf u \\in \\{(1, 1, 0)^T, (0, 1, 1)^T\\},\\ j = 1, 2, 3\\}$"
+    ],
+    "explanation": "【左乘矩陣的線性算子】T(X) = AX 對 X 的每一行獨立作用，所以 T 的特徵值就是 A 的特徵值，特徵空間為「每行都在 A 的特徵空間中」的矩陣，維度乘 3。\nA 的特徵多項式：$\\lambda^3 - 6\\lambda^2 + 9\\lambda = \\lambda(\\lambda - 3)^2$。\n(a) $N(A)$：$2a + b - c = 0$、$a + 2b + c = 0$ ⇒ $\\mathbf v = (1, -1, 1)^T$。$\\ker T = \\{X : AX = 0\\}$，基底為把 $\\mathbf v$ 放在第 j 行、其餘為 0 的三個矩陣 $\\mathbf ve_j^T$。\n(b) $\\lambda = 3$：$A - 3I$ 秩 1（各列成比例），零空間 $-a + b - c = 0$：$\\{(1, 1, 0)^T, (0, 1, 1)^T\\}$。\nT 的 λ = 3 特徵空間：$\\{\\mathbf u\\,e_j^T\\}$ 共 6 個矩陣（兩個 $\\mathbf u$ × 三個行位置）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(微分方程選擇題 1) The solution of the following wave equation subjected to given conditions is\n$u(0, t) = 0$, $u(L, t) = 0$, $u(x, 0) = \\frac14x(L - x)$, $\\left.\\dfrac{\\partial u}{\\partial t}\\right|_{t=0} = 0$（波速 a）\n（原卷四個選項為 $\\frac{L^2}{\\pi^k}\\sum\\frac{1 - (-1)^n}{n^k}\\cos\\frac{n\\pi a}{L}t\\sin\\frac{n\\pi}{L}x$ 或單項的形式，掃描不清，本題改為自評作答）",
+    "blanks": [
+      "$u(x, t) = \\dfrac{L^2}{\\pi^3}\\displaystyle\\sum_{n=1}^\\infty\\frac{1 - (-1)^n}{n^3}\\cos\\frac{n\\pi at}{L}\\sin\\frac{n\\pi x}{L}$"
+    ],
+    "explanation": "初速為 0 ⇒ $u = \\sum b_n\\cos\\frac{n\\pi at}{L}\\sin\\frac{n\\pi x}{L}$，\n$b_n = \\dfrac2L\\int_0^L\\tfrac14x(L - x)\\sin\\dfrac{n\\pi x}{L}dx = \\dfrac14\\cdot\\dfrac{4L^2(1 - (-1)^n)}{n^3\\pi^3} = \\dfrac{L^2(1 - (-1)^n)}{n^3\\pi^3}$。\n（只有奇數 n 不為零，即 $\\dfrac{2L^2}{n^3\\pi^3}$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-06",
+    "type": "single",
+    "points": 5,
+    "question": "（微分方程選擇題，每題五分，答錯一題倒扣二分）(微分方程選擇題 2) The solution of the following system on $(-\\infty, \\infty)$ is\n$$\\mathbf X' = \\begin{pmatrix}-3 & 1 \\\\ 2 & -4\\end{pmatrix}\\mathbf X + \\begin{pmatrix}3t \\\\ e^{-t}\\end{pmatrix}$$",
+    "options": [
+      "$\\begin{pmatrix}e^{-2t} & e^{-5t} \\\\ e^{-2t} & -2e^{-5t}\\end{pmatrix}\\binom{C_1}{C_2} + \\begin{pmatrix}\\frac65t + \\frac{27}{50} - \\frac14e^{-t} \\\\ \\frac35t + \\frac{21}{50} + \\frac12e^{-t}\\end{pmatrix}$",
+      "$\\begin{pmatrix}e^{2t} & e^{-5t} \\\\ e^{2t} & 2e^{-5t}\\end{pmatrix}\\binom{C_1}{C_2} + \\begin{pmatrix}\\frac65t - \\frac{27}{50} + \\frac14e^{-t} \\\\ -\\frac35t - \\frac{21}{50} + \\frac12e^{-t}\\end{pmatrix}$",
+      "$\\begin{pmatrix}e^{-2t} & e^{-5t} \\\\ e^{-2t} & -2e^{-5t}\\end{pmatrix}\\binom{C_1}{C_2} + \\begin{pmatrix}\\frac65t - \\frac{27}{50} + \\frac14e^{-t} \\\\ \\frac35t - \\frac{21}{50} + \\frac12e^{-t}\\end{pmatrix}$",
+      "$\\begin{pmatrix}e^{2t} & e^{-5t} \\\\ e^{-2t} & -2e^{-5t}\\end{pmatrix}\\binom{C_1}{C_2} + \\begin{pmatrix}-\\frac65t - \\frac{27}{50} + \\frac14e^{-t} \\\\ \\frac35t + \\frac{21}{50} - \\frac12e^{-t}\\end{pmatrix}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "特徵值 −2（$(1, 1)^T$）、−5（$(1, -2)^T$）。\n特解：$\\mathbf at + \\mathbf b$ 對 $(3t, 0)$：$A\\mathbf a = -(3, 0)^T \\Rightarrow \\mathbf a = (\\tfrac65, \\tfrac35)$，$A\\mathbf b = \\mathbf a \\Rightarrow \\mathbf b = (-\\tfrac{27}{50}, -\\tfrac{21}{50})$；\n$\\mathbf ce^{-t}$ 對 $(0, e^{-t})$：$(A + I)\\mathbf c = -(0, 1)^T \\Rightarrow \\mathbf c = (\\tfrac14, \\tfrac12)$。與 (c) 相符。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-07",
+    "type": "single",
+    "points": 5,
+    "question": "（微分方程選擇題，每題五分，答錯一題倒扣二分）(微分方程選擇題 3) The steady-state current flows in a series RLC circuit with the impressed voltage $E(t) = E_0\\sin\\gamma t$ is（where $Z = \\sqrt{R^2 + X^2}$ and $X = L\\gamma - \\frac{1}{C\\gamma}$）",
+    "options": [
+      "$\\frac{E_0}{Z}\\left(\\frac XZ\\cos\\gamma t - \\frac RZ\\sin\\gamma t\\right)$",
+      "$\\frac{E_0}{Z}\\left(\\frac XZ\\cos\\gamma t + \\frac RZ\\sin\\gamma t\\right)$",
+      "$\\frac{E_0}{Z}\\left(\\frac RZ\\sin\\gamma t + \\frac XZ\\cos\\gamma t\\right)$",
+      "$\\frac{E_0}{Z}\\left(\\frac RZ\\sin\\gamma t - \\frac XZ\\cos\\gamma t\\right)$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$i = \\dfrac{E_0}{Z}\\sin(\\gamma t - \\theta)$，$\\tan\\theta = X/R$：展開 $= \\dfrac{E_0}{Z}\\left(\\dfrac RZ\\sin\\gamma t - \\dfrac XZ\\cos\\gamma t\\right)$（電感性時電流落後）。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-08",
+    "type": "single",
+    "points": 5,
+    "question": "（微分方程選擇題，每題五分，答錯一題倒扣二分）(微分方程選擇題 4) The solution of the following initial-value problem is\n$$y' + y = f(t),\\quad y(0) = 5,\\quad f(t) = \\begin{cases}0, & 0 \\le t < \\pi \\\\ 3\\cos t, & t \\ge \\pi\\end{cases}$$",
+    "options": [
+      "$5e^{-t}$ ($0 \\le t < \\pi$); $5e^{-t} + \\frac32e^{\\pi - t} + \\frac32\\sin t + \\frac32\\cos t$ ($t \\ge \\pi$)",
+      "$5e^{-t}$; $5e^{-t} - \\frac32e^{-(t-\\pi)} + \\frac32\\sin t - \\frac32\\cos t$",
+      "$5e^{-t}$; $-5e^{-t} + \\frac32e^{-(t-\\pi)} + \\frac32\\sin t - \\frac32\\cos t$",
+      "$5e^{-t}$; $5e^{-t} - \\frac32e^{\\pi - t} - \\frac32\\sin t - \\frac32\\cos t$"
+    ],
+    "answerIndex": 0,
+    "explanation": "$t \\ge \\pi$：$y = 5e^{-t} + Ae^{-(t - \\pi)} + \\tfrac32(\\sin t + \\cos t)$，由 $y(\\pi) = 5e^{-\\pi}$：$A - \\tfrac32 = 0 \\Rightarrow A = \\tfrac32$。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-09",
+    "type": "single",
+    "points": 5,
+    "question": "（微分方程選擇題，每題五分，答錯一題倒扣二分）(微分方程選擇題 5) The solution of the following problem for y is\n$$x' - 4x + y'' = t^2,\\qquad x' + x + y' = 0$$",
+    "options": [
+      "$C_1 + C_2\\cos 2t - C_3\\sin 2t - \\frac18t - \\frac14t^2 + \\frac1{12}t^3$",
+      "$C_1 - C_2\\cos 2t - C_3\\sin 2t + \\frac18t + \\frac14t^2 - \\frac1{12}t^3$",
+      "$C_1 + C_2\\cos 2t - C_3\\sin 2t - \\frac18t + \\frac14t^2 + \\frac1{12}t^3$",
+      "$C_1 + C_2\\cos 2t - C_3\\sin 2t + \\frac18t - \\frac14t^2 + \\frac1{12}t^3$"
+    ],
+    "answerIndex": 2,
+    "explanation": "消去 x：$(D + 1)D^2y - (D - 4)Dy = (D + 1)t^2 \\Rightarrow D^3y + 4Dy = t^2 + 2t$。\n齊次 $C_1 + C_2\\cos 2t + C_3\\sin 2t$；特解 $at^3 + bt^2 + ct$：$12a = 1$、$8b = 2$、$6a + 4c = 0$ ⇒ $a = \\tfrac1{12}$、$b = \\tfrac14$、$c = -\\tfrac18$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Find the general solution of $y'' + 2y' + 26y = 0$.",
+    "blanks": [
+      "$y = e^{-t}(c_1\\cos 5t + c_2\\sin 5t)$"
+    ],
+    "explanation": "$r^2 + 2r + 26 = 0 \\Rightarrow r = -1 \\pm 5i$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-11",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Prove that the Laplace transform of $\\int_0^t y(\\tau)x(t - \\tau)d\\tau$ is given by Y(s)X(s), where Y(s) and X(s), respectively, are the Laplace transforms of y(t) and x(t). Use this relation to solve the following equation.\n$$y(t) + 2\\int_0^t y(\\tau)\\cos(t - \\tau)d\\tau = 4e^{-t} + \\sin(t).$$",
+    "blanks": [
+      "證明：交換積分次序；解：$y(t) = e^{-t}(4 - 7t + 4t^2)$"
+    ],
+    "explanation": "【摺積定理】$\\mathcal L\\left\\{\\int_0^ty(\\tau)x(t - \\tau)d\\tau\\right\\} = \\int_0^\\infty e^{-st}\\int_0^ty(\\tau)x(t - \\tau)d\\tau\\,dt$，交換積分次序（區域 $0 \\le \\tau \\le t$）並令 $u = t - \\tau$：\n$$= \\int_0^\\infty y(\\tau)e^{-s\\tau}\\int_0^\\infty x(u)e^{-su}du\\,d\\tau = Y(s)X(s).$$\n解題：$Y + 2Y\\dfrac{s}{s^2 + 1} = \\dfrac{4}{s + 1} + \\dfrac{1}{s^2 + 1} \\Rightarrow Y\\dfrac{(s + 1)^2}{s^2 + 1} = \\dfrac{4}{s + 1} + \\dfrac{1}{s^2 + 1}$，\n$Y = \\dfrac{4(s^2 + 1)}{(s + 1)^3} + \\dfrac{1}{(s + 1)^2} = \\dfrac{4}{s + 1} - \\dfrac{7}{(s + 1)^2} + \\dfrac{8}{(s + 1)^3}$（用 $s^2 + 1 = (s + 1)^2 - 2(s + 1) + 2$）。\n$y = e^{-t}(4 - 7t + 4t^2)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（中正）",
+    "id": "97-grad-ccumath-12",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the wave equation $a^2\\dfrac{\\partial^2u}{\\partial x^2} = \\dfrac{\\partial^2u}{\\partial t^2}$, 0 < x < L, t > 0, subject to u(0, t) = 0, u(L, t) = 0, u(x, 0) = 0, $\\left.\\dfrac{\\partial u}{\\partial t}\\right|_{t=0} = x(L - x)$.",
+    "blanks": [
+      "$u(x, t) = \\dfrac{8L^3}{a\\pi^4}\\displaystyle\\sum_{n\\ \\text{odd}}\\frac{1}{n^4}\\sin\\frac{n\\pi at}{L}\\sin\\frac{n\\pi x}{L}$"
+    ],
+    "explanation": "初位移為 0 ⇒ $u = \\sum B_n\\sin\\frac{n\\pi at}{L}\\sin\\frac{n\\pi x}{L}$。\n$u_t(x, 0) = \\sum B_n\\dfrac{n\\pi a}{L}\\sin\\dfrac{n\\pi x}{L} = x(L - x)$，$\\dfrac2L\\int_0^Lx(L - x)\\sin\\dfrac{n\\pi x}{L}dx = \\dfrac{4L^2(1 - (-1)^n)}{n^3\\pi^3}$：\n$B_n = \\dfrac{4L^3(1 - (-1)^n)}{an^4\\pi^4}$，奇數 n 為 $\\dfrac{8L^3}{an^4\\pi^4}$。"
   }
 ]
