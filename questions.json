@@ -345828,5 +345828,136 @@
     ],
     "explanation": "【負載失配造成的共模增益】$v_o$ 取兩汲極之差（$Q_1$ 汲極 − $Q_2$ 汲極）。\n(a) 共模輸入 $v_{icm}$：兩管電流相同，$i = \\dfrac{g_mv_{icm}}{1 + 2g_mZ_{SS}}$；\n$v_{d1} = -iR_D$，$v_{d2} = -i(R_D + \\Delta R_D)$ ⇒ $v_o = v_{d1} - v_{d2} = i\\,\\Delta R_D$，\n$$A_{cm} = \\frac{g_m\\Delta R_D}{1 + 2g_mR_{SS}} \\approx \\frac{\\Delta R_D}{2R_{SS}}.$$\n(b) 高頻時 $Z_{SS} = R_{SS}\\|\\dfrac{1}{sC_{SS}}$ 變小，$A_{cm} \\approx \\dfrac{\\Delta R_D}{2}(1 + sR_{SS}C_{SS})/R_{SS}$ 上升，而 $A_d = g_mR_D$ 不變，所以 CMRR 在\n$$f = \\frac{1}{2\\pi R_{SS}C_{SS}} = \\frac{1}{2\\pi(10^5)(0.2\\times 10^{-12})} \\approx 7.96\\ \\text{MHz}$$\n開始以 −20 dB/dec 下降。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ccuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中正）",
+    "id": "102-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Figure P1 shows a differential amplifier, where the two drain resistances exhibit a mismatch $\\Delta R_D$ and $R_{ss} \\ne \\infty$.\n(a) Please derive the common-mode rejection ratio (CMRR). (10%)\n(b) Compare to the ideal case ($\\Delta R_D = 0$), explain the non-ideal effects that may happen in this circuit. (5%)",
+    "blanks": [
+      "(a) $A_d = g_mR_D$，$A_{cm} \\approx \\dfrac{\\Delta R_D}{2R_{SS}}$，$\\text{CMRR} \\approx \\dfrac{2g_mR_{SS}R_D}{\\Delta R_D}$；(b) 共模雜訊（電源、偏壓漂移）會轉成差動輸出、CMRR 有限，並造成輸入偏移電壓 $\\approx \\dfrac{V_{OV}}{2}\\dfrac{\\Delta R_D}{R_D}$"
+    ],
+    "explanation": "【負載失配的差動對】\n(a) 差動：$A_d = \\dfrac{v_o}{v_{id}} = g_mR_D$（忽略 $\\Delta R_D$ 對差動增益的小影響）。\n共模：每邊電流 $\\dfrac{g_mv_{icm}}{1 + 2g_mR_{SS}}$，兩汲極電壓差 $= i\\,\\Delta R_D$ ⇒ $A_{cm} = \\dfrac{g_m\\Delta R_D}{1 + 2g_mR_{SS}} \\approx \\dfrac{\\Delta R_D}{2R_{SS}}$。\n$$\\text{CMRR} = \\frac{A_d}{A_{cm}} \\approx \\frac{2g_mR_{SS}R_D}{\\Delta R_D}.$$\n(b) 理想時（$\\Delta R_D = 0$）差動輸出的共模增益為 0、CMRR 無限大。失配時：共模信號（電源雜訊、地彈、溫度漂移）會出現在差動輸出；$R_{SS}$ 越小、失配越大，CMRR 越差；直流上也產生輸入偏移電壓 $V_{OS} = \\dfrac{V_{OV}}{2}\\dfrac{\\Delta R_D}{R_D}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中正）",
+    "id": "102-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Figure P2 shows an amplifier. The input signal $v_{sig}$ is coupled to the gate through a very large capacitor (shown as infinite). The output voltage signal $v_O$ that develops at the drain is coupled to a load resistance via a very large capacitor (shown as infinite).\n(a) If the transistor Q has $V_t = 0.8$V, and $k_n = 2\\text{mA/V}^2$, design the bias circuits, $R_1$ and $R_2$, to establish $I_D = 0.5$mA. (4%)\n(b) Find $g_m$ and $r_o$ if $V_A = 50$V. (8%)\n(c) Draw a complete small-signal equivalent circuit for the amplifier, assuming all capacitors behave as short circuits at signal frequencies. (4%)\n(d) Find $R_{in}$, $R_{out}$, and $v_O/v_{sig}$. (9%)",
+    "blanks": [
+      "(a) $V_{OV} \\approx 0.707$ V，$V_G \\approx 2.01$ V，例如 $R_1 = 1\\,\\text{M}\\Omega$、$R_2 \\approx 2\\,\\text{M}\\Omega$（$R_2/R_1 \\approx 2.02$）；(b) $g_m \\approx 1.41$ mA/V，$r_o = 100\\,\\text{k}\\Omega$；(d) $R_{in} = R_1\\|R_2 \\approx 0.67\\,\\text{M}\\Omega$，$R_{out} \\approx 1.98\\,\\text{k}\\Omega$，$v_o/v_{sig} \\approx -0.83$"
+    ],
+    "explanation": "【分壓偏壓、源極電阻未旁路的 CS】$V_{DD} = 3$ V，$R_D = 2\\,\\text{k}$，$R_S = 1\\,\\text{k}$，$R_L = 5\\,\\text{k}$。\n(a) $0.5 = \\tfrac12(2)V_{OV}^2 \\Rightarrow V_{OV} \\approx 0.707$ V，$V_{GS} \\approx 1.51$ V；$V_S = 0.5$ V ⇒ $V_G \\approx 2.01$ V。\n$\\dfrac{R_2}{R_1 + R_2}\\cdot 3 = 2.01 \\Rightarrow R_2 \\approx 2.02R_1$，取 $R_1 = 1\\,\\text{M}\\Omega$、$R_2 \\approx 2\\,\\text{M}\\Omega$（大電阻以提高輸入電阻）。檢查 $V_D = 2$ V > $V_G - V_t = 1.21$ V，飽和。\n(b) $g_m = \\dfrac{2I_D}{V_{OV}} \\approx 1.41$ mA/V，$r_o = \\dfrac{50}{0.5} = 100\\,\\text{k}\\Omega$。\n(c) 小信號：$v_{sig}$ 經 100 Ω 接閘極，閘極經 $R_1\\|R_2$ 接地；汲極到源極為 $g_mv_{gs}$ 並 $r_o$；源極經 1 kΩ 接地；汲極經 $R_D$ 接地並經電容接 $R_L$。\n(d) $R_{in} = R_1\\|R_2 \\approx 0.67\\,\\text{M}\\Omega$。\n從汲極看入電晶體：$r_o + R_S + g_mr_oR_S = 100 + 1 + 141.4 \\approx 242\\,\\text{k}\\Omega$，$R_{out} = R_D\\|242\\,\\text{k} \\approx 1.98\\,\\text{k}\\Omega$。\n$G_m = \\dfrac{g_m}{1 + g_mR_S + R_S/r_o} \\approx \\dfrac{1.41}{2.42} \\approx 0.58$ mA/V，\n$\\dfrac{v_o}{v_{sig}} \\approx -\\dfrac{R_{in}}{R_{in} + 0.1\\,\\text{k}}G_m(R_{out}\\|R_L) \\approx -0.58\\times 1.42 \\approx -0.83$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中正）",
+    "id": "102-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "The high-frequency response of an amplifier is characterized by two zeros at ω = ∞ and two poles at $\\omega_{p1}$ and $\\omega_{p2}$. For $\\omega_{p2} = k\\cdot\\omega_{p1}$, find the value of k that results in the exact value of the upper 3-dB frequency, $\\omega_H$, being $0.9\\omega_{p1}$.",
+    "blanks": [
+      "$k \\approx 2.78$"
+    ],
+    "explanation": "【兩極點的 3-dB 頻率】$|F(j\\omega)|^2 = \\dfrac{1}{(1 + \\omega^2/\\omega_{p1}^2)(1 + \\omega^2/\\omega_{p2}^2)} = \\dfrac12$ 在 $\\omega = 0.9\\omega_{p1}$：\n$$(1 + 0.81)\\left(1 + \\frac{0.81}{k^2}\\right) = 2 \\Rightarrow \\frac{0.81}{k^2} = \\frac{2}{1.81} - 1 = 0.105 \\Rightarrow k^2 \\approx 7.71,\\ k \\approx 2.78.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中正）",
+    "id": "102-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "The operational amplifier (OPA) shown in Fig. P4 is an ideal OPA, and the switches $S_{i|i=1\\sim N}$ are controlled by the controlling signals $b_{i|i=1\\sim N}$, respectively.\n(a) Please derive the output $V_o$ using known parameters $V_{REF}$, R, and $b_{i|i=1\\sim N}$. (10%)\n(b) In the case of $V_{REF} = 2$ V, what the minimum bit number (N) of $b_i$ is required to generate an output ($V_o$) of −1.8125 V and what is the corresponding $b_{i|i=1\\sim N}$. (5%)",
+    "blanks": [
+      "(a) $V_o = -V_{REF}\\sum_{i=1}^N b_i2^{-i}$；(b) N = 5，$b_1b_2b_3b_4b_5 = 11101$"
+    ],
+    "explanation": "【R-2R 梯形 DAC】開關不論接地或接 X（虛地），2R 支路下端都在 0 V，所以各節點電壓由左向右依次減半：$V_{REF}, V_{REF}/2, V_{REF}/4, \\ldots$，第 i 條 2R 支路電流 $I_i = \\dfrac{V_{REF}}{2R}\\cdot 2^{-(i-1)} = \\dfrac{V_{REF}}{R}2^{-i}$。\n$b_i = 1$ 時該電流流入 X，經回授 R 流出：\n$$V_o = -R\\sum b_iI_i = -V_{REF}\\sum_{i=1}^N b_i2^{-i}.$$\n(b) $\\dfrac{1.8125}{2} = 0.90625 = \\dfrac{29}{32} = (0.11101)_2$ ⇒ 最少 5 位元，$b_1 \\sim b_5 = 1, 1, 1, 0, 1$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中正）",
+    "id": "102-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "Consider the voltage regulation circuit shown in Fig. P5 for the case of $V_{in} = 10$ V. Assume the diode $D_1$ to have a 0.7-V drop at 5 mA current while $D_2$ is a 6.8-V zener diode with a 6.8-V drop at 5 mA current, and an incremental resistance of 20 Ω. (Note: thermal voltage $V_T = 25$ mV)\n(a) Determine the line regulation ($\\Delta V_O/\\Delta V_{in}$). (6%)\n(b) Determine the load regulation ($\\Delta V_O/\\Delta I_L$). (6%)",
+    "blanks": [
+      "(a) $\\dfrac{25}{525} \\approx 47.6$ mV/V；(b) $-(0.5\\,\\text{k}\\|25\\,\\Omega) \\approx -23.8$ mV/mA"
+    ],
+    "explanation": "【二極體＋稽納串聯穩壓】直流：$V_O = 0.7 + 6.8 = 7.5$ V，電流 $\\dfrac{10 - 7.5}{0.5\\,\\text{k}} = 5$ mA，與題給偏壓點一致。\n小信號：$r_{d1} = \\dfrac{V_T}{I} = \\dfrac{25\\ \\text{mV}}{5\\ \\text{mA}} = 5\\,\\Omega$，$r_z = 20\\,\\Omega$，串聯 25 Ω。\n(a) $\\dfrac{\\Delta V_O}{\\Delta V_{in}} = \\dfrac{25}{500 + 25} \\approx 0.0476$ V/V。\n(b) 負載電流增加 $\\Delta I_L$：$\\Delta V_O = -\\Delta I_L(500\\|25) \\Rightarrow \\dfrac{\\Delta V_O}{\\Delta I_L} \\approx -23.8\\,\\Omega$（−23.8 mV/mA）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中正）",
+    "id": "102-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(a) Please sketch the input/output characteristic of a logic inverter, also explain the concepts of noise margin using the input/output characteristic. (5%)\n(b) Fig. P6 shows an inverter circuit, please find the output high level ($V_{OH}$) and output low level ($V_{OL}$). Assume that PMOS transistor Q has the (W/L) ratio of 100, $\\mu_pC_{OX} = 50\\,\\mu\\text{A/V}^2$, $\\lambda_p = 0\\text{ V}^{-1}$, and $|V_{tp}| = 0.8$ V. (10%)",
+    "blanks": [
+      "(a) VTC 有 $V_{OH}$、$V_{OL}$ 兩平台與斜率 −1 的 $V_{IL}$、$V_{IH}$；$NM_H = V_{OH} - V_{IH}$、$NM_L = V_{IL} - V_{OL}$；(b) $V_{OH} \\approx 1.73$ V（$V_{in} = 0$），$V_{OL} = 0$（$V_{in} = 1.8$ V，Q 截止）"
+    ],
+    "explanation": "(a) 反相器 VTC：輸入低時輸出 $V_{OH}$，輸入高時輸出 $V_{OL}$，中間為陡峭的轉換區。在斜率 −1 處定義 $V_{IL}$、$V_{IH}$：輸入低於 $V_{IL}$ 一律視為 0、高於 $V_{IH}$ 視為 1。前一級輸出 $V_{OH}$／$V_{OL}$ 與下一級容許的 $V_{IH}$／$V_{IL}$ 之差就是可容忍的雜訊：$NM_H = V_{OH} - V_{IH}$、$NM_L = V_{IL} - V_{OL}$。\n(b) PMOS 上拉、5 kΩ 下拉。$k_p = 50\\,\\mu\\times 100 = 5\\ \\text{mA/V}^2$。\n$V_{in} = 1.8$ V：$V_{SG} = 0$，Q 截止，無電流，$V_{OL} = 0$。\n$V_{in} = 0$：$V_{SG} = 1.8$、$|V_{OV}| = 1.0$ V，設 Q 在三極區，$x = V_{SD}$：\n$I = 5\\left(x - \\tfrac12x^2\\right)$ mA，$V_o = 1.8 - x = 5\\,\\text{k}\\cdot I$ ⇒ $12.5x^2 - 26x + 1.8 = 0$，$x \\approx 0.072$ V（$< 1.0$，三極區成立）。\n$V_{OH} = 1.8 - 0.072 \\approx 1.73$ V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中正）",
+    "id": "102-grad-ccuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "Design a row decoder for an 8 words × 8-bit SRAM, please show the circuit in transistor level.",
+    "blanks": [
+      "3 對 8 解碼器：位址 $A_2A_1A_0$ 及其反相，每條字元線 $WL_k$ 由一個 3 輸入 NOR（輸入取適當的 $A_i$ 或 $\\bar A_i$）產生，例如 $WL_0 = \\overline{A_2 + A_1 + A_0}$、$WL_5 = \\overline{\\bar A_2 + A_1 + \\bar A_0}$；亦可用 3 輸入 NAND 再接反相器"
+    ],
+    "explanation": "【3 對 8 列解碼器】8 個字 ⇒ 3 位位址 $A_2A_1A_0$。\n電路：\n1. 三個反相器產生 $\\bar A_2$、$\\bar A_1$、$\\bar A_0$。\n2. 每條字元線 $WL_k$（k = 0～7）用一個 3 輸入 NOR 閘：對 k 的二進位中為 0 的位元接 $A_i$、為 1 的位元接 $\\bar A_i$，只有位址等於 k 時三個輸入全為 0，NOR 輸出 1。\n例：$WL_0 = \\overline{A_2 + A_1 + A_0}$，$WL_7 = \\overline{\\bar A_2 + \\bar A_1 + \\bar A_0}$。\n3. 電晶體層級：CMOS NOR3 為三顆 NMOS 並聯（下拉）與三顆 PMOS 串聯（上拉）；字元線負載大（接 8 個單元的存取電晶體），NOR 後面通常再加緩衝器（兩級反相器）驅動。\n另一種做法：每條字元線用 NAND3 加反相器（PMOS 不必串聯，速度較好）。"
   }
 ]
