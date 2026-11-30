@@ -346654,5 +346654,137 @@
     ],
     "explanation": "【鏡像式全加器】\n左級 PDN：A、B 串聯 ∥ C 串（A∥B）⇒ 導通條件 $AB + C(A + B)$，所以 $X = \\overline{AB + BC + CA} = \\overline{C_{out}}$；PUN 為鏡像結構，與 PDN 互補。\n右級 PDN：A、B、C 三顆串聯 ∥ [(A∥B∥C) 串 X]，導通條件 $ABC + (A + B + C)X$：\n$$Y = \\overline{ABC + (A + B + C)\\overline{C_{out}}} = \\overline{S} = \\overline{A\\oplus B\\oplus C}.$$\n（全為 1 或恰一個 1 時 S = 1、Y = 0；需再各接一個反相器得 $C_{out}$、S。）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中正）",
+    "id": "109-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Find the voltage gain of the differential amplifier circuit in Fig. P1 under the condition that I = 50µA, $|V_{tp}| = V_{tn}$ = 1V, $W_1 = W_2$ = 120µm, $L_1 = L_2$ = 6µm, $\\mu_nC_{ox}$ = 90 µA/V², $\\mu_pC_{ox}$ = 30µA/V², $V_A$ = 30V, and $V_{DD} = V_{SS}$ = 2.5V.",
+    "blanks": [
+      "$A_d = g_m(r_{o2}\\|r_{o4}) = 0.3\\ \\text{mA/V}\\times 600\\,\\text{k}\\Omega = 180$ V/V"
+    ],
+    "explanation": "【主動負載差動對】每管 25 µA，$W/L = 20$：$g_m = \\sqrt{2(90)(20)(25)}\\ \\mu\\text{A/V} = 300\\,\\mu$A/V。\n$r_o = \\dfrac{30}{25\\,\\mu} = 1.2\\,\\text{M}\\Omega$（NMOS、PMOS 相同 $V_A$），$r_{o2}\\|r_{o4} = 600\\,\\text{k}\\Omega$。\n$A_d = \\dfrac{v_o}{v_{i+} - v_{i-}} = g_m(r_{o2}\\|r_{o4}) = 180$ V/V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中正）",
+    "id": "109-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(a) Calculate the output current $I_o$ in Fig. P2. $R_s$ = 3.6kΩ. Assume that $|V_{tp}| = V_{tn}$ = 1V, $W_1 = W_3 = W_4$ = 12µm, $W_2$ = 48 µm, $L_1 = L_2 = L_4 = L_4$ = 0.6µm, $\\mu_nC_{ox}$ = 100 µA/V², $\\mu_pC_{ox}$ = 40µA/V², $\\lambda_P = \\lambda_N$ = 0, and $V_{DD}$ = 3V. (10%)\n(b) If $\\lambda_P = \\lambda_N$ = 0.1 V⁻¹, estimate the change in $I_o$ for a small change $\\Delta V_{DD}$ in the supply voltage. (10%)",
+    "blanks": [
+      "(a) $I_o = \\dfrac{2}{\\mu_nC_{ox}(W/L)_1R_s^2}\\left(1 - \\dfrac{1}{\\sqrt{K}}\\right)^2 \\approx 19.3\\,\\mu$A（K = 4）；(b) $\\Delta I_o \\approx 5.4\\,\\mu\\text{A/V}\\times\\Delta V_{DD}$（約 28%/V）"
+    ],
+    "explanation": "【與電源無關的 β 倍增器】$M_3$、$M_4$ 相同（兩邊電流相等），$M_2$ 寬為 $M_1$ 的 K = 4 倍。\n(a) $V_{GS1} = V_{GS2} + I_oR_s$，$V_{GS} = V_t + \\sqrt{2I/k}$，$k_1 = 100\\times 20 = 2\\ \\text{mA/V}^2$、$k_2 = 4k_1$：\n$$\\sqrt{\\frac{2I_o}{k_1}}\\left(1 - \\frac12\\right) = I_oR_s \\Rightarrow I_o = \\frac{2(1 - 1/\\sqrt K)^2}{k_1R_s^2} = \\frac{0.5}{2\\times 10^{-3}\\times 1.296\\times 10^7} \\approx 19.3\\,\\mu\\text{A}.$$\n（與 $V_{DD}$ 及 $V_t$ 無關。）\n(b) 計入 $r_o = \\dfrac{1}{\\lambda I} \\approx 518\\,\\text{k}\\Omega$，對 $V_{DD}$ 變動做小信號分析（$g_{m1} \\approx 0.28$、$g_{m2} \\approx 0.56$、PMOS $g_m \\approx 0.18$ mA/V），解三個節點方程得\n$$\\frac{\\Delta I_o}{\\Delta V_{DD}} \\approx 5.4\\,\\mu\\text{A/V}\\quad(\\text{等效約 } 186\\,\\text{k}\\Omega).$$\nλ = 0.1 V⁻¹ 很大，電流對電源仍相當敏感；實際設計會用疊接或加大 L 降低 λ。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中正）",
+    "id": "109-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A sinusoidal signal $V_{in}(t) = A_m\\cos(2\\pi f_{in}t)$ is to be converted to a 12-bit digital signal, where $A_m$ = 2 V and $f_{in}$ = 1kHz.\n(a) The signal is sampled at t = 0.5 mS. What is the digital representation of the sampled signal? (5%)\n(b) The signal is sampled at t = 0.75 mS. What is the digital representation of the sampled signal? (5%)\n(c) What is the error introduced by the quantization in (b)? Express the error in the percentage of the full scale voltage. (5%)",
+    "blanks": [
+      "（以 −2～+2 V 滿刻度、偏移二進位碼）(a) −2 V → 0000 0000 0000；(b) 0 V → 1000 0000 0000；(c) 0 V 恰為碼值，誤差 0（一般最大量化誤差 ½ LSB ≈ 0.49 mV，約 0.012% FS）"
+    ],
+    "explanation": "滿刻度 4 V（−2～+2 V），12 位元：$\\text{LSB} = \\dfrac{4}{4096} \\approx 0.977$ mV。用偏移二進位：碼 k 代表 $-2 + k\\cdot\\text{LSB}$。\n(a) $t = 0.5$ ms：$\\cos(\\pi) = -1$，$V = -2$ V → k = 0，0000 0000 0000。\n(b) $t = 0.75$ ms：$\\cos(1.5\\pi) = 0$，$V = 0$ → k = 2048，1000 0000 0000（二補數表示則為 0000 0000 0000）。\n(c) 0 V 剛好落在碼值上，量化誤差為 0；一般取樣值的最大量化誤差為 ±½ LSB ≈ ±0.49 mV，即 $\\dfrac{0.49\\,\\text{m}}{4} \\approx 0.012\\%$ FS。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中正）",
+    "id": "109-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Please calculate the output resistance ($R_{out}$) of the circuits shown in Fig. P4. Assume that all of transistors have the same transconductance $g_m$ and output resistance $r_o$ while $g_mr_o \\gg 1$.",
+    "blanks": [
+      "(a) $R_{out} \\approx 2r_o$（$R_G$ 無電流，不影響）；(b) $R_{out} \\approx 1/g_m$；(c) $R_{out} \\approx g_mr_o^2$（精確 $r_o(1.5 + g_mr_o)$）"
+    ],
+    "explanation": "(a) $R_G$ 接在節點 A（$Q_1$ 源極＝$Q_2$ 汲極）與 $Q_2$ 閘極之間，閘極不吃電流，$R_G$ 上沒有電流，$Q_2$ 等同二極體接法：\n$R_A = \\dfrac{1}{g_m}\\Big\\|r_o \\approx \\dfrac1{g_m}$。$Q_1$ 疊在上面：$R_{out} = r_o + R_A(1 + g_mr_o) \\approx r_o + r_o = 2r_o$（二極體接法的低阻抗讓疊接的好處消失）。\n(b) $Q_2$ 閘極接到輸出：$Q_2$ 電流 $g_mv + v_A/r_o = i$，$Q_1$：$i = -g_mv_A + \\dfrac{v - v_A}{r_o}$，解得\n$R_{out} = \\dfrac{(2 + g_mr_o)r_o}{(1 + g_mr_o)^2 + 1} \\approx \\dfrac{1}{g_m}$（整體像二極體接法）。\n(c) $Q_1$、$Q_2$ 並聯（等效 $2g_m$、$r_o/2$）疊在 $Q_3$ 上：\n$R_{out} = \\dfrac{r_o}{2} + r_o + 2g_m\\cdot\\dfrac{r_o}{2}\\cdot r_o = r_o(1.5 + g_mr_o) \\approx g_mr_o^2$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中正）",
+    "id": "109-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A MOS cascade amplifier shown in Fig. P5 was designed to have an input pole of 4 GHz and an output pole of 12 GHz. Assume that $Q_1$ and $Q_2$ are perfectly matched and operate in saturation region with an overdrive voltage of 0.2 V, and the process parameters are: L = 0.18 µm, λ = 0, $\\mu_nC_{ox}$ = 100 µA/V², $C_{ox}$ = 12 fF/µm², $C_{GS} = (2/3)WLC_{ox}$, $C_{GD} = WC_o$, $C_o$ = 0.2 fF/µm. Please determine the values of $R_G$ and $R_D$. (Hint: use Miller's approximation for calculating input capacitance of $Q_1$.)",
+    "blanks": [
+      "$W = 45\\,\\mu$m，$C_{GS} = 64.8$ fF、$C_{GD} = 9$ fF；$R_G \\approx 480\\,\\Omega$，$R_D \\approx 1.47\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【疊接放大器的極點】$I_D = 500\\,\\mu$A、$V_{OV} = 0.2$ V：$500 = \\tfrac12(100)\\frac WL(0.04) \\Rightarrow \\frac WL = 250$，$W = 45\\,\\mu$m。\n$C_{GS} = \\tfrac23(45)(0.18)(12) = 64.8$ fF，$C_{GD} = 45\\times 0.2 = 9$ fF。\n輸入極點：$Q_1$ 汲極看到 $Q_2$ 源極 $1/g_m$，$Q_1$ 的增益 ≈ $-g_{m1}/g_{m2} = -1$，米勒：$C_{in} = C_{GS} + 2C_{GD} = 82.8$ fF。\n$R_G = \\dfrac{1}{2\\pi(4\\times 10^9)(82.8\\times 10^{-15})} \\approx 480\\,\\Omega$。\n輸出極點：輸出節點只有 $C_{GD2} = 9$ fF（λ = 0，輸出電阻即 $R_D$）：$R_D = \\dfrac{1}{2\\pi(12\\times 10^9)(9\\times 10^{-15})} \\approx 1.47\\,\\text{k}\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中正）",
+    "id": "109-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "In the circuit of Fig. P6, assume that the reverse saturation current is $5\\times 10^{-17}$ A for each diode and the thermal voltage is 25 mV, please calculate $V_R$.",
+    "blanks": [
+      "$V_R \\approx 2.27$ V（電阻電流約 2.27 mA，二極體約 0.73 mA）"
+    ],
+    "explanation": "三顆二極體串聯與 1 kΩ 並聯，3 mA 電流源：\n$$\\frac{V_R}{1\\,\\text{k}} + I_Se^{V_R/(3V_T)} = 3\\ \\text{mA}.$$\n數值解：$V_R \\approx 2.273$ V（每顆約 0.758 V，二極體電流 $5\\times 10^{-17}e^{30.3} \\approx 0.73$ mA，電阻 2.27 mA）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中正）",
+    "id": "109-grad-ccuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "In the CMOS Inverter shown in Fig. P7, please determine the voltage of trip point. Assume that $\\mu_nC_{ox}$ = 150 µA/V², $\\mu_pC_{ox}$ = 75 µA/V², $V_{THN} = |V_{THP}|$ = 0.5 V, and $\\lambda_N = \\lambda_P$ = 0. (Hint: both transistors will operate in saturation region at the trip point)",
+    "blanks": [
+      "$V_M \\approx 0.646$ V"
+    ],
+    "explanation": "【切換點】$(W/L)_{Q1} = 10(W/L)_{Q2}$：$\\dfrac{k_n}{k_p} = \\dfrac{150\\times 10}{75} = 20$。\n兩管飽和、電流相等：$\\sqrt{k_n}(V_M - 0.5) = \\sqrt{k_p}(1.8 - V_M - 0.5)$\n$$V_M = \\frac{1.3 + 0.5\\sqrt{20}}{1 + \\sqrt{20}} = \\frac{1.3 + 2.236}{5.472} \\approx 0.646\\ \\text{V}.$$\nNMOS 強得多，切換點遠低於 $V_{DD}/2$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ccuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
