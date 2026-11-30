@@ -354632,9 +354632,9 @@
     "points": 10,
     "question": "(10%) As shown in the following figure, a dielectric-slab waveguide with permittivity $\\epsilon_d = 11.7\\epsilon_0$ and permeability $\\mu_d = \\mu_0$ is situated in free space ($\\epsilon_0, \\mu_0$). Assume that there is no dependence on the x-coordinate, the dielectric is lossless, and the waves propagate in the +z-direction. Determine the minimum thickness of the slab material that a TM wave of the even mode at a frequency 300 GHz may propagate along the guide.",
     "blanks": [
-      "$d_{min} = \\dfrac{c}{f\\sqrt{\\varepsilon_r - 1}} = \\dfrac{3\\times10^8}{3\\times10^{11}\\sqrt{10.7}} \\approx 0.306$ mm（偶模指 $E_z \\propto \\cos k_yy$ 的 TM 模態）"
+      "$d_{min} = \\dfrac{c}{2f\\sqrt{\\varepsilon_r - 1}} = \\dfrac{3\\times10^8}{2\\times3\\times10^{11}\\sqrt{10.7}} \\approx 0.153$ mm（偶模指 $E_z \\propto \\cos k_yy$ 的 TM 模態）"
     ],
-    "explanation": "厚度 d 的對稱介質板，TM 模態的截止頻率 $f_c = \\frac{(n - 1)}{d\\sqrt{\\mu_0\\varepsilon_0(\\varepsilon_r - 1)}}$，n = 1, 2, 3, …；n 奇數為奇模（$E_z \\propto \\sin$，含沒有截止的主模），n 偶數為偶模（$E_z \\propto \\cos$）。\n最低的偶模 n = 2：$f_c = \\frac{c}{d\\sqrt{\\varepsilon_r - 1}}$。要在 300 GHz 傳播需 $f > f_c$：\n$d > \\frac{c}{f\\sqrt{10.7}} = \\frac{10^{-3}}{3.271} \\approx 0.306$ mm。\n（若以磁場 $H_x$ 的對稱性命名，最低「偶」模就是無截止的主模，不需要最小厚度；本題依 $E_z$ 命名。）",
+    "explanation": "厚度 d（$-d/2 < y < d/2$）的對稱介質板，截止時板外衰減常數 α = 0、板內 $k_y = \\omega\\sqrt{\\mu_0\\varepsilon_0(\\varepsilon_r - 1)}$。\nTM 奇模（$E_z \\propto \\sin k_yy$）的特徵方程 $\\frac\\alpha{k_y} = \\frac{\\varepsilon_0}{\\varepsilon_d}\\tan\\frac{k_yd}{2}$，α = 0 時 $\\frac{k_yd}{2} = 0, \\pi, \\ldots$；偶模（$E_z \\propto \\cos k_yy$）$\\frac\\alpha{k_y} = -\\frac{\\varepsilon_0}{\\varepsilon_d}\\cot\\frac{k_yd}{2}$，α = 0 時 $\\frac{k_yd}{2} = \\frac\\pi2, \\frac{3\\pi}{2}, \\ldots$。\n合併為 $f_c = \\frac{(n - 1)c}{2d\\sqrt{\\varepsilon_r - 1}}$，n 奇數為奇模（主模 n = 1 無截止）、n 偶數為偶模。最低偶模 n = 2：$f_c = \\frac{c}{2d\\sqrt{10.7}}$，要在 300 GHz 傳播需\n$d > \\frac{3\\times10^8}{2\\times3\\times10^{11}\\times3.271} \\approx 0.153$ mm。（若以磁場 $H_x$ 的對稱性命名，最低「偶」模就是無截止的主模；本題依 $E_z$ 命名。）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-tcuem-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   },
   {
@@ -354654,5 +354654,383 @@
       "接地介質板只能傳「在導體面切向電場為 0」的模態：$TM_n$（$f_c = \\frac{nc}{2d\\sqrt{\\varepsilon_r - 1}}$，n = 0, 1, 2…）與 $TE_n$（$f_c = \\frac{(2n - 1)c}{4d\\sqrt{\\varepsilon_r - 1}}$，n = 1, 2…）。最低階 $TM_0$ 截止頻率為 0；接著 $TE_1 \\approx 22.9$ GHz、$TM_1 \\approx 45.9$ GHz"
     ],
     "explanation": "用鏡像法：導體面相當於把介質板對稱延伸成厚 2d = 2 mm 的對稱介質板，只保留在 y = 0 切向電場為零的模態。\n對稱板模態截止 $f_c = \\frac{mc}{2(2d)\\sqrt{\\varepsilon_r - 1}}$，m = 0, 1, 2, …。\nTM：$E_z$ 在導體面須為 0，留下 m = 0, 2, 4…（即 $TM_0, TM_1, \\ldots$），$TM_0$ 沒有截止。\nTE：$E_x$ 須為 0，留下 m = 1, 3, …，最低 $TE_1$：$f_c = \\frac{c}{4d\\sqrt{10.7}} = \\frac{3\\times10^8}{4\\times10^{-3}\\times3.271} \\approx 22.9$ GHz。\n$TM_1$：$\\frac{c}{2d\\sqrt{10.7}} \\approx 45.9$ GHz。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-01",
+    "points": 5,
+    "question": "$\\nabla\\cdot(\\mathbf a_x + \\mathbf a_y + \\mathbf a_z)$ is equal to",
+    "options": [
+      "1",
+      "$\\mathbf a_x + \\mathbf a_y + \\mathbf a_z$",
+      "0",
+      "3"
+    ],
+    "answerIndex": 2,
+    "explanation": "常數向量場的各分量對座標的偏導數都是 0，散度為 0。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-02",
+    "points": 5,
+    "question": "$\\nabla\\times(\\mathbf a_x + \\mathbf a_y + \\mathbf a_z)$ is equal to",
+    "options": [
+      "1",
+      "$\\mathbf a_x + \\mathbf a_y + \\mathbf a_z$",
+      "0",
+      "3"
+    ],
+    "answerIndex": 2,
+    "explanation": "常數向量場的旋度也是零向量（選項 (C) 的 0 指零向量）。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-03",
+    "points": 5,
+    "question": "With characteristic impedance $Z_0$ = 100 Ω, what is the reflection coefficient when the loading impedance $Z_L$ is 50 Ω?",
+    "options": [
+      "0",
+      "$\\frac12$",
+      "$\\frac{-1}{2}$",
+      "$\\frac{-1}{3}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$\\Gamma = \\frac{Z_L - Z_0}{Z_L + Z_0} = \\frac{50 - 100}{150} = -\\frac13$。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-04",
+    "points": 5,
+    "question": "For a 50 Ω loading to be transformed into 100 Ω using quarter-wave transmission line, the characteristic impedance of this transmission line should be",
+    "options": [
+      "50 Ω",
+      "100 Ω",
+      "$50\\sqrt2$ Ω",
+      "5000 Ω"
+    ],
+    "answerIndex": 2,
+    "explanation": "四分之一波長轉換器 $Z_{in} = \\frac{Z_1^2}{Z_L} \\Rightarrow Z_1 = \\sqrt{50\\times100} = 50\\sqrt2\\,\\Omega$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-05",
+    "points": 5,
+    "question": "When a half-wavelength transmission line is loaded with $Z_L = 0$, its input reflection coefficient will be",
+    "options": [
+      "−1",
+      "0",
+      "1",
+      "$\\frac{1 + j}{\\sqrt2}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "半波長線使反射係數轉 $2\\beta l = 2\\pi$，回到原值；短路負載 $\\Gamma_L = -1$，所以輸入端也是 −1（輸入阻抗仍為 0）。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-06",
+    "points": 5,
+    "question": "Which of the following points will be the most likely answer for a normalized impedance of $\\frac{1 + j}{2}$（圖中 P 在圓心；A、B 在通過圓心的 r = 1 等電阻圓上，A 在上半、B 在下半；D、C 在較大的 r = 0.5 等電阻圓上，D 在上半、C 在下半。）",
+    "options": [
+      "Point A",
+      "Point B",
+      "Point C",
+      "Point D"
+    ],
+    "answerIndex": 3,
+    "explanation": "$z = 0.5 + j0.5$：落在 r = 0.5 等電阻圓上、x > 0（上半部、電感性）的點，即 D。故選 (D)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-tcuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-07",
+    "points": 5,
+    "question": "A loading impedance $Z_L$ has its reflection coefficient indicated as point P on the Smith chart. When a capacitor is in series with this $Z_L$, which of the following points will be most likely position for the new reflection coefficient?（圖中 P 在圓心；A、B 在通過圓心的 r = 1 等電阻圓上，A 在上半、B 在下半；D、C 在較大的 r = 0.5 等電阻圓上，D 在上半、C 在下半。）",
+    "options": [
+      "Point A",
+      "Point B",
+      "Point C",
+      "Point D"
+    ],
+    "answerIndex": 1,
+    "explanation": "P 在圓心，$z_L = 1$。串聯電容只加上負電抗 $-jx$，電阻不變：沿 r = 1 等電阻圓往下半部移動，到 B。故選 (B)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-tcuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-08",
+    "points": 5,
+    "question": "In order to move impedance $Z_A$ (as Point A) to $Z_C$ (as Point C) with a transmission line, what is the most likely length for this line? Here λ is the wave length.（圖中 P 在圓心；A、B 在通過圓心的 r = 1 等電阻圓上，A 在上半、B 在下半；D、C 在較大的 r = 0.5 等電阻圓上，D 在上半、C 在下半。）",
+    "options": [
+      "λ",
+      "$\\frac\\lambda2$",
+      "$\\frac\\lambda4$",
+      "$\\frac\\lambda8$"
+    ],
+    "answerIndex": 2,
+    "explanation": "沿無損傳輸線移動時，反射係數大小不變、在 Smith 圖上繞圓心轉。A 與 C 對圓心呈對稱（相差 180°），旋轉 180° 需 $2\\beta l = \\pi \\Rightarrow l = \\frac\\lambda4$。\n（驗算：A 為 $z = 1 + jx$，其倒數 $\\frac{1 - jx}{1 + x^2}$ 的實部為 $\\frac{1}{1 + x^2}$，若 x = 1 正好是 r = 0.5 下半的 C。）故選 (C)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-tcuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-09",
+    "points": 3,
+    "question": "A hollow rectangular waveguide cannot propagate TEM waves because:",
+    "options": [
+      "of the losses caused",
+      "of the existence of only one conductor",
+      "it is dependent on the type of the material used",
+      "none of the mentioned"
+    ],
+    "answerIndex": 1,
+    "explanation": "TEM 波的橫向場滿足拉普拉斯方程，需要兩個（以上）電位不同的導體才能有非零解；空心波導只有一個導體。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-10",
+    "points": 3,
+    "question": "In TE mode of wave propagation in a rectangular waveguide, what is the equation that has to be satisfied?",
+    "options": [
+      "$(\\partial^2/\\partial x^2 + \\partial^2/\\partial y^2 - k_c^2)H_z(x, y) = 0$",
+      "$(\\partial^2/\\partial x^2 - \\partial^2/\\partial y^2 + k_c^2)H_z(x, y) = 0$",
+      "$(\\partial^2/\\partial x^2 + \\partial^2/\\partial y^2 + k_c^2)H_z(x, y) = 0$",
+      "None of the mentioned"
+    ],
+    "answerIndex": 2,
+    "explanation": "TE 模態由縱向磁場決定，橫向 Helmholtz 方程 $\\nabla_t^2H_z + k_c^2H_z = 0$，$k_c^2 = k^2 - \\beta^2$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-11",
+    "points": 3,
+    "question": "For $TE_{10}$ mode, if the waveguide is filled with air and the broader dimension of the waveguide is 2 cm, then the cutoff frequency is:",
+    "options": [
+      "5 MHz",
+      "7.5 MHz",
+      "7.5 GHz",
+      "5 GHz"
+    ],
+    "answerIndex": 2,
+    "explanation": "$f_c = \\frac{c}{2a} = \\frac{3\\times10^8}{0.04} = 7.5$ GHz。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-12",
+    "points": 3,
+    "question": "For dominant mode propagation in TE mode, if the rectangular waveguide has a broader dimension of 31.41 mm, then the cutoff wave number is:",
+    "options": [
+      "500",
+      "50",
+      "1000",
+      "100"
+    ],
+    "answerIndex": 3,
+    "explanation": "主模 $TE_{10}$：$k_c = \\frac\\pi a = \\frac{3.1416}{0.03141} \\approx 100$ rad/m。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-13",
+    "points": 3,
+    "question": "The wavelength of a wave in a waveguide",
+    "options": [
+      "depends only on the waveguide dimensions and the free-space wavelength",
+      "is greater than of free space",
+      "is inversely proportional to the phase velocity",
+      "is directly proportional to the group velocity"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\lambda_g = \\frac{\\lambda_0}{\\sqrt{1 - (f_c/f)^2}} > \\lambda_0$。\n$\\lambda_g = u_p/f$ 與相速成正比（不是反比），與群速成反比（$u_pu_g = c^2$）；也與填充介質、模態有關，不只取決於尺寸。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-14",
+    "points": 5,
+    "question": "As shown in Fig. 1, a dielectric-slab waveguide with permittivity $\\epsilon_d = 5\\epsilon_0$ and permeability $\\mu_d = \\mu_0$ is situated in free space ($\\epsilon_0, \\mu_0$). Assume that there is no dependence on the x-coordinate, the dielectric is lossless, and the waves propagate in the +z-direction. $f_{c1}$ and $f_{c2}$ are the cutoff frequency of the lowest-order odd TM mode when the dielectric thickness is d = 3 mm and d = 6 mm, respectively. Determine ($f_{c1}, f_{c2}$).",
+    "options": [
+      "(0 Hz, 0 Hz)",
+      "(5 GHz, 10 GHz)",
+      "(10 GHz, 20 GHz)",
+      "(20 GHz, 40 GHz)"
+    ],
+    "answerIndex": 0,
+    "explanation": "對稱介質板的 TM 截止頻率 $f_c = \\frac{(n - 1)c}{2d\\sqrt{\\varepsilon_r - 1}}$，n = 1, 3, 5… 為奇模（$E_z \\propto \\sin k_yy$）、n = 2, 4… 為偶模。\n最低階奇模 n = 1 的截止頻率為 0，與厚度無關。故選 (A)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-tcuem-14.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-15",
+    "points": 5,
+    "question": "As shown in Fig. 1, a dielectric-slab waveguide with permittivity $\\epsilon_d = 5\\epsilon_0$ and permeability $\\mu_d = \\mu_0$ is situated in free space ($\\epsilon_0, \\mu_0$). Assume that there is no dependence on the x-coordinate, the dielectric is lossless, and the waves propagate in the +z-direction. The waveguide can support odd TM modes designated as $TM_{O,n}$, even TM modes as $TM_{E,n}$, odd TE modes as $TE_{O,n}$, and even TE modes as $TE_{E,n}$ where n = 1, 2, 3, …. Determine which mode whose field characteristics will not be disturbed when a perfectly conducting plane is introduced to coincide with the y = 0 plane.",
+    "options": [
+      "$TE_{E,1}$",
+      "$TM_{O,1}$",
+      "$TM_{E,1}$",
+      "$TE_{E,2}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "放入 y = 0 的導體面後，該面上的切向電場必須為 0。\nTM 模態的切向電場是 $E_z$：奇模 $E_z \\propto \\sin k_yy$ 在 y = 0 為 0，不受影響；偶模 $\\cos$ 不為 0。\nTE 模態的切向電場是 $E_x$，偶模 $E_x \\propto \\cos k_yy$ 在 y = 0 不為 0，會被擾動。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-16",
+    "points": 5,
+    "question": "As shown in Fig. 1, a dielectric-slab waveguide with permittivity $\\epsilon_d = 5\\epsilon_0$ and permeability $\\mu_d = \\mu_0$ is situated in free space ($\\epsilon_0, \\mu_0$). Assume that there is no dependence on the x-coordinate, the dielectric is lossless, and the waves propagate in the +z-direction. Determine the maximum thickness of the slab material that will allow single TE and TM mode operation below 20 GHz.",
+    "options": [
+      "3 mm",
+      "3.25 mm",
+      "3.5 mm",
+      "3.75 mm"
+    ],
+    "answerIndex": 3,
+    "explanation": "第二個 TM（或 TE）模態 n = 2 的截止 $f_c = \\frac{c}{2d\\sqrt{\\varepsilon_r - 1}} = \\frac{c}{4d}$（$\\sqrt{5 - 1} = 2$）。\n20 GHz 以下只有主模，需 $f_c \\ge 20$ GHz：$d \\le \\frac{3\\times10^8}{4\\times20\\times10^9} = 3.75$ mm。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-17",
+    "points": 5,
+    "question": "Consider oblique incidence with parallel polarization from medium 1 to medium 2, the Brewster angle is",
+    "options": [
+      "$\\sin^{-1}\\frac{1 - \\frac{\\mu_1\\epsilon_2}{\\mu_2\\epsilon_1}}{1 - (\\frac{\\mu_1}{\\mu_2})^2}$",
+      "$\\sin^{-1}\\sqrt{\\frac{1 - \\frac{\\mu_1\\epsilon_2}{\\mu_2\\epsilon_1}}{1 - (\\frac{\\mu_1}{\\mu_2})^2}}$",
+      "$\\tan^{-1}\\sqrt{\\frac{\\epsilon_2}{\\epsilon_1}}$",
+      "no exist."
+    ],
+    "answerIndex": 2,
+    "explanation": "平行極化在非磁性介質（$\\mu_1 = \\mu_2$）的布魯斯特角 $\\tan\\theta_{B\\parallel} = \\sqrt{\\varepsilon_2/\\varepsilon_1} = n_2/n_1$。\n(B) 是垂直極化的一般公式（μ 不同時才存在），(A) 少了根號。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-18",
+    "points": 5,
+    "question": "The four Maxwell's equations do not contain",
+    "options": [
+      "Faraday's law,",
+      "Coulomb's law,",
+      "Ampere's law,",
+      "Gauss's law."
+    ],
+    "answerIndex": 1,
+    "explanation": "四條方程分別是法拉第定律、安培–馬克士威定律、電場的高斯定律、磁場的高斯定律；庫倫定律是點電荷靜電場的特例結果，不是方程之一。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-19",
+    "points": 5,
+    "question": "A sinusoidal electric intensity of amplitude 250 V/m and frequency 1 GHz exists in a lossy dielectric medium that has a relative permittivity of 2.5 and a loss tangent of 0.001. The average power dissipated per unit volume is",
+    "options": [
+      "2.14,",
+      "4.34,",
+      "68.24,",
+      "74.32 W/m³."
+    ],
+    "answerIndex": 1,
+    "explanation": "等效導電率 $\\sigma = \\omega\\varepsilon'' = \\omega\\varepsilon'\\tan\\delta = 2\\pi\\times10^9\\times2.5\\times8.854\\times10^{-12}\\times0.001 \\approx 1.39\\times10^{-4}$ S/m。\n$p = \\frac12\\sigma|E|^2 = \\frac12\\times1.39\\times10^{-4}\\times250^2 \\approx 4.34$ W/m³。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-20",
+    "points": 5,
+    "question": "The phase constant in a low-loss dielectric medium is",
+    "options": [
+      "$\\omega\\sqrt{\\mu\\epsilon}$",
+      "$\\frac{\\omega\\epsilon''}{2}\\sqrt{\\frac{\\mu}{\\epsilon'}}$",
+      "$\\omega\\sqrt{\\mu\\epsilon'}\\left[1 + \\frac18\\left(\\frac{\\epsilon''}{\\epsilon'}\\right)^2\\right]$",
+      "$\\sqrt{\\pi f\\mu\\sigma}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\gamma = j\\omega\\sqrt{\\mu\\varepsilon'}\\left(1 - j\\frac{\\varepsilon''}{\\varepsilon'}\\right)^{1/2}$，二項式展開到二次：\n實部 $\\alpha \\approx \\frac{\\omega\\varepsilon''}{2}\\sqrt{\\mu/\\varepsilon'}$（(B)），虛部 $\\beta \\approx \\omega\\sqrt{\\mu\\varepsilon'}\\left[1 + \\frac18\\left(\\frac{\\varepsilon''}{\\varepsilon'}\\right)^2\\right]$。(D) 是良導體的結果。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-21",
+    "points": 5,
+    "question": "A plane wave with a phase velocity $u_p = \\omega/\\beta$ propagates in a medium. The anomalous dispersion occurs with",
+    "options": [
+      "$\\frac{du_p}{d\\omega} > 0$",
+      "$\\frac{du_p}{d\\omega} < 0$",
+      "$\\frac{du_p}{d\\omega} = 0$",
+      "$u_p = 1/\\sqrt{\\mu\\epsilon}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "$u_g = \\frac{u_p}{1 - \\frac{\\omega}{u_p}\\frac{du_p}{d\\omega}}$。$\\frac{du_p}{d\\omega} < 0$ 時 $u_g < u_p$，為正常色散；$\\frac{du_p}{d\\omega} > 0$ 時 $u_g > u_p$，為異常色散；= 0 為無色散。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（台聯大）",
+    "type": "single",
+    "id": "108-grad-tcuem-22",
+    "points": 5,
+    "question": "The induction cooker provides fast heating with",
+    "options": [
+      "flux cutting emf,",
+      "traveling wave,",
+      "retarded potential,",
+      "eddy current."
+    ],
+    "answerIndex": 3,
+    "explanation": "電磁爐線圈通高頻交流電，時變磁場在鍋底（導磁金屬）感應出渦電流，渦電流在鍋底的電阻損耗直接加熱。故選 (D)"
   }
 ]
