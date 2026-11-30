@@ -357745,5 +357745,315 @@
     ],
     "explanation": "(A) $\\bar\\Gamma(d) = \\frac{\\bar V^-e^{-\\bar\\gamma d}}{\\bar V^+e^{\\bar\\gamma d}}$，d = 0 時 $\\bar V^+ + \\bar V^- = \\bar Z_R\\bar I$、$\\bar V^+ - \\bar V^- = \\bar Z_0\\bar I$ 給出 $\\bar\\Gamma_R$。\n$\\bar Z(l) = \\bar Z_0\\frac{e^{\\bar\\gamma l} + \\bar\\Gamma_Re^{-\\bar\\gamma l}}{e^{\\bar\\gamma l} - \\bar\\Gamma_Re^{-\\bar\\gamma l}}$，代入 $\\bar\\Gamma_R$、分子分母同乘 $(\\bar Z_R + \\bar Z_0)$，再除以 $\\cosh\\bar\\gamma l$ 即得題給公式。\n(B) $Z_{sc} = \\bar Z_0\\tanh\\bar\\gamma l$、$Z_{oc} = \\bar Z_0\\coth\\bar\\gamma l$。\n(a) $\\bar Z_0^2 = (10 + j49)(10 - j49) = 2501$。\n(b) $\\tanh\\bar\\gamma l = \\sqrt{Z_{sc}/Z_{oc}} = 1\\angle78.47^\\circ \\approx 0.200 + j0.980$。\n$\\bar\\gamma l = \\frac12\\ln\\frac{1 + x}{1 - x}$：實部 $\\alpha l \\approx 0.1015$，虛部 $\\beta l = 0.7854 + n\\pi$（π/4 的倍數不定）。\n(c) 以 $u_p \\approx 1.75\\times10^8$ 估 $\\beta l \\approx \\frac{2\\pi\\times10^8}{1.75\\times10^8}\\times50 = 179.5$，取 n = 57：$\\beta l = 179.86$ rad，$u_p = \\frac{\\omega l}{\\beta l} \\approx 1.747\\times10^8$ m/s。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nckuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（成大）",
+    "id": "102-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "1. Answer the following questions.\n(a) [5 分] Define polarization vector and magnetization vector, respectively. What is the intrinsic impedance for a material medium?\n(b) [10 分] What are electromagnetic potentials? How do they arise? State Laplace's equation and Poisson's equation and give two cases to which the equation can be applied, respectively.\n(c) [5 分] What is the basis behind the construction of the Smith chart? Define the standing-wave ratio (SWR).\n(d) [6 分] What is the Q factor of a resonator? What are transverse elecric wave, transverse magnetic wave and hybrid wave in an optical waveguide?\n(e) [4 分] Define the radiation resistance and directivity of an antenna.",
+    "blanks": [
+      "(a) $\\mathbf P$ = 單位體積的電偶極矩 $\\lim\\frac{\\sum\\mathbf p}{\\Delta v}$；$\\mathbf M$ = 單位體積的磁偶極矩 $\\lim\\frac{\\sum\\mathbf m}{\\Delta v}$；本質阻抗 $\\bar\\eta = \\sqrt{\\frac{j\\omega\\mu}{\\sigma + j\\omega\\varepsilon}}$（平面波 E/H 之比）；(b) 電磁位勢為純量電位 Φ 與向量位 A，由 $\\nabla\\cdot\\mathbf B = 0$、$\\nabla\\times\\mathbf E = -\\partial_t\\mathbf B$ 而來：$\\mathbf B = \\nabla\\times\\mathbf A$、$\\mathbf E = -\\nabla\\Phi - \\partial_t\\mathbf A$；Poisson $\\nabla^2V = -\\rho_v/\\varepsilon$（如求非均勻電荷分布或 pn 接面空乏區電位），Laplace $\\nabla^2V = 0$（如電容器極板間、導體邊界的無電荷區域）；(c) 把正規化阻抗 z 與反射係數 $\\Gamma = \\frac{z - 1}{z + 1}$ 的一對一映射畫在 Γ 平面（單位圓內），等 r、等 x 都是圓；$SWR = \\frac{V_{max}}{V_{min}} = \\frac{1 + |\\Gamma|}{1 - |\\Gamma|}$；(d) $Q = \\omega_0\\frac{\\text{儲存能量}}{\\text{平均損耗功率}}$（≈ 共振頻率／3 dB 頻寬）；光波導的 TE：電場只有橫向分量；TM：磁場只有橫向分量；混合波（HE、EH）：$E_z$、$H_z$ 都不為零；(e) 輻射電阻 $R_r = \\frac{2P_{rad}}{|I_0|^2}$；指向性 $D = \\frac{4\\pi U_{max}}{P_{rad}}$（最大輻射強度與等向天線平均值之比）"
+    ],
+    "explanation": "(a) 線性介質 $\\mathbf P = \\varepsilon_0\\chi_e\\mathbf E$、$\\mathbf M = \\chi_m\\mathbf H$；無損耗時 $\\eta = \\sqrt{\\mu/\\varepsilon}$。\n(b) Poisson 由 $\\nabla\\cdot\\varepsilon\\mathbf E = \\rho_v$ 與 $\\mathbf E = -\\nabla V$（靜態）得到；ρ = 0 時退化為 Laplace，可配合唯一性定理用分離變數求解。\n(c) Smith 圖上沿無損線移動 = 繞圓心旋轉（一圈為 λ/2），可直接讀出輸入阻抗、SWR、極值位置。\n(d) 高 Q 代表損耗小、頻寬窄。\n(e) 例如短偶極 $R_r = 80\\pi^2(dl/\\lambda)^2$、D = 1.5；半波偶極 73 Ω、D = 1.64。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（成大）",
+    "id": "102-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "2. [18 分] The x-variation of charge density independent of y and z in free space is shown below. Find and sketch the resulting electric field $E_x$ versus x. (ρ = 3ρ₀ for −a < x < 0, ρ = −ρ₀ for 0 < x < a, ρ = 0 elsewhere)",
+    "blanks": [
+      "$x < -a$：$E_x = -\\dfrac{\\rho_0a}{\\varepsilon_0}$；$-a < x < 0$：$E_x = \\dfrac{\\rho_0(3x + 2a)}{\\varepsilon_0}$；$0 < x < a$：$E_x = \\dfrac{\\rho_0(2a - x)}{\\varepsilon_0}$；$x > a$：$E_x = \\dfrac{\\rho_0a}{\\varepsilon_0}$。圖形：左邊常數 −ρ₀a/ε₀，在 x = −2a/3 過零，線性升到 x = 0 的最大值 2ρ₀a/ε₀，再線性降到 x = a 的 ρ₀a/ε₀，之後保持常數"
+    ],
+    "explanation": "一維：$\\frac{dE_x}{dx} = \\frac{\\rho}{\\varepsilon_0}$。每單位面積淨電荷 $3\\rho_0a - \\rho_0a = 2\\rho_0a$，由對稱性（無外加場）兩側遠處 $E_x = \\pm\\frac{2\\rho_0a}{2\\varepsilon_0}$。\n從 x = −a 積分：$-a < x < 0$ 斜率 $3\\rho_0/\\varepsilon_0$；$0 < x < a$ 斜率 $-\\rho_0/\\varepsilon_0$；到 x = a 剛好回到 $\\rho_0a/\\varepsilon_0$，前後一致 ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-nckuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（成大）",
+    "id": "102-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "3. [18 分] The electric field of a uniform plane wave propagating in the +z-direction in a nonmagnetic material medium is given by $\\mathbf E = 8.4e^{-0.0432z}\\cos(4\\pi\\times10^6t - 0.1829z)\\mathbf a_x$ V/m. Find the magnetic field of the wave. Further, find the values of conductivity σ and permittivity ε of the medium.",
+    "blanks": [
+      "$\\mathbf H = 0.1e^{-0.0432z}\\cos(4\\pi\\times10^6t - 0.1829z - 13.3^\\circ)\\mathbf a_y$ A/m；σ ≈ 1.0×10⁻³ S/m，ε ≈ 18ε₀ ≈ 1.59×10⁻¹⁰ F/m"
+    ],
+    "explanation": "$\\bar\\gamma^2 = (\\alpha + j\\beta)^2 = -\\omega^2\\mu_0\\varepsilon + j\\omega\\mu_0\\sigma$。\n實部：$\\varepsilon = \\frac{\\beta^2 - \\alpha^2}{\\omega^2\\mu_0} = \\frac{0.0335 - 0.00187}{(4\\pi\\times10^6)^2(4\\pi\\times10^{-7})} \\approx 1.59\\times10^{-10}$ F/m。\n虛部：$\\sigma = \\frac{2\\alpha\\beta}{\\omega\\mu_0} \\approx 1.0\\times10^{-3}$ S/m（損耗正切 $\\sigma/\\omega\\varepsilon \\approx 0.5$，屬中等損耗）。\n$\\bar\\eta = \\frac{j\\omega\\mu_0}{\\bar\\gamma} \\approx 84.0\\angle13.3^\\circ\\,\\Omega$，$H_y = E_x/\\bar\\eta$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（成大）",
+    "id": "102-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "4. [18 分] Consider the system shown below, where $\\bar V_g = 100\\angle0^\\circ$ V, $\\bar Z_g = (10 + j10)\\Omega$, $\\bar Z_R = (30 + j40)\\Omega$, and the length of the transmission line l = 0.725λ with characteristic impedance of $Z_0$ = 50Ω. Find the time-average power delivered to the load $\\bar Z_R$.",
+    "blanks": [
+      "$\\bar Z_{in} \\approx 39.9 - j50.5\\,\\Omega$，$P \\approx 48.3$ W（以振幅相量計）"
+    ],
+    "explanation": "$\\beta l = 2\\pi\\times0.725$，扣掉 λ/2 等同 0.225λ（81°），$\\tan\\beta l \\approx 6.314$；$z_R = 0.6 + j0.8$（|Γ| = 0.5）。\n$z_{in} = \\frac{z_R + j\\tan\\beta l}{1 + jz_R\\tan\\beta l} = \\frac{0.6 + j7.114}{-4.051 + j3.788} \\approx 0.797 - j1.011$。\n輸入電流 $|\\bar I| = \\frac{100}{|(10 + 39.85) + j(10 - 50.54)|} = \\frac{100}{64.3}$，\n無損線把輸入功率全部送到負載：$P = \\frac12|\\bar I|^2R_{in} = \\frac12\\times\\frac{10^4}{4134}\\times39.85 \\approx 48.3$ W（若 100 V 為有效值則加倍）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-nckuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（成大）",
+    "id": "102-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "5. [16 分] Transverse electric modes are excited in an air dielectric parallel-plate waveguide of dimension a = 5 cm by setting up its mouth a field distribution having $\\mathbf E = 10(\\sin20\\pi x + 0.5\\sin60\\pi x)\\sin10^{10}\\pi t\\,\\mathbf a_y$. Determine the propagating mode(s) and obtain the expression for the electric field of the propagating wave.",
+    "blanks": [
+      "f = 5 GHz；只有 $TE_1$（截止 3 GHz）能傳播，$TE_3$（9 GHz）截止；$\\mathbf E = 10\\sin(20\\pi x)\\sin(10^{10}\\pi t - 83.8z)\\mathbf a_y$ V/m"
+    ],
+    "explanation": "$\\sin\\frac{n\\pi x}{a}$：$20\\pi \\Rightarrow n = 1$、$60\\pi \\Rightarrow n = 3$。$f_{c,n} = \\frac{nc}{2a} = 3n$ GHz，工作頻率 $\\frac{10^{10}\\pi}{2\\pi} = 5$ GHz。\n$\\beta_z = \\frac{2\\pi}{\\lambda}\\sqrt{1 - (f_c/f)^2} = \\frac{2\\pi}{0.06}\\sqrt{1 - 0.36} = 104.7\\times0.8 \\approx 83.8$ rad/m。\n$TE_3$ 為消逝模，離開入口後指數衰減，遠處只剩 $TE_1$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（成大）",
+    "id": "100-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "1. Charge is distributed with density $\\rho_0e^{-r^2}$ C/m³ in the cylindrical region r < 1. Find displacement field density D everywhere. (10%)",
+    "blanks": [
+      "r < 1：$\\mathbf D = \\dfrac{\\rho_0(1 - e^{-r^2})}{2r}\\mathbf a_r$；r > 1：$\\mathbf D = \\dfrac{\\rho_0(1 - e^{-1})}{2r}\\mathbf a_r$（r 為圓柱徑向座標）"
+    ],
+    "explanation": "無限長圓柱對稱，取長度 L、半徑 r 的同軸高斯面：$D_r\\cdot2\\pi rL = L\\int_0^r\\rho_0e^{-r'^2}2\\pi r'dr' = \\pi L\\rho_0(1 - e^{-r^2})$。\nr > 1 時積分上限為 1。r → 0 時 $D \\approx \\frac{\\rho_0r}{2}$ 有限 ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（成大）",
+    "id": "100-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. For the electric field $\\mathbf E = E_0\\cos(\\omega t - \\alpha y - \\beta z)\\mathbf a_z$ in free space (J = 0), show that α, β, ω, μ₀ and ε₀ must satisfy the relation of $\\alpha^2 + \\beta^2 = \\omega^2\\mu_0\\varepsilon_0$. (20%)",
+    "blanks": [
+      "無源真空 $\\nabla^2\\mathbf E = \\mu_0\\varepsilon_0\\partial_t^2\\mathbf E$；代入得 $-(\\alpha^2 + \\beta^2)E_z = -\\omega^2\\mu_0\\varepsilon_0E_z$ ⇒ $\\alpha^2 + \\beta^2 = \\omega^2\\mu_0\\varepsilon_0$"
+    ],
+    "explanation": "由 Maxwell 方程：$\\nabla\\times\\nabla\\times\\mathbf E = -\\mu_0\\partial_t(\\nabla\\times\\mathbf H) = -\\mu_0\\varepsilon_0\\partial_t^2\\mathbf E$，無電荷時 $\\nabla\\cdot\\mathbf E = 0$，故 $\\nabla^2\\mathbf E = \\mu_0\\varepsilon_0\\partial_t^2\\mathbf E$。\n$\\nabla^2E_z = (\\partial_y^2 + \\partial_z^2)E_z = -(\\alpha^2 + \\beta^2)E_z$，$\\partial_t^2E_z = -\\omega^2E_z$，比較即得。\n（補充：嚴格來說 $\\nabla\\cdot\\mathbf E = \\beta E_0\\sin(\\cdot)$ 要為 0 需 β = 0，即波往 y 方向傳、E 沿 z；若 E 沿 x 方向則任何 α、β 都可以。關係式本身只來自波動方程。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（成大）",
+    "id": "100-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. Region 1 (z < 0) is free space, whereas region 2 (z > 0) is a material medium characterized by σ = 10⁻⁴ S/m, ε = 5ε₀, and μ = μ₀. For uniform plane wave having the electric field $\\mathbf E_i = E_0\\cos(3\\pi\\times10^5t - 10^{-3}\\pi z)\\mathbf a_x$ V/m incident on the interface z = 0 from region 1, obtain the expressions for the reflected and transmitted wave electric and magnetic fields. (20%) [Hint: propagation constant $= \\sqrt{j\\omega\\mu(\\sigma + j\\omega\\varepsilon)}$, intrinsic impedance $= \\sqrt{j\\omega\\mu/(\\sigma + j\\omega\\varepsilon)}$, $\\varepsilon_0 = \\frac{10^{-9}}{36\\pi}$ F/m, $\\mu_0 = 4\\pi\\times10^{-7}$ H/m]",
+    "blanks": [
+      "$\\gamma_2 = (2\\pi + j3\\pi)\\times10^{-3}$，$\\bar\\eta_2 \\approx 104.6\\angle33.7^\\circ\\,\\Omega$，$\\Gamma = -0.6 + j0.2 = 0.632\\angle161.6^\\circ$，$\\tau = 0.4 + j0.2 = 0.447\\angle26.6^\\circ$；\n$\\mathbf E_r = 0.632E_0\\cos(3\\pi\\times10^5t + 10^{-3}\\pi z + 161.6^\\circ)\\mathbf a_x$，$\\mathbf H_r = -1.68\\times10^{-3}E_0\\cos(3\\pi\\times10^5t + 10^{-3}\\pi z + 161.6^\\circ)\\mathbf a_y$；\n$\\mathbf E_t = 0.447E_0e^{-2\\pi\\times10^{-3}z}\\cos(3\\pi\\times10^5t - 3\\pi\\times10^{-3}z + 26.6^\\circ)\\mathbf a_x$，$\\mathbf H_t = 4.28\\times10^{-3}E_0e^{-2\\pi\\times10^{-3}z}\\cos(3\\pi\\times10^5t - 3\\pi\\times10^{-3}z - 7.1^\\circ)\\mathbf a_y$"
+    ],
+    "explanation": "ω = 3π×10⁵ rad/s，$\\sigma/\\omega\\varepsilon = \\frac{10^{-4}}{3\\pi\\times10^5\\times5\\times\\frac{10^{-9}}{36\\pi}} = 2.4$。\n$\\sigma + j\\omega\\varepsilon = \\omega\\varepsilon(2.4 + j)$，$\\gamma^2 = j\\omega\\mu_0\\omega\\varepsilon(2.4 + j) = (10^{-3}\\pi)^2\\cdot5(-1 + j2.4)$，開根號得 $(2 + j3)\\pi\\times10^{-3}$（驗算 $(2 + 3j)^2 = -5 + 12j = 5(-1 + 2.4j)$ ✓）。\n$\\bar\\eta_2 = \\frac{j\\omega\\mu_0}{\\gamma_2} = \\frac{j\\,120\\pi\\times10^{-3}\\pi}{(2 + 3j)\\pi\\times10^{-3}} = \\frac{j120\\pi}{2 + 3j} = 120\\pi\\frac{3 + 2j}{13}$。\n$\\Gamma = \\frac{\\eta_2 - \\eta_0}{\\eta_2 + \\eta_0} = \\frac{(3 + 2j) - 13}{(3 + 2j) + 13} = \\frac{-10 + 2j}{16 + 2j}$，化簡為 $-0.6 + 0.2j$；$\\tau = 1 + \\Gamma$。\n反射波往 −z，$\\mathbf H_r = -\\frac{E_r}{\\eta_0}\\mathbf a_y$；透射波 $\\mathbf H_t = \\frac{E_t}{\\bar\\eta_2}\\mathbf a_y$，相位再減 33.7°。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（成大）",
+    "id": "100-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. A space-charge density distribution in a medium with permittivity of ε is given by\n$$\\rho = \\begin{cases}\\rho_0\\sin x & \\text{for } -\\pi < x < \\pi\\\\0 & \\text{otherwise}\\end{cases}$$\nwhere $\\rho_0$ is a constant. Find and sketch the potential V versus x for all x. Assume V = 0 for x = 0. (20%)",
+    "blanks": [
+      "$|x| < \\pi$：$V = \\dfrac{\\rho_0}{\\varepsilon}(\\sin x + x)$；$x \\ge \\pi$：$V = \\dfrac{\\pi\\rho_0}{\\varepsilon}$；$x \\le -\\pi$：$V = -\\dfrac{\\pi\\rho_0}{\\varepsilon}$（S 形，從 $-\\pi\\rho_0/\\varepsilon$ 平滑升到 $\\pi\\rho_0/\\varepsilon$）"
+    ],
+    "explanation": "一維 Poisson：$\\frac{d^2V}{dx^2} = -\\frac{\\rho_0\\sin x}{\\varepsilon}$ ⇒ $V = \\frac{\\rho_0}{\\varepsilon}\\sin x + Cx + D$，V(0) = 0 ⇒ D = 0。\n電荷分布為奇函數、總電荷 0，且沒有外加場，所以區外電場為 0（整個分布像一個電偶層）。\n$E = -\\frac{dV}{dx} = -\\frac{\\rho_0}{\\varepsilon}\\cos x - C$，在 x = ±π 處為 0 ⇒ $C = \\frac{\\rho_0}{\\varepsilon}$。\n區外 V 為常數，等於邊界值 $\\pm\\frac{\\rho_0\\pi}{\\varepsilon}$；電位在 x = ±π 連續、斜率也為 0。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（成大）",
+    "id": "100-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "5. A transmission line of characteristic impedance $Z_0$ = 100 Ω, phase velocity $v_p = 2\\times10^8$ m/s, and length l = 20 cm is short-circuited at one end and terminated by an inductor of value 0.1 μH at the other end. Find the three lowest resonant frequencies of the system. (15%)",
+    "blanks": [
+      "約 323 MHz、782 MHz、1270 MHz（$\\tan\\theta = -\\theta$ 的根，θ = βl ≈ 2.029、4.913、7.979）"
+    ],
+    "explanation": "共振時在電感端點看入的總阻抗為 0：$j\\omega L + jZ_0\\tan\\beta l = 0$。\n令 $\\theta = \\beta l = \\frac{\\omega l}{v_p} = \\omega\\times10^{-9}$，則 $\\omega L = 10^9\\theta\\times10^{-7} = 100\\theta = Z_0\\theta$。\n方程化為 $\\tan\\theta = -\\theta$，數值解（牛頓法）θ ≈ 2.0288、4.9132、7.9787。\n$f = \\frac{\\theta}{2\\pi\\times10^{-9}}$ ≈ 322.9、782.0、1269.8 MHz。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（成大）",
+    "id": "100-grad-nckuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "6. The group pattern for a pair of antennas is given by $\\cos\\left(\\frac{\\beta d\\cos\\psi + \\alpha}{2}\\right)$ where β is the propagation constant of radiating wave, d is the distance between the antennas, α is the phase difference of the fed sources on the antennas, and ψ is the angle measured from the axis connecting the antennas to the point of observation. Let us consider a linear arrays of four isotropic antennas spaced λ/2 apart and fed in phase, as shown below. Obtain and sketch the resultant group pattern. (15%)",
+    "blanks": [
+      "$|F(\\psi)| = \\left|\\cos\\left(\\dfrac\\pi2\\cos\\psi\\right)\\cos(\\pi\\cos\\psi)\\right| = \\left|\\dfrac{\\sin(2\\pi\\cos\\psi)}{4\\sin(\\frac\\pi2\\cos\\psi)}\\right|$；側射（ψ = 90° 最大），零點在 ψ = 0°、60°、120°、180°，旁瓣在 cos ψ ≈ ±0.73（ψ ≈ 43°、137°）處，大小約 0.27"
+    ],
+    "explanation": "方式一（乘法原理）：把 4 個天線看成兩組「間距 λ/2 的一對」，每對的場型 $\\cos\\left(\\frac{\\beta(\\lambda/2)\\cos\\psi}{2}\\right) = \\cos\\left(\\frac\\pi2\\cos\\psi\\right)$；兩組中心相距 λ，組間場型 $\\cos\\left(\\frac{\\beta\\lambda\\cos\\psi}{2}\\right) = \\cos(\\pi\\cos\\psi)$；總場型為兩者相乘。\n方式二：均勻陣列因子 $\\frac{\\sin(N\\psi'/2)}{N\\sin(\\psi'/2)}$，$\\psi' = \\pi\\cos\\psi$、N = 4，結果相同。\nψ = 90° 時所有天線同相疊加為最大；$\\cos\\psi = \\pm\\frac12$與 ±1 為零點。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-nckuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（成大）",
+    "id": "101-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "1. Answer the following questions:\n(a) Summarize Maxwell's equations in differential form. (5%)\n(b) What is the Poynting vector? Interpret Poynting's theorem. (5%)\n(c) Briefly describe the phenomenon of polarization in a dielectric material. What are the different kinds of polarization? (5%)\n(d) What is the basis behind the construction of the Smith chart? (5%)\n(e) Explain TE, TM and TEM waves. (5%)\n(f) State Poisson's equation. How is it derived? (5%)",
+    "blanks": [
+      "(a) $\\nabla\\times\\mathbf E = -\\partial_t\\mathbf B$，$\\nabla\\times\\mathbf H = \\mathbf J + \\partial_t\\mathbf D$，$\\nabla\\cdot\\mathbf D = \\rho_v$，$\\nabla\\cdot\\mathbf B = 0$；(b) $\\mathbf P = \\mathbf E\\times\\mathbf H$（W/m²，功率流密度）；流入封閉面的功率 = 內部電磁儲能增加率 + 歐姆損耗；(c) 外加電場使束縛電荷產生（或排列）電偶極，介質內出現極化 P 與束縛電荷，削弱內部電場；種類：電子極化、離子（原子）極化、轉向（偶極）極化（另有空間電荷極化）；(d) 正規化阻抗與反射係數 $\\Gamma = \\frac{z - 1}{z + 1}$ 一一對應，等電阻、等電抗曲線在 Γ 平面都是圓；(e) TE：傳播方向沒有電場分量（$E_z = 0$）；TM：$H_z = 0$；TEM：$E_z = H_z = 0$，需兩導體，截止頻率為 0；(f) $\\nabla^2V = -\\rho_v/\\varepsilon$，由高斯定律 $\\nabla\\cdot(\\varepsilon\\mathbf E) = \\rho_v$ 與靜電場 $\\mathbf E = -\\nabla V$（均勻介質）代入而得"
+    ],
+    "explanation": "(b) $-\\oint\\mathbf P\\cdot d\\mathbf s = \\frac{d}{dt}\\int(w_e + w_m)dv + \\int\\sigma E^2dv$。\n(c) 線性介質 $\\mathbf P = \\varepsilon_0\\chi_e\\mathbf E$，$\\varepsilon_r = 1 + \\chi_e$；束縛電荷 $\\rho_{pv} = -\\nabla\\cdot\\mathbf P$、$\\rho_{ps} = \\mathbf P\\cdot\\hat{\\mathbf n}$。\n(d) 沿無損線移動 = 在 Smith 圖上繞圓心旋轉，可圖解輸入阻抗、SWR 與匹配。\n(f) 無自由電荷區化為 Laplace 方程 $\\nabla^2V = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（成大）",
+    "id": "101-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "2. Charge is distributed with density $\\rho = \\rho_0(r/a)^2$, where $\\rho_0$ is a constant, in the sphere r < a. Find displacement field D everywhere and plot $D_r$ versus r. (16%)",
+    "blanks": [
+      "r < a：$D_r = \\dfrac{\\rho_0r^3}{5a^2}$；r > a：$D_r = \\dfrac{\\rho_0a^3}{5r^2}$；在 r = a 連續且最大（$\\rho_0a/5$）"
+    ],
+    "explanation": "高斯定律 $4\\pi r^2D_r = Q(r)$，$Q(r) = \\int_0^r\\rho_0\\frac{r'^2}{a^2}4\\pi r'^2dr' = \\frac{4\\pi\\rho_0r^5}{5a^2}$（r ≤ a），外部 $Q = \\frac{4\\pi\\rho_0a^3}{5}$。\n圖形：0～a 以 r³ 上升，之後以 1/r² 下降。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（成大）",
+    "id": "101-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. For the electric field $\\mathbf E = E_0\\mathbf a_y\\cos[3\\pi\\times10^8t + 0.2\\pi(4x + 3z)]$ in free space, find the associate magnetic field intensity vector. (10%)",
+    "blanks": [
+      "$\\mathbf H = \\dfrac{E_0}{120\\pi}(0.6\\mathbf a_x - 0.8\\mathbf a_z)\\cos[3\\pi\\times10^8t + 0.2\\pi(4x + 3z)]$ A/m"
+    ],
+    "explanation": "相位 $\\omega t + \\mathbf k\\cdot\\mathbf r$ 表示往 $-\\mathbf k$ 方向傳播：$\\hat{\\mathbf k} = -\\frac{4\\mathbf a_x + 3\\mathbf a_z}{5}$，$|k| = 0.2\\pi\\times5 = \\pi = \\omega/c$ ✓。\n$\\mathbf H = \\frac1{\\eta_0}\\hat{\\mathbf k}\\times\\mathbf E$：$-\\frac45\\mathbf a_x\\times\\mathbf a_y = -0.8\\mathbf a_z$、$-\\frac35\\mathbf a_z\\times\\mathbf a_y = 0.6\\mathbf a_x$。\n驗算：$\\mathbf E\\times\\mathbf H \\propto \\mathbf a_y\\times(0.6\\mathbf a_x - 0.8\\mathbf a_z) = -0.6\\mathbf a_z - 0.8\\mathbf a_x = \\hat{\\mathbf k}$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（成大）",
+    "id": "101-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "4. A boundary separated free space from a perfect dielectric medium. At a point on the boundary, the electric field intensity on the free space side is $\\mathbf E_1 = E_0(4\\mathbf a_x + 2\\mathbf a_y + 5\\mathbf a_z)$, whereas on the dielectric side, it is $\\mathbf E_2 = 3E_0(\\mathbf a_x + \\mathbf a_z)$, where $E_0$ is a constant. Find the permittivity of the dielectric medium. (16%)",
+    "blanks": [
+      "ε = 2ε₀"
+    ],
+    "explanation": "切向 E 連續，所以差值 $\\mathbf E_1 - \\mathbf E_2 = E_0(1, 2, 2)$ 只有法向分量 ⇒ $\\hat{\\mathbf n} = \\frac13(1, 2, 2)$。\n$E_{1n} = \\frac{4 + 4 + 10}{3}E_0 = 6E_0$、$E_{2n} = \\frac{3 + 6}{3}E_0 = 3E_0$；無自由面電荷 $\\varepsilon_0(6E_0) = \\varepsilon(3E_0)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（成大）",
+    "id": "101-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "5. An infinitely long, uniformly wound solenoid of radius a and having N turns per unit length carries a current I. Find the inductance per unit length of the solenoid. Assume air core (μ = μ₀). (10%)",
+    "blanks": [
+      "$L' = \\mu_0N^2\\pi a^2$ (H/m)"
+    ],
+    "explanation": "安培定律（長方形迴路一邊在內、一邊在外）：內部 $B = \\mu_0NI$，外部 B = 0。\n每單位長度有 N 匝，每匝磁通 $\\mu_0NI\\pi a^2$，磁通鏈 $N\\cdot\\mu_0NI\\pi a^2$，除以 I。（也可用能量 $\\frac12L'I^2 = \\frac{B^2}{2\\mu_0}\\pi a^2$ 驗證。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（成大）",
+    "id": "101-grad-nckuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "6. In the arrangement shown below, a uniform plane wave having the electric field\n$$\\mathbf E_i = E_0\\cos(45\\pi\\times10^8t - 15\\pi z)\\cos(15\\pi\\times10^8t - 5\\pi z)\\mathbf a_x\\ \\text{V/m}$$\nis incident on the interface at z = 0. Find the fraction of the incident time-average power reflected back into medium 1 and the fraction transmitted into medium 3. [Hint: You may use the properties of quarter-wave and half-wave sections in a transmission line system.] (18%) (Medium 1: μ₀, ε₀; Medium 2: μ₀, 4ε₀, thickness 2.5 cm; Medium 3: μ₀, 16ε₀)",
+    "blanks": [
+      "反射 18%、穿透 82%"
+    ],
+    "explanation": "積化和差：$\\mathbf E_i = \\frac{E_0}2[\\cos(60\\pi\\times10^8t - 20\\pi z) + \\cos(30\\pi\\times10^8t - 10\\pi z)]\\mathbf a_x$，兩個等振幅成分：3 GHz 與 1.5 GHz，各佔入射功率一半。\n$\\eta_1 = \\eta_0$、$\\eta_2 = \\eta_0/2$、$\\eta_3 = \\eta_0/4$；介質 2 中波長：3 GHz 為 5 cm、1.5 GHz 為 10 cm。\n3 GHz：2.5 cm = λ/2，輸入阻抗 = η₃ = η₀/4，$\\Gamma = \\frac{1/4 - 1}{1/4 + 1} = -0.6$，反射 36%。\n1.5 GHz：2.5 cm = λ/4，$Z_{in} = \\frac{\\eta_2^2}{\\eta_3} = \\eta_0$，完全匹配，反射 0。\n總反射比例 $\\frac12(0.36) + \\frac12(0) = 0.18$，無損耗時其餘 82% 進入介質 3。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-nckuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
