@@ -352514,5 +352514,653 @@
       "$\\mathbf X = c_1\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}e^{2t} + c_2\\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}e^t + c_3\\begin{pmatrix}1\\\\0\\\\-1\\end{pmatrix}e^{-2t}$"
     ],
     "explanation": "中間分量獨立：特徵值 1、向量 $\\mathbf e_2$。\n$x_1, x_3$ 區塊 $\\begin{pmatrix}0&2\\\\2&0\\end{pmatrix}$：特徵值 ±2，向量 $(1, 1)$、$(1, -1)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（北科大）",
+    "id": "105-grad-ntutmath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Find the general solution of the differential equation:\n$$(2x^4 + x^2y)dx + (x^4y - x^3)dy = 0.$$\nHint: Assume that the integrating factor is a function of x.",
+    "blanks": [
+      "$2x - \\dfrac yx + \\dfrac{y^2}{2} = C$"
+    ],
+    "explanation": "$M_y = x^2$、$N_x = 4x^3y - 3x^2$，$\\frac{M_y - N_x}{N} = \\frac{4x^2(1 - xy)}{x^3(xy - 1)} = -\\frac4x$，只與 x 有關。\n積分因子 $\\mu = e^{\\int -4/x\\,dx} = x^{-4}$：$(2 + \\frac{y}{x^2})dx + (y - \\frac1x)dy = 0$，兩偏導都等於 $\\frac1{x^2}$，正合。\n$F = 2x - \\frac yx + g(y)$，$F_y = -\\frac1x + g' = y - \\frac1x \\Rightarrow g = \\frac{y^2}{2}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（北科大）",
+    "id": "105-grad-ntutmath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(20%) Solve the following differential equation with zero initial conditions.\n$$t^2y''(t) - 2ty'(t) + 2y(t) = \\cos(2\\ln(t)),\\ t > 0$$",
+    "blanks": [
+      "（取 y(1) = y'(1) = 0）$y = -\\frac15t + \\frac14t^2 - \\frac1{20}[\\cos(2\\ln t) + 3\\sin(2\\ln t)]$"
+    ],
+    "explanation": "Euler 方程，令 $u = \\ln t$：$\\ddot y - 3\\dot y + 2y = \\cos 2u$，齊次根 1、2 ⇒ $c_1t + c_2t^2$。\n特解 $A\\cos 2u + B\\sin 2u$：$-2A - 6B = 1$、$6A - 2B = 0$ ⇒ $A = -\\frac1{20}$、$B = -\\frac3{20}$。\nt > 0 無法在 t = 0 給初值，取 t = 1（u = 0）：$c_1 + c_2 = \\frac1{20}$；$y'(1) = c_1 + 2c_2 - \\frac{6}{20} = 0$ ⇒ $c_2 = \\frac14$、$c_1 = -\\frac15$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（北科大）",
+    "id": "105-grad-ntutmath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Solve the differential equation: $y''(t) + 2y'(t) + 2y(t) = \\cos(t)\\delta(t - \\pi)$ with zero initial conditions.",
+    "blanks": [
+      "$y = e^{-(t-\\pi)}\\sin t\\,u(t - \\pi)$"
+    ],
+    "explanation": "$\\cos t\\,\\delta(t - \\pi) = \\cos\\pi\\,\\delta(t - \\pi) = -\\delta(t - \\pi)$。\n$Y = \\frac{-e^{-\\pi s}}{(s + 1)^2 + 1}$，反轉換 $-e^{-(t-\\pi)}\\sin(t - \\pi)u(t - \\pi)$，而 $\\sin(t - \\pi) = -\\sin t$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（北科大）",
+    "id": "105-grad-ntutmath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Let $P_2(x)$ be the set of all polynomial of degree at most n. Show that the polynomials 1 + x, 1 − x, and $-x - x^2$ are linearly independent in $P_2(x)$.",
+    "blanks": [
+      "$c_1(1 + x) + c_2(1 - x) + c_3(-x - x^2) = 0$ ⇒ $c_1 = c_2 = c_3 = 0$"
+    ],
+    "explanation": "比較係數：$x^2$：$-c_3 = 0$；$x$：$c_1 - c_2 - c_3 = 0$；常數：$c_1 + c_2 = 0$ ⇒ 全為 0。\n（等價地，係數矩陣 $\\begin{bmatrix}1&1&0\\\\1&-1&-1\\\\0&0&-1\\end{bmatrix}$ 行列式 2 ≠ 0。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（北科大）",
+    "id": "105-grad-ntutmath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Find all possible solutions of the linear system Ax = b, where $A = \\begin{bmatrix}2&6&2\\\\1&2&-1\\\\3&7&-1\\end{bmatrix}$ and $b = \\begin{bmatrix}-6\\\\1\\\\-1\\end{bmatrix}$.",
+    "blanks": [
+      "$\\mathbf x = (9, -4, 0) + t(5, -2, 1)$，t 為任意實數"
+    ],
+    "explanation": "增廣矩陣化簡為 $\\left[\\begin{array}{ccc|c}1&0&-5&9\\\\0&1&2&-4\\\\0&0&0&0\\end{array}\\right]$（第三列 = 第一列 + 第二列 − …，秩 2 且相容）。\n$x_3 = t$ 自由：$x_1 = 9 + 5t$、$x_2 = -4 - 2t$。驗算 t = 0：$18 - 24 = -6$、$9 - 8 = 1$、$27 - 28 = -1$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（北科大）",
+    "id": "105-grad-ntutmath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Let $A = \\begin{bmatrix}1&0&0\\\\0&2&2\\\\0&0&2\\end{bmatrix}$.\n(a) (5%) Calculate the eigenvalues of A.\n(b) (15%) Find the matrix function $e^A$.",
+    "blanks": [
+      "(a) 1、2、2；(b) $e^A = \\begin{bmatrix}e&0&0\\\\0&e^2&2e^2\\\\0&0&e^2\\end{bmatrix}$"
+    ],
+    "explanation": "(a) 上三角，特徵值為對角元。\n(b) 分塊對角：左上 [1] → e；右下 $2I + N$，$N = \\begin{bmatrix}0&2\\\\0&0\\end{bmatrix}$、$N^2 = 0$，且 2I 與 N 可交換：$e^{2I + N} = e^2(I + N)$。\n（λ = 2 只有一個特徵向量，A 不可對角化，所以不能只用 $Pe^DP^{-1}$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（北科大）",
+    "id": "106-grad-ntutmath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Consider the differential equation: $(\\cos(x) - 2xy) + (e^y - x^a)y' = 0$.\n(a) (5%) Determine a so that the equation is exact.\n(b) (10%) Find the general solution of the exact solution.",
+    "blanks": [
+      "(a) a = 2；(b) $\\sin x - x^2y + e^y = C$"
+    ],
+    "explanation": "(a) $M = \\cos x - 2xy$、$N = e^y - x^a$：$M_y = -2x$、$N_x = -ax^{a-1}$，相等需 a = 2。\n(b) $F = \\int M\\,dx = \\sin x - x^2y + g(y)$，$F_y = -x^2 + g' = e^y - x^2 \\Rightarrow g = e^y$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（北科大）",
+    "id": "106-grad-ntutmath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Consider the differential equation: $x^2y'' - 7xy' + 16y = 0$ for x > 0, with one given solution $y_1 = x^4$. Find the second independent solution $y_2$ by using the technique of reduction of order.",
+    "blanks": [
+      "$y_2 = x^4\\ln x$"
+    ],
+    "explanation": "標準式 $y'' - \\frac7xy' + \\frac{16}{x^2}y = 0$，$P = -\\frac7x$，$e^{-\\int P} = x^7$。\n$y_2 = y_1\\int\\frac{x^7}{x^8}dx = x^4\\ln x$。（Euler 指標方程 $(m - 4)^2 = 0$，重根，相符。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（北科大）",
+    "id": "106-grad-ntutmath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(20%) Solve the differential equation: $y''(t) + 5ty'(t) - 5y(t) = 0$ with zero initial conditions y(0) = 0; y'(0) = 10. (Assume that $\\lim_{s\\to\\infty}Y(s) = 0$)",
+    "blanks": [
+      "$y(t) = 10t$"
+    ],
+    "explanation": "$\\mathcal L\\{ty'\\} = -\\frac{d}{ds}[sY - y(0)] = -Y - sY'$。\n$s^2Y - 10 + 5(-Y - sY') - 5Y = 0 \\Rightarrow Y' + \\left(\\frac2s - \\frac s5\\right)Y = -\\frac2s$。\n積分因子 $s^2e^{-s^2/10}$：$(s^2e^{-s^2/10}Y)' = -2se^{-s^2/10} \\Rightarrow s^2e^{-s^2/10}Y = 10e^{-s^2/10} + C$，\n$Y = \\frac{10}{s^2} + \\frac{Ce^{s^2/10}}{s^2}$；要 $Y \\to 0$ 須 C = 0，$y = 10t$。驗算：$0 + 5t(10) - 5(10t) = 0$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（北科大）",
+    "id": "106-grad-ntutmath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Consider the matrix $M = \\begin{bmatrix}1&1&0&0\\\\0&1&0&-1\\\\-1&0&-1&0\\\\0&0&-1&-1\\end{bmatrix}$. Find the eigenvalues of M.",
+    "blanks": [
+      "特徵方程 $\\lambda^4 - 2\\lambda^2 + 2 = 0$，$\\lambda^2 = 1 \\pm i$，$\\lambda = \\pm\\sqrt[4]2\\,e^{\\pm i\\pi/8}$（四個複數根）"
+    ],
+    "explanation": "$p(\\lambda) = \\det(M - \\lambda I)$，沿第一列展開：\n$(1 - \\lambda)\\det\\begin{bmatrix}1 - \\lambda&0&-1\\\\0&-1 - \\lambda&0\\\\0&-1&-1 - \\lambda\\end{bmatrix} - \\det\\begin{bmatrix}0&0&-1\\\\-1&-1 - \\lambda&0\\\\0&-1&-1 - \\lambda\\end{bmatrix}$\n$= (1 - \\lambda)^2(1 + \\lambda)^2 + 1 = (1 - \\lambda^2)^2 + 1 = \\lambda^4 - 2\\lambda^2 + 2$。\n（檢查：p(0) = 2 = det M。）$\\lambda^2 = 1 \\pm i = \\sqrt2e^{\\pm i\\pi/4}$，開根號得 $\\pm2^{1/4}e^{\\pm i\\pi/8} \\approx \\pm(1.099 \\pm 0.455i)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（北科大）",
+    "id": "106-grad-ntutmath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Consider that matrix $A^T = \\begin{bmatrix}1&1&1&0&1\\\\3&-2&0&2&3\\\\1&-1&1&2&1\\end{bmatrix}$.\n(a) (10%) Find the basis of the range space of A (denoted by R(A)) and the basis of the null space of $A^T$ (denoted by $N(A^T)$), respectively.\n(b) (10%) Show that $x_1 \\perp x_2$, for all $x_1 \\in R(A)$ and $x_2 \\in N(A^T)$.",
+    "blanks": [
+      "(a) $R(A)$：$\\{(1, 1, 1, 0, 1), (3, -2, 0, 2, 3), (1, -1, 1, 2, 1)\\}$（或 $\\{(1, 0, 0, 0, 1), (0, 1, 0, -1, 0), (0, 0, 1, 1, 0)\\}$）；$N(A^T)$：$\\{(0, 1, -1, 1, 0), (-1, 0, 0, 0, 1)\\}$；(b) $\\mathbf x_1 = A\\mathbf c$ ⇒ $\\mathbf x_1^T\\mathbf x_2 = \\mathbf c^TA^T\\mathbf x_2 = 0$"
+    ],
+    "explanation": "(a) R(A) 是 A 的行空間 = $A^T$ 的列空間。$A^T$ 化簡為 $\\begin{bmatrix}1&0&0&0&1\\\\0&1&0&-1&0\\\\0&0&1&1&0\\end{bmatrix}$，秩 3，三列獨立。\n$N(A^T)$：$x_1 = -x_5$、$x_2 = x_4$、$x_3 = -x_4$，自由變數 $x_4, x_5$，維度 5 − 3 = 2。\n(b) 任意 $\\mathbf x_1 \\in R(A)$ 可寫成 $A\\mathbf c$；$\\mathbf x_2 \\in N(A^T)$ 滿足 $A^T\\mathbf x_2 = 0$，故內積 $(A\\mathbf c)^T\\mathbf x_2 = \\mathbf c^T(A^T\\mathbf x_2) = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（北科大）",
+    "id": "106-grad-ntutmath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Consider the subspace V = R(A). Find the orthogonal projection of x onto V, $proj_V(x)$, where $A = \\begin{bmatrix}1&-1\\\\1&1\\\\1&1\\\\-1&1\\end{bmatrix}$ and $x = \\begin{bmatrix}2\\\\1\\\\4\\\\6\\end{bmatrix}$.",
+    "blanks": [
+      "$proj_V(\\mathbf x) = \\left(-2, \\frac52, \\frac52, 2\\right)$"
+    ],
+    "explanation": "兩行 $\\mathbf a_1 = (1, 1, 1, -1)$、$\\mathbf a_2 = (-1, 1, 1, 1)$ 互相正交（內積 0），長度平方都是 4。\n$proj = \\frac{\\mathbf x\\cdot\\mathbf a_1}{4}\\mathbf a_1 + \\frac{\\mathbf x\\cdot\\mathbf a_2}{4}\\mathbf a_2 = \\frac14\\mathbf a_1 + \\frac94\\mathbf a_2$（$\\mathbf x\\cdot\\mathbf a_1 = 1$、$\\mathbf x\\cdot\\mathbf a_2 = 9$）。\n誤差 $\\mathbf x - proj = (4, -\\frac32, \\frac32, 4)$，與兩行內積都為 0 ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（北科大）",
+    "id": "107-grad-ntutmath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Solve the differential equation $2x\\cos(y)dx + (x^2 + 1)\\csc(y)dy = 0$.",
+    "blanks": [
+      "$(x^2 + 1)\\tan y = C$"
+    ],
+    "explanation": "同除 $(x^2 + 1)\\cos y$ 分離變數：$\\frac{2x}{x^2 + 1}dx + \\frac{dy}{\\sin y\\cos y} = 0$。\n$\\int\\frac{dy}{\\sin y\\cos y} = \\int\\frac{\\sec^2y}{\\tan y}dy = \\ln|\\tan y|$，故 $\\ln(x^2 + 1) + \\ln|\\tan y| = C$。\n（另有 $\\cos y = 0$ 的特解 $y = \\frac\\pi2 + k\\pi$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（北科大）",
+    "id": "107-grad-ntutmath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(20%) Find the inverse Laplace transform of $F(s) = \\cot^{-1}(s - \\pi)$.",
+    "blanks": [
+      "$f(t) = \\dfrac{e^{\\pi t}\\sin t}{t}$"
+    ],
+    "explanation": "$F'(s) = -\\frac{1}{1 + (s - \\pi)^2}$，利用 $\\mathcal L\\{tf(t)\\} = -F'(s) = \\frac{1}{(s - \\pi)^2 + 1}$。\n反轉換 $tf(t) = e^{\\pi t}\\sin t$。（檢查：$\\mathcal L\\{\\frac{\\sin t}{t}\\} = \\cot^{-1}s$，再平移 s → s − π。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（北科大）",
+    "id": "107-grad-ntutmath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Solve the differential equation $x^3y''' + 2x^2y'' + 2y = 4\\ln(x)$.",
+    "blanks": [
+      "$y = \\dfrac{c_1}{x} + x[c_2\\cos(\\ln x) + c_3\\sin(\\ln x)] + 2\\ln x$"
+    ],
+    "explanation": "令 $t = \\ln x$、$D = d/dt$：$x^3y''' = D(D - 1)(D - 2)y$、$x^2y'' = D(D - 1)y$。\n$D(D - 1)(D - 2) + 2D(D - 1) + 2 = D^3 - D^2 + 2 = (D + 1)(D^2 - 2D + 2)$，根 −1、$1 \\pm i$。\n特解 $at + b$：$(D^3 - D^2)$ 作用為 0，$2(at + b) = 4t \\Rightarrow a = 2, b = 0$，$y_p = 2t = 2\\ln x$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（北科大）",
+    "id": "107-grad-ntutmath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Find the kernel of the linear transformation T given by the matrix\n$$A = \\begin{bmatrix}1&5&2&3&1\\\\1&6&3&6&3\\\\1&6&3&7&4\\end{bmatrix}.$$",
+    "blanks": [
+      "$\\ker T = \\mathrm{span}\\{(3, -1, 1, 0, 0), (-3, 1, 0, -1, 1)\\}$"
+    ],
+    "explanation": "化簡為 $\\begin{bmatrix}1&0&-3&0&3\\\\0&1&1&0&-1\\\\0&0&0&1&1\\end{bmatrix}$，自由變數 $x_3 = s$、$x_5 = t$：\n$x_1 = 3s - 3t$、$x_2 = -s + t$、$x_4 = -t$。核維度 = 5 − 3 = 2。代回原矩陣驗算成立。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（北科大）",
+    "id": "107-grad-ntutmath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(20%) Let S be the subspace of $R^4$ spanned by vectors <1, 1, 1, 1> and <−2, 0, 2, 1>. Find the vector in S closest to <0, 1, 3, −3>.",
+    "blanks": [
+      "$\\frac1{35}(-16, 6, 28, 17)$"
+    ],
+    "explanation": "兩向量 u、v 不正交（u·v = 1），用正規方程：$\\begin{bmatrix}4&1\\\\1&9\\end{bmatrix}\\begin{bmatrix}c_1\\\\c_2\\end{bmatrix} = \\begin{bmatrix}\\mathbf u\\cdot\\mathbf w\\\\\\mathbf v\\cdot\\mathbf w\\end{bmatrix} = \\begin{bmatrix}1\\\\3\\end{bmatrix}$。\n$c_1 = \\frac{6}{35}$、$c_2 = \\frac{11}{35}$，最近點 $c_1\\mathbf u + c_2\\mathbf v$。\n誤差 $\\mathbf w - \\mathbf p = \\frac1{35}(16, 29, 77, -122)$，與 u（16 + 29 + 77 − 122 = 0）、v（−32 + 154 − 122 = 0）都正交 ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（北科大）",
+    "id": "107-grad-ntutmath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Consider the matrix $A = \\begin{bmatrix}1&\\pi\\\\0&1\\end{bmatrix}$. Compute the matrix function cos(A).",
+    "blanks": [
+      "$\\cos A = \\begin{bmatrix}\\cos 1&-\\pi\\sin 1\\\\0&\\cos 1\\end{bmatrix}$"
+    ],
+    "explanation": "$A = I + N$，$N = \\begin{bmatrix}0&\\pi\\\\0&0\\end{bmatrix}$、$N^2 = 0$。\nTaylor 展開於 1：$f(A) = f(1)I + f'(1)N$（高階項含 $N^2 = 0$）。f = cos，$f'(1) = -\\sin 1$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（北科大）",
+    "id": "108-grad-ntutmath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Solve the differential equation $(4xy^2 - 2)dy + y^3dx = 0$. (15 分)",
+    "blanks": [
+      "$xy^4 - y^2 = C$（即 $x = \\frac{1}{y^2} + \\frac{C}{y^4}$）"
+    ],
+    "explanation": "把 x 看成 y 的函數：$\\frac{dx}{dy} + \\frac4yx = \\frac2{y^3}$，線性，積分因子 $y^4$：$(xy^4)' = 2y \\Rightarrow xy^4 = y^2 + C$。\n（或用積分因子 μ = y 使原式正合：$F = xy^4 - y^2$。）另有 y = 0 的解。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（北科大）",
+    "id": "108-grad-ntutmath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Solve the differential equation $y'' + 4y' + 4y = e^{-2x}\\ln(x)$. (20 分)",
+    "blanks": [
+      "$y = e^{-2x}\\left(c_1 + c_2x + \\frac{x^2}{2}\\ln x - \\frac34x^2\\right)$"
+    ],
+    "explanation": "特徵根 −2 重根，令 $y = ue^{-2x}$，代入得 $u'' = \\ln x$。\n$u' = x\\ln x - x + c_2$，$u = \\frac{x^2}{2}\\ln x - \\frac{x^2}{4} - \\frac{x^2}{2} + c_2x + c_1$。（與參數變異法結果相同。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（北科大）",
+    "id": "108-grad-ntutmath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Solve the system of linear differential equations by using the Laplace transform.\n$$\\begin{bmatrix}\\frac{dx_1(t)}{dt}\\\\\\frac{dx_2(t)}{dt}\\end{bmatrix} = \\begin{bmatrix}\\sigma&\\omega\\\\-\\omega&\\sigma\\end{bmatrix}\\begin{bmatrix}x_1(t)\\\\x_2(t)\\end{bmatrix},\\ x_1(0) = A,\\ x_2(0) = B.\\ (15\\text{ 分})$$",
+    "blanks": [
+      "$x_1 = e^{\\sigma t}(A\\cos\\omega t + B\\sin\\omega t)$，$x_2 = e^{\\sigma t}(B\\cos\\omega t - A\\sin\\omega t)$"
+    ],
+    "explanation": "$(s - \\sigma)X_1 - \\omega X_2 = A$、$\\omega X_1 + (s - \\sigma)X_2 = B$，行列式 $(s - \\sigma)^2 + \\omega^2$。\n$X_1 = \\frac{A(s - \\sigma) + B\\omega}{(s - \\sigma)^2 + \\omega^2}$、$X_2 = \\frac{B(s - \\sigma) - A\\omega}{(s - \\sigma)^2 + \\omega^2}$，用頻移後的 cos、sin 公式反轉換。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（北科大）",
+    "id": "108-grad-ntutmath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Let V be the vector space of all 3×3 real matrices over ℜ and S be the set of skew-symmetric matrices.\n(a) Show that S is a subspace of V. (10 分)\n(b) Find a basis of S. (10 分)",
+    "blanks": [
+      "(a) 零矩陣 ∈ S，且 $(\\alpha A + \\beta B)^T = -(\\alpha A + \\beta B)$；(b) $\\left\\{\\begin{bmatrix}0&1&0\\\\-1&0&0\\\\0&0&0\\end{bmatrix}, \\begin{bmatrix}0&0&1\\\\0&0&0\\\\-1&0&0\\end{bmatrix}, \\begin{bmatrix}0&0&0\\\\0&0&1\\\\0&-1&0\\end{bmatrix}\\right\\}$，dim S = 3"
+    ],
+    "explanation": "(a) $0^T = 0 = -0$；若 $A^T = -A$、$B^T = -B$，則 $(\\alpha A + \\beta B)^T = \\alpha A^T + \\beta B^T = -(\\alpha A + \\beta B)$，對加法與純量乘法封閉。\n(b) 反對稱 ⇒ 對角元為 0、$a_{ji} = -a_{ij}$，只由上三角三個元素 $a_{12}, a_{13}, a_{23}$ 決定：$A = a_{12}E_1 + a_{13}E_2 + a_{23}E_3$，三個矩陣顯然獨立。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（北科大）",
+    "id": "108-grad-ntutmath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Consider the matrix $A = \\begin{bmatrix}2&-4&4\\\\0&4&-1\\\\0&-1&4\\end{bmatrix}$.\n(a) Compute the eigenvalues of A. (5 分)\n(b) Find the modal matrix P to diagonalize A. (10 分)",
+    "blanks": [
+      "(a) 2、3、5；(b) $P = \\begin{bmatrix}1&0&-8\\\\0&1&3\\\\0&1&-3\\end{bmatrix}$，$P^{-1}AP = \\mathrm{diag}(2, 3, 5)$"
+    ],
+    "explanation": "(a) 沿第一行展開：$(2 - \\lambda)[(4 - \\lambda)^2 - 1] = (2 - \\lambda)(3 - \\lambda)(5 - \\lambda)$。\n(b) λ = 2：$(1, 0, 0)$。λ = 3：$y - z = 0$、$-x - 4y + 4z = 0$ ⇒ $(0, 1, 1)$。\nλ = 5：$-y - z = 0$、$-3x - 4y + 4z = 0$ ⇒ $z = -y$、$x = -\\frac83y$，取 $(-8, 3, -3)$；驗算 $A(-8, 3, -3)^T = (-40, 15, -15)^T$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（北科大）",
+    "id": "108-grad-ntutmath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Find a basis and the dimension of the vector space spanned by all solutions of the following system of linear equations. (15 分)\n$$4x_1 - 2x_2 + 3x_3 = 0,\\quad 3x_1 - 4x_2 + 2x_3 = 0,\\quad 6x_1 + 2x_2 + 5x_3 = 0$$",
+    "blanks": [
+      "基底 $\\{(8, 1, -10)\\}$，維度 1"
+    ],
+    "explanation": "係數行列式 $4(-20 - 4) + 2(15 - 12) + 3(6 + 24) = 0$，秩 2（前兩列不成比例），解空間維度 3 − 2 = 1。\n前兩列的外積給出方向：$(4, -2, 3)\\times(3, -4, 2) = (8, 1, -10)$；代入第三式 $48 + 2 - 50 = 0$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（北科大）",
+    "id": "109-grad-ntutmath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Consider the differential equation $\\dfrac{dy}{dx} = (x + y)(x + y - 2)$ and one specific solution is given as y = S(x) = a − x.\n(a) (5%) Calculate the value of a.\n(b) (10%) Find the general solution of the equation.",
+    "blanks": [
+      "(a) a = 1；(b) $y = 1 - x - \\dfrac{1}{x + C}$（另有特解 y = 1 − x）"
+    ],
+    "explanation": "(a) 代入：左邊 −1，右邊 $a(a - 2)$ ⇒ $a^2 - 2a + 1 = 0 \\Rightarrow a = 1$。\n(b) 令 u = x + y：$u' = 1 + u(u - 2) = (u - 1)^2$，分離 $\\frac{du}{(u - 1)^2} = dx \\Rightarrow -\\frac{1}{u - 1} = x + C$，$u = 1 - \\frac1{x + C}$。\nu ≡ 1 對應 (a) 的特解，不包含在一般解中（C → ∞ 的極限）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（北科大）",
+    "id": "109-grad-ntutmath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(20%) Solve the differential equation $x^2y'' - 2xy' + 2y = \\cos\\left(\\frac1x\\right)$, x > 0.",
+    "blanks": [
+      "$y = c_1x + c_2x^2 - x^2\\cos\\left(\\frac1x\\right)$"
+    ],
+    "explanation": "齊次解 $y_1 = x$、$y_2 = x^2$（Euler：$m^2 - 3m + 2 = 0$），$W = x^2$；標準式右邊 $f = \\frac{\\cos(1/x)}{x^2}$。\n$u_1' = -\\frac{y_2f}{W} = -\\frac{\\cos(1/x)}{x^2} \\Rightarrow u_1 = \\sin\\frac1x$（令 w = 1/x）。\n$u_2' = \\frac{y_1f}{W} = \\frac{\\cos(1/x)}{x^3} \\Rightarrow u_2 = -\\frac1x\\sin\\frac1x - \\cos\\frac1x$。\n$y_p = xu_1 + x^2u_2 = -x^2\\cos\\frac1x$；代回原式驗算成立。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（北科大）",
+    "id": "109-grad-ntutmath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Solve the system of linear differential equations.\n$$2x_1 + 2x_2 + x_2' = \\delta(t - 3),\\quad x_1' - x_2 = 0;\\quad x_1(0^-) = 0,\\ x_2(0^-) = 0.$$",
+    "blanks": [
+      "$x_1 = e^{-(t-3)}\\sin(t - 3)\\,u(t - 3)$，$x_2 = e^{-(t-3)}[\\cos(t - 3) - \\sin(t - 3)]\\,u(t - 3)$"
+    ],
+    "explanation": "由第二式 $x_2 = x_1'$，代入第一式：$x_1'' + 2x_1' + 2x_1 = \\delta(t - 3)$。\n$X_1 = \\frac{e^{-3s}}{(s + 1)^2 + 1} \\Rightarrow x_1 = e^{-(t-3)}\\sin(t - 3)u(t - 3)$；$x_2 = x_1'$（在 t = 3 由 0 跳到 1，正是脈衝造成的）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（北科大）",
+    "id": "109-grad-ntutmath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Consider the matrix $A = \\begin{bmatrix}1&1&0\\\\-1&1&0\\\\0&0&1\\end{bmatrix}$. Calculate the eigenvectors of A.",
+    "blanks": [
+      "λ = 1：$(0, 0, 1)$；λ = 1 + i：$(1, i, 0)$；λ = 1 − i：$(1, -i, 0)$"
+    ],
+    "explanation": "分塊：$\\begin{bmatrix}1&1\\\\-1&1\\end{bmatrix}$ 的特徵值 $1 \\pm i$，右下 1。\nλ = 1 + i：$-ix + y = 0 \\Rightarrow y = ix$；共軛特徵值取共軛向量。λ = 1：前兩分量須為 0。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（北科大）",
+    "id": "109-grad-ntutmath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Consider the space S spanned by two functions $e^{-2x}$ and $e^{2x}$, using p(x) = 1 in the weighted inner product integral in C[0, 1], i.e., $f\\cdot g = \\int_0^1p(x)f(x)g(x)dx$.\n(a) (10%) Find an orthogonal set of functions that spans the same subspace S.\n(b) (10%) Find the best approximation of f(x) = x on [0, 1] with a linear combination of the orthogonal basis found in (a).",
+    "blanks": [
+      "(a) $\\phi_1 = e^{-2x}$，$\\phi_2 = e^{2x} - \\dfrac{4e^4}{e^4 - 1}e^{-2x}$；(b) $\\hat f = \\dfrac{e^4 - 3e^2}{e^4 - 1}\\phi_1 + a_2\\phi_2 \\approx 0.605\\phi_1 + 0.160\\phi_2 \\approx -0.0470e^{-2x} + 0.1600e^{2x}$"
+    ],
+    "explanation": "(a) Gram–Schmidt：$\\|\\phi_1\\|^2 = \\int_0^1e^{-4x}dx = \\frac{1 - e^{-4}}{4}$，$\\langle e^{2x}, e^{-2x}\\rangle = \\int_0^11\\,dx = 1$，\n$\\phi_2 = e^{2x} - \\frac{1}{\\|\\phi_1\\|^2}\\phi_1 = e^{2x} - \\frac{4}{1 - e^{-4}}e^{-2x}$。\n(b) 正交基底下係數 $a_i = \\frac{\\langle x, \\phi_i\\rangle}{\\|\\phi_i\\|^2}$：\n$\\langle x, e^{-2x}\\rangle = \\frac{1 - 3e^{-2}}{4}$ ⇒ $a_1 = \\frac{1 - 3e^{-2}}{1 - e^{-4}} \\approx 0.605$；\n$\\langle x, e^{2x}\\rangle = \\frac{e^2 + 1}{4}$、$\\|e^{2x}\\|^2 = \\frac{e^4 - 1}{4}$，$\\langle x, \\phi_2\\rangle = \\frac{e^2 + 1}{4} - k\\frac{1 - 3e^{-2}}{4}$、$\\|\\phi_2\\|^2 = \\frac{e^4 - 1}{4} - k$（$k = \\frac{4e^4}{e^4 - 1}$）⇒ $a_2 \\approx 0.160$。\n換回原函數：$\\hat f \\approx -0.0470e^{-2x} + 0.1600e^{2x}$（與直接解正規方程的結果一致）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（北科大）",
+    "id": "109-grad-ntutmath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Consider the matrix $A = \\begin{bmatrix}\\cos(\\alpha)&-\\sin(\\alpha)&0\\\\\\sin(\\alpha)&\\cos(\\alpha)&0\\\\0&0&1\\end{bmatrix}$.\n(a) (10%) Show that u can be obtained by rotating v about the z axis through angle α if u = Av.\n(b) (5%) Compute $A^{20}$.",
+    "blanks": [
+      "(a) z 分量不變，(x, y) 以極座標 $(r\\cos\\theta, r\\sin\\theta) \\mapsto (r\\cos(\\theta + \\alpha), r\\sin(\\theta + \\alpha))$；(b) $A^{20} = \\begin{bmatrix}\\cos 20\\alpha&-\\sin 20\\alpha&0\\\\\\sin 20\\alpha&\\cos 20\\alpha&0\\\\0&0&1\\end{bmatrix}$"
+    ],
+    "explanation": "(a) 設 $\\mathbf v = (r\\cos\\theta, r\\sin\\theta, z)$：$A\\mathbf v = (r\\cos\\theta\\cos\\alpha - r\\sin\\theta\\sin\\alpha,\\ r\\cos\\theta\\sin\\alpha + r\\sin\\theta\\cos\\alpha,\\ z) = (r\\cos(\\theta + \\alpha), r\\sin(\\theta + \\alpha), z)$，\n長度與 z 座標不變、在 xy 平面上的投影角度增加 α，即繞 z 軸轉 α。\n(b) 連續轉 20 次 α，等於轉 20α（或以和角公式歸納 $A(\\alpha)A(\\beta) = A(\\alpha + \\beta)$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（北科大）",
+    "id": "110-grad-ntutmath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(20%) Solve the differential equation $\\dfrac{dy}{dx} - 2y = -e^{3x}y^2$.",
+    "blanks": [
+      "$y = \\dfrac{5e^{2x}}{e^{5x} + C}$（另有 y = 0）"
+    ],
+    "explanation": "Bernoulli（n = 2），令 $w = y^{-1}$：$w' = -\\frac{y'}{y^2} = -\\frac{2y - e^{3x}y^2}{y^2} = -2w + e^{3x}$。\n$w' + 2w = e^{3x}$，積分因子 $e^{2x}$：$(we^{2x})' = e^{5x} \\Rightarrow w = \\frac{e^{3x}}{5} + C_1e^{-2x}$，取倒數並整理。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（北科大）",
+    "id": "110-grad-ntutmath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Solve the differential equation $x^2y'' - 5xy' + 9y = 2x^3 + \\ln(x)$, x > 0.",
+    "blanks": [
+      "$y = x^3(c_1 + c_2\\ln x) + x^3(\\ln x)^2 + \\frac19\\ln x + \\frac2{27}$"
+    ],
+    "explanation": "令 $t = \\ln x$：$\\ddot y - 6\\dot y + 9y = 2e^{3t} + t$，特徵根 3 重根。\n$2e^{3t}$ 共振兩次：設 $At^2e^{3t}$，得 2A = 2 ⇒ A = 1，即 $x^3(\\ln x)^2$。\nt：設 at + b，$-6a + 9at + 9b = t \\Rightarrow a = \\frac19$、$b = \\frac2{27}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（北科大）",
+    "id": "110-grad-ntutmath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Solve the equation $y''(t) + 2y'(t) + 2y(t) = f(t)$; y(0) = 0, y'(0) = 1 where\n$$f(t) = \\begin{cases}0 & t < 1\\\\2t - 3 & 1 \\le t < 3\\\\0 & t \\ge 3\\end{cases}$$",
+    "blanks": [
+      "$y = e^{-t}\\sin t + p(t - 1)u(t - 1) - q(t - 3)u(t - 3)$，其中 $p(\\tau) = \\tau - \\frac32 + e^{-\\tau}\\left(\\frac32\\cos\\tau + \\frac12\\sin\\tau\\right)$、$q(\\tau) = \\tau + \\frac12 - e^{-\\tau}\\left(\\frac12\\cos\\tau + \\frac32\\sin\\tau\\right)$"
+    ],
+    "explanation": "$f = [2(t - 1) - 1]u(t - 1) - [2(t - 3) + 3]u(t - 3)$，$F = e^{-s}\\left(\\frac2{s^2} - \\frac1s\\right) - e^{-3s}\\left(\\frac2{s^2} + \\frac3s\\right)$。\n$(s^2 + 2s + 2)Y - 1 = F$。令 $H = \\frac{1}{s(s^2 + 2s + 2)} \\to h = \\frac12 - \\frac12e^{-t}(\\cos t + \\sin t)$、$G = \\frac{1}{s^2(s^2 + 2s + 2)} \\to g = \\int_0^th = \\frac t2 - \\frac12 + \\frac12e^{-t}\\cos t$。\n$p = 2g - h$、$q = 2g + 3h$，再加齊次部分 $\\frac1{(s + 1)^2 + 1} \\to e^{-t}\\sin t$。\n檢查 $p(0) = p'(0) = 0$、$q(0) = q'(0) = 0$，y 與 y' 在 t = 1、3 連續。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（北科大）",
+    "id": "110-grad-ntutmath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Consider the following linear system. Determine the conditions imposed on a, b, and c for each case:\n(1) (5%) unique solution;\n(2) (10%) many solutions;\n(3) (5%) no solutions.\n$$\\begin{bmatrix}1&2&3\\\\4&a&6\\\\2&4&b\\end{bmatrix}\\begin{bmatrix}x_1\\\\x_2\\\\x_3\\end{bmatrix} = \\begin{bmatrix}1\\\\2\\\\c\\end{bmatrix}.$$",
+    "blanks": [
+      "(1) a ≠ 8 且 b ≠ 6；(2) a = 8 且 b = 3c，或 a ≠ 8、b = 6、c = 2；(3) a = 8 且 b ≠ 3c，或 a ≠ 8、b = 6、c ≠ 2"
+    ],
+    "explanation": "$R_2 - 4R_1$：$(0, a - 8, -6 \\mid -2)$；$R_3 - 2R_1$：$(0, 0, b - 6 \\mid c - 2)$。行列式 $(a - 8)(b - 6)$。\na ≠ 8、b ≠ 6：唯一解。\na = 8：第二列 $-6x_3 = -2 \\Rightarrow x_3 = \\frac13$，第三列要 $(b - 6)\\frac13 = c - 2 \\Leftrightarrow b = 3c$；成立則 $x_2$ 自由（無限多解），否則無解。\na ≠ 8、b = 6：第三列 $0 = c - 2$；c = 2 時 $x_3$ 自由（無限多解），否則無解。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（北科大）",
+    "id": "110-grad-ntutmath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(20%) Compute $A^{-86}$, where $A = \\begin{bmatrix}1&1\\\\-1&1\\end{bmatrix}$.",
+    "blanks": [
+      "$A^{-86} = 2^{-43}\\begin{bmatrix}0&1\\\\-1&0\\end{bmatrix}$"
+    ],
+    "explanation": "$A^2 = \\begin{bmatrix}0&2\\\\-2&0\\end{bmatrix}$、$A^4 = -4I$，所以 $A^{88} = (A^4)^{22} = 4^{22}I = 2^{44}I$。\n$A^{-86} = A^2\\cdot A^{-88} = 2^{-44}A^2 = 2^{-43}\\begin{bmatrix}0&1\\\\-1&0\\end{bmatrix}$。\n（幾何上 $A = \\sqrt2R(-\\frac\\pi4)$，$A^{-86} = 2^{-43}R(\\frac{86\\pi}{4}) = 2^{-43}R(\\frac{3\\pi}{2})$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（北科大）",
+    "id": "110-grad-ntutmath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Given a set $V = \\left\\{\\begin{bmatrix}1&1\\\\-1&1\\end{bmatrix}, \\begin{bmatrix}1&1\\\\0&1\\end{bmatrix}, \\begin{bmatrix}1&0\\\\1&1\\end{bmatrix}, \\begin{bmatrix}1&0\\\\0&-1\\end{bmatrix}\\right\\}$, determine whether V forms a basis for the vector space of 2×2 real matrices.\n(Remark: you have to be able to explain how you got the answer. No credit if only a simple answer is given.)",
+    "blanks": [
+      "是基底：四個矩陣對應的座標向量構成的行列式為 −2 ≠ 0"
+    ],
+    "explanation": "$M_{2\\times2}$ 維度 4，四個元素只要線性獨立即為基底。\n以 $(a_{11}, a_{12}, a_{21}, a_{22})$ 表示：$(1, 1, -1, 1)$、$(1, 1, 0, 1)$、$(1, 0, 1, 1)$、$(1, 0, 0, -1)$。\n這四個向量排成的矩陣行列式 = −2 ≠ 0，線性獨立且張成整個空間。\n（也可直接解 $\\sum c_iM_i = 0$：由 (1,2) 元 $c_1 + c_2 = 0$、(2,1) 元 $-c_1 + c_3 = 0$ 等推得全為 0。）"
   }
 ]
