@@ -345021,5 +345021,285 @@
       "(a) C 為圓心 j、半徑 2 的圓；$g(4) = -4\\pi$；(b) $g(10) = 0$"
     ],
     "explanation": "(a) $z^* + j = \\overline{z - j}$ ⇒ $|z - j| = 2$：圓心 $(0, 1)$、半徑 2。\n$\\dfrac{z^2 - z_0}{z^2 + z_0} = 1 - \\dfrac{2z_0}{z^2 + z_0}$。$z_0 = 4$：極點 $\\pm 2j$，$|2j - j| = 1 < 2$ 在內、$|-2j - j| = 3$ 在外。\n$\\text{Res}_{z=2j}\\left(-\\dfrac{8}{z^2 + 4}\\right) = -\\dfrac{8}{4j} = 2j$，$g(4) = 2\\pi j\\cdot 2j = -4\\pi$。\n(b) $z_0 = 10$：極點 $\\pm j\\sqrt{10} \\approx \\pm 3.16j$，距圓心分別約 2.16、4.16，都在圓外 ⇒ $g(10) = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中正）",
+    "id": "96-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "For the NMOS amplifier shown below,\n(a) Replace the transistor with its equivalent circuit model, and\n(b) Derive expressions for the voltage gains $v_s/v_i$ and $v_d/v_i$.",
+    "blanks": [
+      "$\\dfrac{v_s}{v_i} = \\dfrac{g_mR_S}{1 + g_mR_S}$，$\\dfrac{v_d}{v_i} = -\\dfrac{g_mR_D}{1 + g_mR_S}$（忽略 $r_o$ 與基體效應）"
+    ],
+    "explanation": "【源極退化：同時有源極隨耦與共源輸出】\n(a) 等效電路：閘極開路；汲極到源極為受控電流源 $g_mv_{gs}$（可並聯 $r_o$），汲極經 $R_D$ 接交流地、源極經 $R_S$ 接交流地。\n(b) $i_d = g_m(v_i - v_s)$，$v_s = i_dR_S$ ⇒ $i_d = \\dfrac{g_mv_i}{1 + g_mR_S}$：\n$$\\frac{v_s}{v_i} = \\frac{g_mR_S}{1 + g_mR_S},\\qquad \\frac{v_d}{v_i} = -\\frac{g_mR_D}{1 + g_mR_S}.$$\n（兩者大小比為 $R_D/R_S$，$R_D = R_S$ 時就是分相器。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:180px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中正）",
+    "id": "96-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "A source follower has $g_m = 5$ mA/V, $g_{mb} = 1$ mA/V, $r_o = 20\\,\\text{k}\\Omega$, $R_{sig} = 20\\,\\text{k}\\Omega$, $R_L = 20\\,\\text{k}\\Omega$, $C_{gs} = 2$ pF, $C_{gd} = 0.1$ pF, and $C_L = 1$ pF.\n(a) Calculate $A_M$.\n(b) Find $R_o$.\n(c) Find $f_Z$.\n(d) Find $f_H$.\n(e) Find the percentage contribution of each of the three capacitances to the time-constant $\\tau_H$.",
+    "blanks": [
+      "(a) $A_M \\approx 0.82$；(b) $R_o \\approx 166\\,\\Omega$；(c) $f_Z \\approx 398$ MHz；(d) $f_H \\approx 16.4$ MHz；(e) $C_{gs}$ 約 78%、$C_{gd}$ 約 21%、$C_L$ 約 2%"
+    ],
+    "explanation": "【含基體效應的源極隨耦器】基體接地，$g_{mb}v_{bs} = -g_{mb}v_o$ 相當於輸出端並聯 $1/g_{mb} = 1\\,\\text{k}\\Omega$。\n$R' = r_o\\|R_L\\|\\dfrac{1}{g_{mb}} = 20\\|20\\|1 \\approx 0.909\\,\\text{k}\\Omega$，$g_mR' \\approx 4.55$。\n(a) $A_M = \\dfrac{g_mR'}{1 + g_mR'} = \\dfrac{4.55}{5.55} \\approx 0.82$（閘極不吃電流，$R_{sig}$ 不影響）。\n(b) $R_o = \\dfrac1{g_m}\\Big\\|\\dfrac{1}{g_{mb}}\\Big\\|r_o = 0.2\\|1\\|20 \\approx 166\\,\\Omega$。\n(c) $C_{gs}$ 跨在閘源之間，零點 $s = -\\dfrac{g_m}{C_{gs}}$：$f_Z = \\dfrac{5\\times 10^{-3}}{2\\pi(2\\times 10^{-12})} \\approx 398$ MHz。\n(d) 開路時間常數：\n- $C_{gd}$（閘極對地）：$R = R_{sig} = 20\\,\\text{k}$，$\\tau = 2$ ns；\n- $C_{gs}$：$R = \\dfrac{R_{sig} + R'}{1 + g_mR'} = \\dfrac{20.91}{5.55} \\approx 3.77\\,\\text{k}\\Omega$，$\\tau \\approx 7.54$ ns；\n- $C_L$（輸出對地）：$R = R_o\\|R_L \\approx 164\\,\\Omega$，$\\tau \\approx 0.16$ ns。\n$\\tau_H \\approx 9.70$ ns，$f_H = \\dfrac{1}{2\\pi\\tau_H} \\approx 16.4$ MHz。\n(e) $C_{gs}$：7.54/9.70 ≈ 78%；$C_{gd}$：2/9.70 ≈ 21%；$C_L$：0.16/9.70 ≈ 2%。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中正）",
+    "id": "96-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "In an active-loaded MOS differential amplifier shown below, all transistors have $k_n'(W/L) = 0.2\\ \\text{mA/V}^2$ and $|V_A| = 20$ V. For $V_{DD} = 5$ V, with the inputs near ground and I = 100 µA.\n(a) Calculate the linear range of $v_o$.\n(b) Calculate the $g_m$ of $Q_1$ and $Q_2$.\n(c) Calculate the output resistances of $Q_2$ and $Q_4$.\n(d) Calculate the total output resistance.\n(e) Find the voltage gain.",
+    "blanks": [
+      "（取 $|V_t| = 1$ V）(a) 約 $-1$ V ≤ $v_o$ ≤ 4.29 V；(b) $g_m \\approx 0.141$ mA/V；(c) $r_{o2} = r_{o4} = 400\\,\\text{k}\\Omega$；(d) $200\\,\\text{k}\\Omega$；(e) 約 28.3 V/V"
+    ],
+    "explanation": "【主動負載差動對】每管 50 µA，$I_D = \\tfrac12k'\\tfrac WLV_{OV}^2$ ⇒ $|V_{OV}| = \\sqrt{\\tfrac{2(0.05)}{0.2}} \\approx 0.707$ V。題目未給 $V_t$，取 $|V_t| = 1$ V。\n(a) 上限：$Q_4$ 飽和 ⇒ $v_o \\le V_{DD} - |V_{OV}| \\approx 4.29$ V；下限：$Q_2$ 飽和 ⇒ $v_o \\ge V_{G2} - V_t \\approx 0 - 1 = -1$ V（輸入接近地）。\n(b) $g_m = \\dfrac{2I_D}{V_{OV}} = \\dfrac{0.1}{0.707} \\approx 0.141$ mA/V。\n(c) $r_o = \\dfrac{20}{0.05\\ \\text{mA}} = 400\\,\\text{k}\\Omega$（$Q_2$、$Q_4$ 相同）。\n(d) $R_{out} = r_{o2}\\|r_{o4} = 200\\,\\text{k}\\Omega$。\n(e) 電流鏡把兩邊信號相加：$A_d = g_m(r_{o2}\\|r_{o4}) \\approx 0.141\\times 200 \\approx 28.3$ V/V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ccuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中正）",
+    "id": "96-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 9,
+    "question": "A diode in series with a resistor $R_L$ is forward biased by a voltage $V_F$. After a steady state is reached, the input changes to $-V_R$ (reverse biased the diode).\n(a) Please sketch the timing waveform of the applied voltage, the excess minority carrier at the junction edge, the diode current and the diode voltage.\n(b) If $V_R$ were increased, please sketch the waveform of diode current as compared to (a).\n(c) Explain the minority-carrier storage time.",
+    "blanks": [
+      "(a) 切換瞬間電流由 $\\approx V_F/R_L$ 跳到 $\\approx -V_R/R_L$ 並維持一段儲存時間 $t_s$，期間接面處過剩少數載子線性下降、二極體電壓仍約 0.7 V；載子降到 0 後進入過渡時間，電流衰減到逆向飽和電流、電壓降到 $-V_R$；(b) $V_R$ 越大，反向電流越大，儲存時間越短；(c) 儲存時間是把順偏時儲存在中性區的少數載子移除（反向抽出＋復合）到接面處濃度降為 0 所需的時間"
+    ],
+    "explanation": "【二極體的關閉暫態】\n(a)\n- 外加電壓：$V_F$ 在 $t = 0$ 突變為 $-V_R$。\n- 接面邊緣過剩少數載子：順偏時為一定值；切換後因反向電流把載子抽出，其濃度隨時間下降（電流固定，梯度固定），到 $t_s$ 降為 0。\n- 二極體電流：$I_F \\approx \\dfrac{V_F - 0.7}{R_L}$ 跳到 $I_R \\approx -\\dfrac{V_R + 0.7}{R_L}$，在 $0 < t < t_s$ 維持定值，之後指數衰減到 $-I_S$。\n- 二極體電壓：$0 < t < t_s$ 仍維持接近順偏值（接面仍有過剩載子），$t_s$ 之後才逐漸降到 $-V_R$（給接面電容充電的過渡時間 $t_t$）。\n(b) $V_R$ 增大 ⇒ $|I_R|$ 增大，抽出儲存電荷較快，儲存時間 $t_s = \\tau_T\\ln\\left(1 + \\dfrac{I_F}{|I_R|}\\right)$ 變短，反向電流平台較高但較窄。\n(c) 少數載子儲存時間：順偏時注入中性區的少數載子形成儲存電荷 $Q = \\tau_TI_F$；切換後這些電荷必須靠反向電流抽出與復合消失，接面處濃度降到零之前，二極體無法建立逆偏電壓，這段時間即儲存時間，是限制二極體（及飽和 BJT）切換速度的主因。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中正）",
+    "id": "96-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "An OP-AMP has an open-loop gain\n$$A_{OL} = \\frac{10^5}{\\left(1 + \\frac{S}{\\omega_1}\\right)\\left(1 + \\frac{S}{\\omega_2}\\right)}$$\n(a) An amplifier which is used as an unity gain buffer is shown in Fig. P5a. Suppose that $\\omega_2 = 10^8$ rad/s, please determine $\\omega_1$ for a 45 degree phase margin.（原卷印為 ω2）\n(b) The amplifier shown in Fig. P5b has a closed-loop gain of 10. Suppose that the OP-AMP used is compensated to have the same poles as in (a), please estimate the phase margin of the amplifier by using Bode diagram.",
+    "blanks": [
+      "(a) $\\omega_1 \\approx \\sqrt2\\times 10^3 \\approx 1.41\\times 10^3$ rad/s；(b) 相位裕度約 82°"
+    ],
+    "explanation": "(a) 單位增益回授 β = 1。45° 相位裕度 ⇒ 交越頻率在 $\\omega_2$（第二極點貢獻 −45°、主極點 −90°）。\n$|A(j\\omega_2)| \\approx \\dfrac{10^5}{(\\omega_2/\\omega_1)\\sqrt2} = 1 \\Rightarrow \\omega_1 = \\dfrac{\\sqrt2\\,\\omega_2}{10^5} \\approx 1.41\\times 10^3$ rad/s。\n(b) β = 0.1，迴路增益直流 $10^4$。Bode 圖：迴路增益以 −20 dB/dec 下降，在約 $10^4\\omega_1 = 1.41\\times 10^7$ rad/s 交越（比 $\\omega_2$ 低約 7 倍）。\n精確：$x = \\omega/\\omega_2$，$x\\sqrt{1 + x^2} = 0.1414 \\Rightarrow x \\approx 0.14$，相位 $-90° - \\tan^{-1}0.14 \\approx -98°$，相位裕度約 82°。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中正）",
+    "id": "96-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A 12-bit dual-slop ADC utilizes a 10 MHz clock and has $V_{REF} = 15$ V. Its analog input voltage is in the range 0 to −10 V. The fixed interval $T_1$ is the time taken for the counter to accumulate a count of $2^N$.\n(a) What is the time required to convert an input voltage equal to the full-scale value?\n(b) If the peak voltage reached at the output of the integrator is 10 V, what is the integrator time constant?",
+    "blanks": [
+      "(a) $T_1 = 409.6\\,\\mu$s，$T_2 \\approx 273\\,\\mu$s，總時間約 683 µs；(b) $RC = 409.6\\,\\mu$s"
+    ],
+    "explanation": "【雙斜率 ADC】$T_1 = \\dfrac{2^{12}}{10\\ \\text{MHz}} = 409.6\\,\\mu$s。\n積分輸出峰值 $V_P = \\dfrac{|V_A|T_1}{RC}$；反向積分 $V_{REF}$ 回到 0 的時間 $T_2 = T_1\\dfrac{|V_A|}{V_{REF}}$。\n(a) 滿刻度 $|V_A| = 10$ V：$T_2 = 409.6\\times\\dfrac{10}{15} \\approx 273\\,\\mu$s，轉換時間 $T_1 + T_2 \\approx 683\\,\\mu$s。\n(b) $10 = \\dfrac{10\\times 409.6\\,\\mu}{RC} \\Rightarrow RC = 409.6\\,\\mu$s。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中正）",
+    "id": "96-grad-ccuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "In a particular dynamic memory chip, $C_S = 25$ fF, the bit-line capacitance per cell is 1 fF and bit-line control circuitry involves 12 fF. For a 1 M-bit square array, what bit-line signals result when a stored 1 is read? When a stored 0 is read? Assume that $V_{DD} = 5$V, and $V_t$ (including the body effect) = 1.5V. Recall that the bit lines are precharged to $V_{DD}/2$.",
+    "blanks": [
+      "$C_B = 1036$ fF；讀 1：約 +23.6 mV；讀 0：約 −58.9 mV"
+    ],
+    "explanation": "【DRAM 電荷分享】1 Mbit 方陣 ⇒ 每條位元線 1024 個單元：$C_B = 1024(1) + 12 = 1036$ fF。\n存 1 時單元電壓只能寫到 $V_{DD} - V_t = 3.5$ V；存 0 為 0 V。位元線預充 2.5 V。\n$$\\Delta V = \\frac{C_S}{C_S + C_B}(V_{cell} - V_{DD}/2) = \\frac{25}{1061}(V_{cell} - 2.5).$$\n讀 1：$\\tfrac{25}{1061}(1.0) \\approx +23.6$ mV；讀 0：$\\tfrac{25}{1061}(-2.5) \\approx -58.9$ mV。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中正）",
+    "id": "96-grad-ccuee-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "For the circuit in Fig. P8 in which the transistors have $V_{BE} = 0.7$ V and β = 100, find $i_C$, $v_o/v_i$, and $R_{in}$.",
+    "blanks": [
+      "$I_{C2} \\approx 3.25$ mA（流過 1 kΩ 的總電流約 3.28 mA，$V_C \\approx 1.72$ V）；$v_o/v_i \\approx -65.5$；$R_{in} \\approx 13.7\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【集極–基極回授偏壓的達靈頓】\n直流：$I_{B1} = \\dfrac{V_C - 1.4}{1\\,\\text{M}}$；$I_{C1} = 100I_{B1}$，$I_{B2} = 101I_{B1}$，$I_{C2} = 10100I_{B1}$；流過 1 kΩ 的電流 $= I_{B1} + I_{C1} + I_{C2} = 10201I_{B1}$。\n$5 - V_C = 10.201(V_C - 1.4) \\Rightarrow V_C \\approx 1.72$ V，$I_{B1} \\approx 0.32\\,\\mu$A，$I_{C2} \\approx 3.25$ mA（$I_{C1} \\approx 32\\,\\mu$A）。\n小信號：$r_{\\pi1} = \\dfrac{100(25\\,\\text{mV})}{0.032\\,\\text{mA}} \\approx 77.8\\,\\text{k}\\Omega$，$r_{\\pi2} \\approx 0.77\\,\\text{k}\\Omega$；達靈頓輸入電阻 $r_{\\pi1} + 101r_{\\pi2} \\approx 155.6\\,\\text{k}\\Omega$，等效轉導 $g_{m,eq} \\approx \\dfrac{10200}{155.6\\,\\text{k}} \\approx 65.6$ mA/V（約 $g_{m2}/2$）。\n輸出節點：$g_{m,eq}v_i + \\dfrac{v_o}{1\\,\\text{k}} + \\dfrac{v_o - v_i}{1\\,\\text{M}} = 0 \\Rightarrow \\dfrac{v_o}{v_i} \\approx -65.5$。\n$R_{in}$：達靈頓 155.6 kΩ 並聯 1 MΩ 的米勒等效 $\\dfrac{1\\,\\text{M}}{1 + 65.5} \\approx 15.0\\,\\text{k}\\Omega$：$R_{in} \\approx 13.7\\,\\text{k}\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ccuee-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（中正）",
+    "id": "97-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "For the pn junction diode shown below, assuming that the p region is more heavily doped than the n region;\n(a) When the pn junction is forward-biased, plot the minority-carrier distribution and the majority-carrier diffusion current density. (5%)\n(b) When the pn junction is reverse-biased, plot the minority-carrier distribution and the majority-carrier diffusion current density. (5%)",
+    "blanks": [
+      "(a) 順偏：兩側接面邊緣少數載子濃度升高為 $n_{p0}e^{V/V_T}$、$p_{n0}e^{V/V_T}$，往中性區指數衰減到平衡值；n 側注入的電洞較多（$p_{n0} \\gg n_{p0}$），電流主要是電洞擴散電流；(b) 逆偏：接面邊緣少數載子濃度降到接近 0，往內指數回升到平衡值；擴散電流很小，只剩逆向飽和電流"
+    ],
+    "explanation": "【pn 接面少數載子分布】p 側摻雜較濃 ⇒ $n_{p0} = n_i^2/N_A$ 很小、$p_{n0} = n_i^2/N_D$ 較大。\n(a) 順偏 V：接面邊緣 $p_n(x_n) = p_{n0}e^{V/V_T}$、$n_p(-x_p) = n_{p0}e^{V/V_T}$，往中性區以擴散長度 $L_p$、$L_n$ 指數衰減到平衡值。\n少數載子擴散電流密度在接面處最大、往內衰減；多數載子電流則補足，使總電流處處相等（在遠離接面處總電流全由多數載子漂移／擴散攜帶）。因 $p_{n0} \\gg n_{p0}$，注入 n 側的電洞電流佔主導（單邊接面）。\n(b) 逆偏：接面邊緣少數載子被抽走，濃度接近 0，往內指數回升到 $p_{n0}$、$n_{p0}$；擴散電流方向相反且極小（逆向飽和電流 $I_S$），同樣以 n 側電洞成分為主。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（中正）",
+    "id": "97-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "(a) Explain \"Ebers-Molt Model\" for the BJT. Please draw the model. (3%)\n(b) Explain what \"Saturation\" means in BJT's operation. (2%)\n(c) Plot the high-frequency hybrid-π model of an npn BJT transistor. Label every component. (3%)",
+    "blanks": [
+      "(a) Ebers–Moll：兩個背對背二極體（EBJ、CBJ）加兩個受控電流源 $\\alpha_Fi_{DE}$、$\\alpha_Ri_{DC}$，可描述所有工作區；(b) 飽和：EBJ、CBJ 都順偏，$v_{CE} \\approx 0.1\\text{–}0.2$ V，$i_C < \\beta i_B$；(c) B–B′ 間 $r_x$，B′–E 間 $r_\\pi\\|C_\\pi$，B′–C 間 $C_\\mu$（及 $r_\\mu$），C–E 間受控源 $g_mv_\\pi$ 並 $r_o$"
+    ],
+    "explanation": "(a) Ebers–Moll 模型：把 BJT 看成射極接面二極體 $D_E$ 與集極接面二極體 $D_C$ 背對背，各自電流 $i_{DE} = I_{SE}(e^{v_{BE}/V_T} - 1)$、$i_{DC} = I_{SC}(e^{v_{BC}/V_T} - 1)$；集極端有受控源 $\\alpha_Fi_{DE}$、射極端有 $\\alpha_Ri_{DC}$。\n$i_E = i_{DE} - \\alpha_Ri_{DC}$，$i_C = \\alpha_Fi_{DE} - i_{DC}$，並滿足互易關係 $\\alpha_FI_{SE} = \\alpha_RI_{SC} = I_S$。此模型對主動、飽和、截止、逆向主動區都適用。\n(b) 飽和：兩個接面都順偏，集極的順偏二極體電流抵銷部分 $\\alpha_Fi_{DE}$，使 $i_C < \\beta_Fi_B$（強迫 β 小於 β），$V_{CE,sat}$ 約 0.1–0.2 V，基區儲存大量少數載子，關閉時需要儲存時間。\n(c) 高頻混合 π：基極接觸電阻 $r_x$ 由 B 到內部 B′；B′–E 間 $r_\\pi$ 與 $C_\\pi$（擴散＋接面電容）並聯；B′–C 間 $C_\\mu$（與很大的 $r_\\mu$）；C–E 間受控電流源 $g_mv_\\pi$ 並聯 $r_o$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（中正）",
+    "id": "97-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Consider a design of the cascode op amp shown below for which I = 125 µA and $I_B$ = 150 µA. Assume that all transistors are operated at $|V_{OV}| = 0.15$ V and that for all devices, the Early voltage $|V_A| = 12$ V. $V_{DD} = V_{SS} = 3$ V.\n(a) Calculate the overall transconductance $G_m$, output resistance $R_o$, and $A_v = v_o/(v_i^+ - v_i^-)$.\n(b) If the op amp is connected in the feedback configuration shown below, find the voltage gain and the output resistance of the closed-loop amplifier.",
+    "blanks": [
+      "(a) $G_m \\approx 0.833$ mA/V，$R_o \\approx 6.4\\,\\text{M}\\Omega$，$A_v \\approx 5.3\\times 10^3$ V/V；(b) 電容分壓 $\\beta = 0.1$：$A_f \\approx 9.98$ V/V，$R_{of} \\approx 12\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【摺疊疊接運放】輸入對每管 $I/2 = 62.5\\,\\mu$A；上方電流源各 $I_B = 150\\,\\mu$A；疊接管 $Q_3, Q_4$ 與下方電流鏡各 $I_B - I/2 = 87.5\\,\\mu$A。\n(a) $G_m = g_{m1} = \\dfrac{2(62.5)}{0.15} \\approx 0.833$ mA/V。\n$r_{o2} = \\dfrac{12}{62.5\\,\\mu} = 192\\,\\text{k}$，$r_{o10} = \\dfrac{12}{150\\,\\mu} = 80\\,\\text{k}$，$r_{o4} = r_{o6} = r_{o8} = \\dfrac{12}{87.5\\,\\mu} \\approx 137\\,\\text{k}$，$g_{m4} = g_{m6} = \\dfrac{2(87.5)}{0.15} \\approx 1.17$ mA/V。\n$R_{o4} = g_{m4}r_{o4}(r_{o2}\\|r_{o10}) \\approx 1.17\\times 137\\times 56.5 \\approx 9.0\\,\\text{M}\\Omega$；$R_{o6} = g_{m6}r_{o6}r_{o8} \\approx 21.9\\,\\text{M}\\Omega$。\n$R_o = 9.0\\|21.9 \\approx 6.4\\,\\text{M}\\Omega$，$A_v = G_mR_o \\approx 5.3\\times 10^3$ V/V（約 75 dB）。\n(b) 圖中反相端經 9C 接地、經 C 接輸出，$v_i$ 接同相端：非反相放大器，回授係數 $\\beta = \\dfrac{C}{C + 9C} = 0.1$（電容分壓與頻率無關）。\n$1 + A\\beta = 1 + 532.5 = 533.5$：$A_f = \\dfrac{5325}{533.5} \\approx 9.98$ V/V（理想值 10）；$R_{of} = \\dfrac{R_o}{1 + A\\beta} \\approx \\dfrac{6.4\\,\\text{M}}{533.5} \\approx 12\\,\\text{k}\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-ccuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（中正）",
+    "id": "97-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "Use CMOS logic circuit to realize a three-input even-parity checker. Specifically, the output Y is to be low when an even number of the inputs A, B, and C are high. Please sketch your design.",
+    "blanks": [
+      "$Y = A\\oplus B\\oplus C$；例如以兩級 CMOS XOR（各 12 顆或用傳輸閘 6 顆）串接，或直接用互補 CMOS 實現 $\\bar Y = \\overline{A\\oplus B\\oplus C}$ 再接反相器"
+    ],
+    "explanation": "【三輸入奇偶檢查】偶數個 1（0 或 2 個）時 Y = 0，奇數個（1 或 3 個）時 Y = 1 ⇒ $Y = A\\oplus B\\oplus C$。\n設計方法之一：\n1. 先做 $X = A\\oplus B$：互補 CMOS 實現 $\\bar X = AB + \\bar A\\bar B$（PDN：A、B 串聯 ∥ $\\bar A$、$\\bar B$ 串聯；PUN 為對偶），再接反相器得 X（需要 $\\bar A$、$\\bar B$ 的反相器）。\n2. 同樣結構做 $Y = X\\oplus C$。\n也可以用單級互補 CMOS 直接實現 $\\bar Y = \\overline{A\\oplus B\\oplus C}$：PDN 為 $\\bar Y$ 為真的四個最小項 $\\bar A\\bar B\\bar C + AB\\bar C + A\\bar BC + \\bar ABC$（每項三顆串聯、四路並聯），PUN 為對偶，最後接一個反相器得 Y。\n作答時畫出 PUN、PDN 與所需的反相器即可。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（中正）",
+    "id": "97-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "For the NMOS amplifier shown,\n(a) sketch the equivalent circuit for small signal analysis, and derive the expressions for\n(b) the input resistance $R_{in}$,\n(c) the voltage gains $v_o/v_s$,\n(d) the output resistance $R_{out}$, and\n(e) the 3-dB frequency $f_H$.",
+    "blanks": [
+      "（負載為電流源，其輸出電阻記為 $R_L$）(b) $R_{in} = \\dfrac{r_o + R_L}{1 + (g_m + g_{mb})r_o}$；(c) $\\dfrac{v_o}{v_s} = \\dfrac{[1 + (g_m + g_{mb})r_o]R_L}{r_o + R_L + R_s[1 + (g_m + g_{mb})r_o]}$；(d) $R_{out} = r_o + R_s + (g_m + g_{mb})r_oR_s$（再並聯 $R_L$）；(e) 兩極點：輸入 $\\dfrac{1}{2\\pi(C_{gs} + C_{sb})(R_s\\|R_{in})}$、輸出 $\\dfrac{1}{2\\pi(C_{gd} + C_{db} + C_L)(R_L\\|R_{out})}$，$f_H \\approx \\left[f_{P1}^{-2} + f_{P2}^{-2}\\right]^{-1/2}$（通常由輸出極點主導）"
+    ],
+    "explanation": "【共閘極放大器（含基體效應）】閘極交流接地，信號經 $R_s$ 進源極，汲極接電流源 I（輸出電阻 $R_L$，理想時無限大）。\n(a) 等效電路：源極–汲極之間受控源 $(g_m + g_{mb})v_{sg}$（因 $v_{gs} = v_{bs} = -v_s$）並聯 $r_o$；汲極經 $R_L$ 接地；源極經 $R_s$ 接 $v_s$。\n(b) 汲極電流 $i = (g_m + g_{mb})v_i + \\dfrac{v_i - v_o}{r_o}$，$v_o = iR_L$ ⇒ $R_{in} = \\dfrac{v_i}{i} = \\dfrac{r_o + R_L}{1 + (g_m + g_{mb})r_o}$。\n（理想電流源負載且無外接負載時 $R_L \\to \\infty$，$R_{in}$ 也變得很大。）\n(c) $\\dfrac{v_o}{v_i} = \\dfrac{[1 + (g_m + g_{mb})r_o]R_L}{r_o + R_L}$，再乘輸入分壓 $\\dfrac{R_{in}}{R_{in} + R_s}$，整理得答案式。\n(d) 由汲極看入（$v_s = 0$）：$R_{out} = r_o + R_s + (g_m + g_{mb})r_oR_s$。\n(e) 輸入節點（源極）電容 $C_{gs} + C_{sb}$，電阻 $R_s\\|R_{in}$；輸出節點電容 $C_{gd} + C_{db}$（及負載電容），電阻 $R_L\\|R_{out}$。兩者都不受米勒效應，所以 CG 頻寬寬；輸出端電阻大，通常是主極點。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（中正）",
+    "id": "97-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "For the active-loaded MOS differential pair, derive the expressions for\n(a) the output resistance $R_o$,\n(b) the differential gain $A_d$,\n(c) the common-mode gain $A_{cm}$, and\n(d) the common-mode-rejection-ratio (CMRR).",
+    "blanks": [
+      "(a) $R_o = r_{o2}\\|r_{o4}$；(b) $A_d = g_m(r_{o2}\\|r_{o4})$；(c) $A_{cm} \\approx -\\dfrac{1}{2g_{m3}R_{SS}}$（$R_{SS}$ 為尾電流源輸出電阻）；(d) $\\text{CMRR} \\approx 2g_mg_{m3}R_{SS}(r_{o2}\\|r_{o4})$"
+    ],
+    "explanation": "【電流鏡負載差動對】\n(a) 輸出端看入：$Q_2$ 的 $r_{o2}$ 與 $Q_4$ 的 $r_{o4}$ 並聯（差動時源極視為交流地），$R_o = r_{o2}\\|r_{o4}$。\n(b) 差動輸入時 $Q_1$ 的信號電流經 $Q_3$–$Q_4$ 鏡射到輸出，與 $Q_2$ 的電流相加：$i_o = g_mv_{id}$，$A_d = g_m(r_{o2}\\|r_{o4})$。\n(c) 共模時兩邊電流各為 $\\dfrac{v_{icm}}{2R_{SS}}$（近似），電流鏡把 $Q_1$ 的電流複製到 $Q_4$ 幾乎完全抵銷 $Q_2$ 的電流，只剩二極體接法 $Q_3$ 有限電阻造成的誤差：\n$A_{cm} \\approx -\\dfrac{1}{2g_{m3}R_{SS}}$。\n(d) $\\text{CMRR} = \\dfrac{|A_d|}{|A_{cm}|} \\approx g_m(r_{o2}\\|r_{o4})\\cdot 2g_{m3}R_{SS}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（中正）",
+    "id": "97-grad-ccuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "For the feedback amplifier, the op amp is characterized by an open-loop voltage gain μ.\n(a) Determine the feedback type of the amplifier, and derive the expressions for\n(b) the gain-with-feedback $A_f = i_o/v_s$,\n(c) the input resistance $R_{if}$, and\n(d) the output resistance $R_{out}$.",
+    "blanks": [
+      "(a) 串-串（series-series）回授，轉導放大器；(b) $\\beta = \\dfrac{rR_1}{R_1 + R_2 + r}$，$A_f = \\dfrac{A}{1 + A\\beta} \\approx \\dfrac{R_1 + R_2 + r}{rR_1}$；(c) $R_{if} = R_{id}(1 + A\\beta)$（理想運放為無限大）；(d) $R_{out} = (r_o + r\\|(R_1 + R_2))(1 + A\\beta)$（理想運放亦趨近無限大）"
+    ],
+    "explanation": "【串-串回授】運放輸出經 $R_L$ 推動 $i_o$，$i_o$ 流進 r 與 $(R_2 + R_1)$ 並聯到地；$R_1$ 上端（經 $R_2$ 分壓）接反相端。\n(a) 回授取樣輸出電流（串聯取樣），回授電壓與 $v_s$ 在輸入迴路串聯相減（串聯混合）⇒ 串-串，量測轉導 $i_o/v_s$。\n(b) $i_o$ 在 r 與 $R_1 + R_2$ 間分流，$R_1$ 上的電壓 $V_f = i_o\\dfrac{r}{r + R_1 + R_2}R_1$，所以 $\\beta = \\dfrac{rR_1}{R_1 + R_2 + r}$。\n開迴路（含負載效應，運放輸出電阻 $r_o$）：$A = \\dfrac{\\mu\\,R'_{id}}{R'_{id} + R_s}\\cdot\\dfrac{1}{r_o + R_L + r\\|(R_1 + R_2)}$，其中 $R'_{id} = R_{id} + R_1\\|(R_2 + r)$。\n$A_f = \\dfrac{A}{1 + A\\beta}$，μ 很大時 $A_f \\approx \\dfrac1\\beta = \\dfrac{R_1 + R_2 + r}{rR_1}$。\n(c) $R_{if} = R'_{id}(1 + A\\beta)$。\n(d) 不含 $R_L$ 由負載處看入：$R_{out} = [r_o + r\\|(R_1 + R_2)](1 + A\\beta)$，串聯取樣使輸出電阻提高。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-ccuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
