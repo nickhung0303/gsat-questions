@@ -355340,5 +355340,314 @@
     ],
     "explanation": "取板內 $|y| < d/2$，TM 波只有 $E_z, E_y, H_x$（∂/∂x = 0）。由 $E_z$ 求橫向場：$E_y = -\\frac{j\\beta}{h^2}\\frac{\\partial E_z}{\\partial y}$、$H_x = \\frac{j\\omega\\epsilon}{h^2}\\frac{\\partial E_z}{\\partial y}$，板內 $h^2 = k_y^2$、板外 $h^2 = -\\alpha^2$。\n(a) 板內 Helmholtz 給 $k_y^2 + \\beta^2 = \\omega^2\\mu_d\\epsilon_d$；板外要衰減 $-\\alpha^2 + \\beta^2 = \\omega^2\\mu_0\\epsilon_0$。在 y = d/2 令 $E_z$、$H_x$ 連續：\n偶模（$E_z \\propto \\cos$）：板內 $H_x = -\\frac{j\\omega\\epsilon_d}{k_y}E_0\\sin k_yy$、板外 $H_x = \\frac{j\\omega\\epsilon_0}{\\alpha}E_0\\cos\\frac{k_yd}{2}e^{-\\alpha(y - d/2)}$，相等得 $\\alpha = -\\frac{\\epsilon_0}{\\epsilon_d}k_y\\cot\\frac{k_yd}{2}$；奇模同法得 tan 的式子。\n與 $\\alpha^2 + k_y^2 = \\omega^2(\\mu_d\\epsilon_d - \\mu_0\\epsilon_0)$ 聯立即決定 β(ω)。\n(b) $E_z$ 在介面連續，板外指數衰減，如答案所示。\n(c) 板內：$E_y = \\frac{j\\beta}{k_y}E_0\\sin k_yy$、$H_x = -\\frac{j\\omega\\epsilon_d}{k_y}E_0\\sin k_yy$；\n$y > d/2$：$E_y = -\\frac{j\\beta}{\\alpha}E_0\\cos\\frac{k_yd}{2}e^{-\\alpha(y - d/2)}$、$H_x = \\frac{j\\omega\\epsilon_0}{\\alpha}E_0\\cos\\frac{k_yd}{2}e^{-\\alpha(y - d/2)}$（y < −d/2 依對稱性取對應的指數與正負號）。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-tcuem-10.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "（電磁學A）(5%) Find the electrostatic energy required to assemble a sphere of charge of radius b and the following volume charge density,\n$$\\rho = \\begin{cases}\\frac{\\rho_0R}{b}, & 0 \\le R \\le b\\\\0, & R > b\\end{cases},\\quad\\text{where }\\rho_0\\text{ is a constant.}$$",
+    "blanks": [
+      "$W_e = \\dfrac{\\pi\\rho_0^2b^5}{7\\varepsilon_0}$"
+    ],
+    "explanation": "半徑 R 內電荷 $Q(R) = \\int_0^R\\frac{\\rho_0r}{b}4\\pi r^2dr = \\frac{\\pi\\rho_0R^4}{b}$，總電荷 $Q = \\pi\\rho_0b^3$。\n高斯定律：$R < b$：$E = \\frac{Q(R)}{4\\pi\\varepsilon_0R^2} = \\frac{\\rho_0R^2}{4\\varepsilon_0b}$；$R > b$：$E = \\frac{Q}{4\\pi\\varepsilon_0R^2}$。\n$W_e = \\frac{\\varepsilon_0}{2}\\int E^2dv$：內部 $\\frac{\\varepsilon_0}{2}\\cdot\\frac{\\rho_0^2}{16\\varepsilon_0^2b^2}\\cdot\\frac{4\\pi b^7}{7} = \\frac{\\pi\\rho_0^2b^5}{56\\varepsilon_0}$；外部 $\\frac{Q^2}{8\\pi\\varepsilon_0b} = \\frac{\\pi\\rho_0^2b^5}{8\\varepsilon_0}$。\n相加 $\\frac{\\pi\\rho_0^2b^5}{\\varepsilon_0}\\left(\\frac1{56} + \\frac7{56}\\right) = \\frac{\\pi\\rho_0^2b^5}{7\\varepsilon_0}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "（電磁學A）(15%) A point charge Q is at a distance d from the center of a grounded conducting sphere of radius a (a < d). By using the method of images,\n(a) Find the location and quantity of the image charge Qi. (5%)\n(b) Find the charge distribution induced on the sphere surface. (5%)\n(c) Calculate the total charge induced on the sphere. (5%)",
+    "blanks": [
+      "(a) $Q_i = -\\dfrac aQ d$，位於球心與 Q 連線上、距球心 $d_i = \\dfrac{a^2}{d}$；(b) $\\rho_s(\\theta) = -\\dfrac{Q(d^2 - a^2)}{4\\pi a(a^2 + d^2 - 2ad\\cos\\theta)^{3/2}}$（θ 從球心指向 Q 的方向量起）；(c) $-\\dfrac{a}{d}Q$"
+    ],
+    "explanation": "(a) 要使球面上電位為 0：球面上任一點到 Q 與到 $Q_i$ 的距離比固定，取 $d_i = a^2/d$、$Q_i = -\\frac adQ$ 即滿足 $\\frac{Q}{r_1} + \\frac{Q_i}{r_2} = 0$。\n(b) 球外電場由 Q 與 $Q_i$ 產生，$\\rho_s = \\varepsilon_0E_R|_{R=a}$。對 $V = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{Q}{\\sqrt{R^2 + d^2 - 2Rd\\cos\\theta}} - \\frac{aQ/d}{\\sqrt{R^2 + a^4/d^2 - 2Ra^2\\cos\\theta/d}}\\right)$ 對 R 微分取 R = a，整理即得；最靠近 Q 的點（θ = 0）負電荷最密。\n(c) 對球面積分 $\\oint\\rho_sds$，結果等於像電荷 $-\\frac adQ$（由高斯定律，球內的等效電荷就是像電荷）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "（電磁學A）(20%) A metal bar slides over a pair of conducting rails in a uniform magnetic field $\\vec B = B_0\\cdot\\hat a_z$, with a constant velocity $\\vec u$, as shown in following figure.\n(a) Determine the open-circuit voltage $V_0$ that appears across terminals 1 and 2. (5%)\n(b) Assuming that a resistance R is connected between the terminals, find the electric power dissipated in R. (5%)\n(c) Show that this electric power is equal to the mechanical power required to move this sliding bar with a velocity $\\vec u$. (Neglect the electric resistance of the metal bar and conducting rails, and all friction). (10%)",
+    "blanks": [
+      "(a) $V_0 = V_1 - V_2 = -uB_0h$（大小 $uB_0h$，端點 2 較高）；(b) $P = \\dfrac{u^2B_0^2h^2}{R}$；(c) 電流 $I = uB_0h/R$，桿受磁力 $IhB_0$ 反抗運動，等速所需外力功率 $Fu = \\frac{u^2B_0^2h^2}{R} = P$"
+    ],
+    "explanation": "(a) 運動電動勢：桿上電荷受 $\\vec u\\times\\vec B = u\\hat a_x\\times B_0\\hat a_z = -uB_0\\hat a_y$，沿桿由 1' 到 2'（向下）推動正電荷。\n$V_1 - V_2 = \\int_{2'}^{1'}(\\vec u\\times\\vec B)\\cdot d\\vec l$ 取桿上由下往上的 dl：$= -uB_0h$。所以依圖中 + 號在 1 的參考方向，$V_0 = -uB_0h$。\n（也可由法拉第定律：迴路面積 hx 隨時間增加，$|\\mathcal E| = B_0h\\frac{dx}{dt} = uB_0h$。）\n(b) $P = \\frac{V_0^2}{R}$。\n(c) 電流 $I = \\frac{uB_0h}{R}$ 流過桿，磁力 $\\vec F = I\\vec l\\times\\vec B$，大小 $IhB_0$、方向為 −x（冷次定律，阻礙運動）。等速移動需外力 $F = \\frac{uB_0^2h^2}{R}$，機械功率 $Fu = \\frac{u^2B_0^2h^2}{R}$，等於電阻消耗功率，能量守恆。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-tcuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "（電磁學A）(15%) Consider a symmetric dielectric slab waveguide where a dielectric slab (core) is surrounded by another dielectric material (cladding) with a lower permittivity as shown below. Assume the wave propagates in z direction and there is no variation of fields in the y direction.\n(a) The field components of modes can be solved from the wave equation with boundary conditions. For a mode guided within the slab, what field variations along x should be considered in the slab and in the cladding? Please also discuss the meaning. (4%)\n(b) Please draw the electric field distribution of the fundamental mode over the transverse plane directly on the figure above and discuss the associated cut-off condition. (3%)\n(c) Assume the core thickness is d and free-space wavelength is $\\lambda_0$. If one increases the ratio of $d/\\lambda_0$, is this waveguide more likely to have more modes or fewer modes? Please explain. (4%)\n(d) When operated from near cut-off to far from cut-off, will a mode be more or less tightly bound to the slab? Please explain. (4%)",
+    "blanks": [
+      "(a) 核心內為駐波（cos 或 sin 的振盪），披覆內為指數衰減；(b) 主模為核心中央最大的 cos 形分布、兩側指數衰減，對稱主模沒有截止頻率；(c) 模態變多；(d) 遠離截止時束縛得更緊"
+    ],
+    "explanation": "(a) 核心：$k_x^2 = k_0^2n_1^2 - \\beta^2 > 0$，場為 $\\cos k_xx$（偶模）或 $\\sin k_xx$（奇模），代表在兩介面間來回全反射形成的橫向駐波；\n披覆：$\\alpha^2 = \\beta^2 - k_0^2n_2^2 > 0$，場為 $e^{-\\alpha|x|}$，是全反射產生的消逝波，能量不往外傳，所以模態被導引。條件 $k_0n_2 < \\beta < k_0n_1$。\n(b) 主模（$TE_0$/$TM_0$）：核心內單峰 cos 形、中央最大，兩側平滑銜接成指數尾巴。截止時 α → 0（場延伸到無窮遠、不再被束縛），對稱板主模的截止頻率為 0，任何頻率都能傳。\n(c) 模態數約為 $\\frac{2d}{\\lambda_0}\\sqrt{n_1^2 - n_2^2}$（V 參數）取整數加一，$d/\\lambda_0$ 增加，可容納的模態變多。\n(d) 接近截止時 α 小、場大量延伸到披覆；遠離截止時 β 趨近 $k_0n_1$、α 變大，場集中在核心內，束縛更緊。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-tcuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "（電磁學A）(15%) Transmission Lines\n(a) Determine the magnitude of the reflection coefficient, |Γ|, of a lossless transmission line connected to a purely reactive load. (5%)\n(b) Find the two shortest lengths of a shorted 50 Ω lossless transmission line such that their input impedances at 2.25 GHz are identical to that of a capacitor with capacitance $C_{eq}$ = 4 pF. The wave velocity on the line is 0.75c, where c = 3 × 10⁸ m/s. You may express your answers in terms of π and arc-tangents. (10%)",
+    "blanks": [
+      "(a) |Γ| = 1；(b) $l_1 = \\dfrac{\\pi - \\tan^{-1}\\frac{1}{0.9\\pi}}{20\\pi}$ m ≈ 4.46 cm，$l_2 = l_1 + \\frac\\lambda2 \\approx 9.46$ cm（λ = 10 cm）"
+    ],
+    "explanation": "(a) $\\Gamma = \\frac{jX - Z_0}{jX + Z_0}$，分子分母大小相同 ⇒ |Γ| = 1（純電抗不吸收功率，全反射）。\n(b) $\\beta = \\frac{2\\pi f}{v} = \\frac{2\\pi\\times2.25\\times10^9}{2.25\\times10^8} = 20\\pi$ rad/m，λ = 0.1 m。\n短路線 $Z_{in} = jZ_0\\tan\\beta l$ 要等於 $\\frac{1}{j\\omega C} = -j\\frac1{\\omega C}$，$\\frac{1}{\\omega CZ_0} = \\frac{1}{2\\pi\\times2.25\\times10^9\\times4\\times10^{-12}\\times50} = \\frac{1}{0.9\\pi} \\approx 0.354$。\n$\\tan\\beta l = -0.354$ ⇒ $\\beta l = \\pi - \\tan^{-1}(0.354), 2\\pi - \\tan^{-1}(0.354), \\ldots$，$\\tan^{-1}0.354 \\approx 0.340$ rad。\n$l_1 = \\frac{2.802}{20\\pi} \\approx 0.0446$ m；$l_2 = l_1 + 0.05$ m。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "（電磁學A）(15%) Consider a z-oriented hollow rectangular metallic waveguide with uniform cross section of width a (along the x direction) and height b (along the y direction), and it is given that a > b.\n(a) Write down the cutoff frequency for the $TM_{mn}$ mode and $TE_{mn}$ mode. (3%, 3%)\n(b) Plot qualitatively typical field lines for $TE_{10}$ mode within the waveguide on the x-y, z-y and z-x planes which pass through the center of the waveguide, respectively. Please use solid (dashed) lines for the electric (magnetic) field in your plots. (3%, 3%, 3%)",
+    "blanks": [
+      "(a) $(f_c)_{mn} = \\dfrac{1}{2\\sqrt{\\mu\\epsilon}}\\sqrt{\\left(\\frac ma\\right)^2 + \\left(\\frac nb\\right)^2}$，TM 要 m, n ≥ 1，TE 要 m, n ≥ 0 且不同時為 0；(b) $TE_{10}$：$E_y \\propto \\sin\\frac{\\pi x}{a}$（只有 y 方向電場，中央最強），$H_x \\propto \\sin\\frac{\\pi x}{a}$、$H_z \\propto \\cos\\frac{\\pi x}{a}$"
+    ],
+    "explanation": "(a) 兩種模態的截止波數同為 $k_c = \\sqrt{(m\\pi/a)^2 + (n\\pi/b)^2}$，$f_c = \\frac{k_c}{2\\pi\\sqrt{\\mu\\epsilon}}$。TM 的 $E_z \\propto \\sin\\sin$，任一指標為 0 就消失；TE 的 $H_z \\propto \\cos\\cos$。\n(b) x-y 截面：電場（實線）為垂直的直線，從上壁指到下壁，中央 x = a/2 最密、側壁處為 0；磁場（虛線）在此截面為水平分量。\nz-y 平面（x = a/2）：電場為沿 y 的直線，強度沿 z 以 λ_g/2 交替反向；此處 $H_z = 0$，只有 $H_x$（垂直此平面）。\nz-x 平面（y = b/2）：磁場（虛線）形成沿 z 排列的封閉迴圈（$H_x$、$H_z$ 組成），每 λ_g/2 一個；電場垂直此平面（以點、叉表示），位於迴圈之間。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "（電磁學A）(15%) A source-free homogeneous vector Helmholtz's equation of E-field can be written as: $\\nabla^2\\mathbf E + k_c^2\\mathbf E = 0$, where $k_c = \\omega\\sqrt{\\mu\\left(\\epsilon - j\\frac\\sigma\\omega\\right)}$. Please define (a) propagation constant, (b) attenuation constant, (c) phase constant, (d) group velocity, (e) phase velocity, (f) Poynting vector, (g) Brewster angle, and (h) critical angle. (1%, 2%, 2%, 2%, 2%, 2%, 2%, 2%)",
+    "blanks": [
+      "(a) $\\gamma = jk_c = \\alpha + j\\beta$；(b) α = Re γ（Np/m，振幅每單位長度衰減）；(c) β = Im γ（rad/m，每單位長度的相位變化）；(d) $u_g = d\\omega/d\\beta$（波包、能量的速度）；(e) $u_p = \\omega/\\beta$（等相位面的速度）；(f) $\\vec P = \\vec E\\times\\vec H$（功率流密度 W/m²）；(g) 布魯斯特角：反射為零的入射角；(h) 臨界角：由光密進入光疏時折射角為 90° 的入射角，$\\sin\\theta_c = n_2/n_1$"
+    ],
+    "explanation": "(a) 平面波 $e^{-\\gamma z} = e^{-\\alpha z}e^{-j\\beta z}$，$\\gamma = j\\omega\\sqrt{\\mu\\epsilon_c}$，$\\epsilon_c = \\epsilon - j\\sigma/\\omega$。\n(b)(c) 分別為 γ 的實部與虛部；無損時 α = 0、$\\beta = \\omega\\sqrt{\\mu\\epsilon}$。\n(d)(e) 色散介質中兩者不同，$u_pu_g$ 在波導中等於 $1/(\\mu\\epsilon)$。\n(f) 時間平均 $\\vec P_{av} = \\frac12\\mathrm{Re}\\{\\vec E\\times\\vec H^*\\}$。\n(g) 非磁性介質只有平行極化存在，$\\tan\\theta_B = n_2/n_1$。\n(h) 入射角大於 $\\theta_c$ 時全反射，穿透側為消逝波。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuemb-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（電磁學B）(10%) A laser beam in some liquid has its electric field described as the following:\n$$\\vec E(t, z) = \\hat a_x3\\cos(6\\pi\\times10^{14}t - 4\\pi\\times10^6z) - \\hat a_y3\\sin(6\\pi\\times10^{14}t - 4\\pi\\times10^6z)\\ (V/m)$$\nAnswer the following questions:\na. What is the polarization status? (2%)\nb. What is the propagation direction? (2%)\nc. What is its wavelength and frequency in the liquid? (2%)\nd. What is the phase velocity in this liquid? (2%)\ne. Is this laser beam a UV, visible, near-infrared, mid-infrared, or far-infrared light (2%)?",
+    "blanks": [
+      "a. 圓極化，左旋（IEEE 定義）；b. +z；c. λ = 0.5 µm、f = 3×10¹⁴ Hz；d. $1.5\\times10^8$ m/s；e. 近紅外光（真空波長 1 µm）"
+    ],
+    "explanation": "a. 兩分量振幅相同、相差 90°。相量 $E_y$：$-3\\sin(\\omega t - kz) = 3\\cos(\\omega t - kz + 90^\\circ)$，$\\vec E = 3(\\hat a_x + j\\hat a_y)e^{-jkz}$。\nz = 0 時 E 的方向角為 −ωt，由 +x 轉向 −y，以 +z 為大拇指方向是順時針 ⇒ 左旋圓極化（LHCP）。\nb. 相位 ωt − kz ⇒ 往 +z。\nc. $\\lambda = \\frac{2\\pi}{k} = \\frac{2\\pi}{4\\pi\\times10^6} = 0.5\\,\\mu$m；$f = \\frac{6\\pi\\times10^{14}}{2\\pi} = 3\\times10^{14}$ Hz。\nd. $u_p = \\omega/k = 1.5\\times10^8$ m/s（折射率 2）。\ne. 光的分類看真空波長 $\\lambda_0 = c/f = 1\\,\\mu$m，屬近紅外（0.75～約 2.5 µm）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuemb-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（電磁學B）(10%) Given that $\\vec H = \\hat a_y2\\sin(6\\pi\\times10^9t - \\beta z)$ (A/m) in air (source free), find (a) $\\vec E$ (5%) and (b) the power density (5%). ($\\varepsilon_0 \\sim \\frac{1}{36\\pi}\\times10^{-9}$ F/m)",
+    "blanks": [
+      "(a) $\\vec E = \\hat a_x240\\pi\\sin(6\\pi\\times10^9t - 20\\pi z)$ V/m（≈ 754 V/m 振幅），β = 20π rad/m；(b) $\\vec S = \\hat a_z480\\pi\\sin^2(6\\pi\\times10^9t - 20\\pi z)$ W/m²，時間平均 $240\\pi \\approx 754$ W/m²"
+    ],
+    "explanation": "空氣中 $\\beta = \\omega\\sqrt{\\mu_0\\varepsilon_0} = \\frac{6\\pi\\times10^9}{3\\times10^8} = 20\\pi$ rad/m，$\\eta_0 = 120\\pi\\,\\Omega$。\n往 +z 傳播：$\\vec E = \\eta_0\\vec H\\times\\hat a_z = 120\\pi\\cdot2\\sin(\\cdot)\\,\\hat a_y\\times\\hat a_z = 240\\pi\\sin(\\cdot)\\,\\hat a_x$；驗算 $\\hat a_x\\times\\hat a_y = \\hat a_z$ ✓。\n瞬時功率密度 $\\vec E\\times\\vec H$，取時間平均 $\\frac12E_0H_0 = \\frac12(240\\pi)(2)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuemb-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（電磁學B）(10%) What is the fundamental mode of a planar metallic waveguide?",
+    "blanks": [
+      "TEM 模態（截止頻率為 0）"
+    ],
+    "explanation": "平行板金屬波導有兩個導體，可以支援 TEM 波；它的截止頻率為 0，任何頻率都能傳播，所以是主模。之後才是 $TE_1$、$TM_1$（$f_c = \\frac{1}{2d\\sqrt{\\mu\\epsilon}}$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuemb-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（電磁學B）(10%) Calculate the capacitance of two concentric spherical shells of radii a and radii b. The inner shell is at the potential of $V_0$, the outer shell is grounded, and the dielectric constant of the material between the two shells is ε.",
+    "blanks": [
+      "$C = \\dfrac{4\\pi\\varepsilon ab}{b - a}$"
+    ],
+    "explanation": "內球帶電 Q：$E = \\frac{Q}{4\\pi\\varepsilon R^2}$，$V_0 = \\int_a^bE\\,dR = \\frac{Q}{4\\pi\\varepsilon}\\left(\\frac1a - \\frac1b\\right)$。\n$C = \\frac{Q}{V_0} = \\frac{4\\pi\\varepsilon}{1/a - 1/b}$（b → ∞ 時為孤立球 $4\\pi\\varepsilon a$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuemb-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（電磁學B）(10%) The normalized radiation intensity of a certain antenna is given by\n$$F(\\theta) = \\begin{cases}\\cos^2\\theta, & \\text{for } 0 \\le \\theta \\le \\frac\\pi2\\\\0, & \\text{for } \\frac\\pi2 \\le \\theta \\le \\pi\\end{cases}$$\nwhere θ is in radian. Determine the half-power beamwidth β.",
+    "blanks": [
+      "β = 90°（π/2 rad）"
+    ],
+    "explanation": "最大值在 θ = 0；半功率點 $\\cos^2\\theta = 0.5 \\Rightarrow \\theta = 45^\\circ$。\n場型對 z 軸對稱，主波束兩側的半功率點分別在 ±45°，半功率波束寬 $2\\times45^\\circ = 90^\\circ$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuemb-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（電磁學B）(10%) When sunlight reflected from the surface of water is viewed through a linearly polarizing glass, the apparent glare from the water is reduced.\n(a) Suppose you have a beachfront house, and you want to use polarizing glass to reduce the glare from the sunlight reflected from the ocean. How should you orient the polarizing glass to obtain the optimized reduction of the glare? (5%) (Please describe it in terms of the orientation of the transmission axis)\n(b) From which angle of reflected sunlight will you polarizing glass be most effective? (5%) (Assume that the index of refraction of water is 1.33.)",
+    "blanks": [
+      "(a) 透射軸垂直（與水面垂直）；(b) 入射角等於布魯斯特角 $\\tan^{-1}1.33 \\approx 53^\\circ$（與水面夾約 37°）時效果最好"
+    ],
+    "explanation": "(a) 水面反射光中，電場垂直入射面（平行水面、水平方向）的 s 極化分量反射較強；把偏光片透射軸轉成鉛直，就能擋掉水平極化的眩光。\n(b) 入射角為布魯斯特角時，平行極化（p）完全不反射，反射光全部是水平極化，偏光片可以把它整個擋掉：$\\theta_B = \\tan^{-1}(1.33) \\approx 53.1^\\circ$（從法線量起）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuemb-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（電磁學B）(10%) Consider an input plane wave with optical intensity $I_0$, and left-handed circularly polarized, passing through the following set of 3 optical elements (i.e., a half wave-plate rotated by 45° sandwiched between a pair of cross-polarizers). Calculate the optical intensity of the output wave.",
+    "blanks": [
+      "$I_0/2$"
+    ],
+    "explanation": "圓極化光可分解為兩個等強度的正交線極化，通過第一片偏光片（$P_1$，垂直）後剩 $I_0/2$，成為垂直線極化。\n半波片快軸與偏振方向夾 45°，把偏振方向鏡射過快軸、轉了 90°，變成水平線極化。\n第二片偏光片與第一片正交（水平），水平極化完全通過，輸出強度 $I_0/2$（理想元件）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-tcuemb-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuemb-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（電磁學B）(10%) A plan wave traveling in a medium 1 with $\\varepsilon_{r1} = 4.00$ is incident to a medium 2 with $\\varepsilon_{r2} = 2.25$. Both media are non-magnetic and non-conductive. Now the electric field of the normal incident EM field is described as\n$$\\vec E_i = \\hat y8\\cos(4\\pi\\times10^{14}t - \\beta z)\\ (V/m).$$\n(a) What is the electric field of the reflected wave? (5%)\n(b) What is the value of β? (5%)",
+    "blanks": [
+      "(a) $\\vec E_r = \\hat y\\frac87\\cos(4\\pi\\times10^{14}t + \\beta z)$ V/m；(b) $\\beta = \\frac{8\\pi}{3}\\times10^6 \\approx 8.38\\times10^6$ rad/m"
+    ],
+    "explanation": "$n_1 = 2$、$n_2 = 1.5$，非磁性時 $\\eta = \\eta_0/n$：$\\Gamma = \\frac{\\eta_2 - \\eta_1}{\\eta_2 + \\eta_1} = \\frac{n_1 - n_2}{n_1 + n_2} = \\frac{0.5}{3.5} = \\frac17$。\n反射波往 −z，振幅 $8/7$，同相（Γ > 0）。\n(b) 入射波在介質 1：$\\beta = \\frac{\\omega n_1}{c} = \\frac{4\\pi\\times10^{14}\\times2}{3\\times10^8}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuemb-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（電磁學B）(10%) A 50Ω lossless transmission line is to be matched to a resistive load impedance with $Z_L$ = 300Ω via a quarter-wave section, thereby eliminating the reflections along the feedline. Find the required characteristic impedance of the quarter-wave transformer.",
+    "blanks": [
+      "$Z_Q = \\sqrt{50\\times300} = 50\\sqrt6 \\approx 122.5\\,\\Omega$"
+    ],
+    "explanation": "λ/4 線的輸入阻抗 $Z_{in} = \\frac{Z_Q^2}{Z_L}$，要等於 50 Ω ⇒ $Z_Q = \\sqrt{Z_0Z_L}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（台聯大）",
+    "id": "105-grad-tcuemb-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（電磁學B）(10%) Given that the skin depth for graphite(石墨) at 100 MHz is 0.16 mm, determine the distance that a 100 MHz wave travels in graphite such that its field intensity (power) is reduced by 30 dB.",
+    "blanks": [
+      "z ≈ 0.55 mm（$3.45\\delta$）"
+    ],
+    "explanation": "良導體 $\\alpha = 1/\\delta$。功率按 $e^{-2\\alpha z}$ 衰減（場振幅 $e^{-\\alpha z}$，以 dB 表示兩者相同）：\n$-30\\text{ dB} \\Rightarrow e^{-2z/\\delta} = 10^{-3} \\Rightarrow z = \\frac{\\delta\\ln1000}{2} = 3.454\\times0.16\\text{ mm} \\approx 0.553$ mm。"
   }
 ]
