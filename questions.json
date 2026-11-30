@@ -358982,5 +358982,170 @@
     ],
     "explanation": "以 100 Ω 正規化：$z_{LA} = 1 + j1$、$z_{LB} = 2 - j1$。\n等功率且匹配：兩分支在接點的輸入導納實部都要等於 1/100 S（正規化 g = 1），並聯後 2/100 = 1/50 S 正好匹配 50 Ω 主線；兩者電壓相同、電導相同 ⇒ 功率相同。剩下的電納由短路短截線抵消。\nA 分支：沿 |Γ| 圓轉到 g = 1：$l_A = 0.25\\lambda$（$y = 1 + j1$）或 $0.4262\\lambda$（$y = 1 - j1$）。\nB 分支：$l_B = 0.125\\lambda$（$y = 1 + j1$）或 $0.3012\\lambda$（$y = 1 - j1$）。\n短截線正規化導納 $-j\\cot\\beta l_C$ 要等於 $-j(b_A + b_B)$：總電納 +2 ⇒ $\\cot\\beta l_C = 2$ ⇒ $l_C = 0.0738\\lambda$；總電納 0 ⇒ $l_C = \\lambda/4$（短路變開路，等於沒有）；總電納 −2 ⇒ $l_C = 0.4262\\lambda$。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ncuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中央）",
+    "id": "100-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "1. For a general transmission line, the equivalent resistance, inductance, conductance, and capacitance per unit length are R, L, G, and C, respectively.\n(a) (10%) Determine the characteristic impedance of the transmission line.\n(b) (2%) Is it the pure TEM mode for the wave propagating on the transmission line? Why?\n(c) (3%) What is meant by a \"distortionless line\"? If the transmission line is distortionless, what relation must the distributed parameters of the line satisfy?\n(d) (10%) If the transmission line is lossless, what is the characteristic impedance? With a length of l, the measured open- and short-circuit impedances at the input terminals are $Z_{io}$ and $Z_{is}$ (Ω), respectively. Assuming the length is less than a quarter wavelength, find the characteristic impedance and propagation constant.",
+    "blanks": [
+      "(a) $Z_0 = \\sqrt{\\dfrac{R + j\\omega L}{G + j\\omega C}}$；(b) 嚴格說不是：R ≠ 0 時導體內有軸向電場，場有微小縱向分量，屬準 TEM；R = 0 時才是純 TEM；(c) 各頻率成分衰減與相速都相同、波形不失真的線，條件 $\\dfrac RL = \\dfrac GC$；(d) 無損 $Z_0 = \\sqrt{L/C}$；由量測 $Z_0 = \\sqrt{Z_{io}Z_{is}}$，$\\gamma = j\\beta$，$\\beta = \\dfrac1l\\tan^{-1}\\sqrt{-\\dfrac{Z_{is}}{Z_{io}}}$"
+    ],
+    "explanation": "(a) 由電報方程 $-\\frac{dV}{dz} = (R + j\\omega L)I$、$-\\frac{dI}{dz} = (G + j\\omega C)V$，前進波 $V^+/I^+ = \\frac{R + j\\omega L}{\\gamma}$，$\\gamma = \\sqrt{(R + j\\omega L)(G + j\\omega C)}$。\n(c) 無失真時 $\\gamma = \\sqrt{RG} + j\\omega\\sqrt{LC}$，α 與 ω 無關、β 與 ω 成正比，$Z_0 = \\sqrt{L/C}$ 為實數。\n(d) $Z_{is} = jZ_0\\tan\\beta l$、$Z_{io} = -jZ_0\\cot\\beta l$：相乘得 $Z_0^2$，相除得 $\\tan^2\\beta l = -Z_{is}/Z_{io}$；l < λ/4 取主值（βl < π/2）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中央）",
+    "id": "100-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "2. In air, the magnetic field of a wave is given by $\\vec H = \\hat y\\cos(x)\\sin(\\omega t - \\beta z)$\n(a) (12%) Assuming the wave travels in positive z direction, determine the propagation constant, electric field, and frequency.\n(b) (2%) What is the polarized direction of the wave?\n(c) (2%) Is the wave circularly polarized? Why?\n(d) (6%) State how to generate a linearly or a circularly polarized waves.\n(e) (3%) State the TEM, TE, and TM waves.",
+    "blanks": [
+      "(a) 代入波動方程得 $\\beta^2 + 1 = \\omega^2\\mu_0\\varepsilon_0$，即 $\\beta = \\sqrt{\\omega^2/c^2 - 1}$（需 $\\omega > c$ rad/s，即 $f > \\frac{c}{2\\pi} \\approx 47.7$ MHz）；$\\vec E = \\dfrac{1}{\\omega\\varepsilon_0}\\left[\\beta\\cos x\\sin(\\omega t - \\beta z)\\hat x + \\sin x\\cos(\\omega t - \\beta z)\\hat z\\right]$；(b) 磁場沿 y，電場在 xz 平面；(c) 不是：H 只有一個分量，為線極化（E 的 z 分量是沿傳播方向的縱向分量，不構成圓極化）；(d) 線極化：兩正交分量同相（或只用一個方向的天線）；圓極化：兩正交分量等幅且相差 90°（如兩正交偶極以 90° 相差饋入、螺旋天線）；(e) TEM：E、H 都沒有傳播方向分量；TE：$E_z = 0$；TM：$H_z = 0$（本題為對 z 的 TM 波）"
+    ],
+    "explanation": "(a) H 只與 x、z 有關，$\\nabla^2H_y = -(1 + \\beta^2)H_y = -\\omega^2\\mu_0\\varepsilon_0H_y$。題目只給一個式子，β 與 ω 只能以此關係互相決定。\n無源 $\\varepsilon_0\\partial_t\\vec E = \\nabla\\times\\vec H = -\\frac{\\partial H_y}{\\partial z}\\hat x + \\frac{\\partial H_y}{\\partial x}\\hat z = \\beta\\cos x\\cos(\\omega t - \\beta z)\\hat x - \\sin x\\sin(\\omega t - \\beta z)\\hat z$，對時間積分。\n可看成兩道往 $(\\pm1, 0, \\beta)$ 方向傳播的平面波疊加，類似平行板波導中的 TM 模態。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中央）",
+    "id": "100-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "3. (15%) The vector magnetic potential can be calculated by using $\\vec A = \\frac{\\mu_0}{4\\pi}\\int_{V'}\\frac{\\vec J}{R}dv'$, and then $\\vec B = \\nabla\\times\\vec A$. Please derive the Biot-Savart law.",
+    "blanks": [
+      "$\\vec B = \\nabla\\times\\vec A = \\dfrac{\\mu_0}{4\\pi}\\displaystyle\\int_{V'}\\nabla\\times\\left(\\frac{\\vec J(\\mathbf r')}{R}\\right)dv' = \\dfrac{\\mu_0}{4\\pi}\\int_{V'}\\frac{\\vec J\\times\\hat{\\mathbf a}_R}{R^2}dv'$；線電流時 $\\vec B = \\dfrac{\\mu_0I}{4\\pi}\\displaystyle\\oint\\frac{d\\vec l'\\times\\hat{\\mathbf a}_R}{R^2}$"
+    ],
+    "explanation": "旋度對場點座標 r 作用，可移入積分；$\\vec J(\\mathbf r')$ 與 r 無關。\n恆等式 $\\nabla\\times(f\\vec J) = f\\nabla\\times\\vec J + \\nabla f\\times\\vec J = \\nabla\\left(\\frac1R\\right)\\times\\vec J$，而 $\\nabla\\left(\\frac1R\\right) = -\\frac{\\hat{\\mathbf a}_R}{R^2}$（$\\hat{\\mathbf a}_R$ 由源點指向場點）。\n所以 $\\nabla\\times\\frac{\\vec J}{R} = -\\frac{\\hat{\\mathbf a}_R}{R^2}\\times\\vec J = \\frac{\\vec J\\times\\hat{\\mathbf a}_R}{R^2}$。把 $\\vec J\\,dv'$ 換成 $I\\,d\\vec l'$ 即得線電流形式。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中央）",
+    "id": "100-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "4. (18%) A stationary rectangular conducting loop of width w and height h is situated near very long wire carrying a current $i_1$ as in the right figure. R is a resistor. Assume $i_1 = I_1\\cos\\omega t$ and the self-inductance of the rectangular loop to be L. Find the induced current $i_2$ in the loop.",
+    "blanks": [
+      "$M = \\dfrac{\\mu_0h}{2\\pi}\\ln\\dfrac{d + w}{d}$；穩態 $i_2(t) = \\dfrac{\\omega MI_1}{\\sqrt{R^2 + \\omega^2L^2}}\\sin\\left(\\omega t - \\tan^{-1}\\dfrac{\\omega L}{R}\\right)$（以與圖中 $i_2$ 方向一致者為正）"
+    ],
+    "explanation": "導線在迴路處的磁場 $B = \\frac{\\mu_0i_1}{2\\pi y}$，迴路從 y = d 到 d + w、高 h，磁通 $\\Phi = Mi_1$。\n迴路方程：$Ri_2 + L\\frac{di_2}{dt} = -M\\frac{di_1}{dt} = \\omega MI_1\\sin\\omega t$（自感反抗電流變化）。\n相量 $I_2 = \\frac{\\omega MI_1}{R + j\\omega L}$（以 sin 為參考），取穩態解。ωL ≪ R 時近似 $\\frac{\\omega MI_1}{R}\\sin\\omega t$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ncuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中央）",
+    "id": "100-grad-ncuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 17,
+    "question": "5. (17%) A line charge with charge density $\\rho_0$ is located inside and at distance a from the center of a cylindrical conducting shell of radius d (where d > a). Determine the charge density induced on the inner surface of the shell.",
+    "blanks": [
+      "$\\rho_s(\\phi) = -\\dfrac{\\rho_0(d^2 - a^2)}{2\\pi d(d^2 + a^2 - 2ad\\cos\\phi)}$（φ 由圓心指向線電荷的方向量起），總量為 $-\\rho_0$（每單位長度）"
+    ],
+    "explanation": "鏡像法：在圓心與線電荷連線上、距圓心 $b = \\frac{d^2}{a}$ 處放 $-\\rho_0$，圓柱面為等電位（兩線電荷距離比 $\\frac{r_2}{r_1} = \\frac da$ 為常數）。\n導體內表面電荷 $\\rho_s = \\varepsilon_0E_n$（法向由導體指向內部空腔 $= -\\hat{\\mathbf a}_r$）：計算 $\\rho_0$ 與 $-\\rho_0$ 在 r = d 處的徑向場並相加，整理得上式；φ = 0（最靠近線電荷處）密度最大。\n高斯定律檢查：$\\int_0^{2\\pi}\\rho_sd\\,d\\phi = -\\rho_0$，與線電荷大小相等、符號相反（殼若接地，外表面無電荷）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中央）",
+    "id": "99-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "1. A pulse transmitter as shown in Fig. 1(a) is implemented using an open-circuited transmission line, two switches, matching network and an antenna. The switches are differentially controlled by a carrier source, and the frequency of the source is 10 MHz. The duty cycle and amplitude of the output pulse are 1% and 100 V, respectively. The input impedance of the antenna is 300 Ω.\n(a) (10%) Determine the length l of the transmission line and the dc supply voltage $V_{DC}$. Assume the transmission line is lossless and air-dielectric with characteristic impedance ($R_0$) of 50 Ω.\n(b) (5%) If the matching network is designed using the quarter-wave transformer, determine the required characteristic impedance of the quarter-wave line and the standing-wave ratio on the matching line.\n(c) (10%) If the matching network is designed using the single-stub network as shown in Fig. 1(b). Use the Smith chart to find the position $d_1$ and length $l_1$ of the short-circuit stub required to match the transmitter.\n(d) (5%) Is it possible to use the doubly short-stub tuner spaced an eighth of a wavelength apart for the matching network? Why?",
+    "blanks": [
+      "(a) 脈寬 1 ns ⇒ l = 15 cm；$V_{DC} = 200$ V；(b) $Z_Q = \\sqrt{50\\times300} \\approx 122.5\\,\\Omega$，匹配線上 SWR = 300/122.5 ≈ 2.45；(c) 距天線 $d_1 \\approx 0.188\\lambda$、短路短截線 $l_1 \\approx 0.073\\lambda$（另一解 0.312λ、0.428λ）；(d) 可以：第一個短截線若接在天線端，$g_L = 1/6$ 小於 λ/8 間距的禁止區下限 2，落在可匹配範圍"
+    ],
+    "explanation": "(a) 週期 100 ns、工作週期 1% ⇒ 脈寬 1 ns。充電到 $V_{DC}$ 的開路線放電到匹配負載（經匹配網路後看到 50 Ω），輸出脈衝電壓 $V_{DC}/2$、寬度為來回時間 $2l/c$。\n$2l/c = 1$ ns ⇒ l = 0.15 m；$V_{DC}/2 = 100$ V。\n(b) 匹配線內往負載方向看是 300 Ω、往源方向看是 50 Ω 的轉換：$|\\Gamma| = \\frac{300 - 122.5}{300 + 122.5} = 0.42$，S ≈ 2.45。\n(c) 以載波頻率計：$z_L = 6$、$y_L = 1/6$，|Γ| = 5/7。往源方向與 g = 1 圓交於 $y = 1 + j2.04$（d ≈ 0.188λ）或 $1 - j2.04$（d ≈ 0.312λ）；短路短截線 $-j\\cot\\beta l = \\mp j2.04$。\n（脈衝含寬頻成分，單頻匹配只是近似。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中央）",
+    "id": "99-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. An air-filled a × b rectangular waveguide with brass walls is utilized for a microwave cavity resonator, and the length of the waveguide is d. Assume the d > a > b and the brass conductivity is σ.\n(a) (5%) Determine the dominant mode and the resonant frequency of the resonator.\n(b) (12%) Find the quality factor of the resonator.\n(c) (2%) What is the dominant mode of the rectangular waveguide? What is the dominant mode of a parallel-plate waveguide?\n(d) (1%) Why the TEM waves cannot exist in the rectangular waveguide?",
+    "blanks": [
+      "(a) $TE_{101}$，$f_{101} = \\dfrac c2\\sqrt{\\dfrac1{a^2} + \\dfrac1{d^2}}$；(b) $Q_{101} = \\dfrac{\\pi f_{101}\\mu_0abd(a^2 + d^2)}{R_s[2b(a^3 + d^3) + ad(a^2 + d^2)]}$，$R_s = \\sqrt{\\dfrac{\\pi f_{101}\\mu_0}{\\sigma}}$；(c) 矩形波導 $TE_{10}$；平行板 TEM；(d) 只有單一導體，TEM 的橫向場必須是二維靜電場，單一等電位邊界只能得到零場"
+    ],
+    "explanation": "(a) 最低共振用最大的兩個尺寸 d、a 各取一個半波，沿 b 不變化。\n(b) $Q = \\omega_0\\frac{W}{P_L}$。$TE_{101}$ 的場：$E_y = E_0\\sin\\frac{\\pi x}a\\sin\\frac{\\pi z}d$，$H_x$、$H_z$ 由法拉第定律求得；儲能 $W = 2W_e = \\frac{\\varepsilon_0}{4}E_0^2abd\\cdot\\frac12$；\n牆損 $P_L = \\frac{R_s}{2}\\oint|\\mathbf H_t|^2ds$，六面分別積分（上下兩面含 $H_x$、$H_z$，前後兩面含 $H_x$，左右兩面含 $H_z$），整理即得上式。立方體時化簡為 $Q = \\frac{a}{3\\delta}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中央）",
+    "id": "99-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "3. Assume there is a coaxial cable, with a thin hollow inner conductor. The radii of inner and outer conductors (perfect electric conductor) are y1 and y2, respectively. The constants of interest for the insulating material are ε, μ, and σ.\n(A). (6%) Determine the inductance per unit length of the line.\n(B). (6%) Determine the capacitance per unit length of the line.\n(C). (6%) Determine the leakage resistance per unit length of the line.\n(D). (6%) Assume there is such a cable of very short length Δz. Draw its R-L-C equivalent circuit.\n(E). (6%) If y1 is 1 mm, and insulating material is air, with dielectric strength 3×10⁶ V/m. Determine the value of y2 so that the cable is to work safely at a voltage rating of 2.5 kV. In order to avoid breakdown due to voltage surges caused by lightning and other abnormal external conditions, the maximum electric field intensity in the insulating material is not to exceed 25% of its dielectric strength.",
+    "blanks": [
+      "(A) $L' = \\dfrac{\\mu}{2\\pi}\\ln\\dfrac{y_2}{y_1}$；(B) $C' = \\dfrac{2\\pi\\varepsilon}{\\ln(y_2/y_1)}$；(C) 漏電導 $G' = \\dfrac{2\\pi\\sigma}{\\ln(y_2/y_1)}$，即漏電阻 $\\dfrac{\\ln(y_2/y_1)}{2\\pi\\sigma}$（Ω·m，長度越長越小）；(D) 串聯 $L'\\Delta z$（導體為 PEC，R = 0），並聯 $G'\\Delta z$ 與 $C'\\Delta z$；(E) $y_2 \\ge y_1e^{10/3} \\approx 28$ mm"
+    ],
+    "explanation": "(A) 內導體為薄管、完美導體，沒有內電感，只有導體間的磁場 $H = \\frac{I}{2\\pi r}$。\n(C) $G'/C' = \\sigma/\\varepsilon$。\n(E) 最大電場在內導體表面 $E_{max} = \\frac{V}{y_1\\ln(y_2/y_1)} \\le 0.25\\times3\\times10^6$：$\\ln\\frac{y_2}{y_1} \\ge \\frac{2500}{10^{-3}\\times7.5\\times10^5} = 3.33$，$e^{3.33} \\approx 28.0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中央）",
+    "id": "99-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. Consider a multi-layered structure as shown in the figure below. A plane wave is incident normally to layer #2 and #3 from layer #1. (Layer #1: ε₀, μ₀ (z < 0); layer #2: ε₁, μ₀ (0 < z < d); layer #3: ε₃, μ₀ (z > d))\n(a) (10%) Find the expression for the reflection coefficient at z = 0.\n(b) (10%) If layer #3 is replaced by perfect electric conductor (PEC), determine d such that the phase of the reflection coefficient at z = 0 is 0 degree.",
+    "blanks": [
+      "(a) $\\Gamma = \\dfrac{Z_{in} - \\eta_0}{Z_{in} + \\eta_0}$，$Z_{in} = \\eta_2\\dfrac{\\eta_3 + j\\eta_2\\tan\\beta_2d}{\\eta_2 + j\\eta_3\\tan\\beta_2d}$，$\\eta_2 = \\sqrt{\\mu_0/\\varepsilon_1}$、$\\eta_3 = \\sqrt{\\mu_0/\\varepsilon_3}$、$\\beta_2 = \\omega\\sqrt{\\mu_0\\varepsilon_1}$；(b) $d = \\dfrac{(2n + 1)\\lambda_2}{4} = \\dfrac{(2n + 1)\\pi}{2\\omega\\sqrt{\\mu_0\\varepsilon_1}}$（n = 0, 1, …），此時 Γ = +1"
+    ],
+    "explanation": "把各層看成傳輸線，第 2 層是長 d、特性阻抗 $\\eta_2$ 的線，末端負載 $\\eta_3$。\n(b) PEC 相當於短路：$Z_{in} = j\\eta_2\\tan\\beta_2d$（純電抗），$|\\Gamma| = 1$。相位為 0 即 Γ = 1，需 $Z_{in} \\to \\infty$ ⇒ $\\tan\\beta_2d \\to \\infty$ ⇒ $\\beta_2d = \\frac\\pi2 + n\\pi$，四分之一波長的短路線看起來是開路（人工磁導體效應）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
