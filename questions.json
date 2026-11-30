@@ -364640,5 +364640,462 @@
     ],
     "explanation": "並聯諧振時兩支路導納相消：$\\frac{1}{j\\omega_0L} + \\frac{1}{jZ_0\\tan\\beta d} = 0$ ⇒ $Z_0\\tan\\beta d = -\\omega_0L$，短路線必須呈電容性（λ/4 < d < λ/2）。\n$\\omega_0L = 2\\times10^9\\times200\\times10^{-9} = 400\\,\\Omega$，正規化電抗 −2。\nSmith 圖：從短路點（左端）沿外圈往電源方向轉到 x = −2（即 y = j0.5 的對應點），讀出約 0.324λ。\n等效電容 $\\omega_0C = \\frac{1}{\\omega_0L}$（短路線在 ω₀ 的電納）。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ccuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（北科）",
+    "id": "110-grad-ntutem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "一、For uniform plane waves incident on a plane boundary, explain why two polarizations (perpendicular and parallel) are presented to describe oblique incident waves, but NOT for normal incident waves. (10%)",
+    "blanks": [
+      "斜向入射時，入射方向與介面法向決定了唯一的入射面；電場垂直入射面（TE）或平行入射面（TM）時，邊界條件對切向／法向分量的要求不同，反射與穿透係數（Fresnel 公式）也不同，任意極化須分解成這兩個分量各自計算。正向入射時入射方向與法向重合，入射面不唯一（任何包含法線的平面都可以），電場永遠完全平行於介面，所有方向等價，Γ = (η₂ − η₁)/(η₂ + η₁) 與極化無關，所以不需要區分"
+    ],
+    "explanation": "斜入射：$\\Gamma_\\perp = \\frac{\\eta_2\\cos\\theta_i - \\eta_1\\cos\\theta_t}{\\eta_2\\cos\\theta_i + \\eta_1\\cos\\theta_t}$、$\\Gamma_\\parallel = \\frac{\\eta_2\\cos\\theta_t - \\eta_1\\cos\\theta_i}{\\eta_2\\cos\\theta_t + \\eta_1\\cos\\theta_i}$，兩者不同（例如布魯斯特角只存在於平行極化，非磁性介質中）。θi = 0 時兩式相同（差一個由定義方向造成的符號）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（北科）",
+    "id": "110-grad-ntutem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "二、For a half circular line charge of density $\\rho_\\ell$ located on the x-y plane, as shown in the figure below, determine the following quantities at any point (0, 0, z) on the z-axis:\n1. the electric potential V, (5%)\n2. the electric field intensity E. (10%)\n（半圓半徑 a，位於 y ≥ 0）",
+    "blanks": [
+      "1. $V = \\dfrac{\\rho_\\ell a}{4\\varepsilon_0\\sqrt{a^2 + z^2}}$；2. $\\mathbf E = \\dfrac{\\rho_\\ell a}{4\\pi\\varepsilon_0(a^2 + z^2)^{3/2}}\\left(-2a\\,\\hat y + \\pi z\\,\\hat z\\right)$"
+    ],
+    "explanation": "電荷點 $(a\\cos\\phi, a\\sin\\phi, 0)$，0 ≤ φ ≤ π，到觀察點距離 $\\sqrt{a^2 + z^2}$ 與 φ 無關。\n1. $V = \\frac{1}{4\\pi\\varepsilon_0}\\int_0^\\pi\\frac{\\rho_\\ell a\\,d\\phi}{\\sqrt{a^2 + z^2}}$。\n2. $\\mathbf R = (-a\\cos\\phi, -a\\sin\\phi, z)$，$d\\mathbf E = \\frac{\\rho_\\ell a\\,d\\phi}{4\\pi\\varepsilon_0}\\frac{\\mathbf R}{(a^2 + z^2)^{3/2}}$；$\\int_0^\\pi\\cos\\phi\\,d\\phi = 0$、$\\int_0^\\pi\\sin\\phi\\,d\\phi = 2$、$\\int_0^\\pi d\\phi = \\pi$。\n（V 只給 z 方向資訊，不能由 −∂V/∂z 求出 E_y，必須直接積分。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ntutem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（北科）",
+    "id": "110-grad-ntutem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "三、An element shown in the figure below is defined by the following surfaces: ρ = ρ₁ and ρ = ρ₂, φ = 0° and φ = β = $\\frac23\\pi$, z = 0 and z = ℓ. Computer the following quantities:\n1. the resistance of this element if V = 0 is applied to a metallic plate on the surface of φ = 0 and V = V₀ is applied to another metallic plate on the surface of φ = β if the material of the element is characterized by a conductivity of σ. Neglect fringing. (10%)\n2. the capacitance of this element if V = 0 is applied to a metallic plate on the surface of ρ = ρ₁ and V = V₀ is applied to another metallic plate on the surface of ρ = ρ₂ if the material is characterized by a permittivity of ε. Also neglect fringing. (10%)",
+    "blanks": [
+      "1. $R = \\dfrac{\\beta}{\\sigma\\ell\\ln(\\rho_2/\\rho_1)} = \\dfrac{2\\pi}{3\\sigma\\ell\\ln(\\rho_2/\\rho_1)}$；2. $C = \\dfrac{\\varepsilon\\beta\\ell}{\\ln(\\rho_2/\\rho_1)} = \\dfrac{2\\pi\\varepsilon\\ell}{3\\ln(\\rho_2/\\rho_1)}$"
+    ],
+    "explanation": "1. V 只與 φ 有關：$V = \\frac{V_0\\phi}{\\beta}$，$\\mathbf E = -\\frac{V_0}{\\beta\\rho}\\hat\\phi$；$I = \\int_{\\rho_1}^{\\rho_2}\\frac{\\sigma V_0}{\\beta\\rho}\\ell\\,d\\rho = \\frac{\\sigma V_0\\ell}{\\beta}\\ln\\frac{\\rho_2}{\\rho_1}$。\n2. V 只與 ρ 有關：$V = V_0\\frac{\\ln(\\rho/\\rho_1)}{\\ln(\\rho_2/\\rho_1)}$，$E_\\rho = -\\frac{V_0}{\\rho\\ln(\\rho_2/\\rho_1)}$；ρ₂ 面電荷 $Q = \\varepsilon|E_\\rho|\\rho_2\\beta\\ell$，C = Q/V₀（即同軸電容乘 β/2π）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ntutem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（北科）",
+    "id": "110-grad-ntutem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "四、The electromagnetic fields in a rectangular waveguide shown in the figure below are given by\n$\\mathbf E = -H_0\\dfrac{\\omega\\mu_0b}{2\\pi}\\sin\\left(\\dfrac{2\\pi y}{b}\\right)\\sin(\\omega t - \\beta z)\\hat x$\n$\\mathbf H = H_0\\dfrac{\\beta b}{2\\pi}\\sin\\left(\\dfrac{2\\pi y}{b}\\right)\\sin(\\omega t - \\beta z)\\hat y + H_0\\cos\\left(\\dfrac{2\\pi y}{b}\\right)\\cos(\\omega t - \\beta z)\\hat z$\nwhere H₀ is a constant, β is the phase constant, and ω = 2πf, with f being the frequency of excitation. The walls of the waveguide are assumed to be perfect conductors. Determine the surface charge densities and surface current densities on those walls. (20%)（波導 0 ≤ x ≤ a、0 ≤ y ≤ b）",
+    "blanks": [
+      "x = 0 牆：$\\rho_s = -\\dfrac{\\varepsilon_0\\mu_0\\omega bH_0}{2\\pi}\\sin\\dfrac{2\\pi y}{b}\\sin(\\omega t - \\beta z)$，$\\mathbf J_s = -H_0\\cos\\dfrac{2\\pi y}{b}\\cos(\\omega t - \\beta z)\\hat y + \\dfrac{\\beta bH_0}{2\\pi}\\sin\\dfrac{2\\pi y}{b}\\sin(\\omega t - \\beta z)\\hat z$；x = a 牆：$\\rho_s$ 與 $\\mathbf J_s$ 都與 x = 0 牆相反號；y = 0 牆：$\\rho_s = 0$，$\\mathbf J_s = H_0\\cos(\\omega t - \\beta z)\\hat x$；y = b 牆：$\\rho_s = 0$，$\\mathbf J_s = -H_0\\cos(\\omega t - \\beta z)\\hat x$"
+    ],
+    "explanation": "$\\rho_s = \\hat n\\cdot\\varepsilon_0\\mathbf E$、$\\mathbf J_s = \\hat n\\times\\mathbf H$，$\\hat n$ 為由牆指向波導內部的法向：x = 0 為 $+\\hat x$、x = a 為 $-\\hat x$、y = 0 為 $+\\hat y$、y = b 為 $-\\hat y$。\nE 只有 x 分量，在 y = 0、b 處 sin = 0（切向 E 為零 ✓），所以上下牆沒有電荷。\n$\\hat x\\times(H_y\\hat y + H_z\\hat z) = H_y\\hat z - H_z\\hat y$；y = 0、b 處 $H_y = 0$、$\\cos(2\\pi y/b) = 1$，$\\hat y\\times H_z\\hat z = H_z\\hat x$。\n（這是 TE₀₂ 模，β = $\\sqrt{\\omega^2\\mu_0\\varepsilon_0 - (2\\pi/b)^2}$。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ntutem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（北科）",
+    "id": "110-grad-ntutem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "五、Determine the polarizations of the following uniform plane waves: (15%)\n1. $\\mathbf E = 3\\cos(\\omega t - \\beta z)\\hat x$,\n2. $\\mathbf E = 2\\cos(\\omega t + \\beta z)\\hat x + \\cos(\\omega t + \\beta z)\\hat y$,\n3. $\\mathbf E = \\cos(\\omega t + \\beta z)\\hat x - \\sin(\\omega t + \\beta z)\\hat y$,\n4. $\\mathbf E = \\sin(\\omega t - \\beta z)\\hat x - \\sin(\\omega t - \\beta z)\\hat y$,\n5. $\\mathbf E = 2\\cos(\\omega t - \\beta z)\\hat x + \\sin(\\omega t - \\beta z + 45^\\circ)\\hat y$.",
+    "blanks": [
+      "1. 線極化（x 方向，+z 傳播）；2. 線極化（沿 2x̂ + ŷ，−z 傳播）；3. 右旋圓極化（−z 傳播）；4. 線極化（沿 x̂ − ŷ，+z 傳播）；5. 右旋橢圓極化（+z 傳播）（IEEE 定義）"
+    ],
+    "explanation": "相量寫成 $\\hat a_1 + e^{-j\\delta}\\hat a_2$、$\\hat a_1\\times\\hat a_2$ 與傳播方向相同時：0 < δ < π 右旋、−π < δ < 0 左旋。\n3. $-\\sin\\theta = \\cos(\\theta + 90^\\circ)$，相量 $\\hat x + j\\hat y$；傳播 −z，取 $\\hat a_1 = \\hat y$、$\\hat a_2 = \\hat x$（$\\hat y\\times\\hat x = -\\hat z$）：$j\\hat y + \\hat x = j(\\hat y - j\\hat x)$，δ = +90° ⇒ 右旋圓。直接看：z = 0 處 E 由 x̂ 轉向 −ŷ，旋轉軸為 −ẑ，與傳播方向相同 ⇒ 右手。\n5. $\\sin(\\theta + 45^\\circ) = \\cos(\\theta - 45^\\circ)$，相量 $2\\hat x + e^{-j45^\\circ}\\hat y$，δ = 45°、振幅不等 ⇒ 右旋橢圓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（北科）",
+    "id": "110-grad-ntutem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "六、Determine the mutual inductances of the following combinations:\n1. A conducting equilateral triangular loop and a very long straight wire as shown in Fig.(a) below. (10%)\n2. A conducting equilateral triangular loop and a very long straight wire as shown in Fig.(b) below. (10%)\n（正三角形邊長 b，導線與三角形最近點相距 d；(a) 頂點朝向導線、對邊平行導線；(b) 一邊垂直導線、頂點在另一側）",
+    "blanks": [
+      "1. $M_a = \\dfrac{\\mu_0}{\\sqrt3\\pi}\\left[h - d\\ln\\left(1 + \\dfrac hd\\right)\\right]$，$h = \\dfrac{\\sqrt3}{2}b$；2. $M_b = \\dfrac{\\sqrt3\\mu_0}{2\\pi}\\left[(d + b)\\ln\\dfrac{2(d + b)}{2d + b} - d\\ln\\dfrac{2d + b}{2d}\\right]$"
+    ],
+    "explanation": "導線磁場 $B = \\frac{\\mu_0I}{2\\pi x}$（x 為到導線距離），磁通 $\\Phi = \\frac{\\mu_0I}{2\\pi}\\int\\frac{w(x)}{x}dx$，w(x) 為三角形在距離 x 處平行導線方向的寬度。\n(a) $w(x) = \\frac{2}{\\sqrt3}(x - d)$，d ≤ x ≤ d + h。\n(b) d ≤ x ≤ d + b/2：$w = \\sqrt3(x - d)$；d + b/2 ≤ x ≤ d + b：$w = \\sqrt3(d + b - x)$。\n檢查：b ≪ d 時兩者都 → $\\frac{\\mu_0}{2\\pi d}\\cdot\\frac{\\sqrt3b^2}{4}$（場 × 面積）✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ntutem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（北科）",
+    "id": "109-grad-ntutem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 26,
+    "question": "一、寫出下列物理量之單位（共 26 分，每小題 2 分）\n1.體電荷密度 2.電感 3.絕對介電係數 4.磁場強度 5.極化向量 6.電偶極矩 7.向量磁位 8.面電流密度 9.磁化向量 10.磁能密度 11.傳輸線之特徵阻抗 12.傳輸線之衰減常數(α) 13.傳輸線集總元件模型內之電容",
+    "blanks": [
+      "1. C/m³；2. H（亨利，= Wb/A = V·s/A）；3. F/m；4. A/m；5. C/m²；6. C·m；7. Wb/m（= T·m）；8. A/m；9. A/m；10. J/m³；11. Ω；12. Np/m；13. F/m（單位長度電容）"
+    ],
+    "explanation": "5. $\\mathbf P$ 與 $\\mathbf D = \\varepsilon_0\\mathbf E + \\mathbf P$ 同單位。7. $\\mathbf B = \\nabla\\times\\mathbf A$，所以 A 的單位為 T·m。9. $\\mathbf B = \\mu_0(\\mathbf H + \\mathbf M)$，M 與 H 同單位。10. $w_m = \\frac12\\mathbf B\\cdot\\mathbf H$。13. 傳輸線分佈參數 C 是每單位長度的電容。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（北科）",
+    "id": "109-grad-ntutem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "二、向量分析（共 14 分）\n（一）將圓柱座標之單位向量 $\\hat a_r$ 用直角座標單位向量 $\\hat a_x$ 與 $\\hat a_y$ 來表示。(4 分)\n（二）承上，試證明一位置向量可用 $r\\hat a_r + z\\hat a_z$ 來表示。(10 分)",
+    "blanks": [
+      "（一）$\\hat a_r = \\cos\\phi\\,\\hat a_x + \\sin\\phi\\,\\hat a_y$；（二）$\\mathbf R = x\\hat a_x + y\\hat a_y + z\\hat a_z = r\\cos\\phi\\,\\hat a_x + r\\sin\\phi\\,\\hat a_y + z\\hat a_z = r(\\cos\\phi\\,\\hat a_x + \\sin\\phi\\,\\hat a_y) + z\\hat a_z = r\\hat a_r + z\\hat a_z$"
+    ],
+    "explanation": "圓柱座標 $x = r\\cos\\phi$、$y = r\\sin\\phi$；$\\hat a_r$ 是 r 增加的方向 $\\frac{\\partial\\mathbf R/\\partial r}{|\\partial\\mathbf R/\\partial r|}$。\n注意位置向量裡沒有 $\\hat a_\\phi$ 分量；φ 的資訊藏在 $\\hat a_r$ 的方向裡（$\\hat a_r$ 隨位置改變），所以不能把位置向量寫成 $(r, \\phi, z)$ 三個分量。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（北科）",
+    "id": "109-grad-ntutem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "三、平面電磁波（共 20 分）\n（一）電場 $\\mathbf E = (j\\hat a_x + \\hat a_y)e^{-jkz}$ 屬於何種極化？（請詳列計算式、10 分）\n（二）一均勻平面電磁波 $\\mathbf E = \\hat a_xE_0\\sin\\left[2\\pi\\left(10^8t - \\dfrac{\\sqrt3}{4}y - \\dfrac14z\\right) - \\dfrac\\pi6\\right]$ 在一介質傳播（ε = εrε₀，μ = μ₀），求 εr 與傳播方向之單位向量 $\\hat a_k$。(10 分)",
+    "blanks": [
+      "（一）右旋圓極化（IEEE 定義，往 +z 傳播）；（二）$\\varepsilon_r = 2.25$，$\\hat a_k = \\dfrac{\\sqrt3}{2}\\hat a_y + \\dfrac12\\hat a_z$"
+    ],
+    "explanation": "（一）$\\mathbf E(z, t) = \\mathrm{Re}[(j\\hat a_x + \\hat a_y)e^{j(\\omega t - kz)}] = -\\sin(\\omega t - kz)\\hat a_x + \\cos(\\omega t - kz)\\hat a_y$；z = 0 處 t = 0 為 $\\hat a_y$，ωt = π/2 為 $-\\hat a_x$：由 +y 轉向 −x，旋轉軸為 +z，與傳播方向相同 ⇒ 右手。|E| 恆為 1，兩分量等幅、相差 90° ⇒ 圓。（也可寫成 $j(\\hat a_x - j\\hat a_y)$。）\n（二）ω = 2π×10⁸，$\\mathbf k = 2\\pi\\left(0, \\frac{\\sqrt3}{4}, \\frac14\\right)$，|k| = π rad/m；$u = \\omega/|\\mathbf k| = 2\\times10^8$ m/s ⇒ $\\sqrt{\\varepsilon_r} = 1.5$。E 沿 x，與 k 垂直 ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（北科）",
+    "id": "109-grad-ntutem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "四、電容器（共 20 分）\n（一）試求出下圖之平板電容結構之等效電容值。(10 分)（面積 S，上層介質 ε₂ 厚 d₂，下層介質 ε₁ 厚 d₁）\n（二）假設有一電壓 $V_0$ 加在上金屬板，且下金屬板為接地，試求出在兩介質區域之電場強度分別為何？(10 分)",
+    "blanks": [
+      "（一）$C = \\dfrac{S}{d_1/\\varepsilon_1 + d_2/\\varepsilon_2} = \\dfrac{\\varepsilon_1\\varepsilon_2S}{\\varepsilon_2d_1 + \\varepsilon_1d_2}$；（二）方向由上板指向下板：$E_1 = \\dfrac{\\varepsilon_2V_0}{\\varepsilon_2d_1 + \\varepsilon_1d_2}$，$E_2 = \\dfrac{\\varepsilon_1V_0}{\\varepsilon_2d_1 + \\varepsilon_1d_2}$"
+    ],
+    "explanation": "兩層串聯，法向 D 連續：$D = \\varepsilon_1E_1 = \\varepsilon_2E_2$，$V_0 = E_1d_1 + E_2d_2 = D\\left(\\frac{d_1}{\\varepsilon_1} + \\frac{d_2}{\\varepsilon_2}\\right)$。\n等同兩個電容 $\\frac{\\varepsilon_1S}{d_1}$、$\\frac{\\varepsilon_2S}{d_2}$ 串聯；ε 較小的層電場較大。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ntutem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（北科）",
+    "id": "109-grad-ntutem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "五、定義/解釋下列名詞或方法（共 20 分；1～6 題各 2 分、7～8 題各 4 分）\n1. 均勻平面電磁波(UPW) 2. 電磁波的極化(Polarization) 3. 布魯斯特角 Brewster angle (θB) 4. 橫向電磁波 TEM Waves 5. 本質阻抗 Intrinsic Impedance (η) 6. 傳輸線之特徵阻抗 Characteristic Impedance (Z₀) 7. 說明使用四分之一波長傳輸線的匹配方法及其缺點 8. 說明一函數 f(t + z/vp) 為一個朝負 z 方向傳播訊號的函數。其中 t 為時間，vp 為波速。",
+    "blanks": [
+      "1. 等相位面為平面，且在等相位面上場的大小與相位處處相同的電磁波；2. 固定位置觀察電場向量尖端隨時間描出的軌跡（線、圓、橢圓）與旋轉方向；3. 平行極化波斜射到兩介質介面時反射係數為零的入射角，非磁性介質 $\\tan\\theta_B = \\sqrt{\\varepsilon_2/\\varepsilon_1}$；4. 電場與磁場都垂直於傳播方向（沒有縱向分量）的波；5. 介質中平面波電場與磁場振幅之比 $\\eta = \\sqrt{\\mu/\\varepsilon}$（有損時 $\\sqrt{j\\omega\\mu/(\\sigma + j\\omega\\varepsilon)}$），真空約 377 Ω；6. 傳輸線上單一行進波的電壓與電流之比 $Z_0 = \\sqrt{\\dfrac{R + j\\omega L}{G + j\\omega C}}$，無損時 $\\sqrt{L/C}$；7. 在實數負載 $R_L$ 與主線 $Z_0$ 之間串接一段長 λ/4、特性阻抗 $Z_1 = \\sqrt{Z_0R_L}$ 的線，使輸入阻抗 $Z_1^2/R_L = Z_0$；缺點：只能直接匹配純電阻負載（複數負載需先加一段線或電抗轉成實數），只在設計頻率精確匹配（窄頻），所需的 Z₁ 不一定做得出來；8. 對任一時刻 t 的波形，t 增加 Δt 時，同一個值出現在 z 減少 $v_p\\Delta t$ 處（因為 $t + z/v_p$ 不變），所以波形整體以速度 $v_p$ 向 −z 移動"
+    ],
+    "explanation": "8. 令 $\\xi = t + z/v_p$，f 的某一特徵點對應固定 ξ：$dz/dt = -v_p$。相對地 $f(t - z/v_p)$ 往 +z 傳播。這兩種形式是一維波動方程 $\\frac{\\partial^2f}{\\partial z^2} = \\frac{1}{v_p^2}\\frac{\\partial^2f}{\\partial t^2}$ 的通解（d'Alembert 解）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（北科）",
+    "id": "108-grad-ntutem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "一、寫出下列物理量之單位（每小題 2 分、共 20 分）\n1.體電荷密度 2.電通量密度 3.絕對介電係數 4.電場強度 5.極化向量 6.電偶極矩 7.向量磁位 8.面電流密度 9.磁化向量 10.電能密度",
+    "blanks": [
+      "1. C/m³；2. C/m²；3. F/m；4. V/m；5. C/m²；6. C·m；7. Wb/m（= T·m）；8. A/m；9. A/m；10. J/m³"
+    ],
+    "explanation": "2. $\\oint\\mathbf D\\cdot d\\mathbf s = Q$。5. P 與 D 同單位。7. $\\mathbf B = \\nabla\\times\\mathbf A$。9. M 與 H 同單位。10. $w_e = \\frac12\\mathbf D\\cdot\\mathbf E$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（北科）",
+    "id": "108-grad-ntutem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "二、1. 畫出有損傳輸線的集總式元件模型。\n2. 承上，並寫出其各參數之單位及其物理意義為何？（每小題 10 分、共 20 分）",
+    "blanks": [
+      "1. 每一小段 Δz：串聯 R′Δz 與 L′Δz，接著並聯 G′Δz 與 C′Δz（L 型或 T/π 型等效電路，串接成梯形網路）；2. R′（Ω/m）：兩導體每單位長度的串聯電阻，代表導體有限導電率造成的歐姆損耗；L′（H/m）：每單位長度的串聯電感，代表電流產生的磁場儲能；G′（S/m）：每單位長度的並聯電導，代表兩導體間介質的漏電（介質損耗）；C′（F/m）：每單位長度的並聯電容，代表兩導體間電場的儲能"
+    ],
+    "explanation": "由此模型對 Δz → 0 得電報方程 $-\\frac{\\partial v}{\\partial z} = R'i + L'\\frac{\\partial i}{\\partial t}$、$-\\frac{\\partial i}{\\partial z} = G'v + C'\\frac{\\partial v}{\\partial t}$；$\\gamma = \\sqrt{(R' + j\\omega L')(G' + j\\omega C')}$、$Z_0 = \\sqrt{\\frac{R' + j\\omega L'}{G' + j\\omega C'}}$。無損線 R′ = G′ = 0。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（北科）",
+    "id": "108-grad-ntutem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "三、1. 如下圖所示，有電流 I 通過一無窮長之導線，其在左半邊為繞成半圓形（半徑為 a），則在半圓形圓心 O 的之磁通量密度為何？\n2. 試推導 $\\nabla(\\nabla\\cdot\\vec A) - \\nabla^2\\vec A = \\mu_0\\vec J$\n（每小題 10 分、共 20 分）",
+    "blanks": [
+      "1. $B = \\dfrac{\\mu_0I}{4a} + \\dfrac{\\mu_0I}{2\\pi a}$，方向垂直紙面向外；2. 由 $\\nabla\\times\\vec B = \\mu_0\\vec J$（靜磁）與 $\\vec B = \\nabla\\times\\vec A$：$\\nabla\\times\\nabla\\times\\vec A = \\mu_0\\vec J$，再用恆等式 $\\nabla\\times\\nabla\\times\\vec A = \\nabla(\\nabla\\cdot\\vec A) - \\nabla^2\\vec A$ 即得"
+    ],
+    "explanation": "1. 三段：上、下兩條半無限長直線，各自的端點在 O 的正上方／正下方距離 a 處，O 在其延長線的垂足上：每條 $\\frac{\\mu_0I}{4\\pi a}$；半圓弧 $\\frac12\\cdot\\frac{\\mu_0I}{2a}$。電流在上方往左、繞左半圓（逆時針）、下方往右，三者在 O 都產生 +z（出紙面）方向。\n2. 若再取庫倫規範 ∇·A = 0，得 $\\nabla^2\\vec A = -\\mu_0\\vec J$（向量 Poisson 方程）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ntutem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（北科）",
+    "id": "108-grad-ntutem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "四、1. 電場 $\\vec E = (j\\hat a_x + \\hat a_y)e^{jkz}$ 屬於何種極化？（請詳列計算式）\n2. 一均勻平面電磁波 $\\vec E = \\hat a_xE_0\\sin\\left[2\\pi\\left(10^8t + \\dfrac{\\sqrt3}{4}y + \\dfrac14z\\right) - \\dfrac\\pi6\\right]$ 在一介質傳播（ε = εrε₀，μ = μ₀），求 εr 與傳播方向之單位向量 $\\hat a_k$。（每小題 10 分、共 20 分）",
+    "blanks": [
+      "1. 左旋圓極化（往 −z 傳播，IEEE 定義）；2. $\\varepsilon_r = 2.25$，$\\hat a_k = -\\dfrac{\\sqrt3}{2}\\hat a_y - \\dfrac12\\hat a_z$"
+    ],
+    "explanation": "1. $\\vec E(z, t) = \\mathrm{Re}[(j\\hat a_x + \\hat a_y)e^{j(\\omega t + kz)}] = -\\sin(\\omega t + kz)\\hat a_x + \\cos(\\omega t + kz)\\hat a_y$；z = 0 處由 +y 轉向 −x，旋轉軸 +z；傳播方向 −z，與旋轉軸相反 ⇒ 左手。等幅、相差 90° ⇒ 圓。\n2. 相位 $\\omega t + \\mathbf k'\\cdot\\mathbf r$ 形式表示往 $-\\mathbf k'$ 方向傳播；|k| = 2π × ½ = π rad/m，u = ω/|k| = 2×10⁸ m/s ⇒ εr = (3/2)²。（與 109 年第三題同型，只是方向相反。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（北科）",
+    "id": "108-grad-ntutem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "五、1. 以時域反射儀(TDR)量測以下傳輸線裝置，試繪出其 0～200 nsec 之跳躍圖(bounce diagram)及波形圖（waveform）。（第一段線長 4 m、$Z_0$ = 60 Ω、$v_p$ = 2×10⁸ m/s；z = 4 m 處串聯 40 Ω 電阻；第二段線長 6 m、$Z_0$ = 60 Ω、$v_p$ = 2×10⁸ m/s；z = 10 m 端點短路）\n2. 如下圖所示，兩條四分之一波長的傳輸線串接在一起，並接上一個負載 $Z_L$，則圖中之輸入阻抗 $Z_{in}$ 為多少？（靠輸入端一段特性阻抗 2Z₀，靠負載一段 Z₀）\n（每小題 10 分、共 20 分）",
+    "blanks": [
+      "1. 設 TDR 為匹配源（內阻 60 Ω）送入步階 V⁺。第一段單程 20 ns、第二段單程 30 ns；z = 4 m 處往右看 100 Ω，Γ = 0.25，兩方向穿透係數皆 0.75；短路端 Γ = −1。z = 0 量到的波形：0～40 ns 為 V⁺；40～100 ns 為 1.25V⁺；100～160 ns 為 0.6875V⁺；160～220 ns 為 0.828V⁺；之後逐步收斂到直流值 0.8V⁺；2. $Z_{in} = 4Z_L$"
+    ],
+    "explanation": "1. 跳躍圖：t = 0 由 z = 0 出發 V⁺；t = 20 ns 到 z = 4 m：反射 0.25V⁺（t = 40 ns 回到 z = 0），穿透 0.75V⁺ 進入第二段；t = 50 ns 到短路端反射 −0.75V⁺；t = 80 ns 回到 z = 4 m：穿透 0.75 × (−0.75) = −0.5625V⁺（t = 100 ns 到 z = 0），反射 0.25 × (−0.75) = −0.1875V⁺ 回到短路端（t = 110 ns）變 +0.1875V⁺，t = 140 ns 穿透 0.1406V⁺（t = 160 ns 到 z = 0）、反射 0.0469V⁺ 繼續來回（下一個 −0.0352V⁺ 在 t = 220 ns 到 z = 0）。源端匹配，回到 z = 0 的波全被吸收。\n直流檢查：短路線只剩 40 Ω，$V = 2V^+\\cdot\\frac{40}{60 + 40} = 0.8V^+$ ✓。\n2. 四分之一波長轉換 $Z = Z_0'^2/Z$：先 $Z_0^2/Z_L$，再 $(2Z_0)^2\\div\\frac{Z_0^2}{Z_L}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ntutem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（北科）",
+    "id": "107-grad-ntutem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 28,
+    "question": "Note: all numbers must have at least 2 digits of accuracy.\n1. There is a lossy transmission line with a length of 5 cm which is less than half wavelength. The input impedance of this lossy line is 30 − j40 Ω and 30 + j40 Ω measured at 0.75 GHz when the output is terminated in a short circuit and an open circuit, respectively. (28%)\n(a) Find the characteristic impedance ($Z_0$) of the line. (4%)\n(b) Find the attenuation constant (α) of the line. (4%)\n(c) Fine the phase constant (β) of the line. (4%)\n(d) If a 1-Watt input electromagnetic wave passed through this lossy line, how much power (Watt) will be wasted in the line? (4%)\nWhen a resistive output load is connected, the standing wave ratio is 3.\n(e) Determine the reflection coefficient ($\\Gamma_L$) at the load. (4%)\n(f) Determine the resistive output load impedance ($Z_L$). (4%)\n(g) Find the input impedance ($Z_{in}$) if the load impedance is $Z_L$ in (f). (4%)",
+    "blanks": [
+      "(a) $Z_0 = 50\\,\\Omega$；(b) α ≈ 6.93 Np/m（αl = ½ln2）；(c) β = 15π ≈ 47.1 rad/m（βl = 3π/4）；(d) 0.50 W（$e^{-2\\alpha l} = 0.5$）；(e) $\\Gamma_L = +0.5$ 或 −0.5；(f) $Z_L = 150\\,\\Omega$（Γ = 0.5）或 16.7 Ω（Γ = −0.5）；(g) $Z_L$ = 150 Ω 時 $Z_{in} \\approx 44.1 + j23.5\\,\\Omega$；$Z_L$ = 16.7 Ω 時 $Z_{in} \\approx 44.1 - j23.5\\,\\Omega$"
+    ],
+    "explanation": "$Z_{sc} = Z_0\\tanh\\gamma l$、$Z_{oc} = Z_0\\coth\\gamma l$：$Z_0 = \\sqrt{Z_{sc}Z_{oc}} = \\sqrt{900 + 1600}$；$\\tanh\\gamma l = \\sqrt{Z_{sc}/Z_{oc}} = 1\\angle-53.13^\\circ = 0.6 - j0.8$。\n$\\gamma l = \\frac12\\ln\\frac{1 + \\tanh\\gamma l}{1 - \\tanh\\gamma l} = \\frac12\\ln\\frac{1.6 - j0.8}{0.4 + j0.8} = \\frac12\\ln(-j2) = 0.3466 - j\\frac\\pi4$；虛部可加 nπ，要 0 < βl < π（l < λ/2）⇒ βl = 3π/4。（另一個平方根 −(0.6 − j0.8) 給出 α < 0，不合。）\n驗算：$\\tanh(0.3466 + j0.75\\pi) = \\frac{1/3 - j}{1 - j/3} = 0.6 - j0.8$ ✓。λ = 13.3 cm，l = 0.375λ。\n(d) 匹配情形下功率衰減 $e^{-2\\alpha l}$。\n(g) $Z_{in} = Z_0\\frac{Z_L + Z_0\\tanh\\gamma l}{Z_0 + Z_L\\tanh\\gamma l}$；Z_L = 150：$50\\frac{180 - j40}{140 - j120}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（北科）",
+    "id": "107-grad-ntutem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 24,
+    "question": "2. $\\vec A = \\hat a_x + \\hat a_y2 - \\hat a_z3$, $\\vec B = \\hat a_x3 - \\hat a_y4$, $\\vec C = \\hat a_y3 - \\hat a_z4$, and $\\vec D = \\hat a_xyz + \\hat a_yxz + \\hat a_zxy$, find: (24%)\n(a) $(\\vec A\\times\\vec B)\\cdot\\vec C$ (4%)\n(b) $(\\vec A\\times\\vec B)\\times\\vec C$ (4%)\n(c) $\\vec A\\times(\\vec B\\times\\vec C)$ (4%)\n(d) $\\nabla\\cdot\\vec D$ (4%)\n(e) $\\nabla\\times\\vec D$ (4%)\n(f) Is the vector $\\vec D$ a conservative field? (2%) Why? (2%)",
+    "blanks": [
+      "(a) 13；(b) $66\\hat a_x - 48\\hat a_y - 36\\hat a_z$；(c) $54\\hat a_x - 57\\hat a_y - 20\\hat a_z$；(d) 0；(e) 0；(f) 是，∇×D = 0（且 $\\vec D = \\nabla(xyz)$），沿任意閉路徑的線積分為零"
+    ],
+    "explanation": "$\\vec A\\times\\vec B = (2\\cdot0 - (-3)(-4),\\ (-3)(3) - 1\\cdot0,\\ 1\\cdot(-4) - 2\\cdot3) = (-12, -9, -10)$。\n(a) 0 − 27 + 40。(b) $(-12, -9, -10)\\times(0, 3, -4) = (36 + 30,\\ 0 - 48,\\ -36 - 0)$。\n(c) $\\vec B\\times\\vec C = (16, 12, 9)$；或用 $\\vec B(\\vec A\\cdot\\vec C) - \\vec C(\\vec A\\cdot\\vec B) = 18(3, -4, 0) + 5(0, 3, -4)$ 驗算。注意 (b) ≠ (c)，外積沒有結合律。\n(e) $\\left(\\frac{\\partial(xy)}{\\partial y} - \\frac{\\partial(xz)}{\\partial z},\\ \\frac{\\partial(yz)}{\\partial z} - \\frac{\\partial(xy)}{\\partial x},\\ \\frac{\\partial(xz)}{\\partial x} - \\frac{\\partial(yz)}{\\partial y}\\right) = (x - x, y - y, z - z)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（北科）",
+    "id": "107-grad-ntutem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 36,
+    "question": "3. A 2.7-GHz uniform electromagnetic wave is propagating through a lossy medium with the following material parameters: relative permittivity (ε = 16ε₀), conductivity (σ = 3 S/m), and relative permeability (μ = 2μ₀). If the electric field component of this plane wave can be expressed as $\\vec E = \\hat a_x3e^{-\\alpha z}\\cos(\\omega t - \\beta z)$, please find: (36%)\n(a) the dielectric constant in conductor ($\\varepsilon_c$). (4%)\n(b) the intrinsic impedance ($\\eta_c$). (4%)\n(c) the complex propagation constant (γ). (4%)\n(d) the phase constant (β). (4%)\n(e) the attenuation constant (α). (4%)\n(f) the phase constant ($v_p$). (4%)（應為 phase velocity）\n(g) the wavelength (λ). (4%)\n(h) the magnetic field ($\\vec H$). (4%)\n(i) the time average power density ($\\vec P_{av}$). (4%)",
+    "blanks": [
+      "（σ/ωε ≈ 1.25）(a) $\\varepsilon_c = \\varepsilon - j\\dfrac\\sigma\\omega \\approx (16 - j20.0)\\varepsilon_0 \\approx (1.42 - j1.77)\\times10^{-10}$ F/m；(b) $\\eta_c \\approx 105\\angle25.7^\\circ \\approx 94.9 + j45.6\\,\\Omega$；(c) γ ≈ 175 + j365 m⁻¹；(d) β ≈ 365 rad/m；(e) α ≈ 175 Np/m；(f) $v_p = \\omega/\\beta \\approx 4.65\\times10^7$ m/s；(g) λ ≈ 1.72 cm；(h) $\\vec H \\approx \\hat a_y0.0285e^{-175z}\\cos(\\omega t - 365z - 25.7^\\circ)$ A/m；(i) $\\vec P_{av} \\approx \\hat a_z0.0385e^{-350z}$ W/m²"
+    ],
+    "explanation": "ω = 2π × 2.7×10⁹ = 1.70×10¹⁰ rad/s，ωε = 2.40 S/m。\n(b) $\\eta_c = \\sqrt{\\frac{j\\omega\\mu}{\\sigma + j\\omega\\varepsilon}}$；(c) $\\gamma = \\sqrt{j\\omega\\mu(\\sigma + j\\omega\\varepsilon)}$，μ = 2μ₀。\n(h) $\\vec H = \\frac1{\\eta_c}\\hat a_z\\times\\vec E$，$\\hat a_z\\times\\hat a_x = \\hat a_y$，大小 3/|η|，相位落後 θη。\n(i) $\\frac{E_0^2}{2|\\eta_c|}\\cos\\theta_\\eta e^{-2\\alpha z}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（北科）",
+    "id": "107-grad-ntutem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "4. In free space, if q₁ = q₂ = 1.2×10⁻⁹ C and q₃ = q₄ = −2×10⁻⁹ C, find the electric potential at the center of a square with side length 150 cm. The q₁ and q₂ charges are at the two upper corners, respectively. The q₃ and q₄ charges are at the two lower corners, respectively. (12%)",
+    "blanks": [
+      "$V \\approx -13.6$ V"
+    ],
+    "explanation": "四個角到中心距離都是 $\\frac{1.5}{\\sqrt2} = 1.061$ m；電位為純量直接相加：$V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{\\sum q_i}{r} = 9\\times10^9\\times\\frac{(1.2 + 1.2 - 2 - 2)\\times10^{-9}}{1.061}$。\n（電場則不為零，因為電場是向量，需依方向相加。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（北科）",
+    "id": "106-grad-ntutem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. A uniform plane wave represented by $\\mathbf E(x, t) = E_0\\cos(\\omega t + \\beta x)\\hat y + E_0\\sin(\\omega t + \\beta x)\\hat z$ V/m impinges normally on a perfectly conducting plane at x = 0, find:\n(1) the phasor expression of the incident wave, (4%)\n(2) the polarization of the incident wave, (4%)\n(3) the phasor expression of the reflected wave, (4%)\n(4) the time-domain expression of the reflected wave, (4%)\n(5) and the polarization of the reflected wave. (4%)",
+    "blanks": [
+      "(1) $\\tilde{\\mathbf E}_i = E_0(\\hat y - j\\hat z)e^{j\\beta x}$；(2) 左旋圓極化（往 −x 傳播，IEEE 定義）；(3) $\\tilde{\\mathbf E}_r = -E_0(\\hat y - j\\hat z)e^{-j\\beta x}$；(4) $\\mathbf E_r(x, t) = -E_0\\cos(\\omega t - \\beta x)\\hat y - E_0\\sin(\\omega t - \\beta x)\\hat z$；(5) 右旋圓極化（往 +x 傳播）"
+    ],
+    "explanation": "(1) $\\sin\\theta = \\cos(\\theta - 90^\\circ)$，相量 −j。\n(2) x = 0 處 E 由 +ŷ 轉向 +ẑ，旋轉軸 $\\hat y\\times\\hat z = +\\hat x$；傳播方向 −x 與旋轉軸相反 ⇒ 左手。\n(3) 導體面 x = 0 處切向 E 總和為零 ⇒ 反射係數 −1，反射波往 +x。\n(5) 反射波在 x = 0 由 −ŷ 轉向 −ẑ，旋轉軸仍為 +x，此時與傳播方向相同 ⇒ 右手。（完美導體反射使旋向反轉。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（北科）",
+    "id": "106-grad-ntutem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. Given a 20-MHz uniform plane wave with $\\mathbf H = (6\\hat x - j2\\hat y)e^{-jz}$ A/m, assume propagation in a lossless medium characterized by a relative permittivity of εr = 5 and a relative permeability of unknown μr. Find:\n(1) the unknown μr, (5%)\n(2) the intrinsic impedance η of the medium, (5%)\n(3) and the electric field E at the origin at t = 20 ns. (10%)",
+    "blanks": [
+      "(1) $\\mu_r \\approx 1.14$；(2) η ≈ 180 Ω；(3) $\\tilde{\\mathbf E} = 180(-j2\\hat x - 6\\hat y)e^{-jz}$，$\\mathbf E(t) = 360\\sin(\\omega t - z)\\hat x - 1080\\cos(\\omega t - z)\\hat y$；t = 20 ns、原點處 ωt = 0.8π：$\\mathbf E \\approx 211.6\\hat x + 873.7\\hat y$ V/m"
+    ],
+    "explanation": "(1) β = 1 rad/m $= \\frac{\\omega}{c}\\sqrt{\\mu_r\\varepsilon_r}$ ⇒ $\\sqrt{5\\mu_r} = \\frac{3\\times10^8}{2\\pi\\times2\\times10^7} = 2.387$ ⇒ 5μr = 5.70。\n(2) $\\eta = 377\\sqrt{\\mu_r/\\varepsilon_r} = 377\\sqrt{0.228}$。\n(3) 往 +z：$\\mathbf H = \\frac1\\eta\\hat z\\times\\mathbf E$ ⇔ $\\mathbf E = \\eta\\mathbf H\\times\\hat z$；$\\hat x\\times\\hat z = -\\hat y$、$\\hat y\\times\\hat z = \\hat x$。$-j2 = 2\\angle-90^\\circ$，$\\cos(\\theta - 90^\\circ) = \\sin\\theta$。sin 0.8π = 0.588、cos 0.8π = −0.809。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（北科）",
+    "id": "106-grad-ntutem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. A parallel-plate waveguide is to be constructed for operation in the TEM mode only over the frequency range 0 < f < 3 (GHz). The dielectric between plates is to be Teflon (εr = 2.1). Find the maximum allowable plate separation. (20%)",
+    "blanks": [
+      "$d_{max} = \\dfrac{c}{2f\\sqrt{\\varepsilon_r}} = \\dfrac{3\\times10^8}{2\\times3\\times10^9\\times\\sqrt{2.1}} \\approx 3.45$ cm"
+    ],
+    "explanation": "平行板波導除了 TEM（$f_c = 0$）外，最低的高階模為 TE₁、TM₁，$f_{c1} = \\frac{1}{2d\\sqrt{\\mu\\varepsilon}} = \\frac{c}{2d\\sqrt{\\varepsilon_r}}$。要在 3 GHz 以下只有 TEM，需 $f_{c1} \\ge 3$ GHz。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（北科）",
+    "id": "106-grad-ntutem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. A 100-MHz generator with $V_s = 10\\angle0^\\circ$ V and internal resistance 50 Ω is connected to a lossless 50-Ω air transmission line that is 3.6-m-long and terminated in a 25 + j25 Ω load. Find:\n(1) the voltage at the input terminal, (5%)\n(2) the voltage at the load, (5%)\n(3) the voltage standing-wave ratio on the line, (5%)\n(4) and the average power delivered to the load. (5%)",
+    "blanks": [
+      "(1) $V_i \\approx 7.06\\angle-8.4^\\circ$ V；(2) $V_L \\approx 4.47\\angle-45.4^\\circ$ V；(3) VSWR ≈ 2.62；(4) $P_L$ = 0.2 W"
+    ],
+    "explanation": "λ = c/f = 3 m，l = 1.2λ，βl ≡ 0.2 × 360° = 72°（mod 360°）。電源內阻等於 Z₀ ⇒ $V^+ = V_s/2 = 5$ V。\n$\\Gamma_L = \\frac{-25 + j25}{75 + j25} = -0.2 + j0.4 = 0.447\\angle116.6^\\circ$。\n$V_i = V^+(1 + \\Gamma_Le^{-j2\\beta l})$，2βl ≡ 144°：$1 + 0.447\\angle(116.6^\\circ - 144^\\circ)$。\n$V_L = V^+e^{-j\\beta l}(1 + \\Gamma_L) = 5\\angle-72^\\circ\\times0.894\\angle26.6^\\circ$。\n$P_L = \\frac{|V^+|^2}{2Z_0}(1 - |\\Gamma_L|^2) = 0.25\\times0.8$；驗算 $\\frac12\\frac{|V_L|^2}{|Z_L|^2}R_L = \\frac12\\cdot\\frac{20}{1250}\\cdot25$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（北科）",
+    "id": "106-grad-ntutem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. The axis of a long dielectric tube of inner radius $r_i$ and outer radius $r_o$ coincides with the z-axis. A polarization vector $\\mathbf P = P_0(3x\\hat x + 4y\\hat y)$ exists in the dielectric. Find:\n(1) the volume charge density, (5%)\n(2) the outer surface charge density, (5%)\n(3) the inner surface charge density, (5%)\n(4) and the total bound charge. (5%)",
+    "blanks": [
+      "(1) $\\rho_{pv} = -\\nabla\\cdot\\mathbf P = -7P_0$；(2) $\\rho_{ps}(r_o) = P_0r_o(3\\cos^2\\phi + 4\\sin^2\\phi)$；(3) $\\rho_{ps}(r_i) = -P_0r_i(3\\cos^2\\phi + 4\\sin^2\\phi)$；(4) 0（每單位長度：體積 $-7\\pi P_0(r_o^2 - r_i^2)$，外表面 $+7\\pi P_0r_o^2$，內表面 $-7\\pi P_0r_i^2$）"
+    ],
+    "explanation": "(2)(3) $\\rho_{ps} = \\mathbf P\\cdot\\hat n$，$\\hat n$ 為介質表面向外法向：外表面 $+\\hat r$、內表面 $-\\hat r$。$\\mathbf P\\cdot\\hat r = P_0(3x\\cos\\phi + 4y\\sin\\phi)$，x = r cos φ、y = r sin φ。\n(4) $\\int_0^{2\\pi}(3\\cos^2\\phi + 4\\sin^2\\phi)d\\phi = 7\\pi$；外表面每單位長度 $P_0r_o\\cdot7\\pi\\cdot r_o$。介質整體電中性，總束縛電荷必為零。"
   }
 ]
