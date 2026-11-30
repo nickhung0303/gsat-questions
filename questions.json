@@ -346315,5 +346315,118 @@
       "a) True；b) False（應為 $[\\partial i_D/\\partial v_{DS}]^{-1}$）；c) False（一般偏壓下遷移率下降使電流減少）"
     ],
     "explanation": "a) 對：逆偏增大，空乏區變寬，兩側未補償的離子電荷 $Q_J = A\\sqrt{2\\varepsilon qN_{eff}(V_0 + V_R)}$ 增加。\nb) 錯：$\\partial i_D/\\partial v_{GS}$ 是 $g_m$；$r_o = \\left[\\dfrac{\\partial i_D}{\\partial v_{DS}}\\Big|_{v_{GS} = V_{GS}}\\right]^{-1}$。\nc) 錯：溫度上升使遷移率下降（電流變小），$V_t$ 也下降（電流變大）；一般偏壓（較大 $V_{GS}$）下遷移率效應主導，電流隨溫度減少，所以不是「必然增加」。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電子學（中正）",
+    "id": "106-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(a) Use the Miller approximation to calculate the −3 dB frequency of the small-signal voltage gain of a differential stage as shown in Fig. P1, using these parameters: W = 100 µm, $L_{drawn}$ = 2 µm, $L_d$ = 0.2 µm, k' = 60 µA/V², $R_S$ = 10 kΩ, $R_L$ = 5 kΩ, $I_1$ = 1 mA, and $f_T$ = 3 GHz (at $I_D$ = 500 µA). Note that $L_{drawn}$ is the channel length drawn in the layout, and $L_d$ is the lateral diffusion length. (10%)\n(b) Calculate the non-dominant pole magnitude for the circuit in (a). (5%)",
+    "blanks": [
+      "(a) $g_m \\approx 1.94$ mA/V，$C_{gs} \\approx 88.7$ fF、$C_{gd} \\approx 14.0$ fF，米勒輸入電容 ≈ 238 fF，$f_{-3dB} \\approx 66.8$ MHz；(b) 輸出端極點 ≈ 2.06 GHz"
+    ],
+    "explanation": "【差動對半電路＝ CS 放大器】$L_{eff} = 2 - 2(0.2) = 1.6\\,\\mu$m，$k = 60\\times\\dfrac{100}{1.6} = 3.75\\ \\text{mA/V}^2$；每管 0.5 mA：$g_m = \\sqrt{2(3.75)(0.5)} \\approx 1.94$ mA/V。\n電容：$C_{gs} + C_{gd} = \\dfrac{g_m}{2\\pi f_T} \\approx 102.7$ fF。以 $C_{gs} = \\tfrac23WL_{eff}C_{ox} + WL_dC_{ox}$、$C_{gd} = WL_dC_{ox}$：\n$C_{ox}\\cdot W(\\tfrac23L_{eff} + 2L_d) = 146.7\\,\\mu\\text{m}^2\\cdot C_{ox} = 102.7$ fF ⇒ $C_{ox} \\approx 0.70\\ \\text{fF/µm}^2$，$C_{gd} \\approx 14.0$ fF、$C_{gs} \\approx 88.7$ fF。\n(a) 增益 $g_mR_L \\approx 9.68$；$C_{in} = C_{gs} + C_{gd}(1 + 9.68) \\approx 238$ fF；\n$f_{-3dB} = \\dfrac{1}{2\\pi R_SC_{in}} = \\dfrac{1}{2\\pi(10\\,\\text{k})(238\\,\\text{f})} \\approx 66.8$ MHz。\n(b) 輸出節點：$C_{gd}(1 + 1/A) \\approx 15.4$ fF 看到 $R_L$：$f_{P2} = \\dfrac{1}{2\\pi(5\\,\\text{k})(15.4\\,\\text{f})} \\approx 2.06$ GHz（未計 $C_{db}$）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電子學（中正）",
+    "id": "106-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Derive the output impedance $R_{out}$ of the circuit shown in Fig. P2. Assume that all transistors have small-signal output resistance $r_o$ and operate in saturation with transconductance $g_m$.",
+    "blanks": [
+      "$R_{out} = r_{o3} + \\left(\\dfrac{1}{g_{m1}}\\Big\\|r_{o1}\\right)[1 + g_{m3}r_{o3}(1 + g_{m2}r_{o2})] \\approx r_o + g_mr_o^2$"
+    ],
+    "explanation": "【Wilson 型電流鏡】$M_1$ 二極體接法（閘汲相接於節點 X，也是 $M_3$ 的源極），$M_2$ 鏡射 $M_1$、汲極 Y 接 $I_{REF}$ 與 $M_3$ 閘極。\n在輸出加測試電壓 $v$、電流 i（$I_{REF}$ 為理想電流源，交流開路）：\n- 節點 X：$v_x = i\\left(\\dfrac{1}{g_m}\\Big\\|r_o\\right) \\approx \\dfrac{i}{g_m}$；\n- 節點 Y：$M_2$ 電流 $g_mv_x + \\dfrac{v_y}{r_o} = 0 \\Rightarrow v_y = -g_mr_ov_x$；\n- $M_3$：$i = g_m(v_y - v_x) + \\dfrac{v - v_x}{r_o} \\Rightarrow v = r_oi + v_x[1 + g_mr_o(1 + g_mr_o)]$。\n$$R_{out} = r_{o3} + \\left(\\frac{1}{g_{m1}}\\Big\\|r_{o1}\\right)[1 + g_{m3}r_{o3}(1 + g_{m2}r_{o2})] \\approx r_o + g_mr_o^2 \\approx g_mr_o^2.$$\n（$M_2$ 的回授把 $M_3$ 的源極電阻效應放大，輸出電阻與疊接電流鏡同級。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電子學（中正）",
+    "id": "106-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "The amplifier with feedback is shown in Fig. P3.\n(a) What is the feedback topology in this circuit? (3%)\n(b) Find the feedback factor. (4%)\n(c) Find the open-loop gain. (4%)\n(d) Find the closed-loop gain. (4%)\n(e) Find the closed-loop output impedance (5%)",
+    "blanks": [
+      "(a) 串-串（series-series），轉導放大器；(b) $\\beta = \\dfrac{V_f}{I_{out}} = \\dfrac{R_{S1}R_{S3}}{R_{S1} + R_F + R_{S3}}$；(c) $A = \\dfrac{g_{m1}R_{D1}}{1 + g_{m1}R'_1}\\cdot g_{m2}R_{D2}\\cdot\\dfrac{g_{m3}}{1 + g_{m3}R'_3}$，$R'_1 = R_{S1}\\|(R_F + R_{S3})$、$R'_3 = R_{S3}\\|(R_F + R_{S1})$；(d) $A_f = \\dfrac{A}{1 + A\\beta} \\approx \\dfrac{1}{\\beta}$；(e) $R_{of} = R_o(1 + A\\beta)$，$R_o = r_{o3} + R'_3(1 + g_{m3}r_{o3})$（忽略 $r_o$ 時趨近無限大）"
+    ],
+    "explanation": "【三級串-串回授】$M_1$（NMOS 共源，源極 $R_{S1}$）→ $M_2$（PMOS 共源，負載 $R_{D2}$）→ $M_3$（輸出電流 $I_{out}$，源極 $R_{S3}$）；$R_F$ 連接兩個源極。\n(a) 回授網路（$R_{S1}$、$R_F$、$R_{S3}$）感測輸出電流 $I_{out}$（串聯取樣），把電壓 $V_f$ 加在 $M_1$ 源極、與 $V_{in}$ 在閘源迴路串聯（串聯混合）⇒ 串-串。\n(b) $I_{out}$ 流入 $R_{S3}$ 與 $(R_F + R_{S1})$ 分流，$R_{S1}$ 上電壓 $V_f = I_{out}\\dfrac{R_{S3}}{R_{S3} + R_F + R_{S1}}R_{S1}$：\n$\\beta = \\dfrac{R_{S1}R_{S3}}{R_{S1} + R_F + R_{S3}}$。\n(c) 負載效應：$M_1$ 源極看到 $R'_1 = R_{S1}\\|(R_F + R_{S3})$；$M_3$ 源極看到 $R'_3 = R_{S3}\\|(R_F + R_{S1})$。\n$v_{d1} = -\\dfrac{g_{m1}R_{D1}}{1 + g_{m1}R'_1}v_{in}$，$v_{d2} = -g_{m2}R_{D2}v_{d1}$（兩次反相為同相），$I_{out} = \\dfrac{g_{m3}}{1 + g_{m3}R'_3}v_{d2}$：\n$$A = \\frac{I_{out}}{V_{in}} = \\frac{g_{m1}R_{D1}}{1 + g_{m1}R'_1}\\cdot g_{m2}R_{D2}\\cdot\\frac{g_{m3}}{1 + g_{m3}R'_3}.$$\n（忽略 $r_o$；Aβ > 0 為負回授。）\n(d) $A_f = \\dfrac{A}{1 + A\\beta}$，迴路增益大時 $\\approx \\dfrac1\\beta = \\dfrac{R_{S1} + R_F + R_{S3}}{R_{S1}R_{S3}}$。\n(e) 開迴路由 $M_3$ 汲極看入 $R_o = r_{o3} + R'_3(1 + g_{m3}r_{o3})$，串聯取樣使 $R_{of} = R_o(1 + A\\beta)$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-ccuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電子學（中正）",
+    "id": "106-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "In the circuits of Fig. P4(a) and Fig. P4(b), assume that the reverse saturation current is $5\\times 10^{-16}$ A for each diode and the thermal voltage is 25 mV.\n(a) In the circuit of Fig. P4(a), please calculate the current flowing through each diode. (5%)\n(b) In the circuit of Fig. P4(b), please calculate the current flowing through the resistor. (8%)\n(c) In the circuit of Fig. P4(c), please plot the input/output characteristic, assuming a 0.7-V constant-voltage drop model. (5%)",
+    "blanks": [
+      "(a) $I \\approx 0.243\\,\\mu$A；(b) $I_R \\approx 0.462$ mA（兩端電壓約 1.385 V，二極體電流約 0.538 mA）；(c) $V_{IN} < 0.7$ V 時 $V_{OUT} = 0$；$V_{IN} > 0.7$ V 時 $V_{OUT} = \\dfrac{R_2}{R_1 + R_2}(V_{IN} - 0.7)$"
+    ],
+    "explanation": "(a) 兩顆相同串聯分 1 V，各 0.5 V：$I = I_Se^{0.5/0.025} = 5\\times 10^{-16}\\times 4.85\\times 10^8 \\approx 0.243\\,\\mu$A。\n(b) 設兩端電壓 V（每顆 V/2）：$\\dfrac{V}{3\\,\\text{k}} + I_Se^{V/0.05} = 1$ mA，數值解 $V \\approx 1.385$ V ⇒ $I_R \\approx 0.462$ mA、二極體 0.538 mA。\n（驗證：$5\\times 10^{-16}e^{27.7} \\approx 0.54$ mA。）\n(c) $D_1$ 陽極接 $V_{IN}$；$D_2$ 與 $R_1$ 並聯、陰極朝向 $D_1$ 側，正常工作時被逆偏。\n$V_{IN} < 0.7$ V：$D_1$ 截止，$R_2$ 無電流，$V_{OUT} = 0$；\n$V_{IN} > 0.7$ V：$D_1$ 導通，電流經 $R_1$、$R_2$：$V_{OUT} = \\dfrac{R_2}{R_1 + R_2}(V_{IN} - 0.7)$（斜率 $\\frac{R_2}{R_1 + R_2}$ 的直線）。$D_2$ 只有在 $V_{OUT}$ 比 $D_1$ 陰極高 0.7 V 以上時才導通（例如輸入快速下降、需要放掉後級電容電荷時），不影響此靜態轉移特性。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電子學（中正）",
+    "id": "106-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "The circuits in Fig. P5 is fabricated with the following process parameters: $\\mu_nC_{ox}$ = 200 µA/V², $\\mu_pC_{ox}$ = 100 µA/V², $V_{tn} = |V_{tp}|$ = 0.4 V, and λ = 0 V⁻¹.\n(a) Please show that the drain current equals to $\\mu_nC_{ox}\\cdot\\left(\\dfrac WL\\right)\\cdot\\left((V_{GS} - V_{tn})\\cdot V_{DS} - \\dfrac12V_{DS}^2\\right)$ for N-type MOSFET to operate in triode region. (5%)\n(b) In the circuit shown in Fig. P5(a), compute W/L of $Q_1$ such that $Q_1$ can operate at the edge of saturation. Assume that the supply voltage $V_{DD}$ is 1.8 V. (5%)\n(c) To provide a voltage gain of 200 for the MOS cascode circuit of Fig. P5(b) with a bias current of 1 mA, please determine the transistor size of $(W/L)_{Q1} = (W/L)_{Q2}$. Assume that λ = 0.1 V⁻¹ in this case. (10%)",
+    "blanks": [
+      "(a) 通道電荷 $Q(x) = -WC_{ox}[V_{GS} - V(x) - V_{tn}]$，$I_D = -\\mu_nQ(x)\\frac{dV}{dx}$，由 0 積到 L 即得；(b) $W/L \\approx 33.3$；(c) $W/L \\approx 4.7$（以 $(g_mr_o)^2 \\approx 200$ 近似為 5）"
+    ],
+    "explanation": "(a) 在 $V_{GS} > V_{tn}$、$V_{DS} < V_{GS} - V_{tn}$ 時，位置 x 處通道電位 $V(x)$，反轉層單位長度電荷 $|Q(x)| = WC_{ox}[V_{GS} - V(x) - V_{tn}]$。\n漂移電流 $I_D = \\mu_n|Q(x)|\\dfrac{dV}{dx}$（電流沿通道處處相等）。兩邊乘 dx 由 0 積到 L、V 由 0 積到 $V_{DS}$：\n$$I_DL = \\mu_nC_{ox}W\\int_0^{V_{DS}}(V_{GS} - V_{tn} - V)dV \\Rightarrow I_D = \\mu_nC_{ox}\\frac WL\\left[(V_{GS} - V_{tn})V_{DS} - \\tfrac12V_{DS}^2\\right].$$\n(b) $V_{GS} = 1$ V，$V_{OV} = 0.6$ V；飽和邊界 $V_{DS} = 0.6$ V ⇒ $I_D = \\dfrac{1.8 - 0.6}{1\\,\\text{k}} = 1.2$ mA。\n$1.2 = \\tfrac12(0.2)\\frac WL(0.36) \\Rightarrow \\frac WL \\approx 33.3$。\n(c) 理想電流源負載：$|A_v| = g_{m1}r_{o1}(1 + g_{m2}r_{o2}) \\approx (g_mr_o)^2$（忽略基體效應）。$r_o = \\dfrac{1}{0.1\\times 1\\,\\text{m}} = 10\\,\\text{k}\\Omega$。\n$x(1 + x) = 200 \\Rightarrow x = g_mr_o \\approx 13.65$，$g_m \\approx 1.37$ mA/V。\n$g_m = \\sqrt{2(0.2)\\frac WL(1)} \\Rightarrow \\frac WL = \\dfrac{g_m^2}{0.4} \\approx 4.66$（用 $(g_mr_o)^2 = 200$ 近似得 $g_m = 1.414$ mA/V、W/L = 5）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電子學（中正）",
+    "id": "106-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "(a) A CMOS logic gate is required to provide the function of $Y = \\overline{(A + B)\\cdot C + D\\cdot(E\\cdot F + G)}$, please sketch the schematic using MOS transistors. (4%)\n(b) Please provide suitable transistor sizes for the circuit of (a) to have equal rise and fall times. Assume that $\\mu_n = 2\\mu_p$. (4%)\n(c) Please use a CMOS logic inverter to derive the dynamic power dissipation. Assume that the supply voltage, operating frequency, output load capacitance are $V_{DD}$, f, and $C_L$. (4%)",
+    "blanks": [
+      "(a) PDN：[(A∥B) 串 C] ∥ [D 串 ((E 串 F) ∥ G)]；PUN：[(A 串 B) ∥ C] 串 [D ∥ ((E ∥ F) 串 G)]；(b) 以基本反相器 n = 1、p = 2 為單位：NMOS A、B、C = 2，D、E、F = 3，G = 1.5；PMOS A、B、E、F、G = 8，C、D = 4；(c) $P = fC_LV_{DD}^2$"
+    ],
+    "explanation": "(a) 互補 CMOS：PDN 直接實現括號內函數（OR→並聯、AND→串聯）：\nPDN = [(A ∥ B) 串 C] ∥ [D 串 ((E 串 F) ∥ G)]；PUN 取對偶：PUN = [(A 串 B) ∥ C] 串 [D ∥ ((E ∥ F) 串 G)]。共 14 顆電晶體。\n(b) 等上升／下降時間：每條最差路徑等效於基本反相器（$\\mu_n = 2\\mu_p$ ⇒ n = 1、p = 2）。\n- NMOS：A–C 路徑兩顆串聯 ⇒ A、B、C 為 2；D–E–F 三顆串聯 ⇒ D、E、F 為 3；D–G 路徑：$\\frac13 + \\frac1G = 1 \\Rightarrow G = 1.5$。\n- PMOS：最長路徑 A–B–E–G、A–B–F–G 四顆串聯 ⇒ A、B、E、F、G 為 $4p = 8$；路徑 A–B–D：$\\frac18 + \\frac18 + \\frac1D = \\frac12 \\Rightarrow D = 4$；路徑 C–E–G：$C = 4$；路徑 C–D：$\\frac14 + \\frac14 = \\frac12$ ✓。\n(c) 輸出每次由 0 充到 $V_{DD}$，電源送出 $C_LV_{DD}^2$（一半存在電容、一半消耗在 PMOS），放電時電容存的 $\\tfrac12C_LV_{DD}^2$ 消耗在 NMOS；每週期一次充放電：\n$$P_D = fC_LV_{DD}^2.$$"
   }
 ]
