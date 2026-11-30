@@ -343411,5 +343411,860 @@
       "(a) $\\dfrac\\pi4$；(b) $-\\dfrac\\pi4$"
     ],
     "explanation": "(a) $\\displaystyle\\int_{-\\infty}^\\infty\\frac{dx}{(x^2 + 1)^2} = 2\\pi i\\,\\text{Res}_{z=i}$，二階極點：$\\dfrac{d}{dz}\\dfrac{1}{(z + i)^2}\\Big|_i = \\dfrac{-2}{(2i)^3} = \\dfrac{1}{4i}$ ⇒ 全實軸 $= \\dfrac\\pi2$，半軸 $= \\dfrac\\pi4$。\n(b) 取 $g(z) = \\dfrac{\\text{Log}\\,z}{(z^2 + 1)^2}$（$-\\tfrac\\pi2 < \\arg z < \\tfrac{3\\pi}{2}$），上半平面挖掉原點的半圓圍線：\n負實軸 $\\text{Log}(-x) = \\ln x + i\\pi$，得 $2I + i\\pi\\cdot\\tfrac\\pi4 = 2\\pi i\\,\\text{Res}_{z=i}g$。\n$\\text{Res}_{z=i} = \\dfrac{d}{dz}\\dfrac{\\text{Log}\\,z}{(z + i)^2}\\Big|_i = \\dfrac{1/i}{(2i)^2} - \\dfrac{2\\,\\text{Log}\\,i}{(2i)^3} = \\dfrac{i}{4} + \\dfrac{\\pi}{8}$（$\\text{Log}\\,i = i\\pi/2$）。\n$2\\pi i\\left(\\dfrac{i}{4} + \\dfrac\\pi8\\right) = -\\dfrac\\pi2 + \\dfrac{i\\pi^2}{4}$，比較實部：$2I = -\\dfrac\\pi2 \\Rightarrow I = -\\dfrac\\pi4$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-01",
+    "type": "single",
+    "points": 2,
+    "question": "（是非題，答對 2 分，答錯扣 3 分）微分方程式 $\\ddot y(t) + 3t^2\\dot y(t) + |t|y(t) = 0$ 為非線性方程式。",
+    "options": [
+      "是",
+      "否"
+    ],
+    "answerIndex": 1,
+    "explanation": "y 及其導數都是一次，係數只與 t 有關：線性（時變）方程式。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-02",
+    "type": "single",
+    "points": 2,
+    "question": "（是非題，答對 2 分，答錯扣 3 分）微分方程式 $\\ddot x(t) + (1 + x(t)^2)\\dot x(t) + (1 - x(t)^2)x(t) = 0$ 有三個平衡點。",
+    "options": [
+      "是",
+      "否"
+    ],
+    "answerIndex": 0,
+    "explanation": "平衡點 $(1 - x^2)x = 0$：$x = 0, \\pm 1$，三個。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-03",
+    "type": "single",
+    "points": 2,
+    "question": "（是非題，答對 2 分，答錯扣 3 分）微分方程式 $\\ddot y(t) + 3\\dot y(t) - y(t) = 0$ 的解，不管初值為何，都會收斂到 0。",
+    "options": [
+      "是",
+      "否"
+    ],
+    "answerIndex": 1,
+    "explanation": "特徵根 $\\dfrac{-3 \\pm \\sqrt{13}}{2}$，其中一根為正，一般初值會發散。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-04",
+    "type": "single",
+    "points": 2,
+    "question": "（是非題，答對 2 分，答錯扣 3 分）拉普拉斯轉換（Laplace transform）為線性轉換。",
+    "options": [
+      "是",
+      "否"
+    ],
+    "answerIndex": 0,
+    "explanation": "$\\mathcal L(af + bg) = a\\mathcal L f + b\\mathcal L g$。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-05",
+    "type": "single",
+    "points": 2,
+    "question": "（是非題，答對 2 分，答錯扣 3 分）令函數 y(t) 的拉普拉斯轉換為 Y(s)。則函數 $\\ddot y(t)$ 的拉普拉斯轉換為 $s^2Y(s)$。",
+    "options": [
+      "是",
+      "否"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\mathcal L(\\ddot y) = s^2Y - sy(0) - \\dot y(0)$，只有初值皆為 0 時才等於 $s^2Y$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-06",
+    "type": "single",
+    "points": 2,
+    "question": "（是非題，答對 2 分，答錯扣 3 分）函數 $f(t) = e^{-t}\\sin t$, $t \\in [0, \\infty)$ 的傅立葉轉換（Fourier transform）為 $\\frac{1}{(1 - \\omega^2)(1 + j\\omega)}$。",
+    "options": [
+      "是",
+      "否"
+    ],
+    "answerIndex": 1,
+    "explanation": "$F = \\dfrac{1}{(1 + j\\omega)^2 + 1} = \\dfrac{1}{2 - \\omega^2 + 2j\\omega}$，與題目所給不同。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-07",
+    "type": "single",
+    "points": 2,
+    "question": "（是非題，答對 2 分，答錯扣 3 分）複函數 $f(z) = (z + 1)/z$ 在原點之外的所有複平面上皆為解析（analytic）。",
+    "options": [
+      "是",
+      "否"
+    ],
+    "answerIndex": 0,
+    "explanation": "$f = 1 + \\dfrac1z$，只有 $z = 0$ 為奇點。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-08",
+    "type": "single",
+    "points": 2,
+    "question": "（是非題，答對 2 分，答錯扣 3 分）複函數 $f(z) = \\sin z$ 之絕對值會隨著 z 的虛部增大而發散。",
+    "options": [
+      "是",
+      "否"
+    ],
+    "answerIndex": 0,
+    "explanation": "$|\\sin z|^2 = \\sin^2x + \\sinh^2y$，$|y| \\to \\infty$ 時發散。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-09",
+    "type": "single",
+    "points": 2,
+    "question": "（是非題，答對 2 分，答錯扣 3 分）定義 Del 操作子為 $\\nabla := \\frac{\\partial}{\\partial x}\\mathbf i + \\frac{\\partial}{\\partial y}\\mathbf j + \\frac{\\partial}{\\partial z}\\mathbf k$。若 φ 為具有連續一二偏階導函數的連續純量場函數，則 $\\nabla\\times(\\nabla\\varphi) \\ne 0$，除非 φ 是常數函數或線性函數。",
+    "options": [
+      "是",
+      "否"
+    ],
+    "answerIndex": 1,
+    "explanation": "梯度的旋度恆為 0（混合偏導可交換），對所有這樣的 φ 都成立。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-10",
+    "type": "single",
+    "points": 2,
+    "question": "（是非題，答對 2 分，答錯扣 3 分）承上題，$\\nabla\\varphi$ 在 φ 之定義域上的任何封閉路徑積分皆為 0。",
+    "options": [
+      "是",
+      "否"
+    ],
+    "answerIndex": 0,
+    "explanation": "$\\oint\\nabla\\varphi\\cdot d\\mathbf r = \\varphi(\\text{終點}) - \\varphi(\\text{起點}) = 0$（φ 為單值函數）。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-11",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題 4 分）考慮微分方程式 $\\ddot z(t) + b\\dot z(t) + \\sin(z(t)) = u(t)$。\n假設 $u(t) \\equiv 0$, ∀t。下列哪一組初值 $(\\dot z(0), z(0))$ 所對應的解不是 $z(t) \\equiv 0$, ∀t。",
+    "options": [
+      "(0, 0)",
+      "(π, 0)",
+      "(0, π)",
+      "(0, −π)"
+    ],
+    "answerIndex": 1,
+    "explanation": "$(0, k\\pi)$ 為平衡點：初值 (0, 0) 得 $z \\equiv 0$；(0, ±π) 得 $z \\equiv \\pm\\pi$（常數，但不是 0）；$(\\pi, 0)$ 有初速，解會移動，不是常數解。\n依字面 (B)(C)(D) 的解都不是 $z \\equiv 0$；出題本意應為「不是平衡（常數）解」的 (B)。故選 (B)",
+    "acceptedAnswerIndices": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-12",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題 4 分）考慮微分方程式 $\\ddot z(t) + b\\dot z(t) + \\sin(z(t)) = u(t)$。\n假設 $u(t) \\equiv 0$, ∀t。將前述方程式就 $(\\dot z(0), z(0)) = (0, 0)$ 線性化後之線性方程式，滿足以下哪個敘述?",
+    "options": [
+      "若 b = 0，則任何初值對應的解會收斂到 0。",
+      "若 b = 0，則有些初值對應的解會發散。",
+      "若 b = 1，則任何初值對應的解會收斂到 0。",
+      "若 b = −1，則有些初值對應的解皆會收斂到 0。"
+    ],
+    "answerIndex": 2,
+    "explanation": "線性化 $\\ddot z + b\\dot z + z = 0$。b = 0：等幅振盪，不收斂也不發散。b = 1：特徵根實部 $-\\tfrac12$，全部收斂。b = −1：兩根實部皆為正，非零初值都發散。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-13",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題 4 分）考慮微分方程式 $\\ddot z(t) + b\\dot z(t) + \\sin(z(t)) = u(t)$。\n假設 $u(t) \\equiv 0$, ∀t。將前述方程式就 $(\\dot z(0), z(0)) = (0, \\pi)$ 線性化後之線性方程式，滿足以下哪個敘述?",
+    "options": [
+      "若 b = 0，則有些初值對應的解會收斂到 0。",
+      "若 b = 0，則任何初值對應的解皆會收斂到 0。",
+      "若 b = 1，則任何初值對應的解皆會收斂到 0。",
+      "若 b = 1，則任何初值對應的解皆會發散。"
+    ],
+    "answerIndex": 0,
+    "explanation": "令 $\\delta = z - \\pi$：$\\ddot\\delta + b\\dot\\delta - \\delta = 0$，特徵根一正一負（鞍點）。落在穩定特徵方向上的初值收斂，其餘發散，不論 b = 0 或 1。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-14",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題 4 分）考慮將前述方程式就 $(\\dot z(0), z(0)) = (0, 0)$ 線性化後之線性方程式。假設 b = 0，且該方程式之輸入項（forcing term）為單位步階函數。下列敘述何者為正確?",
+    "options": [
+      "該線性方程式的解會收斂到 1。",
+      "如該線性方程式的初值為 (1, 0)，則方程式的解為 sin t。",
+      "該線性方程式的解會發散",
+      "該線性方程式的解會不斷震盪。"
+    ],
+    "answerIndex": 3,
+    "explanation": "$\\ddot z + z = 1$：$z = 1 + A\\cos t + B\\sin t$，永遠振盪、有界。初值 $(\\dot z, z) = (1, 0)$ 時 $z = 1 - \\cos t + \\sin t$，不是 $\\sin t$。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-15",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題 4 分）考慮將前述方程式就 $(\\dot z(0), z(0)) = (0, 0)$ 線性化後之線性方程式。假設 b = 2，且該方程式之輸入項（forcing term）為 sin t。下列敘述何者為正確?",
+    "options": [
+      "該線性方程式的解會收斂到 $-\\frac12\\cos t$。",
+      "該線性方程式的解會收斂到 sin t。",
+      "如該線性方程式的初值為 (0, 0)，則方程式的解為 sin t。",
+      "如該線性方程式的初值為 (0, 1)，則方程式的解為 cos t。"
+    ],
+    "answerIndex": 0,
+    "explanation": "$\\ddot z + 2\\dot z + z = \\sin t$，$H(j) = \\dfrac{1}{-1 + 2j + 1} = \\dfrac{1}{2j}$ ⇒ 穩態 $\\tfrac12\\sin(t - 90°) = -\\tfrac12\\cos t$，暫態衰減，任何初值都收斂到它。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-16",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分，每錯一個選項扣 2 分）令 $\\mathbf F(x, y, z) = (y + ay^2z)\\mathbf i + (bx - z + 2xyz)\\mathbf j + (cy + xy^2)\\mathbf k$。下敘述何者正確?",
+    "options": [
+      "有超過一組的 (a, b, c) 值能讓 F 成為一個保守的向量場。",
+      "只有一組 (a, b, c) 值能讓 F 成為一個保守的向量場。",
+      "(a, b, c) = (−1, 0, 1) 會讓 F 成為一個保守的向量場。",
+      "(a, b, c) = (0, 1, −1) 會讓 F 成為一個保守的向量場。",
+      "(a, b, c) = (1, 1, −1) 會讓 F 成為一個保守的向量場。"
+    ],
+    "answerIndices": [
+      1,
+      4
+    ],
+    "explanation": "旋度為零：$\\partial_yP = 1 + 2ayz = \\partial_xQ = b + 2yz$ ⇒ $a = b = 1$；$\\partial_zP = ay^2 = \\partial_xR = y^2$ ⇒ $a = 1$；$\\partial_zQ = -1 + 2xy = \\partial_yR = c + 2xy$ ⇒ $c = -1$。\n唯一解 $(1, 1, -1)$。故選 (B)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-17",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分，每錯一個選項扣 2 分）令 $A = \\begin{bmatrix}-1&1&0\\\\0&-1&0\\\\0&0&1\\end{bmatrix}$。下列關於 $e^{At}$ 之敘述何者正確?",
+    "options": [
+      "該矩陣是一個 3 × 3 的方陣。",
+      "該矩陣在 t ≥ 0 時，永為一個可逆矩陣。",
+      "該矩陣 (3, 2) 位置那一項為 $e^t$。",
+      "該矩陣 (1, 2) 位置那一項為 $te^{-t}$。",
+      "當 t → ∞ 時，該矩陣收斂為 0 矩陣。"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "$e^{At} = \\begin{bmatrix}e^{-t} & te^{-t} & 0\\\\0 & e^{-t} & 0\\\\0 & 0 & e^t\\end{bmatrix}$（左上 2×2 為 Jordan 塊）。\n永遠可逆（$\\det = e^{\\text{tr}A\\,t} = e^{-t} \\ne 0$）；(3, 2) 項為 0；$e^t$ 發散，不收斂到 0。故選 (A)(B)(D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-18",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分，每錯一個選項扣 2 分）Consider the linear equation $A\\mathbf x = \\mathbf b$, where $A = [\\mathbf a_1, \\mathbf a_2, \\mathbf a_3, \\mathbf a_4] \\in \\mathbb R^{3\\times 4}$ and $\\mathbf a_1, \\mathbf a_2, \\mathbf a_3, \\mathbf a_4$ are column vectors of A. Suppose $\\mathbf a_1 + \\mathbf a_2 + \\mathbf a_3 + \\mathbf a_4 = \\mathbf b$. Which of the following statements are true?",
+    "options": [
+      "The linear equation has exactly one solution.",
+      "The linear equation has infinitely many solutions.",
+      "No conclusion can be drawn about the number of solutions to the linear equation.",
+      "The vectors $\\mathbf a_1, \\mathbf a_2, \\mathbf a_3, \\mathbf a_4$ are linearly dependent.",
+      "$\\text{rank}([A, \\mathbf b]) = \\text{rank}(A)$"
+    ],
+    "answerIndices": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "$\\mathbf x = (1, 1, 1, 1)$ 是一個解；$\\mathbb R^3$ 中 4 個向量必相依，零空間非平凡 ⇒ 無限多解；有解 ⇔ $\\text{rank}[A, \\mathbf b] = \\text{rank}A$。故選 (B)(D)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-19",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分，每錯一個選項扣 2 分）Consider the linear equation $A\\mathbf x = \\mathbf b$ with $A \\in \\mathbb R^{m\\times n}$. Which of the following statements are true?",
+    "options": [
+      "If rank(A) = m, then there exists at least one solution.",
+      "If rank(A) = n, then there exists exactly one solution.",
+      "If rank(A) = n, then the column vectors of A are linearly independent.",
+      "If n > m, then there exists at least one solution.",
+      "If m > n, then there exists at most one solution."
+    ],
+    "answerIndices": [
+      0,
+      2
+    ],
+    "explanation": "(A) 列滿秩 ⇒ $R(A) = \\mathbb R^m$，必有解。(B) 行滿秩只保證至多一解，b 不在值域時無解。(C) 對。(D) 秩可能小於 m，可能無解。(E) 秩不足時可能無限多解。故選 (A)(C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-20",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分，每錯一個選項扣 2 分）Consider the linear mapping $L: V \\to W$. Let $\\mathbf 0_V$ and $\\mathbf 0_W$ be the zero vectors in V and W, respectively. Which of the following statements are true?",
+    "options": [
+      "The condition $L(\\mathbf v_1) = L(\\mathbf v_2)$ implies $\\mathbf v_1 = \\mathbf v_2$.",
+      "For any $\\mathbf w \\in W$, there exists $\\mathbf v \\in V$ such that $L(\\mathbf v) = \\mathbf w$.",
+      "If L is one-to-one, then $L(\\mathbf v) = \\mathbf 0_W$ implies $\\mathbf v = \\mathbf 0_V$.",
+      "If $\\mathbf v_1, \\mathbf v_2, \\cdots, \\mathbf v_k$ are linearly independent, $L(\\mathbf v_1), L(\\mathbf v_2), \\cdots, L(\\mathbf v_k)$ are also linearly independent.",
+      "The condition $c_1\\mathbf v_1 + c_2\\mathbf v_2 + \\cdots + c_k\\mathbf v_k = \\mathbf 0_V$ implies $c_1L(\\mathbf v_1) + c_2L(\\mathbf v_2) + \\cdots + c_kL(\\mathbf v_k) = \\mathbf 0_W$."
+    ],
+    "answerIndices": [
+      2,
+      4
+    ],
+    "explanation": "(A) 需一對一；(B) 需映成；(C) 一對一 ⇒ 核只有零向量，對；(D) 一般不成立（例如零映射）；(E) 由線性 $L(\\sum c_i\\mathbf v_i) = \\sum c_iL(\\mathbf v_i)$ 且 $L(\\mathbf 0) = \\mathbf 0$，對。故選 (C)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-21",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "（複選題）Given vectors x, y, z in $\\mathbb R^n$ and matrices A, B, C in $\\mathbb R^{n\\times n}$. Which of the following statements are true?\n(A) If $\\mathbf x^T\\mathbf y = 0$ and $\\mathbf y^T\\mathbf z = 0$, then $\\mathbf x^T\\mathbf z = 0$.\n(B) $\\text{rank}(\\mathbf x^T\\mathbf y) = \\text{rank}(\\mathbf x\\mathbf y^T) = 1$\n(C) $(A + B)(A - B) = A^2 - B^2$\n(D) If AC = BC and C is not the zero matrix, then A = B.\n(E) If AB equals the zero matrix, then BA also equals the zero matrix.",
+    "blanks": [
+      "沒有正確的選項（五個敘述皆不恆成立）"
+    ],
+    "explanation": "(A) 例：$\\mathbf x = \\mathbf z = \\mathbf e_1$、$\\mathbf y = \\mathbf e_2$，$\\mathbf x^T\\mathbf z = 1$。\n(B) 若 $\\mathbf x^T\\mathbf y = 0$（或 x、y 有一為零），左邊秩為 0；不恆等於 1。\n(C) $(A + B)(A - B) = A^2 - AB + BA - B^2$，矩陣一般不可交換。\n(D) C 不可逆時不能消去，例：$C = \\begin{bmatrix}1&0\\\\0&0\\end{bmatrix}$。\n(E) 例：$A = \\begin{bmatrix}0&1\\\\0&0\\end{bmatrix}$、$B = \\begin{bmatrix}1&0\\\\0&0\\end{bmatrix}$，$AB = 0$ 但 $BA = A \\ne 0$。\n所以本題不應選任何選項。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-22",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分，每錯一個選項扣 2 分）Let $A \\in \\mathbb R^{m\\times n}$, R(A) denote the column space of A, N(A) denote the null space of A, and dim(S) denote the dimension of a subspace S. Which of the following statements are true?",
+    "options": [
+      "For any $\\mathbf x \\in \\mathbb R^n$, there exists $\\mathbf u \\in R(A^T)$ and $\\mathbf v \\in N(A)$ such that $\\mathbf x = \\mathbf u + \\mathbf v$.",
+      "Suppose $\\mathbf u \\in R(A)$ and $\\mathbf v \\in N(A^T)$. Then $\\mathbf u^T\\mathbf v = 0$.",
+      "$\\dim(R(A)) + \\dim(N(A^T)) = n$",
+      "For any $\\mathbf y \\in R(A)$, there exists $\\mathbf x \\in \\mathbb R^m$ such that $\\mathbf y = AA^T\\mathbf x$.",
+      "If $\\mathbf y \\in N(A^T) \\cap R(A)$, then y is the zero vector in $\\mathbb R^m$."
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation": "(A) $\\mathbb R^n = R(A^T) \\oplus N(A)$。(B) $N(A^T) = R(A)^\\perp$。(C) 應為 $= m$。(D) $R(AA^T) = R(A)$。(E) 互為正交補，交集只有零向量。故選 (A)(B)(D)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-23",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分，每錯一個選項扣 2 分）Let $A \\in \\mathbb R^{n\\times n}$ and $\\mathbf x \\in \\mathbb R^n$. Which of the following statements are true?",
+    "options": [
+      "If A is singular, then 0 is an eigenvalue of A.",
+      "A and $A^T$ share the same eigenvalues and eigenvectors.",
+      "If A is diagonalizable, then A has n distinct eigenvalues.",
+      "Suppose that A is nonsingular. The condition $A\\mathbf x = \\lambda\\mathbf x$ implies $A^{-1}\\mathbf x = \\lambda^{-1}\\mathbf x$.",
+      "Suppose that all the eigenvalues of A are real and positive. Then we have det(A) > 0."
+    ],
+    "answerIndices": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "(A) 奇異 ⇔ $\\det(A - 0I) = 0$。(B) 特徵值相同，特徵向量一般不同。(C) 例：單位矩陣可對角化但特徵值重複。(D) A 可逆 ⇒ λ ≠ 0，兩邊左乘 $A^{-1}$ 除以 λ。(E) 行列式為特徵值乘積。故選 (A)(D)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-24",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（需寫出計算過程；z = x + jy）\n(a) (5%) Let Γ be the circle $\\left|z - \\frac{1}{\\sqrt2}\\right| = \\frac{2}{\\sqrt2}$, oriented positively. Evaluate the integral\n$$\\oint_\\Gamma\\frac{1}{z^4 + 1}dz$$\n(b) (5%) Evaluate the integral\n$$\\int_{-\\infty}^\\infty\\frac{1}{x^4 + 1}dx$$",
+    "blanks": [
+      "(a) $-\\dfrac{\\sqrt2}{2}\\pi j$；(b) $\\dfrac{\\pi}{\\sqrt2}$"
+    ],
+    "explanation": "極點 $z_k = e^{j(2k+1)\\pi/4}$，留數 $\\dfrac{1}{4z_k^3} = -\\dfrac{z_k}{4}$（因 $z_k^4 = -1$）。\n(a) 圓心 $\\tfrac{1}{\\sqrt2}$、半徑 $\\sqrt2$：$e^{\\pm j\\pi/4} = \\tfrac{1 \\pm j}{\\sqrt2}$ 距圓心 $\\tfrac{1}{\\sqrt2}$，在內；$e^{\\pm j3\\pi/4}$ 距圓心 $\\sqrt{5/2} > \\sqrt2$，在外。\n$\\oint = 2\\pi j\\left(-\\dfrac{e^{j\\pi/4} + e^{-j\\pi/4}}{4}\\right) = 2\\pi j\\left(-\\dfrac{\\sqrt2}{4}\\right) = -\\dfrac{\\sqrt2}{2}\\pi j$。\n(b) 上半平面極點 $e^{j\\pi/4}$、$e^{j3\\pi/4}$：$2\\pi j\\cdot\\left(-\\dfrac{e^{j\\pi/4} + e^{j3\\pi/4}}{4}\\right) = 2\\pi j\\cdot\\left(-\\dfrac{j\\sqrt2}{4}\\right) = \\dfrac{\\pi}{\\sqrt2}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（中山）",
+    "id": "109-grad-nsysumath-25",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（需寫出計算過程）\n(a) (5%) Define\n$$f(z) = \\frac{z}{z^4 + 6z^2 + 1}$$\nLet $z_k$ be a pole of f(z). If $z_k$ is inside the unit circle |z| = 1, compute the residue of f(z) at $z_k$.\n(b) (5%) Evaluate the integral\n$$\\int_0^{2\\pi}\\frac{1}{1 + \\cos^2\\theta}d\\theta$$",
+    "blanks": [
+      "(a) 單位圓內的極點 $z = \\pm j(\\sqrt2 - 1)$，留數皆為 $\\dfrac{\\sqrt2}{16}$；(b) $\\sqrt2\\pi$"
+    ],
+    "explanation": "(a) $z^4 + 6z^2 + 1 = 0$，令 $w = z^2$：$w = -3 \\pm 2\\sqrt2$；$|w| < 1$ 的是 $-3 + 2\\sqrt2$，$z = \\pm j(\\sqrt2 - 1)$。\n單極點留數 $\\dfrac{z}{4z^3 + 12z} = \\dfrac{1}{4z^2 + 12} = \\dfrac{1}{4(-3 + 2\\sqrt2) + 12} = \\dfrac{1}{8\\sqrt2} = \\dfrac{\\sqrt2}{16}$（兩個都一樣）。\n(b) $z = e^{j\\theta}$，$\\cos\\theta = \\tfrac12(z + z^{-1})$：$1 + \\cos^2\\theta = \\dfrac{z^4 + 6z^2 + 1}{4z^2}$，$d\\theta = \\dfrac{dz}{jz}$：\n$$\\int_0^{2\\pi}\\frac{d\\theta}{1 + \\cos^2\\theta} = \\oint_{|z|=1}\\frac{4z}{j(z^4 + 6z^2 + 1)}dz = \\frac4j\\cdot 2\\pi j\\cdot 2\\cdot\\frac{\\sqrt2}{16} = \\sqrt2\\pi.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-01",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分；錯 1 個選項得 3 分，錯 2 個得 1 分）Let x and y be nonzero vectors in $\\mathbb R^n$, n ≥ 2. Suppose x and y are not orthogonal, i.e. $\\mathbf x^T\\mathbf y \\ne 0$. Let $A = \\mathbf x\\mathbf y^T$. Which of the following statements are true?",
+    "options": [
+      "0 is an eigenvalue of A.",
+      "$\\mathbf x^T\\mathbf y$ is an eigenvalue of A.",
+      "x is an eigenvector of A.",
+      "The number of linearly independent eigenvectors associated with eigenvalue 0 is n − 1.",
+      "A is diagonalizable."
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "秩 1 ⇒ 0 為特徵值且 $\\dim N(A) = n - 1$（與 y 正交的向量）。$A\\mathbf x = \\mathbf x(\\mathbf y^T\\mathbf x)$ ⇒ x 為特徵向量，特徵值 $\\mathbf x^T\\mathbf y \\ne 0$。\nx 不在 $\\mathbf y^\\perp$ 中，與零空間的 n − 1 個向量合起來有 n 個獨立特徵向量，可對角化。故選 (A)(B)(C)(D)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-02",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分；錯 1 個選項得 3 分，錯 2 個得 1 分）Let A and B be square matrices and α be a real number. Which of the following statements are true?",
+    "options": [
+      "$\\det(A^2) = \\det(A^TA)$",
+      "$\\det(B^TA) = \\det(A^TB^T)$",
+      "$\\det(\\alpha A) = \\alpha\\cdot\\det(A)$",
+      "$\\det(A + B) = \\det(A) + \\det(B)$",
+      "Swapping two rows of A will not change its determinant."
+    ],
+    "answerIndices": [
+      0,
+      1
+    ],
+    "explanation": "(A) 兩者都等於 $\\det(A)^2$。(B) 兩者都等於 $\\det A\\det B$。(C) 應為 $\\alpha^n\\det A$。(D) 一般不成立。(E) 交換兩列變號。故選 (A)(B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-03",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分；錯 1 個選項得 3 分，錯 2 個得 1 分）Consider the linear function $L: \\mathbb R^3 \\to \\mathbb R^3$. Suppose $L(\\mathbf x_i) = \\mathbf y_i$ for i = 1, 2, 3, where\n$\\mathbf x_1 = [1, 0, -1]^T$, $\\mathbf x_2 = [1, 2, 0]^T$, $\\mathbf x_3 = [2, -1, 1]^T$, $\\mathbf x_4 = [3, 3, 2]^T$, $\\mathbf y_1 = [1, 1, 0]^T$, $\\mathbf y_2 = [0, 1, -1]^T$, $\\mathbf y_3 = [1, 0, -1]^T$.\nSuppose $L(\\mathbf x_4) = [c_1, c_2, c_3]^T$. Which of the following statements are true?",
+    "options": [
+      "$c_1 = 1$",
+      "$c_1 = 2$",
+      "$c_2 = 2$",
+      "$c_2 = 3$",
+      "$c_3 = -3$"
+    ],
+    "answerIndices": [
+      4
+    ],
+    "explanation": "$\\mathbf x_4 = -\\mathbf x_1 + 2\\mathbf x_2 + \\mathbf x_3$（驗證：$(-1 + 2 + 2, 0 + 4 - 1, 1 + 0 + 1) = (3, 3, 2)$）。\n$L(\\mathbf x_4) = -\\mathbf y_1 + 2\\mathbf y_2 + \\mathbf y_3 = (0, 1, -3)$：$c_1 = 0$、$c_2 = 1$、$c_3 = -3$。故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-04",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分；錯 1 個選項得 3 分，錯 2 個得 1 分）Let $A \\in \\mathbb R^{m\\times n}$, R(A) denote the column space of A, and N(A) denote the null space of A. Which of the following statements are true?",
+    "options": [
+      "There exists a nonzero vector $\\mathbf y \\in \\mathbb R^m$ such that $A^T\\mathbf y = \\mathbf 0$ and $\\mathbf y = A\\mathbf x$ for some $\\mathbf x \\in \\mathbb R^n$.",
+      "For every $\\mathbf y \\in R(A)$, we can always find some $\\mathbf x \\in R(A^T)$ such that $\\mathbf y = A\\mathbf x$.",
+      "Let p be the orthogonal projection of $\\mathbf y \\in \\mathbb R^m$ onto R(A). Then, $\\mathbf y - \\mathbf p \\in N(A^T)$.",
+      "Let y be a vector in $\\mathbb R^m$. If $\\mathbf y \\notin R(A)$, then $\\mathbf y \\in N(A^T)$.",
+      "The intersection of R(A) and $N(A^T)$ is the empty set."
+    ],
+    "answerIndices": [
+      1,
+      2
+    ],
+    "explanation": "(A) $N(A^T) \\cap R(A) = \\{\\mathbf 0\\}$，不存在非零的 y。(B) 任何解減去零空間成分後落在 $R(A^T)$，對。(C) 殘差與 R(A) 正交，對。(D) 不在 R(A) 不代表與它正交。(E) 交集是 {0}，不是空集合。故選 (B)(C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-05",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分；錯 1 個選項得 3 分，錯 2 個得 1 分）Let $E = \\{\\mathbf v_1, \\mathbf v_2, \\mathbf v_3\\}$ be a basis for a three-dimensional subspace S of an inner product space V. Define $\\|\\mathbf v\\| = \\sqrt{\\langle\\mathbf v, \\mathbf v\\rangle}$. Suppose E is an orthogonal set with $\\|\\mathbf v_1\\| = \\sqrt2$, $\\|\\mathbf v_2\\| = \\sqrt3$, $\\|\\mathbf v_3\\| = 1$. Let $\\mathbf x = 5\\mathbf v_1 + 1\\mathbf v_2 - 3\\mathbf v_3$ and $\\mathbf y = 1\\mathbf v_1 - 3\\mathbf v_2 - 2\\mathbf v_3$. Let p be the orthogonal projection of x onto y, and suppose p = αy, where α is a scalar. Which of the following statements are true?",
+    "options": [
+      "$\\langle\\mathbf x, \\mathbf y\\rangle = 7$",
+      "$\\langle\\mathbf x, \\mathbf y\\rangle = 8$",
+      "α = 7/33",
+      "α = 8/14",
+      "$\\|\\mathbf x\\| = 62$"
+    ],
+    "answerIndices": [
+      0,
+      2
+    ],
+    "explanation": "$\\langle\\mathbf x, \\mathbf y\\rangle = 5(1)(2) + 1(-3)(3) + (-3)(-2)(1) = 7$；$\\|\\mathbf y\\|^2 = 2 + 27 + 4 = 33$ ⇒ $\\alpha = \\tfrac{7}{33}$；$\\|\\mathbf x\\|^2 = 50 + 3 + 9 = 62$，$\\|\\mathbf x\\| = \\sqrt{62}$。故選 (A)(C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-06",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分；錯 1 個選項得 3 分，錯 2 個得 1 分）Let $A \\in \\mathbb R^{5\\times 3}$ and nullity(A) denote the dimension of N(A). Suppose nullity(A) = 2. Which of the following statements are true?",
+    "options": [
+      "$\\text{rank}(A^T) = 3$",
+      "$\\text{nullity}(A^T) = 4$",
+      "Let $A = [\\mathbf a_1, \\mathbf a_2, \\mathbf a_3]$, where $\\mathbf a_1, \\mathbf a_2, \\mathbf a_3$ are column vectors of A. Then $\\mathbf a_1$ and $\\mathbf a_2$ are linearly dependent.",
+      "The linear equation $A\\mathbf x = \\mathbf 0$ has infinitely many solutions.",
+      "The linear equation $A^T\\mathbf y = \\mathbf d$ cannot have a unique solution for any $\\mathbf d \\in \\mathbb R^3$."
+    ],
+    "answerIndices": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "rank A = 3 − 2 = 1 ⇒ rank $A^T$ = 1，nullity$(A^T)$ = 5 − 1 = 4。\n(C) 秩 1 ⇒ 所有行都落在同一條直線上，任兩行必線性相依，對。\n(D) 零空間二維，無限多解。(E) $A^T$ 的零空間四維，有解時必有無限多解。故選 (B)(C)(D)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-07",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分；錯 1 個選項得 3 分，錯 2 個得 1 分）Suppose that function f has period of 7, the Laplace transform of f is denoted by $\\mathcal L[f](s)$, and\n$$f(t) = \\begin{cases} 5 & \\text{for } 0 < t \\le 3 \\\\ 0 & \\text{for } 3 < t \\le 7 \\end{cases},\\quad \\mathcal L[f](s) = \\frac{k_1(1 - e^{k_2s})}{s(1 - e^{k_3s})}$$\nWhich of the following statements are true?",
+    "options": [
+      "$k_1 + k_2 = 2$",
+      "$k_1 - k_2 = 3$",
+      "$k_1 + k_3 = 12$",
+      "$k_2 + k_3 = -10$",
+      "$k_2 - k_3 = 5$"
+    ],
+    "answerIndices": [
+      0,
+      3
+    ],
+    "explanation": "週期函數：$\\mathcal L f = \\dfrac{\\int_0^7 f e^{-st}dt}{1 - e^{-7s}} = \\dfrac{5(1 - e^{-3s})}{s(1 - e^{-7s})}$ ⇒ $k_1 = 5$、$k_2 = -3$、$k_3 = -7$。\n$k_1 + k_2 = 2$、$k_2 + k_3 = -10$ 正確；$k_1 - k_2 = 8$、$k_1 + k_3 = -2$、$k_2 - k_3 = 4$。故選 (A)(D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-08",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分；錯 1 個選項得 3 分，錯 2 個得 1 分）Suppose that $f(t) = te^{-2t}\\cos(3t)$, the Laplace transform of f is denoted by $\\mathcal L[f](s)$, and\n$$\\mathcal L[f](s) = \\frac{(s + k_1)^2 + k_2}{((s + k_3)^2 + k_4)^2}$$\nWhich of the following statements are true?",
+    "options": [
+      "$k_1 = 1$",
+      "$k_2 = 9$",
+      "$k_3 = 3$",
+      "$k_4 = 9$",
+      "$k_1 + k_2 + k_3 + k_4 = 4$"
+    ],
+    "answerIndices": [
+      3,
+      4
+    ],
+    "explanation": "$\\mathcal L[t\\cos 3t] = \\dfrac{s^2 - 9}{(s^2 + 9)^2}$，乘 $e^{-2t}$ 把 s 換成 s + 2：$\\dfrac{(s + 2)^2 - 9}{((s + 2)^2 + 9)^2}$ ⇒ $k_1 = 2$、$k_2 = -9$、$k_3 = 2$、$k_4 = 9$，和為 4。故選 (D)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-09",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分；錯 1 個選項得 3 分，錯 2 個得 1 分）Suppose that f(t) satisfies the integral equation:\n$$f(t) = -1 + \\int_0^t f(t - \\tau)e^{-3\\tau}d\\tau.$$\nSolving the integral equation, we obtain $f(t) = k_1e^{k_2t} + k_3$. Which of the following statements are true?",
+    "options": [
+      "$k_1 + k_3 = -1$",
+      "$k_2 + k_3 = 1$",
+      "$k_1 - k_3 = 2$",
+      "$k_2 - k_3 = 3$",
+      "$k_2 = -2$"
+    ],
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "$F = -\\dfrac1s + \\dfrac{F}{s + 3} \\Rightarrow F\\cdot\\dfrac{s + 2}{s + 3} = -\\dfrac1s \\Rightarrow F = -\\dfrac{s + 3}{s(s + 2)} = -\\dfrac{3/2}{s} + \\dfrac{1/2}{s + 2}$。\n$f = \\tfrac12e^{-2t} - \\tfrac32$：$k_1 = \\tfrac12$、$k_2 = -2$、$k_3 = -\\tfrac32$。$k_1 + k_3 = -1$、$k_1 - k_3 = 2$、$k_2 = -2$ 正確。故選 (A)(C)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-10",
+    "type": "multiple",
+    "points": 5,
+    "question": "（複選題，每題 5 分；錯 1 個選項得 3 分，錯 2 個得 1 分）Suppose the Fourier transform of f is defined by $\\mathcal F[f](\\omega) = \\int_{-\\infty}^\\infty f(t)e^{-j\\omega t}dt$, and\n$$f(t) = 5(H(t - 3) - H(t - 11)),\\quad \\mathcal F[f](\\omega) = \\frac{k_1}{\\omega}e^{k_2j\\omega}\\sin(k_3\\omega),$$\nwhere H(t) is the Heaviside function (unit step function). Which of the following statements are true?",
+    "options": [
+      "$k_1 = 11$",
+      "$k_2 = -7$",
+      "$k_3 = 3$",
+      "$k_1 + k_2 = -5$",
+      "$k_2 + k_3 = 5$"
+    ],
+    "answerIndices": [
+      1
+    ],
+    "explanation": "寬 8、中心 7、高 5 的矩形：$\\mathcal F = 5\\cdot\\dfrac{2\\sin 4\\omega}{\\omega}e^{-j7\\omega}$ ⇒ $k_1 = 10$、$k_2 = -7$、$k_3 = 4$。$k_1 + k_2 = 3$、$k_2 + k_3 = -3$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-11",
+    "type": "single",
+    "points": 2,
+    "question": "（單選題，每題 2 分）以下第 11 題到 15 題，考慮非線性微分方程式：$\\ddot x - \\mu(1 - x^2)\\dot x + \\sin(x) = 0$。\n令 $(y_1, y_2) = (x, \\dot x)$。方程式的平衡點發生在",
+    "options": [
+      "$(y_1, y_2) = (0, 0)$",
+      "$(y_1, y_2) = (\\pi, 0)$",
+      "以上皆是。"
+    ],
+    "answerIndex": 2,
+    "explanation": "平衡：$\\dot x = 0$、$\\sin x = 0$ ⇒ $(k\\pi, 0)$，(0, 0) 與 (π, 0) 都是。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-12",
+    "type": "single",
+    "points": 2,
+    "question": "（單選題，每題 2 分）以下第 11 題到 15 題，考慮非線性微分方程式：$\\ddot x - \\mu(1 - x^2)\\dot x + \\sin(x) = 0$。\n若 μ > 0，則初值在平衡點 $(y_1, y_2) = (0, 0)$ 附近的解會隨時間增加而",
+    "options": [
+      "收斂到 (0, 0)",
+      "遠離 (0, 0)",
+      "不一定，跟初值有關。"
+    ],
+    "answerIndex": 1,
+    "explanation": "線性化 $\\ddot x - \\mu\\dot x + x = 0$，阻尼為負，特徵根實部 $\\mu/2 > 0$：遠離原點（Van der Pol 型，會走向極限環）。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-13",
+    "type": "single",
+    "points": 2,
+    "question": "（單選題，每題 2 分）以下第 11 題到 15 題，考慮非線性微分方程式：$\\ddot x - \\mu(1 - x^2)\\dot x + \\sin(x) = 0$。\n若 μ < 0，則初值在平衡點 $(y_1, y_2) = (0, 0)$ 附近的解會隨時間增加而",
+    "options": [
+      "收斂到 (0, 0)",
+      "遠離 (0, 0)",
+      "不一定，跟初值有關。"
+    ],
+    "answerIndex": 0,
+    "explanation": "線性化 $\\ddot x + |\\mu|\\dot x + x = 0$，正阻尼，漸近穩定：收斂到原點。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-14",
+    "type": "single",
+    "points": 2,
+    "question": "（單選題，每題 2 分）考慮對 $(y_1, y_2) = (\\pi, 0)$ 作線性化之線性方程式。此時，若 μ < 0，則該線性方程式之非零初值解會隨時間增加而",
+    "options": [
+      "收斂到 (0, 0)",
+      "遠離 (0, 0)",
+      "不一定，跟初值有關。"
+    ],
+    "answerIndex": 2,
+    "explanation": "在 x = π：$1 - \\pi^2 < 0$，令 $\\delta = x - \\pi$：$\\ddot\\delta - \\mu(1 - \\pi^2)\\dot\\delta - \\delta = 0$，常數項為負 ⇒ 特徵根一正一負（鞍點）。落在穩定方向的初值收斂，其餘發散。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-15",
+    "type": "single",
+    "points": 2,
+    "question": "（單選題，每題 2 分）考慮上題所述之線性方程式。此時，若 μ > 0，則該線性方程式之非零初值解會隨時間增加而",
+    "options": [
+      "收斂到 (0, 0)",
+      "遠離 (0, 0)",
+      "不一定，跟初值有關。"
+    ],
+    "answerIndex": 2,
+    "explanation": "常數項仍為 −1，仍是鞍點，結果與 μ 的正負無關：跟初值有關。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-16",
+    "type": "single",
+    "points": 1,
+    "question": "（單選題，每題 1 分）考慮複函數 f(z) = cos z。",
+    "options": [
+      "|f(z)| 隨 z 的虛部增大而發散",
+      "|f(z)| 隨 z 的實部增大而發散",
+      "|f(z)| = 1, ∀z。"
+    ],
+    "answerIndex": 0,
+    "explanation": "$|\\cos z|^2 = \\cos^2x + \\sinh^2y$：隨虛部 y 增大而發散，隨實部只是週期變化。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-17",
+    "type": "single",
+    "points": 1,
+    "question": "（單選題，每題 1 分）考慮複函數 $f(z) = \\sin\\left(\\frac1z\\right)$。",
+    "options": [
+      "原點是 f(z) 的唯一一個極點（pole）。",
+      "f(z) 在原點之外的所有複平面上皆為解析（analytic）。",
+      "以上皆對。"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\sin(1/z) = \\sum\\dfrac{(-1)^n}{(2n + 1)!z^{2n+1}}$，有無限多負冪項，原點是本質奇點而非極點；除原點外解析。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-18",
+    "type": "single",
+    "points": 1,
+    "question": "（單選題，每題 1 分）考慮平面場函數 $F(x, y) = (y^2 + 5)\\mathbf i + (2xy - 8)\\mathbf j$，i 與 j 分別為 x 軸與 y 軸的單位向量。令 $C_1$ 為從原點沿 x 軸走到 (x, y) = (1, 0) 之路徑。$C_2$ 為從原點沿 x = y 直線走到 (x, y) = (1, 1)，再沿 x = 1 直線走到 (x, y) = (1, 0) 之路徑。",
+    "options": [
+      "F 沿 $C_1$ 之路徑積分之值為 5",
+      "F 沿 $C_2$ 之路徑積分之值為 5",
+      "以上皆對。"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\partial_y(y^2 + 5) = 2y = \\partial_x(2xy - 8)$，保守場，位勢 $\\varphi = xy^2 + 5x - 8y$。兩路徑起點終點相同：$\\varphi(1, 0) - \\varphi(0, 0) = 5$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-19",
+    "type": "single",
+    "points": 1,
+    "question": "（單選題，每題 1 分）考慮 18 題中的平面場函數 F(x, y)。",
+    "options": [
+      "F 沿任意封閉路徑之路徑積分值為 0。",
+      "F 只有沿以原點為圓心之圓形路徑的路徑積分值才會為 0。",
+      "F 沿任意封閉路徑之路徑積分值皆不為 0。"
+    ],
+    "answerIndex": 0,
+    "explanation": "保守場（定義在整個平面），任意封閉路徑積分為 0。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-20",
+    "type": "single",
+    "points": 1,
+    "question": "（單選題，每題 1 分）考慮 18 題中的平面場函數 F(x, y)。",
+    "options": [
+      "F 不是保守場",
+      "F 是保守場，對應的位能函數為 $\\varphi(x, y) = xy^2 + 5x - 8y$",
+      "以上皆非"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\nabla\\varphi = (y^2 + 5,\\ 2xy - 8) = F$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-21",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "令 $Y = \\begin{bmatrix}y_1\\\\y_2\\end{bmatrix}$，$A = \\begin{bmatrix}-2&1\\\\1&-2\\end{bmatrix}$，$B = \\begin{bmatrix}0\\\\1\\end{bmatrix}$。考慮微分方程式：$\\ddot Y = AY + Bu$。\n(a) (10 分) 令 $u \\equiv 0$，$Y(0) = \\begin{bmatrix}1\\\\-1\\end{bmatrix}$，$\\dot Y(0) = \\begin{bmatrix}0\\\\0\\end{bmatrix}$，請找出微分方程式之解。\n(b) (5 分) 請問 (a) 小題的解是否滿足 $\\lim_{t\\to\\infty}Y(t) = \\begin{bmatrix}0\\\\0\\end{bmatrix}$?\n(c) (5 分) 令 $Y(0) = \\dot Y(0) = \\begin{bmatrix}0\\\\0\\end{bmatrix}$，u 為單位步階函數；i.e., $u(t) = \\begin{cases}1 & t \\ge 0\\\\0 & t < 0\\end{cases}$。請問此時微分方程式的解是否滿足 $\\lim_{t\\to\\infty}Y(t) = -A^{-1}B$。",
+    "blanks": [
+      "(a) $Y(t) = \\begin{bmatrix}\\cos\\sqrt3t\\\\-\\cos\\sqrt3t\\end{bmatrix}$；(b) 否（持續振盪）；(c) 否，$Y(t) = -A^{-1}B + $ 不衰減的振盪項，極限不存在"
+    ],
+    "explanation": "【無阻尼二階系統的模態】A 的特徵值 $-1$（特徵向量 (1, 1)）、$-3$（特徵向量 (1, −1)）。\n(a) 初值 $(1, -1)$ 正好是 $\\lambda = -3$ 的模態，初速為 0：$Y = (1, -1)^T\\cos(\\sqrt3t)$。\n(b) 等幅振盪，不收斂到 0。\n(c) 常數特解 $Y_p = -A^{-1}B$（$A^{-1} = -\\tfrac13\\begin{bmatrix}2&1\\\\1&2\\end{bmatrix}$ ⇒ $Y_p = \\tfrac13(1, 2)^T$）。\n零初值 ⇒ $Y = Y_p - c_1\\mathbf v_1\\cos t - c_2\\mathbf v_2\\cos\\sqrt3t$（$Y_p = \\tfrac12(1, 1) - \\tfrac16(1, -1)$，兩模態都被激發）。\n沒有阻尼，振盪項不衰減，$\\lim Y(t)$ 不存在；Y 只是繞著 $-A^{-1}B$ 振盪，所以不滿足。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（中山）",
+    "id": "110-grad-nsysumath-22",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "求出下面複平面上之路徑積分值。以下 z 為複數，i 代表 $\\sqrt{-1}$。\n(a) (5 分) $\\displaystyle\\int_C\\frac{z^2 + 1}{z^2 + 2z + 5}dz$，其中 C 為沿著頂點為 ±2 與 ±2i 之正方形四邊正向旋轉一周之封閉路徑。\n(b) (10 分) $\\displaystyle\\int_C z^2e^{1/z}dz$，其中 C 為沿著 {z : |z| = 3} 正向旋轉一周之封閉路徑。",
+    "blanks": [
+      "(a) 0；(b) $\\dfrac{\\pi i}{3}$"
+    ],
+    "explanation": "(a) 極點 $z = -1 \\pm 2i$。正方形（菱形）$|x| + |y| \\le 2$：$|-1| + |2| = 3 > 2$，兩個極點都在外面，被積函數在內部解析 ⇒ 積分為 0。\n(b) 唯一奇點 z = 0（本質奇點），$z^2e^{1/z} = z^2\\sum\\dfrac{1}{n!z^n}$，$z^{-1}$ 的係數來自 n = 3：$\\dfrac{1}{3!} = \\dfrac16$。\n$\\oint = 2\\pi i\\cdot\\dfrac16 = \\dfrac{\\pi i}{3}$。"
   }
 ]
