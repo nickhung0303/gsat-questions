@@ -350434,5 +350434,271 @@
     ],
     "explanation": "(a) 兩閘極直流同為 0、源極相連 ⇒ $V_{GS}$ 相同，電流與 W/L 成正比：$I_{D1}:I_{D2} = 1:1.5$，和為 I。\n(b) $0.4I = \\frac12k_n\\frac WLV_{OV}^2$ ⇒ $V_{OV} = \\sqrt{0.8I/(k_nW/L)}$，Q2 同 $V_{GS}$，$V_{OV}$ 相同。\n(c) $g_m = 2I_D/V_{OV}$。\n(d) 小訊號：$i_1 + i_2 = 0$（理想電流源），$i_1 = g_{m1}(v_{g1} - v_s)$、$i_2 = g_{m2}(v_{g2} - v_s)$ ⇒ $i_1 = \\frac{g_{m1}g_{m2}}{g_{m1} + g_{m2}}v_{id} = \\frac{0.96I^2/V_{OV}^2}{2I/V_{OV}}v_{id} = 0.48\\frac{I}{V_{OV}}v_{id}$。\n$v_{od} = v_{d2} - v_{d1} = i_1R_D - (-i_1R_D) = 2i_1R_D$ ⇒ $A_d = 0.96\\frac{IR_D}{V_{OV}}$（匹配時為 $IR_D/V_{OV}$，只差 4%）。\n(e) $V_{D1} = V_{DD} - 0.4IR_D$、$V_{D2} = V_{DD} - 0.6IR_D$，差 $0.2IR_D$（Q1 汲極較高），會造成很大的輸出直流偏移。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-nchuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中興）",
+    "id": "103-grad-nchuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "(25%) A simple current mirror circuit with BJT devices is shown in Figure 1. Please explain the requirements and operating principles of this current mirror circuit. If $V_{CC1}$ = +10 V, $V_{CC2}$ = +15 V, R = 20 kΩ, load = 1 kΩ, the parameters of BJT device are $V_{BE(act.)}$ = +0.7 V, $V_{BE(sat.)}$ = +0.8 V, $V_{CE(sat.)}$ = +0.2 V, and $\\beta_F$ = 200, $V_T$ = 25 mV, please calculate the collector currents, $I_{C1}$ and $I_{C2}$, individually, under (a) $V_A = \\infty$ and (b) $V_A$ = 125 V. ($V_A$ is an Early voltage of the BJT device.)",
+    "blanks": [
+      "(a) $I_{C1} = I_{C2} \\approx 0.460$ mA；(b) $I_{C1} \\approx 0.460$ mA、$I_{C2} \\approx 0.511$ mA"
+    ],
+    "explanation": "原理：Q1 接成二極體，$I_{REF}$ 決定 $V_{BE}$；Q2 與 Q1 的 $V_{BE}$ 相同，若兩管匹配（同 $I_S$、同溫度），Q2 就複製出相同的集極電流。條件：兩管匹配且熱耦合、β 夠大（基極電流誤差小）、Q2 必須在主動區（負載不能太大）、Early 效應小。\n$I_{REF} = \\frac{10 - 0.7}{20\\,\\text{k}} = 0.465$ mA $= I_{C1} + I_{B1} + I_{B2}$。\n(a) 兩管相同：$I_{REF} = I_C(1 + \\frac2\\beta) \\Rightarrow I_C = \\frac{0.465}{1.01} \\approx 0.460$ mA；$V_{CE2} = 15 - 0.46 \\approx 14.5$ V，主動區 ✓。\n(b) $I_{C2}/I_{C1} = \\frac{1 + V_{CE2}/V_A}{1 + V_{CE1}/V_A}$，$V_{CE1} = 0.7$ V、$V_{CE2} = 15 - I_{C2}(1\\,\\text{k}) \\approx 14.49$ V ⇒ 比值 $\\approx \\frac{1.1159}{1.0056} \\approx 1.110$。\n$I_{REF} = I_{C1}\\left(1 + \\frac{1 + 1.110}{200}\\right) \\Rightarrow I_{C1} \\approx 0.460$ mA，$I_{C2} \\approx 0.511$ mA（迭代一次即收斂）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nchuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中興）",
+    "id": "103-grad-nchuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Three MOS-transistor amplifiers are shown in the following. For simplicity, we assume the transconductance of each transistor is $g_m$ and neglect the channel-length modulation ($r_o = \\infty$).\n(a) (5%) In Figure 2 (a), find the voltage gain $V_o/V_s$.\n(b) (5%) In Figure 2 (b), find the voltage gain $V_o/V_s$.\n(c) (5%) Figure 2 (c) shows a feedback amplifier. Show that the feedback is negative.\n(d) (10%) In Figure 2 (c), find the input resistance $R_{in}$, the output resistance $R_{out}$, and the voltage gain $V_o/V_s$.",
+    "blanks": [
+      "(a) $-g_mR_D$；(b) $-\\dfrac{g_mR_D}{1 + g_mR_S}$；(d) $R_{in} = \\infty$，$A = \\dfrac{g_mR_{D1}}{1 + g_m(R_{S1}\\|R_{S2})}\\cdot g_m[R_{D2}\\|(R_{S1} + R_{S2})]$，$\\beta = \\dfrac{R_{S1}}{R_{S1} + R_{S2}}$，$\\dfrac{V_o}{V_s} = \\dfrac{A}{1 + A\\beta}$，$R_{out} = \\dfrac{R_{D2}\\|(R_{S1} + R_{S2})}{1 + A\\beta}$"
+    ],
+    "explanation": "(a) 共源極：$V_o = -g_mV_sR_D$。\n(b) 源極退化：$i_d = \\frac{g_mV_s}{1 + g_mR_S}$，$V_o = -i_dR_D$。\n(c) $V_s$ 上升 → M1 電流增加 → M1 汲極（M2 閘極）下降 → M2 電流減少 → $V_o$ 上升 → 經 $R_{S2}$ 使 M1 源極上升 → M1 的 $V_{GS}$ 減小，抵消原變化，為負回授（串-並：輸出電壓取樣、在源極串聯混合）。\n(d) 開迴路含負載效應：M1 源極看到 $R_{S1}\\|R_{S2}$；輸出端並上 $R_{S1} + R_{S2}$。\n兩級共源極皆反相，總增益 A 為正；回授因子 $\\beta = \\frac{R_{S1}}{R_{S1} + R_{S2}}$。\n輸入為閘極，$R_{in} = \\infty$；電壓取樣使輸出電阻除以 $(1 + A\\beta)$；Aβ ≫ 1 時 $V_o/V_s \\approx 1 + R_{S2}/R_{S1}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nchuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中興）",
+    "id": "103-grad-nchuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "(25%) For the CMOS class AB output stage of Figure 3, consider the case of matched $Q_1$ and $Q_2$, and matched $Q_N$ and $Q_P$. If $I_Q$ = 1 mA and $I_{BIAS}$ = 0.1 mA, find (W/L) for each of $Q_1$, $Q_2$, $Q_N$, and $Q_P$ so that in the quiescent state each transistor operates at an overdrive voltage of 0.2 V. Let $V_{DD} = V_{SS}$ = 2.5 V, $k_n'$ = 250 µA/V², $k_p'$ = 100 µA/V², and $V_{tn} = -V_{tp}$ = 0.6 V. Also find $V_{GG}$.",
+    "blanks": [
+      "$(W/L)_N = 200$、$(W/L)_P = 500$、$(W/L)_1 = 20$、$(W/L)_2 = 50$；$V_{GG} = 1.6$ V"
+    ],
+    "explanation": "$I_D = \\frac12k'\\frac WLV_{OV}^2$，$V_{OV}^2 = 0.04$。\n$Q_N$：$1\\,\\text{mA} = \\frac12(0.25)(W/L)(0.04) \\Rightarrow W/L = 200$；$Q_P$：$1 = \\frac12(0.1)(W/L)(0.04) \\Rightarrow W/L = 500$。\n$Q_1$（NMOS，0.1 mA）：$W/L = 20$；$Q_2$（PMOS，0.1 mA）：$W/L = 50$（偏壓管電流為輸出管的 1/10，尺寸也是 1/10）。\n$V_{GG} = V_{GS1} + V_{SG2} = (0.6 + 0.2) + (0.6 + 0.2) = 1.6$ V，正好等於 $V_{GSN} + V_{SGP}$，使輸出管在靜態時有 $I_Q$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nchuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中興）",
+    "id": "103-grad-nchuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "If $Q_3$ is operated in the triode region as shown in Figure 4, it is equivalent to the resistance $R_s$ connected between the sources of $Q_1$ and $Q_2$. The value of $R_s$ is determined by the voltage $V_C$ at the gate of $Q_3$. All the three transistors have the same W/L and $V_t$.\n(a) (3%) With $v_{G1} = v_{G2}$ = 0 V, and assuming that $Q_1$ and $Q_2$ are operating in saturation, what DC voltages appear at the sources of $Q_1$ and $Q_2$? Express these in terms of the overdrive voltage $V_{OV}$ and $V_t$. (Note: $Q_1$ and $Q_2$ are identical, so $V_{OV} = V_{OV1} = V_{OV2}$ and $V_t = V_{t1} = V_{t2}$.)\n(b) (6%) For the situation in (a), what current flows in $Q_3$? What overdrive voltage $V_{OV3}$ is $Q_3$ operating at, in terms of $V_C$, $V_{OV}$, and $V_t$?\n(c) (5%) Consider the case $v_{G1} = +v_{id}/2$ and $v_{G2} = -v_{id}/2$, where $v_{id}$ is a small signal. $Q_3$ operates in triode region with a small $v_{DS}$. What resistance $r_{DS}$ does it have, expressed in terms of $V_{OV3}$, $V_{OV}$ and $g_m$? ($g_m = g_{m1} = g_{m2}$.)\n(d) (6%) Find $V_{OV3}$ and hence $V_C$ that results in $R_s = 1/2g_m$.\n(e) (5%) For the situation in (d), what is the differential gain $v_{od}/v_{id}$, expressed in terms of $R_D$ and $g_m$?",
+    "blanks": [
+      "(a) $V_S = -(V_t + V_{OV})$；(b) 電流 0，$V_{OV3} = V_C + V_{OV}$；(c) $r_{DS} = \\dfrac{V_{OV}}{g_mV_{OV3}}$；(d) $V_{OV3} = 2V_{OV}$，$V_C = V_{OV}$；(e) $\\dfrac{v_{od}}{v_{id}} = 0.8g_mR_D$"
+    ],
+    "explanation": "(a) 每管 I/2，$V_{GS} = V_t + V_{OV}$，閘極 0 V ⇒ 源極 $-(V_t + V_{OV})$，兩源極相同。\n(b) Q3 兩端電壓相同，$V_{DS3} = 0$，沒有電流；$V_{OV3} = V_C - V_S - V_t = V_C + V_{OV}$。\n(c) 三極區小 $v_{DS}$：$r_{DS} = \\frac{1}{k'\\frac WLV_{OV3}}$；而 $g_m = k'\\frac WLV_{OV}$（同 W/L）⇒ $r_{DS} = \\frac{V_{OV}}{g_mV_{OV3}}$。\n(d) $\\frac{V_{OV}}{g_mV_{OV3}} = \\frac1{2g_m} \\Rightarrow V_{OV3} = 2V_{OV}$，$V_C = V_{OV3} - V_{OV} = V_{OV}$。\n(e) 源極間電阻 $R_s$ 對差動訊號而言每半邊相當 $R_s/2$ 的源極退化：$G_m = \\frac{g_m}{1 + g_mR_s/2} = \\frac{g_m}{1 + 1/4} = 0.8g_m$，\n$v_{od} = v_{d2} - v_{d1} = G_mR_Dv_{id}$，故 $0.8g_mR_D$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nchuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中興）",
+    "id": "104-grad-nchuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Consider the MOSFET amplifier circuit as shown in Figure 1. The parameters of the transistor are $V_{TN}$ = 1 V, and $k_n'W/L$ = 1 mA/V². Bias conditions are $V_{GS}$ = 3 V, $V_{DD}$ = 5 V, and $R_D$ = 1.2 kΩ.\n(a) (4%) Find the dc quantities $I_D$ and $V_D$.\n(b) (2%) Calculate the value of $g_m$ at the bias point.\n(c) (4%) Calculate the value of voltage gain, Av.\n(d) (5%) If the MOSFET has λ = 0.1 V⁻¹, find $r_o$ at the bias point and calculate the voltage gain, Av.",
+    "blanks": [
+      "(a) $I_D = 2$ mA，$V_D = 2.6$ V；(b) $g_m = 2$ mA/V；(c) $A_v = -2.4$；(d) $r_o = 5\\,\\text{k}\\Omega$，$A_v = -g_m(R_D\\|r_o) \\approx -1.94$"
+    ],
+    "explanation": "(a) $I_D = \\frac12k_n'\\frac WL(V_{GS} - V_{TN})^2 = \\frac12(1)(2)^2 = 2$ mA；$V_D = 5 - 2(1.2) = 2.6$ V，$V_{DS} = 2.6 > V_{OV} = 2$，飽和 ✓。\n(b) $g_m = k_n'\\frac WLV_{OV} = 2$ mA/V（或 $2I_D/V_{OV}$）。\n(c) $A_v = -g_mR_D = -2.4$。\n(d) $r_o = \\frac{1}{\\lambda I_D} = \\frac{1}{0.1 \\times 2\\,\\text{m}} = 5\\,\\text{k}\\Omega$；$R_D\\|r_o \\approx 0.968\\,\\text{k}\\Omega$，$A_v \\approx -1.94$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nchuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中興）",
+    "id": "104-grad-nchuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Determine the resistance of R in the electric circuit shown in Figure 2 to provide an output voltage, Vo of 2.4 V. Assume that all of the diodes are the same and have 0.7 V drop at 1 mA. (The temperature is 20 °C, so the thermal voltage $V_T$ = 25 mV and η = 1.2)",
+    "blanks": [
+      "$R \\approx 200\\,\\Omega$（二極體電流約 28 mA）"
+    ],
+    "explanation": "三顆二極體串聯，每顆 $2.4/3 = 0.8$ V，比 1 mA 時多 0.1 V：\n$I = 1\\,\\text{mA}\\cdot e^{0.1/(\\eta V_T)} = e^{0.1/0.03}\\,\\text{mA} = e^{3.33} \\approx 28.0$ mA。\n$R = \\frac{8 - 2.4}{28.0\\,\\text{mA}} \\approx 200\\,\\Omega$（輸出端未接負載）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nchuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:160px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中興）",
+    "id": "104-grad-nchuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Figure 3 shows a folded-cascode CMOS amplifier utilizing a simple current source $Q_2$, supplying a current 2I, and a cascade current-source ($Q_4$, and $Q_5$) supplying a current I. Assume that all transistors are biased at saturation and have equal $k = k'W/L$ and $V_A$ (Early voltage).\n(a) (5%) Find the transconductance and the output resistance for $Q_1$, $Q_2$, and $Q_5$ in terms of k and $V_A$ and I.\n(b) (4%) If the transconductance and the output resistance of $Q_1$ are expressed as $r_o$ and $g_m$, what are those of $Q_2$, $Q_3$, $Q_4$, $Q_5$ in terms of $r_o$ and $g_m$?\n(c) (8%) If $r_o \\gg 1/g_m$, give approximate expressions for the resistances $R_{o1}$, $R_{o2}$, $R_{o3}$, $R_{o4}$, $R_{o5}$ and $R_{in3}$ in Figure 3.\n(d) (3%) Find the amplifier output resistance $R_o$.\n(e) (5%) Find the overall voltage gain $v_o/v_i$.",
+    "blanks": [
+      "(a) $g_{m1} = g_{m5} = \\sqrt{2kI}$、$g_{m2} = 2\\sqrt{kI}$；$r_{o1} = r_{o5} = V_A/I$、$r_{o2} = V_A/2I$；(b) Q2：$\\sqrt2g_m$、$r_o/2$；Q3、Q4、Q5：$g_m$、$r_o$；(c) $R_{o1} = r_o$、$R_{o2} = r_o/2$、$R_{o5} = r_o$、$R_{o4} \\approx g_mr_o^2$、$R_{o3} \\approx g_mr_o^2/3$、$R_{in3} \\approx r_o$（約 $r_o + 1/g_m$）；(d) $R_o \\approx g_mr_o^2/4$；(e) $v_o/v_i \\approx -(g_mr_o)^2/4$"
+    ],
+    "explanation": "偏壓：Q2 供 2I，Q4–Q5 抽 I，所以 Q1、Q3 各流 I。\n(a) $I_D = \\frac12kV_{OV}^2 \\Rightarrow g_m = \\sqrt{2kI_D}$、$r_o = V_A/I_D$；Q2 電流 2I。\n(c) $R_{o1}$、$R_{o2}$、$R_{o5}$ 都是源極交流接地的單管：$r_o$、$r_o/2$、$r_o$。\n$R_{o4}$：Q4 源極接 $r_{o5}$，$R_{o4} = r_o + (1 + g_mr_o)r_o \\approx g_mr_o^2$。\n$R_{o3}$：Q3 源極看到 $R_{o1}\\|R_{o2} = r_o/3$，$R_{o3} \\approx g_mr_o\\cdot\\frac{r_o}{3}$。\n$R_{in3}$：Q3 汲極負載為 $R_{o4} \\approx g_mr_o^2$，$R_{in3} = \\frac{r_o + R_{o4}}{1 + g_mr_o} \\approx r_o$。\n(d) $R_o = R_{o3}\\|R_{o4} = \\frac{g_mr_o^2}{3}\\|g_mr_o^2 = \\frac{g_mr_o^2}{4}$。\n(e) 輸出短路時 Q3 源極看入約 $1/g_m$，Q1 的小訊號電流幾乎全部經 Q3 流到輸出，$G_m \\approx g_m$；\n$v_o/v_i = -G_mR_o \\approx -\\frac{(g_mr_o)^2}{4}$（$v_i$ 上升 → Q1 抽更多電流 → 流經 Q3 的電流減少 → $v_o$ 下降）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nchuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中興）",
+    "id": "104-grad-nchuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "In the feedback path of the common-emitter stage we place a compensating capacitor $C_f$ between nodes B and C. Figure 4 shows the simplified equivalent circuit.\n(a) (6%) In the absence of the compensating capacitor $C_f$, find the two poles – one at the input ($\\omega_{p1}$) and one at the output ($\\omega_{p2}$).\n(b) (7%) With $C_f$ present, calculate the transfer function $V_o/I_i$.\n(c) (6%) Using (b), find the poles, $\\omega'_{p1}$ and $\\omega'_{p2}$, where $\\omega'_{p1}$ and $\\omega'_{p2}$ are the new frequencies of the two poles. Normally one of the poles will be dominant; $\\omega'_{p1} \\ll \\omega'_{p2}$.\n(d) (6%) According to (c), explain \"Miller compensation\" and \"pole splitting\" for the frequency compensation.",
+    "blanks": [
+      "(a) $\\omega_{p1} = \\dfrac1{R_1C_1}$，$\\omega_{p2} = \\dfrac1{R_2C_2}$；(b) $\\dfrac{V_o}{I_i} = \\dfrac{-(g_m - sC_f)R_1R_2}{1 + s[C_1R_1 + C_2R_2 + C_f(R_1 + R_2 + g_mR_1R_2)] + s^2R_1R_2[C_1C_2 + C_f(C_1 + C_2)]}$；(c) $\\omega'_{p1} \\approx \\dfrac{1}{g_mR_2R_1C_f}$，$\\omega'_{p2} \\approx \\dfrac{g_mC_f}{C_1C_2 + C_f(C_1 + C_2)}$"
+    ],
+    "explanation": "(a) 沒有 $C_f$ 時兩節點各自獨立：B 點 $R_1\\|C_1$、C 點 $R_2\\|C_2$。\n(b) B 點 KCL：$I_i = V_\\pi(\\frac1{R_1} + sC_1) + sC_f(V_\\pi - V_o)$；C 點 KCL：$sC_f(V_o - V_\\pi) + g_mV_\\pi + V_o(\\frac1{R_2} + sC_2) = 0$。\n由後式 $V_\\pi = -V_o\\frac{1/R_2 + s(C_2 + C_f)}{g_m - sC_f}$，代入前式整理得答案（另有右半平面零點 $s = g_m/C_f$）。\n(c) 分母 $1 + bs + as^2$，兩極點相距很遠時 $\\omega'_{p1} \\approx 1/b$、$\\omega'_{p2} \\approx b/a$；$g_mR_2C_fR_1$ 項主導 b。\n(d) Miller 補償：$C_f$ 跨在反相增益 $-g_mR_2$ 兩端，從 B 點看相當於 $C_f(1 + g_mR_2)$ 的大電容，用小電容就造出很低的主極點 $\\omega'_{p1}$。\n極點分裂：同時輸出端因 $C_f$ 在高頻把 B、C 兩點連在一起，輸出點看到的電阻變小（約 $1/g_m$），第二極點 $\\omega'_{p2}$ 被推高。兩極點一低一高拉開，使單位增益頻率附近只剩一個極點作用，相位邊限足夠、閉迴路穩定。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nchuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中興）",
+    "id": "104-grad-nchuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Figure 5 shows a two-stage CMOS op-amp. Assume $V_{DD}$ = 1.2 V, $-V_{SS}$ = −1.0 V, all overdrive voltages of 0.2 V magnitude, $V_{tn} = |V_{tp}|$ = 0.3 V, $I_1$ = 0.8 mA, $I_2$ = 1.6 mA, $C_C$ = 4 pF.\n(a) (6%) Find its input common-mode range.\n(b) (6%) Find the range allowed for output, $v_o$.\n(c) (6%) Find slew rate.\n(d) (7%) Describe when slewing phenomenon happens.",
+    "blanks": [
+      "(a) $-0.8\\text{ V} \\le V_{ICM} \\le 0.5$ V；(b) $-0.8\\text{ V} \\le v_o \\le 1.0$ V；(c) SR = $I_1/C_C$ = 200 V/µs；(d) 輸入有大而快的差動變化，使輸入對一管截止、$I_1$ 全部用來對 $C_C$ 充放電時"
+    ],
+    "explanation": "(a) 上限（Q5 飽和）：$V_{DD} - |V_{OV5}| - |V_{OV1}| - |V_{tp}| = 1.2 - 0.2 - 0.2 - 0.3 = 0.5$ V；\n下限（Q1 飽和）：Q1 汲極 $= -V_{SS} + V_{GS3} = -1.0 + 0.5 = -0.5$ V，$V_G \\ge -0.5 - 0.3 = -0.8$ V。\n(b) Q6 飽和：$v_o \\ge -1.0 + 0.2 = -0.8$ V；Q7 飽和：$v_o \\le 1.2 - 0.2 = 1.0$ V。\n(c) $SR = \\frac{I_1}{C_C} = \\frac{0.8\\,\\text{mA}}{4\\,\\text{pF}} = 2\\times10^8$ V/s = 200 V/µs。\n(d) 小訊號時輸入對只分到 $I_1$ 的一小部分去充 $C_C$；當差動輸入大於約 $\\sqrt2V_{OV}$（例如單位增益接法加上大步階），一邊電晶體截止，輸出端所需的 $C_C\\,dv_o/dt$ 超過 $I_1$ 能提供的電流，輸出只能以固定斜率 $I_1/C_C$ 變化，即為迴轉（slewing），與小訊號頻寬無關。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nchuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中興）",
+    "id": "105-grad-nchuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) Consider the electric circuit as shown in Fig. 1. Determine the small-signal voltage gain, $A_V = |V_O/V_S|$ under (a) λ = 0, (b) λ = 0.05 V⁻¹, respectively. The other transistor's parameters are $V_{TN}$ = +1 V and $k_n$ = 2 mA/V².",
+    "blanks": [
+      "（取 $I_D = \\frac{k_n}{2}(V_{GS} - V_{TN})^2$）$I_D \\approx 0.5625$ mA、$g_m = 1.5$ mA/V；(a) $A_V = 12$；(b) $r_o \\approx 35.6\\,\\text{k}\\Omega$，$A_V \\approx 9.80$"
+    ],
+    "explanation": "閘極分壓：$V_G = -5 + 10\\cdot\\frac{35}{200} = -3.25$ V，源極接 −5 V ⇒ $V_{GS} = 1.75$ V，$V_{OV} = 0.75$ V。\n$I_D = \\frac22(0.75)^2 = 0.5625$ mA，$V_D = 5 - 8(0.5625) = 0.5$ V，$V_{DS} = 5.5$ V > $V_{OV}$，飽和 ✓。\n$g_m = k_nV_{OV} = 1.5$ mA/V。\n(a) 源極直接接地（交流），$|A_V| = g_mR_D = 1.5 \\times 8 = 12$（閘極經 $C_C$ 直接由 $V_S$ 驅動）。\n(b) $r_o = \\frac{1}{\\lambda I_D} = \\frac{1}{0.05 \\times 0.5625\\,\\text{m}} \\approx 35.6\\,\\text{k}\\Omega$，$|A_V| = g_m(R_D\\|r_o) = 1.5 \\times 6.53 \\approx 9.80$。\n（若教科書定義 $I_D = k_n(V_{GS} - V_{TN})^2$，則 $I_D = 1.125$ mA、$g_m = 3$ mA/V，(a) 24、(b) $r_o \\approx 17.8$ k，$A_V \\approx 16.6$。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nchuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中興）",
+    "id": "105-grad-nchuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Please plot the transfer curve, i.e. $V_{in}$ (x-axis) vs $V_{out}$ (y-axis) of the electric circuit as shown in Fig. 2. Assume $D_1$ and $D_2$ are ideal diode, and $V_{R1}$ = 1 V, $V_{R2}$ = 3 V. If the input waveform is $V_{in}$ = 5 sin(ωt) V, please plot the output waveform, $V_{out}$.",
+    "blanks": [
+      "$V_{in} < -1$ V：$V_{out} = -1$ V；$-1 \\le V_{in} \\le 3$ V：$V_{out} = V_{in}$；$V_{in} > 3$ V：$V_{out} = 3$ V。輸出為頂部削在 +3 V、底部削在 −1 V 的正弦波"
+    ],
+    "explanation": "由圖：$V_{R1}$ 長板（+）在下、接地，所以 $D_1$ 陽極在 −1 V、陰極接輸出；$D_2$ 陽極接輸出、陰極接 +3 V。\n$D_1$ 在 $V_{out} < -1$ V 時導通，把輸出箝在 −1 V；$D_2$ 在 $V_{out} > 3$ V 時導通，箝在 +3 V；之間兩二極體都截止，R 無電流，$V_{out} = V_{in}$。\n轉移曲線：斜率 1 的直線段介於 (−1, −1) 與 (3, 3)，兩端水平。\n$V_{in} = 5\\sin\\omega t$：正半週超過 3 V 的部分被削平在 3 V，負半週低於 −1 V 的部分削平在 −1 V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nchuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中興）",
+    "id": "105-grad-nchuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Fig. 3 shows a differential pair with the potentiometer setting, represented by the fraction x of a 4 kΩ resistor connected in series with $R_{D1}$, that is required for nulling the output voltage. ($V_{DD}$ = 1.2 V, and $V_A$ (Early voltage) = 10 V.)\n(a) (8%) Assume that $Q_1$ and $Q_2$ are identical, $k = k'W/L$ = 6.4 mA/V² (where $k' = \\mu C_{ox}$, μ is the mobility and $C_{ox}$ is the gate capacitance per unit area.), and x = 0.5, what is the DC voltage at the drain of $Q_1$ or $Q_2$? What are the transconductance $g_m$ and output resistance $r_o$ of $Q_1$ or $Q_2$?\n(b) (4%) Use the results in (a) to find the differential voltage gain $v_{od}/v_{id}$?\n(c) (5%) If k of $Q_1$ is 5% higher than that of $Q_2$, find the fraction x for nulling the output voltage.\n(d) (8%) If $V_t$ of $Q_1$ is 0.01 V higher than $V_t$ of $Q_2$, find the fraction x for nulling the output voltage. (Hint: The value of $V_t$ is not required. Use the ratio of $\\Delta V_t$ and overdrive voltage.)",
+    "blanks": [
+      "(a) $V_D = 0.6$ V，$g_m = 0.8$ mA/V，$r_o = 200\\,\\text{k}\\Omega$；(b) $v_{od}/v_{id} = g_m(12\\,\\text{k}\\|200\\,\\text{k}) \\approx 9.06$；(c) $x \\approx 0.427$；(d) $x \\approx 0.74$"
+    ],
+    "explanation": "汲極電阻：$R_1 = 10 + 4x$、$R_2 = 10 + 4(1 - x)$ kΩ（滑動端接 $V_{DD}$）。\n(a) x = 0.5：兩邊各 12 kΩ，$I_D = 0.05$ mA，$V_D = 1.2 - 0.05(12) = 0.6$ V。\n$V_{OV} = \\sqrt{2I_D/k} = \\sqrt{0.1/6.4} = 0.125$ V，$g_m = \\frac{2I_D}{V_{OV}} = 0.8$ mA/V，$r_o = \\frac{V_A}{I_D} = 200\\,\\text{k}\\Omega$。\n(b) $\\frac{v_{od}}{v_{id}} = g_m(R_D\\|r_o) = 0.8 \\times 11.32 \\approx 9.06$。\n(c) 同 $V_{GS}$ 下電流與 k 成正比：$I_{D1}/I_{D2} = 1.05$。歸零條件 $I_{D1}R_1 = I_{D2}R_2$：$1.05(10 + 4x) = 14 - 4x \\Rightarrow x = \\frac{3.5}{8.2} \\approx 0.427$。\n(d) $V_t$ 差 0.01 V 相當於輸入偏移：$I_{D1} \\approx \\frac I2(1 - \\frac{\\Delta V_t}{V_{OV}}) = 0.046$ mA、$I_{D2} \\approx 0.054$ mA（平方律精算結果相同）。\n$0.046(10 + 4x) = 0.054(14 - 4x) \\Rightarrow x \\approx 0.74$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nchuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中興）",
+    "id": "105-grad-nchuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "A feedback amplifier including a three-stage amplifier H(s) and a feedback network is shown in Fig. 4:\n$A_1$ has an 82-kΩ differential input resistance, a 20-V/V open-circuit differential voltage gain, and a 3.2-kΩ output resistance.\n$A_2$ has a 5-kΩ input resistance, a 20-mA/V short-circuit transconductance, and a 20-kΩ output resistance. For high-frequency response, a 20-pF compensation capacitance $C_C$ is connected between nodes X and Y (in the negative path of $A_2$).\n$A_3$ has a 20-kΩ input resistance, unity open-circuit voltage gain, and a 1-kΩ output resistance.\nThe feedback amplifier feeds a 1-kΩ load resistance ($R_L$) and is fed by a signal source with a 9-kΩ resistance ($R_S$). The feedback network has $R_1$ = 10 kΩ and $R_2$ = 90 kΩ.\n(a) (2%) Show that the feedback is negative.\n(b) (4%) Sketch the small-signal equivalent circuit of the closed-loop circuit, including $A_1$, $A_2$ and $A_3$.\n(c) (4%) Find the midband closed-loop gain $A_f \\equiv V_o/V_S$.\n(d) (3%) Find the feedback amplifier's input resistance $R_{in}$.\n(e) (3%) Find the feedback amplifier's output resistance $R_{out}$.\n(f) (3%) If for some reason $A_1$ drops to half its nominal value of gain, what is the percentage change to $A_f$?\n(g) (6%) For high-frequency response, find the dominant pole of H(s) and determine the upper-3-dB frequency of the closed-loop circuit (in Hz).",
+    "blanks": [
+      "(c) $A \\approx 995$，β = 0.1，$A_f \\approx 9.90$；(d) $R_{in} \\approx 10\\,\\text{M}\\Omega$；(e) $R_{out} \\approx 5\\,\\Omega$；(f) 約 −1%（9.90 → 9.80）；(g) $f_p \\approx 20.3$ kHz，$f_{Hf} \\approx 2.04$ MHz"
+    ],
+    "explanation": "(a) 從 $A_1$ 的 + 端（回授點）看：$A_1$ 同相、$A_2$ 反相、$A_3$ 同相，迴路反相一次 ⇒ $V_o$ 上升會使 $A_1$ 的差動輸入減小，為負回授（串-並：輸出電壓取樣、輸入串聯混合）。\n(b) 等效電路：$V_S$–$R_S$–$R_{id}$（82 k）–$(R_1\\|R_2)$ 到地；$A_1$：$20v_{id}$ 串 3.2 k 驅動 $A_2$ 的 5 k；$A_2$：電流源 $20\\,\\text{mA/V}\\cdot v_X$ 並 20 k，$C_C$ 跨 X–Y；$A_3$：輸入 20 k，$1\\cdot v_Y$ 串 1 k 到輸出，輸出接 $R_L$ 與 $R_1 + R_2$。\n(c) 開迴路（含回授網路負載：輸入端 $R_1\\|R_2 = 9$ k、輸出端 $R_1 + R_2 = 100$ k）：\n$v_{id} = V_S\\frac{82}{9 + 82 + 9} = 0.82V_S$；$v_X = 20v_{id}\\frac{5}{8.2}$；$|v_Y| = 20\\text{m}\\times(20\\|20)\\text{k}\\times v_X = 200v_X$；$V_o = v_Y\\frac{1\\|100}{1 + 1\\|100} \\approx 0.4975v_Y$。\n$A = 0.82 \\times 12.2 \\times 200 \\times 0.4975 \\approx 995$，$\\beta = \\frac{R_1}{R_1 + R_2} = 0.1$，$1 + A\\beta \\approx 100.5$，$A_f = \\frac{995}{100.5} \\approx 9.90$。\n(d) $R_i = 9 + 82 + 9 = 100$ k，$R_{if} = 100\\,\\text{k}\\times100.5 \\approx 10.05\\,\\text{M}$，扣掉 $R_S$：$R_{in} \\approx 10.04\\,\\text{M}\\Omega$。\n(e) $R_o = 1\\,\\text{k}\\|1\\,\\text{k}\\|100\\,\\text{k} \\approx 0.4975$ k，$R_{of} = \\frac{0.4975\\,\\text{k}}{100.5} \\approx 4.95\\,\\Omega$；不含 $R_L$：$R_{out} = \\left(\\frac1{4.95} - \\frac1{1000}\\right)^{-1} \\approx 4.97\\,\\Omega$。\n(f) A 變 497.5：$A_f = \\frac{497.5}{50.75} \\approx 9.80$，下降約 1%（回授使增益對 A 的變化不敏感）。\n(g) Miller：$C_C$ 跨在增益 −200 兩端，X 點電容 $C_C(1 + 200) = 4.02$ nF，X 點電阻 $3.2\\|5 \\approx 1.95$ k，\n$f_p = \\frac{1}{2\\pi(1.95\\,\\text{k})(4.02\\,\\text{n})} \\approx 20.3$ kHz；閉迴路 $f_{Hf} = f_p(1 + A\\beta) \\approx 2.04$ MHz。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nchuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中興）",
+    "id": "105-grad-nchuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Fig. 5 shows a two-stage CMOS op-amp. Assume $V_{DD}$ = 1.4 V, $-V_{SS}$ = −1.2 V, all transistors are operated at overdrive voltage of 0.2 V magnitude, $V_{tn} = |V_{tp}|$ = 0.3 V, all $g_m$ = 1 mA/V, all $r_o$ = 10 kΩ, $I_{Q11}$ = 2 mA, $C_L$ = 4 pF.\n(a) (6%) Find its input common-mode range.\n(b) (6%) Find the range allowed for output, $v_O$.\n(c) (6%) Find slew rate.\n(d) (7%) Find the output resistance of the CG transistor $Q_4$, $R_{o4}$. Hint: You must consider the resistance in the source lead of $Q_4$.",
+    "blanks": [
+      "(a) $-0.5\\text{ V} \\le V_{ICM} \\le 1.4$ V（理論上限 $V_{DD} - |V_{OV9}| + V_{tn} = 1.5$ V，受電源限制）；(b) $-0.5\\text{ V} \\le v_O \\le 1.0$ V；(c) SR = $I_{Q11}/C_L$ = 500 V/µs；(d) $R_{o4} = r_o + (1 + g_mr_o)(r_{o2}\\|r_{o10}) = 65\\,\\text{k}\\Omega$（≈ $g_mr_o(r_o/2) = 50\\,\\text{k}\\Omega$）"
+    ],
+    "explanation": "此為摺疊疊接（folded cascode）放大器：NMOS 輸入對 Q1、Q2 由 Q11 供尾電流，PMOS 電流源 Q9、Q10 在頂端，信號電流摺入共閘極 PMOS Q3、Q4，下方 Q5–Q8 為疊接電流鏡負載。\n(a) 下限：Q11 要飽和，源極節點 ≥ $-1.2 + 0.2 = -1.0$ V，$V_{ICM} \\ge -1.0 + V_{GS1} = -1.0 + 0.5 = -0.5$ V。\n上限：Q1 汲極（Q9 汲極）最高 $V_{DD} - |V_{OV9}| = 1.2$ V，Q1 飽和需 $V_G \\le V_D + V_{tn} = 1.5$ V，超過 $V_{DD}$，所以實際受 1.4 V 限制。\n(b) 下限：Q5、Q7 二極體疊接，Q6 閘極 $= -1.2 + 0.5 + 0.5 = -0.2$ V，Q6 飽和需 $v_O \\ge -0.2 - 0.3 = -0.5$ V。\n上限：Q10 飽和時 Q4 源極 ≤ 1.2 V，Q4 再留 0.2 V：$v_O \\le 1.0$ V（$V_{BIAS1}$ 取最佳值 0.7 V）。\n(c) 大訊號時尾電流全部被導向一側，輸出以 $I_{Q11}$ 對 $C_L$ 充放電：$SR = \\frac{2\\,\\text{mA}}{4\\,\\text{pF}} = 500$ V/µs。\n(d) Q4 源極看到 Q10 與 Q2 的輸出電阻並聯 $r_o\\|r_o = 5$ k：$R_{o4} = 10\\,\\text{k} + (1 + 10)(5\\,\\text{k}) = 65\\,\\text{k}\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nchuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
