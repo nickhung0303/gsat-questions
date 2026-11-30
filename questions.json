@@ -341554,8 +341554,12 @@
     "answerIndex": 0,
     "explanation": "分離變數：$\\sin(n\\pi x)e^{-4n^2\\pi^2t}$ 滿足 (1.9.1)(1.9.2)，(A) 正確。\n(B)：$f = 7\\sin 3\\pi x$ 只含 $n = 3$，解為 $7\\sin(3\\pi x)e^{-36\\pi^2t}$；選項寫成 $e^{-4n^2\\pi^2t}$ 留下未定的 n，嚴格來說不正確。若把 n 理解為 3，(B) 也成立而選 (C)，因此兩者都算對。故選 (A)",
     "acceptedAnswerIndices": [
-      0,
-      2
+      [
+        0
+      ],
+      [
+        2
+      ]
     ]
   },
   {
@@ -342662,8 +342666,12 @@
     "answerIndex": 0,
     "explanation": "$|\\sin z|^2 = \\sin^2x + \\sinh^2y$，y → ∞ 時無界，(A) 對；$|\\cos z|^2 = \\cos^2x + \\sinh^2y$ 也無界。\n對數為多值函數，$\\log(z^2) = 2\\log z$、$\\log e^z = z$ 一般不成立（相差 $2\\pi k j$）。（若都取主值，$\\text{Log}(-1) = j\\pi = 2\\,\\text{Log}\\,j$ 恰好成立，所以 (C) 也算對。）故選 (A)",
     "acceptedAnswerIndices": [
-      0,
-      2
+      [
+        0
+      ],
+      [
+        2
+      ]
     ]
   },
   {
@@ -342702,8 +342710,12 @@
     "answerIndex": 2,
     "explanation": "原卷的終點與拋物線不一致（$y = x^2$ 在 $x = 1$ 時 $y = 1$）。依拋物線 $y = x^2$ 從 0 到 $1 + j$：$z = t + jt^2$，$dz = (1 + 2jt)dt$，$f = t^2 + jt^2$：\n$$\\int_0^1(1 + j)t^2(1 + 2jt)dt = (1 + j)\\left(\\tfrac13 + \\tfrac j2\\right) = -\\tfrac16 + \\tfrac56j,\\quad a + b = \\tfrac23.$$\n（若改為沿 $y = 2x^2$ 到 $1 + 2j$，得 $-\\tfrac53 + \\tfrac53j$，a + b = 0，則選 (E)。）依拋物線方程作答，故選 (C)",
     "acceptedAnswerIndices": [
-      2,
-      4
+      [
+        2
+      ],
+      [
+        4
+      ]
     ]
   },
   {
@@ -343579,9 +343591,15 @@
     "answerIndex": 1,
     "explanation": "$(0, k\\pi)$ 為平衡點：初值 (0, 0) 得 $z \\equiv 0$；(0, ±π) 得 $z \\equiv \\pm\\pi$（常數，但不是 0）；$(\\pi, 0)$ 有初速，解會移動，不是常數解。\n依字面 (B)(C)(D) 的解都不是 $z \\equiv 0$；出題本意應為「不是平衡（常數）解」的 (B)。故選 (B)",
     "acceptedAnswerIndices": [
-      1,
-      2,
-      3
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
     ]
   },
   {
