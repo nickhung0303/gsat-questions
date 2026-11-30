@@ -357247,5 +357247,301 @@
     ],
     "explanation": "依題給 e = 2b：窗口寬 $h = \\frac{a - 2b - e}{2} = 10b$。\n平均路徑：每個外迴圈的上下軛各 $\\frac a2 - \\frac b2 = 11.5b$，柱高 $d - b = 11b$。截面積：外柱與軛 $bc = 4b^2$，中柱 $ec = 8b^2$。\n磁阻（以 $\\frac{1}{\\mu_0b}$ 為單位，$\\mu_1 = 8\\mu_0$）：\n右支路（鐵 33.5b + 氣隙 0.5b）：$\\frac{33.5}{8\\times4} + \\frac{0.5}{4} = 1.172$；左支路（鐵 34b）：$\\frac{34}{32} = 1.0625$；中柱（11b）：$\\frac{11}{8\\times8} = 0.172$。\n磁動勢 I 在右柱：$\\mathcal R_{tot} = 1.172 + \\frac{1.0625\\times0.172}{1.0625 + 0.172} = 1.320$，$\\Phi = \\frac{\\mu_0bI}{1.320} = 0.758\\mu_0bI$。\n中柱與左支路分流：$\\Phi_c = \\Phi\\frac{1.0625}{1.0625 + 0.172} = 0.758\\times0.861 \\approx 0.652\\mu_0bI$。\n$B_c = \\frac{\\Phi_c}{8b^2}$，$H_c = \\frac{B_c}{8\\mu_0} = \\frac{0.652}{64}\\frac Ib \\approx 0.0102\\frac Ib$。\n（假設：磁動勢在右柱、只考慮平均路徑、忽略邊緣效應；鐵心 μ 只有 8μ₀，所以鐵心磁阻與氣隙同量級，不能忽略。）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nckuem-09.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（成大）",
+    "id": "106-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "[10 points] Find the expression for the mutual inductance between the rectangular loop and the infinite line current as shown below.",
+    "blanks": [
+      "$M = \\dfrac{\\mu_0b}{2\\pi}\\ln\\dfrac{\\rho_0 + a}{\\rho_0}$"
+    ],
+    "explanation": "長直導線電流 $I_1$ 的磁場 $B = \\frac{\\mu_0I_1}{2\\pi\\rho}$，穿過迴路（距離 $\\rho_0$ 到 $\\rho_0 + a$、高 b）的磁通 $\\Phi_{12} = \\int_{\\rho_0}^{\\rho_0 + a}\\frac{\\mu_0I_1}{2\\pi\\rho}b\\,d\\rho$。\n$M = \\Phi_{12}/I_1$，只與幾何有關（互感對稱 $M_{12} = M_{21}$）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nckuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（成大）",
+    "id": "106-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "[20 points] The volume charge density inside a sphere of radius a is $\\rho_v = \\rho_0\\left(1 - \\frac{r^2}{a^2}\\right)$, where $\\rho_0$ is a constant.\n(a) Calculate the total charge.\n(b) Determine electric intensity field E and potential V outside the sphere.\n(c) Determine electric intensity field E and potential V inside the sphere.\n(d) Find the maximum of |E| and the corresponding position.",
+    "blanks": [
+      "(a) $Q = \\dfrac{8\\pi\\rho_0a^3}{15}$；(b) $\\vec E = \\dfrac{2\\rho_0a^3}{15\\varepsilon_0r^2}\\hat a_r$，$V = \\dfrac{2\\rho_0a^3}{15\\varepsilon_0r}$；(c) $\\vec E = \\dfrac{\\rho_0}{\\varepsilon_0}\\left(\\dfrac r3 - \\dfrac{r^3}{5a^2}\\right)\\hat a_r$，$V = \\dfrac{\\rho_0}{\\varepsilon_0}\\left(\\dfrac{a^2}{4} - \\dfrac{r^2}{6} + \\dfrac{r^4}{20a^2}\\right)$；(d) 在 $r = \\frac{\\sqrt5}{3}a \\approx 0.745a$，$|E|_{max} = \\dfrac{2\\sqrt5\\rho_0a}{27\\varepsilon_0} \\approx 0.166\\dfrac{\\rho_0a}{\\varepsilon_0}$"
+    ],
+    "explanation": "(a) $Q(r) = \\int_0^r\\rho_0\\left(1 - \\frac{r'^2}{a^2}\\right)4\\pi r'^2dr' = 4\\pi\\rho_0\\left(\\frac{r^3}{3} - \\frac{r^5}{5a^2}\\right)$，r = a 得 $\\frac{8\\pi\\rho_0a^3}{15}$。\n(b)(c) 高斯定律 $E = \\frac{Q(r)}{4\\pi\\varepsilon_0r^2}$；外部電位以無窮遠為零，內部 $V(r) = V(a) + \\int_r^aE\\,dr$，$V(a) = \\frac{2\\rho_0a^2}{15\\varepsilon_0}$，積分整理即得；r = a 時兩式相等。\n(d) $\\frac{dE}{dr} = \\frac{\\rho_0}{\\varepsilon_0}\\left(\\frac13 - \\frac{3r^2}{5a^2}\\right) = 0 \\Rightarrow r^2 = \\frac59a^2$，代回 E。外部 E 遞減，所以這是全域最大。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（成大）",
+    "id": "106-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "[10 points] The circuit shown below exists in a magnetic field $\\mathbf B = 40\\cos(30\\pi t - 3y)\\mathbf a_z$ mWb/m². Assume that the wire connecting the resistors have negligible resistances. Find the current in the circuit.",
+    "blanks": [
+      "$I = \\dfrac{1.005}{14}[\\cos(30\\pi t - 0.3) - \\cos30\\pi t] \\approx 0.0215\\sin(30\\pi t - 0.15)$ A（以俯視逆時針為正）"
+    ],
+    "explanation": "迴路 0 < x < 0.8、0 < y < 0.1。$\\Phi = 0.8\\int_0^{0.1}0.04\\cos(30\\pi t - 3y)dy = \\frac{0.032}{3}[\\sin30\\pi t - \\sin(30\\pi t - 0.3)]$ Wb。\n$\\mathcal E = -\\frac{d\\Phi}{dt} = -\\frac{0.032\\times30\\pi}{3}[\\cos30\\pi t - \\cos(30\\pi t - 0.3)] \\approx 1.005[\\cos(30\\pi t - 0.3) - \\cos30\\pi t]$ V。\n兩電阻串聯在同一迴路中，總電阻 14 Ω。和差化積：$\\cos(A - 0.3) - \\cos A = 2\\sin0.15\\sin(A - 0.15)$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nckuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（成大）",
+    "id": "106-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "[10 points] An antenna radiates in free space and the magnetic field is $\\mathbf H = \\frac{12\\sin\\theta}{r}\\cos(2\\pi\\times10^8t - \\beta r)\\mathbf a_\\theta$ mA/m. Find the corresponding E in terms of β.",
+    "blanks": [
+      "$\\mathbf E = -\\dfrac{12\\beta\\sin\\theta}{\\omega\\varepsilon_0r}\\cos(\\omega t - \\beta r)\\mathbf a_\\phi = -\\dfrac{2160\\beta\\sin\\theta}{r}\\cos(2\\pi\\times10^8t - \\beta r)\\mathbf a_\\phi$ mV/m（β = 2π/3 時振幅 $\\approx 4.52\\sin\\theta/r$ V/m）"
+    ],
+    "explanation": "無源 $\\varepsilon_0\\partial_t\\vec E = \\nabla\\times\\vec H$。只有 $H_\\theta(r, \\theta)$：$\\nabla\\times\\vec H = \\hat a_\\phi\\frac1r\\frac{\\partial(rH_\\theta)}{\\partial r} = \\hat a_\\phi\\frac{12\\beta\\sin\\theta}{r}\\sin(\\omega t - \\beta r)$。\n對時間積分：$\\vec E = -\\hat a_\\phi\\frac{12\\beta\\sin\\theta}{\\omega\\varepsilon_0r}\\cos(\\omega t - \\beta r)$，$\\omega\\varepsilon_0 = 2\\pi\\times10^8\\times\\frac{10^{-9}}{36\\pi} = \\frac1{180}$。\n自由空間 β = ω/c，$\\frac{\\beta}{\\omega\\varepsilon_0} = \\eta_0$：$|E| = \\eta_0|H|$，且 $\\vec E\\times\\vec H$ 指向 $+\\hat a_r$（$-\\hat a_\\phi\\times\\hat a_\\theta = \\hat a_r$）✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（成大）",
+    "id": "106-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "[10 points] A grounded metal sheet is located in the z = 0 plane, while a point charge Q is located at (0, 0, a). Find the force acting on a point charge −Q placed at (a, 0, a).",
+    "blanks": [
+      "$\\vec F = \\dfrac{Q^2}{4\\pi\\varepsilon_0a^2}\\left[\\left(\\dfrac{1}{5\\sqrt5} - 1\\right)\\hat a_x + \\left(\\dfrac{2}{5\\sqrt5} - \\dfrac14\\right)\\hat a_z\\right] \\approx \\dfrac{Q^2}{4\\pi\\varepsilon_0a^2}(-0.911\\hat a_x - 0.071\\hat a_z)$"
+    ],
+    "explanation": "像電荷：−Q 在 (0, 0, −a)、+Q 在 (a, 0, −a)。\n對 (a, 0, a) 的 −Q：Q 在 (0, 0, a) 吸引 → $-\\frac{\\hat a_x}{a^2}$；−Q 在 (0, 0, −a) 排斥，距 $\\sqrt5a$，方向 $\\frac{(1, 0, 2)}{\\sqrt5}$ → $\\frac{(1, 0, 2)}{5\\sqrt5a^2}$；+Q 在 (a, 0, −a) 吸引，距 2a → $-\\frac{\\hat a_z}{4a^2}$（皆乘 $\\frac{Q^2}{4\\pi\\varepsilon_0}$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（成大）",
+    "id": "106-grad-nckuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "[20 points] Given that $\\mathbf E_1 = 10\\mathbf a_x - 6\\mathbf a_y + 12\\mathbf a_z$ V/m in the figure shown below, find (a) polarization vector $\\mathbf P_1$ in medium 1, (b) electric field $\\mathbf E_2$ in medium 2 and the angle $\\mathbf E_2$ makes with the y-axis, (c) the energy density in each region. (Medium 1: y > 0, $\\varepsilon_1 = 3\\varepsilon_0$; Medium 2: y < 0, $\\varepsilon_2 = 4.5\\varepsilon_0$)",
+    "blanks": [
+      "(a) $\\mathbf P_1 = 2\\varepsilon_0\\mathbf E_1 \\approx 0.177\\mathbf a_x - 0.106\\mathbf a_y + 0.212\\mathbf a_z$ nC/m²；(b) $\\mathbf E_2 = 10\\mathbf a_x - 4\\mathbf a_y + 12\\mathbf a_z$ V/m，與 y 軸夾角約 75.6°（與 +y 方向為 104.4°）；(c) $w_1 = 420\\varepsilon_0 \\approx 3.71$ nJ/m³，$w_2 = 585\\varepsilon_0 \\approx 5.17$ nJ/m³"
+    ],
+    "explanation": "(a) $\\mathbf P = (\\varepsilon_r - 1)\\varepsilon_0\\mathbf E$，$\\varepsilon_0 = 8.84\\times10^{-12}$。\n(b) 界面法向為 y。切向 x、z 分量連續；無自由面電荷，法向 D 連續：$3(-6) = 4.5E_{2y} \\Rightarrow E_{2y} = -4$。\n$|\\mathbf E_2| = \\sqrt{260} \\approx 16.1$，$\\cos\\alpha = \\frac{4}{16.1} \\Rightarrow \\alpha \\approx 75.6^\\circ$。\n(c) $w = \\frac12\\varepsilon|E|^2$：$\\frac12(3\\varepsilon_0)(280)$、$\\frac12(4.5\\varepsilon_0)(260)$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nckuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（成大）",
+    "id": "106-grad-nckuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "[10 points] Refer to the lossless transmission line shown below. (a) Find reflection coefficient $\\Gamma_L$ and VSWR. (b) Determine input impedance $Z_{in}$ at the generator. (Line: $Z_0$ = 50 Ω, length λ/6; load 120 Ω.)",
+    "blanks": [
+      "(a) $\\Gamma_L = \\frac{7}{17} \\approx 0.412$，VSWR = 2.4；(b) $Z_{in} \\approx 26.3 - j22.6\\,\\Omega$"
+    ],
+    "explanation": "(a) $\\Gamma_L = \\frac{120 - 50}{170}$，$S = \\frac{1 + 0.412}{1 - 0.412} = 2.4$（純電阻負載大於 Z₀ 時 S = R_L/Z₀）。\n(b) $\\beta l = 60^\\circ$，$\\tan = \\sqrt3$，$z_L = 2.4$：$z_{in} = \\frac{2.4 + j\\sqrt3}{1 + j2.4\\sqrt3}$，分母 $1 + j4.157$，計算得 $0.525 - j0.451$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nckuem-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（成大）",
+    "id": "106-grad-nckuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "[10 points] The dimension a of a parallel-plate waveguide with a dielectric of ε = 4ε₀ and μ = μ₀ is 3 cm. Determine the propagating modes for a wave of frequency 6000 MHz.",
+    "blanks": [
+      "TEM、$TE_1$、$TM_1$、$TE_2$、$TM_2$"
+    ],
+    "explanation": "$f_{c,m} = \\frac{m}{2a\\sqrt{\\mu\\varepsilon}} = \\frac{mc}{2\\times0.03\\times2} = 2.5m$ GHz。\n6 GHz 以下：m = 0（TEM）、1（2.5 GHz）、2（5 GHz）；m = 3 為 7.5 GHz，截止。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（成大）",
+    "id": "105-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "簡答題（30 分，每題 5 分）1. Answer the following questions.\n(a) Explain the concepts of conduction current, diplacement current, polarization current and magnetization current. What are the commonalities among them?\n(b) Explaine why the magnetic flux density field and electric density field can be expressed as $\\mathbf B = \\nabla\\times\\mathbf A$ and $\\mathbf E = -\\nabla\\Phi - \\frac{\\partial\\mathbf A}{\\partial t}$, where A and Φ are the magnetic vector potential and electric scalar potential.\n(c) Define the cutoff frequency for a waveguide, the TE, TM modes for a metallic rectangular waveguide and the HE, EH modes for an optical cylindrical waveguide.\n(d) State Poynting's theorem for a material medium.\n(e) The method of images is commonly used to determine the electric field due to charges in the presence of conductors. For example, the electric field is found as\n$$\\mathbf E = \\frac{Q}{4\\pi\\epsilon_0}\\left[\\frac{x\\mathbf a_x + y\\mathbf a_y + (z - h)\\mathbf a_z}{[x^2 + y^2 + (z - h)^2]^{3/2}} - \\frac{x\\mathbf a_x + y\\mathbf a_y + (z + h)\\mathbf a_z}{[x^2 + y^2 + (z + h)^2]^{3/2}}\\right],\\ \\text{for } z \\ge 0$$\nfor a point charge Q above an infinite grounded perfect conducting plane as shown below. Explain the principle behind the method.\n(f) In 1864, Maxwell predicted the existence of electromagnetic wave and proclaimed its wave velocity was exactly the same as the speed of light. What are the reasons for Maxwell to make the prediction?",
+    "blanks": [
+      "(a) 傳導電流 $\\sigma\\mathbf E$（自由電荷移動）、位移電流 $\\varepsilon_0\\partial_t\\mathbf E$、極化電流 $\\partial_t\\mathbf P$（束縛電荷移動）、磁化電流 $\\nabla\\times\\mathbf M$（原子環流的淨效果）；它們都會產生磁場，都出現在 $\\nabla\\times\\mathbf B/\\mu_0 = \\mathbf J + \\partial_t\\mathbf P + \\nabla\\times\\mathbf M + \\varepsilon_0\\partial_t\\mathbf E$ 中；(b) $\\nabla\\cdot\\mathbf B = 0$ ⇒ B 可寫成某向量的旋度；代入法拉第定律得 $\\nabla\\times(\\mathbf E + \\partial_t\\mathbf A) = 0$ ⇒ 括號內為某純量的負梯度；(c) 截止頻率：模態能傳播的最低頻率（低於此為消逝波）；TE：$E_z = 0$、TM：$H_z = 0$；HE/EH：光纖中 $E_z$、$H_z$ 都不為零的混合模，依 $H_z$ 或 $E_z$ 較大命名；(d) $-\\oint\\mathbf E\\times\\mathbf H\\cdot d\\mathbf s = \\frac{d}{dt}\\int\\left(\\frac12\\mathbf E\\cdot\\mathbf D + \\frac12\\mathbf B\\cdot\\mathbf H\\right)dv + \\int\\mathbf E\\cdot\\mathbf J\\,dv$；(e) 唯一性定理：鏡像電荷在 z ≥ 0 外部，原區域的 Poisson 方程不變，且 z = 0 的電位仍為 0，所以解唯一且正確；(f) 由 Maxwell 方程導出波動方程，波速 $1/\\sqrt{\\mu_0\\varepsilon_0}$ 算出來約 3×10⁸ m/s，與當時量到的光速相符"
+    ],
+    "explanation": "(a) 四者的共同點：都是「電荷的運動」（自由或束縛），都滿足連續方程，都是磁場的源；在安培–馬克士威定律中地位相同（把 P、M 項併入 D、H 即得巨觀形式）。\n(b) B 無散度 ⇒ 存在 A 使 $\\mathbf B = \\nabla\\times\\mathbf A$（旋度的散度恆為 0）；E + ∂A/∂t 無旋度 ⇒ 可寫成純量梯度（梯度的旋度恆為 0）。靜態時退化為 $\\mathbf E = -\\nabla\\Phi$。\n(c) 矩形波導 $f_{c,mn} = \\frac{1}{2\\sqrt{\\mu\\varepsilon}}\\sqrt{(m/a)^2 + (n/b)^2}$；光纖的 HE₁₁ 為主模，沒有截止。\n(d) 左邊為流入的電磁功率，右邊為儲能增加率加上焦耳損耗（及對電流做的功）。\n(e) 在 z > 0 區域內只要源相同、邊界條件相同，解就唯一；換成「原電荷 + 鏡像電荷、移除導體」的系統，同時滿足兩者，因此它在 z > 0 的場就是答案（z < 0 的場不代表真實情況，導體內 E = 0）。\n(f) Maxwell 加入位移電流後，時變 E 產生 B、時變 B 產生 E，可以互相維持在真空中傳播；波速只由 μ₀、ε₀（可由靜電、靜磁實驗量得）決定，數值與光速相同，所以推論光就是電磁波（1888 年 Hertz 實驗證實）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:140px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（成大）",
+    "id": "105-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "(8 分) The circuit shown below exists in a magnetic field $\\mathbf B = 40\\cos(30\\pi t - 3y)\\mathbf a_z$ mWb/m². Assume that the wire connecting the resistors have negligible resistances. Find the current in the circuit.",
+    "blanks": [
+      "$I = \\dfrac{1.005}{14}[\\cos(30\\pi t - 0.3) - \\cos30\\pi t] \\approx 0.0215\\sin(30\\pi t - 0.15)$ A（以俯視逆時針為正）"
+    ],
+    "explanation": "迴路 0 < x < 0.8、0 < y < 0.1：$\\Phi = 0.8\\int_0^{0.1}0.04\\cos(30\\pi t - 3y)dy = \\frac{0.032}{3}[\\sin30\\pi t - \\sin(30\\pi t - 0.3)]$。\n$\\mathcal E = -\\frac{d\\Phi}{dt} = 1.005[\\cos(30\\pi t - 0.3) - \\cos30\\pi t]$ V，總電阻 10 + 4 = 14 Ω。\n和差化積 $\\cos(A - 0.3) - \\cos A = 2\\sin0.15\\sin(A - 0.15) \\approx 0.299\\sin(A - 0.15)$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（成大）",
+    "id": "105-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "(12 分) (a) Prove that the capacitance for the capacitor made of two conducting spherical shells with radii a and b and filled with the dielectric of permittivity ε as shown in the figure (a) is given by $C = \\frac{4\\pi\\varepsilon}{\\frac1a - \\frac1b}$.\n(b) Determine the capacitance of the capacitor made of three conducting spherical shells as shown in the figure (b) if a = 1 mm, b = 3 mm, c = 2 mm, $\\varepsilon_{r1}$ = 2.5 and $\\varepsilon_{r2}$ = 3.5.",
+    "blanks": [
+      "(a) 內球帶 Q：$E = \\frac{Q}{4\\pi\\varepsilon r^2}$，$V = \\frac{Q}{4\\pi\\varepsilon}\\left(\\frac1a - \\frac1b\\right)$，C = Q/V；(b) 兩個球形電容串聯（a～c 為 $\\varepsilon_{r2}$、c～b 為 $\\varepsilon_{r1}$）：$C_1 \\approx 0.779$ pF、$C_2 \\approx 1.669$ pF，$C \\approx 0.531$ pF"
+    ],
+    "explanation": "(b) 中間的導體殼（半徑 c）浮接，相當於把兩個電容串聯。\n$C_{ac} = \\frac{4\\pi\\varepsilon_0(3.5)}{1/0.001 - 1/0.002} = \\frac{4\\pi\\times8.854\\times10^{-12}\\times3.5}{500} \\approx 7.79\\times10^{-13}$ F；\n$C_{cb} = \\frac{4\\pi\\varepsilon_0(2.5)}{500 - 333.3} \\approx 1.669\\times10^{-12}$ F；\n$C = \\left(\\frac1{C_{ac}} + \\frac1{C_{cb}}\\right)^{-1} \\approx 5.31\\times10^{-13}$ F。\n（中間導體殼厚度不計；若殼有厚度，只會改變 c 的取值。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（成大）",
+    "id": "105-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "(8 分) The electric-field intensity of a uniform plane wave propagating in free space is given by $\\mathbf E = 37.7\\cos(9\\pi\\times10^7t + 0.3\\pi y)\\mathbf a_x$ V/m. Find: (a) the frequency; (b) the wavelength; (c) the direction of propagation of the wave; and (d) the associated magnetic-field intensity vector H.",
+    "blanks": [
+      "(a) 45 MHz；(b) λ ≈ 6.67 m；(c) −y 方向；(d) $\\mathbf H = 0.1\\cos(9\\pi\\times10^7t + 0.3\\pi y)\\mathbf a_z$ A/m"
+    ],
+    "explanation": "(a) $f = \\frac{9\\pi\\times10^7}{2\\pi} = 4.5\\times10^7$ Hz。(b) $\\lambda = \\frac{2\\pi}{0.3\\pi} = \\frac{20}{3}$ m（與 c/f 一致）。\n(c) 相位 $\\omega t + ky$ ⇒ 往 −y。\n(d) $\\mathbf H = \\frac1{\\eta_0}\\hat{\\mathbf k}\\times\\mathbf E = \\frac{37.7}{377}(-\\mathbf a_y\\times\\mathbf a_x)\\cos(\\cdot) = 0.1\\mathbf a_z\\cos(\\cdot)$；驗算 $\\mathbf E\\times\\mathbf H = \\mathbf a_x\\times\\mathbf a_z = -\\mathbf a_y$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（成大）",
+    "id": "105-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "(12 分) A current distribution is given in cylindrical coordinates by\n$$\\mathbf J = \\begin{cases}J_0\\mathbf a_z & \\text{for } r < 3a\\\\-J_0\\mathbf a_z & \\text{for } 4a < r < 5a\\end{cases}$$\nFind the energy stored in the magnetic field of the current distribution per unit length in the z-direction.",
+    "blanks": [
+      "$W' = \\pi\\mu_0J_0^2a^4\\left[\\dfrac{81}{16} + \\dfrac{81}{4}\\ln\\dfrac43 + \\dfrac{625}{4}\\ln\\dfrac54 - \\dfrac{531}{16}\\right] \\approx 39.5\\,\\mu_0J_0^2a^4$ J/m"
+    ],
+    "explanation": "安培定律求 $H_\\phi$：r < 3a：$\\frac{J_0r}{2}$；3a < r < 4a：$\\frac{9J_0a^2}{2r}$；4a < r < 5a：包住的電流 $\\pi J_0(25a^2 - r^2)$，$H = \\frac{J_0(25a^2 - r^2)}{2r}$；r > 5a：淨電流 9 − 9 = 0，H = 0。\n$W' = \\frac{\\mu_0}{2}\\int H^22\\pi r\\,dr$：\n①$\\pi\\mu_0\\frac{J_0^2}{4}\\int_0^{3a}r^3dr = \\frac{81\\pi\\mu_0J_0^2a^4}{16}$；\n②$\\pi\\mu_0\\frac{81J_0^2a^4}{4}\\ln\\frac43$；\n③$\\frac{\\pi\\mu_0J_0^2}{4}\\int_{4a}^{5a}\\left(\\frac{625a^4}{r} - 50a^2r + r^3\\right)dr = \\frac{\\pi\\mu_0J_0^2a^4}{4}\\left[625\\ln\\frac54 - 225 + \\frac{369}{4}\\right]$。\n三項相加：$\\pi\\mu_0J_0^2a^4(5.0625 + 5.826 + 1.679) \\approx 12.57\\pi\\mu_0J_0^2a^4$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（成大）",
+    "id": "105-grad-nckuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 分) In the system shown below, find: (a) the value of the load impedance $\\bar Z_R$ that enables maximum power transfer from the generator to the load and (b) the power transferred to the load for the value found in (a). (Generator: 100∠0° V with internal impedance (25 + j50) Ω; line $Z_0$ = 100 Ω, length 0.2λ.)",
+    "blanks": [
+      "(a) $\\bar Z_R \\approx 297 + j240\\,\\Omega$；(b) 50 W（以振幅相量計 $P = \\frac{|V_g|^2}{8R_g}$）"
+    ],
+    "explanation": "(a) 共軛匹配：從電源看入的輸入阻抗要等於 $Z_g^* = 25 - j50\\,\\Omega$。\n把輸入阻抗沿無損線往負載方向轉回 0.2λ：$Z_R = Z_0\\frac{Z_{in} - jZ_0\\tan\\beta l}{Z_0 - jZ_{in}\\tan\\beta l}$，$\\beta l = 72^\\circ$、$\\tan72^\\circ = 3.078$，$z_{in} = 0.25 - j0.5$，代入得 $z_R \\approx 2.967 + j2.403$。\n(b) 匹配時輸入電阻 25 Ω 得到的功率 $\\frac{|V_g|^2}{8R_g} = \\frac{10^4}{200} = 50$ W（若 100 V 為有效值則為 100 W），無損線全部送到負載。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（成大）",
+    "id": "105-grad-nckuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 分) For a rectangular cavity resonator having the dimensions a = 2.5 cm, b = 2 cm and d = 5 cm, and filled with a dielectric of ε = 2.25ε₀ and μ = μ₀, find the five lowest frequencies of oscillation. Identify the mode(s) for each frequency.",
+    "blanks": [
+      "4.47 GHz（$TE_{101}$）、5.39 GHz（$TE_{011}$）、5.66 GHz（$TE_{102}$）、6.40 GHz（$TE_{012}$、$TM_{110}$）、6.71 GHz（$TE_{111}$、$TM_{111}$）"
+    ],
+    "explanation": "$f_{mnp} = \\frac{v}{2}\\sqrt{\\left(\\frac ma\\right)^2 + \\left(\\frac nb\\right)^2 + \\left(\\frac pd\\right)^2}$，$v = c/1.5 = 2\\times10^8$ m/s，$\\frac v2 = 10$ GHz·cm。\n（以 z 方向為 d）TE 要 p ≥ 1 且 m、n 不同時為 0；TM 要 m、n ≥ 1。\n$TE_{101}$：$10\\sqrt{0.16 + 0.04} = 4.47$；$TE_{011}$：$10\\sqrt{0.25 + 0.04} = 5.39$；$TE_{102}$：$10\\sqrt{0.16 + 0.16} = 5.66$；$TE_{012}$、$TM_{110}$：$10\\sqrt{0.41} = 6.40$；$TE_{111}$、$TM_{111}$：$10\\sqrt{0.45} = 6.71$ GHz。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（成大）",
+    "id": "105-grad-nckuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 分) The electric field of a uniform plane wave propagating in the +z-direction in a nonmagnetic material medium is given by $\\mathbf E = 8.4e^{-0.0432z}\\cos(4\\pi\\times10^6t - 0.1829z)\\mathbf a_x$ V/m. Find the magnetic field of the wave. Further, find the values of conductivity σ and permittivity ε of the medium.",
+    "blanks": [
+      "$\\mathbf H = 0.1e^{-0.0432z}\\cos(4\\pi\\times10^6t - 0.1829z - 13.3^\\circ)\\mathbf a_y$ A/m；σ ≈ 1.0×10⁻³ S/m，ε ≈ 18ε₀ ≈ 1.59×10⁻¹⁰ F/m"
+    ],
+    "explanation": "$\\gamma^2 = (\\alpha + j\\beta)^2 = j\\omega\\mu_0(\\sigma + j\\omega\\varepsilon) = -\\omega^2\\mu_0\\varepsilon + j\\omega\\mu_0\\sigma$。\n實部：$\\alpha^2 - \\beta^2 = -\\omega^2\\mu_0\\varepsilon \\Rightarrow \\varepsilon = \\frac{0.1829^2 - 0.0432^2}{(4\\pi\\times10^6)^2\\times4\\pi\\times10^{-7}} \\approx 1.59\\times10^{-10}$ F/m。\n虛部：$2\\alpha\\beta = \\omega\\mu_0\\sigma \\Rightarrow \\sigma = \\frac{2(0.0432)(0.1829)}{4\\pi\\times10^6\\times4\\pi\\times10^{-7}} \\approx 1.0\\times10^{-3}$ S/m。\n$\\eta = \\frac{j\\omega\\mu_0}{\\gamma} \\approx 84.0\\angle13.3^\\circ\\,\\Omega$，$H_y = \\frac{E_x}{\\eta}$：振幅 8.4/84 = 0.1 A/m，相位落後 13.3°。"
   }
 ]
