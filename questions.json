@@ -340044,5 +340044,309 @@
     ],
     "explanation": "【串-串回授（轉導放大器）】$Q_1$ 共源（源極經 $R_F$ 接地），$Q_2$ 為 PMOS 共源，$I_o$ 經 $R_L$ 流入 $R_F$，$V_f = $ $R_F$ 上的電壓。\n回授係數 $\\beta = R_F = 0.1\\,\\text{k}\\Omega$。\n開迴路（負載效應：$Q_1$ 源極接 $R_F$）：$A = \\dfrac{g_{m1}}{1 + g_{m1}R_F}\\cdot R_D\\cdot g_{m2} = \\dfrac{5}{1.5}\\times 1\\times 5 \\approx 16.7$ mA/V。\n$A\\beta = 1.667$：\n$$A_f = \\frac{16.7}{2.667} = 6.25\\ \\text{mA/V}.$$\n（直接解：設 $Q_1$ 電流 $x$，源極電壓 $R_F(x + I_o)$，$I_o = g_{m2}R_Dx$，得 $A_f = \\dfrac{g_{m1}g_{m2}R_D}{1 + g_{m1}R_F(1 + g_{m2}R_D)} = \\dfrac{25}{4} = 6.25$ mA/V；理想 $1/\\beta = 10$ mA/V。）\n7-2 開迴路輸出電阻（不含 $R_L$）$R_o = r_{o2} + R_F \\approx 20.1\\,\\text{k}\\Omega$，\n$R_{of} = R_o(1 + A\\beta) \\approx 20.1\\times 2.667 \\approx 53.6\\,\\text{k}\\Omega$。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ncuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中央）",
+    "id": "109-grad-ncuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Assuming ideal op amplifier as shown in Fig. P1. If $R_1 = 1\\,\\text{k}\\Omega$, $R_2 = 10\\,\\text{k}\\Omega$, $R_3 = 1\\,\\text{k}\\Omega$, $R_4 = 10\\,\\text{k}\\Omega$, and $V_i = 2$ V,\n1-1 (5分) Find the value of output voltage $V_o$.\n1-2 (5分) Find the value of input resistance ($R_{in}$) of the circuit.",
+    "blanks": [
+      "1-1 $V_o = 20$ V；1-2 $R_{in} = 11\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【分壓後的非反相放大器】\n$v_+ = V_i\\dfrac{R_2}{R_1 + R_2} = 2\\cdot\\dfrac{10}{11}$；增益 $1 + \\dfrac{R_4}{R_3} = 11$：$V_o = 11\\cdot\\dfrac{20}{11} = 20$ V（實際運放可能已飽和，依理想運放作答）。\n1-2 運放不吃電流，$V_i$ 看到 $R_1 + R_2 = 11\\,\\text{k}\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ncuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中央）",
+    "id": "109-grad-ncuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "The op amp in the circuit of Fig. P2 is ideal with output saturation levels of ±13V. The diode exhibits a constant 0.7 V drop when conducting.\n2-1 (5分) Find the values of $V_-$, $V_o$, and $V_A$ for $V_i = +3$V.\n2-2 (5分) Find the values of $V_-$, $V_o$, and $V_A$ for $V_i = -1$V.",
+    "blanks": [
+      "2-1 $V_- = 3$ V，$V_o = 6$ V，$V_A = 6.7$ V；2-2 $V_- = 0$，$V_o = 0$，$V_A = -13$ V"
+    ],
+    "explanation": "【精密整流（增益 2）】回授由 $V_o$ 經 R、R 分壓回反相端。\n2-1 $V_i = 3$ V：二極體導通、迴路閉合，$V_- = V_i = 3$ V，$V_o = 2V_- = 6$ V，$V_A = V_o + 0.7 = 6.7$ V。\n2-2 $V_i = -1$ V：運放輸出要變負，二極體逆偏，迴路斷開；$V_o$ 經 $R_L$ 接地，無電流 ⇒ $V_o = 0$，$V_- = 0$。\n此時 $v_+ - v_- = -1$ V，運放輸出負飽和：$V_A = -13$ V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ncuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中央）",
+    "id": "109-grad-ncuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "For the circuit shown in Fig. P3:\n3-1 (5分) Find the values of voltage source ($V_s$) and source resistance ($R_s$) for the Thévenin equivalent circuit between node 4 and ground.\n3-2 (5分) Find the current that flows through a load resistance ($R_L$) of 10 kΩ connected between node 4 and ground.",
+    "blanks": [
+      "3-1 $V_s = 1$ V，$R_s = 10\\,\\text{k}\\Omega$；3-2 $I = 0.05$ mA"
+    ],
+    "explanation": "【梯形網路逐節戴維寧化】\n- 節點 2 左邊：10 V 經 20 kΩ、對地 20 kΩ ⇒ 5 V、10 kΩ；\n- 串 20 kΩ 到節點 3（30 kΩ），對地 20 kΩ ⇒ $5\\cdot\\dfrac{20}{50} = 2$ V、$30\\|20 = 12\\,\\text{k}\\Omega$；\n- 串 8 kΩ 到節點 4（20 kΩ），對地 20 kΩ ⇒ $2\\cdot\\dfrac{20}{40} = 1$ V、$20\\|20 = 10\\,\\text{k}\\Omega$。\n3-1 $V_s = 1$ V，$R_s = 10\\,\\text{k}\\Omega$。3-2 $I = \\dfrac{1}{10 + 10}\\ \\text{mA} = 0.05$ mA。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ncuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:480px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中央）",
+    "id": "109-grad-ncuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Figure P4 shows a CMOS amplifier. Both p-channel MOSFET $M_1$ and $M_2$ operate in saturation and with identical bias current. The device parameters are $\\lambda_n = \\lambda_p = 0.01\\ \\text{V}^{-1}$, $K_n = 0.5\\cdot\\mu_nC_{ox}(W/L)_n = 0.1\\ \\text{mA/V}^2$. Current source $I_Q$ is 0.05 mA, please find the following values,\n4-1 (5分) Find output resistance $R_o$.\n4-2 (5分) Find transconductance $g_m$ of $M_3$?\n4-3 (5分) Find small-signal gain $V_o/V_i$?",
+    "blanks": [
+      "4-1 $R_o = 1\\,\\text{M}\\Omega$；4-2 $g_{m3} \\approx 0.141$ mA/V；4-3 $V_o/V_i \\approx -141$"
+    ],
+    "explanation": "【PMOS 電流鏡負載的 CS 放大器】$I_D = I_Q = 0.05$ mA。\n4-1 $r_{o2} = r_{o3} = \\dfrac{1}{\\lambda I_D} = \\dfrac{1}{0.01\\times 0.05\\,\\text{m}} = 2\\,\\text{M}\\Omega$，$R_o = r_{o2}\\|r_{o3} = 1\\,\\text{M}\\Omega$。\n4-2 $g_{m3} = 2\\sqrt{K_nI_D} = 2\\sqrt{0.1\\times 0.05} \\approx 0.141$ mA/V。\n4-3 $\\dfrac{V_o}{V_i} = -g_{m3}R_o \\approx -141$ V/V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ncuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中央）",
+    "id": "109-grad-ncuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Figure P5 shows an npn/pnp transistor amplifier. The threshold voltage $|V_{BE}|$ is 0.7 V and current gain $\\beta$ is 100 when operates in active region; otherwise, $V_{CE} = 0.2$ V when operates in saturation region. Assume $I_B = 0$ and $I_C = \\alpha\\cdot I_E$, please find the following values when the input voltage $V_i = 5$ V.\n5-1 (5分) Find bias current $I_1$ when $R_1 = R_2 = 10\\,\\text{k}\\Omega$.\n5-2 (5分) Find $V_1$ when $R_1 = R_2 = 10\\,\\text{k}\\Omega$.\n5-3 (5分) Find operation region of transistor $Q_3$ when $R_1 = R_2 = 10\\,\\text{k}\\Omega$.\n5-4 (5分) Find $V_1$ when $R_1 = 5\\,\\text{k}\\Omega$ and $R_2 = 10\\,\\text{k}\\Omega$.",
+    "blanks": [
+      "5-1 $I_1 = 0.43$ mA；5-2 $V_1 \\approx 5.74$ V；5-3 $Q_3$ 在主動區（$V_o \\approx 7.21$ V，$V_{CE3} \\approx 4.4$ V）；5-4 $Q_1$ 飽和，$V_1 = 4.5$ V"
+    ],
+    "explanation": "【npn–pnp–npn 直接耦合】$\\alpha = \\dfrac{100}{101}$。\n5-1 $I_1 = I_{E1} = \\dfrac{5 - 0.7}{10\\,\\text{k}} = 0.43$ mA。\n5-2 $I_{C1} = 0.4257$ mA，$V_1 = 10 - 4.257 \\approx 5.74$ V（$V_{CE1} = 1.44$ V，主動）。\n5-3 $Q_2$：射極 $5.74 + 0.7 = 6.44$ V，$I_{E2} = \\dfrac{10 - 6.44}{10} = 0.356$ mA，集極 $= 0.352\\times 10 = 3.52$ V（$V_{EC2} = 2.9$ V，主動）。\n$Q_3$：射極 2.82 V，$I_{E3} = 0.282$ mA，$V_o = 10 - 2.79 = 7.21$ V，$V_{CE3} \\approx 4.4$ V > 0.2 V ⇒ 主動區。\n5-4 $R_1 = 5\\,\\text{k}\\Omega$：若主動，$I_{C1} = \\alpha\\dfrac{4.3}{5} = 0.851$ mA，$V_1 = 10 - 8.51 = 1.49$ V，比射極 4.3 V 還低，不可能 ⇒ $Q_1$ 飽和。\n$V_1 = V_{E1} + 0.2 = 4.3 + 0.2 = 4.5$ V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ncuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中央）",
+    "id": "109-grad-ncuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Figure P6 shows a common source amplifier with a source resistance $R_s$ which has $g_m = 2$ mA/V, $R_{sig} = R_L = r_O = 20\\,\\text{k}\\Omega$, $R_s = 1\\,\\text{k}\\Omega$, $C_{gs} = 10$ fF, $C_{gd} = 5$ fF, and $C_L = 15$ fF. Please find the following values,\n6-1 (5分) The overall transconductance $G_m$.\n6-2 (5分) The mid-frequency band voltage gain $A_M$.\n6-3 (5分) If $R_s = 0\\,\\text{k}\\Omega$, use the method of open-circuit time constants to find 3-dB frequency $f_H$.",
+    "blanks": [
+      "6-1 $G_m \\approx 0.656$ mA/V；6-2 $A_M \\approx -9.9$ V/V；6-3 $f_H \\approx 63.7$ MHz"
+    ],
+    "explanation": "【源極退化 CS 放大器】\n6-1 輸出短路：$i_o = g_m(v_i - i_oR_s) - \\dfrac{i_oR_s}{r_o} \\Rightarrow G_m = \\dfrac{g_m}{1 + g_mR_s + R_s/r_o} = \\dfrac{2}{3.05} \\approx 0.656$ mA/V。\n6-2 $R_o = r_o + R_s + g_mr_oR_s = 20 + 1 + 40 = 61\\,\\text{k}\\Omega$；\n$A_M = -G_m(R_o\\|R_L) = -0.656\\times(61\\|20) \\approx -0.656\\times 15.06 \\approx -9.9$ V/V（閘極不吃電流，$R_{sig}$ 不影響）。\n6-3 $R_s = 0$，$R_L' = r_o\\|R_L = 10\\,\\text{k}\\Omega$，$g_mR_L' = 20$：\n- $\\tau_{gs} = C_{gs}R_{sig} = 10\\,\\text{f}\\times 20\\,\\text{k} = 0.2$ ns；\n- $\\tau_{gd} = C_{gd}[R_{sig}(1 + g_mR_L') + R_L'] = 5\\,\\text{f}\\times 430\\,\\text{k} = 2.15$ ns；\n- $\\tau_L = C_LR_L' = 15\\,\\text{f}\\times 10\\,\\text{k} = 0.15$ ns。\n$\\sum\\tau = 2.5$ ns，$f_H = \\dfrac{1}{2\\pi(2.5\\,\\text{ns})} \\approx 63.7$ MHz。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ncuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中央）",
+    "id": "109-grad-ncuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Figure P7 shows a series-shunt feedback amplifier. For the case of $g_{m1} = 2$ mA/V, $g_{m2} = 2.5$ mA/V, $R_{D1} = R_{D2} = 10\\,\\text{k}\\Omega$, $R_1 = 1\\,\\text{k}\\Omega$, and $R_2 = 9\\,\\text{k}\\Omega$. For simplicity, neglect $r_{o1}$ and $r_{o2}$.\n7-1 (5分) Find the value of feedback factor $\\beta$.\n7-2 (5分) Find the value of open-loop gain A.\n7-3 (5分) Find the value of close-loop gain $A_f = V_o/V_s$.\n7-4 (5分) Find the value of output resistance $R_{out}$.",
+    "blanks": [
+      "7-1 $\\beta = 0.1$；7-2 $A \\approx 89.3$ V/V；7-3 $A_f \\approx 8.99$ V/V；7-4 $R_{out} \\approx 503\\,\\Omega$"
+    ],
+    "explanation": "【串-並回授（兩級 CS）】\n7-1 $\\beta = \\dfrac{R_1}{R_1 + R_2} = 0.1$。\n7-2 負載效應：$Q_1$ 源極看到 $R_1\\|R_2 = 0.9\\,\\text{k}\\Omega$；輸出端並聯 $R_1 + R_2 = 10\\,\\text{k}\\Omega$。\n$A_1 = -\\dfrac{g_{m1}R_{D1}}{1 + g_{m1}(0.9\\,\\text{k})} = -\\dfrac{20}{2.8} = -7.14$；$A_2 = -g_{m2}(R_{D2}\\|10\\,\\text{k}) = -2.5\\times 5 = -12.5$；\n$A = 89.3$ V/V。\n7-3 $A\\beta = 8.93$，$A_f = \\dfrac{89.3}{9.93} \\approx 8.99$ V/V（理想 $1/\\beta = 10$）。\n7-4 開迴路 $R_o = R_{D2}\\|(R_1 + R_2) = 5\\,\\text{k}\\Omega$，$R_{out} = \\dfrac{5\\,\\text{k}}{9.93} \\approx 503\\,\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ncuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中央）",
+    "id": "110-grad-ncuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Figure P1 shows the BJT amplifier with a current gain $\\beta$ of BJT is 100, thermal voltage $V_T = 25$ mV and collector current $I_C = I_S\\exp(V_{EB}/V_T)$. Assume that when $V_{EB}$ is 0.7 V, $I_C$ is 1 mA. When $V_C$ is −5 V, design $R_E$ and $R_C$ to make $I_C$ equal to 4 mA. Note the answer must be rounded to two decimal places. ($R_E$ 與 $R_C$ 各 5 分。)",
+    "blanks": [
+      "$R_E \\approx 2.29\\,\\text{k}\\Omega$，$R_C = 1.25\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【PNP 基極接地偏壓】\n$V_{EB} = 0.7 + 0.025\\ln 4 \\approx 0.735$ V ⇒ $V_E = 0.735$ V（基極接地）。\n$I_E = \\dfrac{101}{100}\\times 4 = 4.04$ mA：$R_E = \\dfrac{10 - 0.735}{4.04} \\approx 2.29\\,\\text{k}\\Omega$。\n$R_C = \\dfrac{-5 - (-10)}{4} = 1.25\\,\\text{k}\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ncuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中央）",
+    "id": "110-grad-ncuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Figure P2 shows a BJT amplifier with infinite current gain $\\beta$. Assume the threshold voltage $V_D$ of ideal diode is 0.7 V and ignore the base current of BJT. Find out the operation region of transistor $Q_1$ and $Q_2$ (active or saturation region). (全對 10 分，部分對 3 分，全錯 0 分。)",
+    "blanks": [
+      "$Q_1$、$Q_2$ 都在主動區（$V_{CE1} = 0.7$ V，$V_{EC2} = 3.9$ V）"
+    ],
+    "explanation": "【逐級求偏壓】（$|V_{BE}| = 0.7$ V，$\\beta \\to \\infty$）\n$Q_1$：基極 $= 10\\cdot\\frac{20}{40} = 5$ V，射極 4.3 V，$I_{C1} = 0.43$ mA。\n集極路徑：10 V → 10 kΩ → 節點 X → 二極體 → $Q_1$ 集極：$V_X = 10 - 4.3 = 5.7$ V，$V_{C1} = 5.7 - 0.7 = 5.0$ V。\n$V_{CE1} = 0.7$ V > 0.2 V（$V_{BC} = 0$，CBJ 未順偏）⇒ 主動區。\n$Q_2$（PNP）：基極接 X = 5.7 V，射極 6.4 V，$I_{E2} = \\dfrac{10 - 6.4}{10} = 0.36$ mA；集極經二極體、5 kΩ 到地：$V_{C2} = 0.7 + 0.36\\times 5 = 2.5$ V。\n$V_{EC2} = 3.9$ V ⇒ 主動區。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ncuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中央）",
+    "id": "110-grad-ncuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Figure P3 shows a common-source amplifier which is biased at saturation region with threshold voltage $V_{th} = 1$ V and channel-length modulation parameter $\\lambda = 0.01\\ \\text{V}^{-1}$. Find the small signal voltage gain $-g_mr_o$.",
+    "blanks": [
+      "$-g_mr_o = -200$"
+    ],
+    "explanation": "【本質增益只看 $V_{OV}$ 與 $\\lambda$】\n閘極由 3 kΩ、2 kΩ 分壓：$V_G = 5\\cdot\\dfrac25 = 2$ V，源極接地 ⇒ $V_{OV} = 1$ V。\n$g_m = \\dfrac{2I_D}{V_{OV}}$，$r_o = \\dfrac{1}{\\lambda I_D}$ ⇒ $g_mr_o = \\dfrac{2}{\\lambda V_{OV}} = \\dfrac{2}{0.01\\times 1} = 200$，增益 $-200$（負載為理想電流源）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ncuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中央）",
+    "id": "110-grad-ncuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "The ideal OP amplifier circuit is shown in Fig. P4.\n4-1 (5分) If differential gain $A_d = \\infty$, find out $V_o$.\n4-2 (5分) If differential gain $A_d = 50$ V/V, find out $V_o$.",
+    "blanks": [
+      "4-1 $V_o = 10$ V；4-2 $V_o \\approx 9.43$ V"
+    ],
+    "explanation": "$v_+ = 5\\cdot\\dfrac{2}{1 + 2} = \\dfrac{10}{3}$ V；反相端經 1 kΩ 接地、2 kΩ 回授：$v_- = \\dfrac{V_o}{3}$。\n4-1 理想：$V_o = 3v_+ = 10$ V。\n4-2 $V_o = 50\\left(\\dfrac{10}{3} - \\dfrac{V_o}{3}\\right) \\Rightarrow V_o\\left(1 + \\dfrac{50}{3}\\right) = \\dfrac{500}{3} \\Rightarrow V_o = \\dfrac{500}{53} \\approx 9.43$ V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ncuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中央）",
+    "id": "110-grad-ncuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Figure P5 shows a possible realization of the folded cascode amplifier. All the MOSFETs have $|V_A| = 5$ V. Let I = 100 µA, and assume that the MOSFETs are operating at $V_{OV} = 0.2$ V. Assume the current sources are ideal. Please determine\n5-1 (5分) the output resistance $R_{out}$.\n5-2 (5分) the voltage gain $A_V$.",
+    "blanks": [
+      "5-1 $R_{out} \\approx 2.6\\,\\text{M}\\Omega$；5-2 $A_V \\approx -2550$ V/V"
+    ],
+    "explanation": "【摺疊疊接】$Q_1$ 電流 $2I - I = I$，$Q_2$ 電流 $I$，皆 100 µA。\n$g_m = \\dfrac{2(0.1)}{0.2} = 1$ mA/V，$r_o = \\dfrac{5}{0.1} = 50\\,\\text{k}\\Omega$，$g_mr_o = 50$。\n5-1 電流源理想：$Q_2$ 源極看到 $r_{o1}$，$R_{out} = r_{o2} + (1 + g_{m2}r_{o2})r_{o1} = 50 + 51\\times 50 = 2600\\,\\text{k}\\Omega \\approx 2.6\\,\\text{M}\\Omega$。\n5-2 輸出開路（負載為理想電流源）：$A_V = -g_{m1}r_{o1}(1 + g_{m2}r_{o2}) = -50\\times 51 = -2550$ V/V（約 $-(g_mr_o)^2$）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ncuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中央）",
+    "id": "110-grad-ncuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "The differential amplifier of figure P6 is fabricated in a 0.18-µm CMOS technology for which $\\mu_nC_{ox} = 4\\mu_pC_{ox} = 400\\,\\mu\\text{A/V}^2$, and $|V_A'| = 10$ V/µm. If the bias current I = 200 µA and all transistors have a channel length twice the minimum and are operating at $|V_{OV}| = 0.2$ V. Please find\n6-1 (5分) W/L of $Q_1$ and $Q_2$.\n6-2 (5分) the differential voltage gain $A_d$.",
+    "blanks": [
+      "6-1 $W/L = 12.5$；6-2 $A_d = 18$ V/V"
+    ],
+    "explanation": "【電流源負載的差動對】每管 100 µA，$L = 0.36\\,\\mu$m。\n6-1 $\\dfrac WL = \\dfrac{2I_D}{\\mu_nC_{ox}V_{OV}^2} = \\dfrac{200}{400\\times 0.04} = 12.5$（$W = 4.5\\,\\mu$m）。\n6-2 $V_A = 10\\times 0.36 = 3.6$ V，$r_o = 36\\,\\text{k}\\Omega$；$g_m = \\dfrac{2(0.1)}{0.2} = 1$ mA/V。\n差動輸出：$A_d = g_m(r_{o1}\\|r_{o3}) = 1\\times 18 = 18$ V/V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ncuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中央）",
+    "id": "110-grad-ncuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Figure P7 shows that a bipolar differential amplifier with a bias current I = 0.5 mA utilizes transistors for which $V_A = 50$ V and $\\beta = 100$. The collector resistances $R_C = 5\\,\\text{k}\\Omega$ and the mismatch $\\Delta R_C$ between the collector resistances is within 10%.\n7-1 (5分) Find differential voltage gain $A_d$.\n7-2 (5分) Find the common-mode rejection ratio (CMRR).",
+    "blanks": [
+      "7-1 $A_d \\approx 48.8$ V/V（忽略 $r_o$ 為 50）；7-2 取 $R_{EE} = V_A/I = 100\\,\\text{k}\\Omega$，CMRR $\\approx 2\\times 10^4$（約 86 dB）"
+    ],
+    "explanation": "【BJT 差動對】每管 0.25 mA：$g_m = 10$ mA/V，$r_o = \\dfrac{50}{0.25} = 200\\,\\text{k}\\Omega$。\n7-1 差動輸出：$A_d = g_m(R_C\\|r_o) = 10\\times 4.88 \\approx 48.8$ V/V。\n7-2 題目未給偏壓電流源的輸出電阻，以單顆電晶體電流源估計 $R_{EE} = \\dfrac{V_A}{I} = 100\\,\\text{k}\\Omega$。\n差動輸出時共模增益只來自 $R_C$ 失配：$A_{cm} \\approx \\dfrac{\\Delta R_C}{2R_{EE}} = \\dfrac{0.5}{200} = 0.0025$。\n$\\text{CMRR} = \\dfrac{A_d}{A_{cm}} \\approx \\dfrac{48.8}{0.0025} \\approx 1.95\\times 10^4$（$\\approx 2g_mR_{EE}\\cdot\\dfrac{R_C}{\\Delta R_C} = 2\\times 10^4$，約 86 dB）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ncuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中央）",
+    "id": "110-grad-ncuee-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Figure P8 shows a generalized high-frequency equivalent circuit for the common-source amplifier. For the case of $g_m = 2$ mA/V, $C_{gs} = 20$ fF, $C_{gd} = 5$ fF, $C_L = 30$ fF, $R'_{sig} = 10\\,\\text{k}\\Omega$, and $R'_L = 20\\,\\text{k}\\Omega$.\n8-1 (5分) Use the Miller approach to estimate the 3-dB frequency $f_H$.\n8-2 (5分) Use the method of open-circuit time constants to estimate the 3-dB frequency $f_H$.\n8-3 (5分) Also, find the frequency of the transmission zero $f_Z$.",
+    "blanks": [
+      "8-1 $f_H \\approx 70.7$ MHz；8-2 $f_H \\approx 54$ MHz；8-3 $f_Z \\approx 63.7$ GHz"
+    ],
+    "explanation": "【CS 放大器高頻響應】$g_mR'_L = 40$。\n8-1 米勒：$C_{in} = C_{gs} + C_{gd}(1 + 40) = 20 + 205 = 225$ fF，$f_H = \\dfrac{1}{2\\pi(10\\,\\text{k})(225\\,\\text{f})} \\approx 70.7$ MHz。\n8-2 開路時間常數：\n- $\\tau_{gs} = 20\\,\\text{f}\\times 10\\,\\text{k} = 0.2$ ns；\n- $\\tau_{gd} = 5\\,\\text{f}\\times[10\\,\\text{k}(41) + 20\\,\\text{k}] = 5\\,\\text{f}\\times 430\\,\\text{k} = 2.15$ ns；\n- $\\tau_L = 30\\,\\text{f}\\times 20\\,\\text{k} = 0.6$ ns。\n$\\sum\\tau = 2.95$ ns，$f_H \\approx \\dfrac{1}{2\\pi(2.95\\,\\text{ns})} \\approx 54$ MHz（計入 $C_L$，比米勒估計低）。\n8-3 零點：$s_Z = \\dfrac{g_m}{C_{gd}}$，$f_Z = \\dfrac{2\\times 10^{-3}}{2\\pi(5\\times 10^{-15})} \\approx 63.7$ GHz（右半平面）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ncuee-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中央）",
+    "id": "110-grad-ncuee-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Figure P9 shows a feedback current amplifier formed by cascading an inverting voltage amplifier $\\mu$ with a MOSFET Q. For the case of $\\mu = 100$ V/V, $R_s = R_{id} = \\infty$, $R_1 = 10\\,\\text{k}\\Omega$, and $R_2 = 90\\,\\text{k}\\Omega$; For Q: $g_m = 5$ mA/V and $r_o = 20\\,\\text{k}\\Omega$. (回授網路：$R_2$ 由輸入節點接到 Q 的源極，$R_1$ 由 Q 的源極接地；原卷此區塊被遮蔽)\n9-1 (5分) Find the value of close-loop gain $A_f = I_o/I_s$.\n9-2 (5分) Find the value of input resistance $R_{in}$.\n9-3 (5分) Find the value of output resistance $R_{out}$.",
+    "blanks": [
+      "9-1 $A_f \\approx 9.91$ A/A；9-2 $R_{in} \\approx 921\\,\\Omega$；9-3 $R_{out} \\approx 101\\,\\text{M}\\Omega$"
+    ],
+    "explanation": "【並-串回授電流放大器】$\\beta = \\dfrac{R_1}{R_1 + R_2} = 0.1$（$I_f$ 與 $I_s$ 方向相反，負回授）。\n負載效應：輸入節點並聯 $R_1 + R_2 = 100\\,\\text{k}\\Omega$；Q 的源極接 $R_1\\|R_2 = 9\\,\\text{k}\\Omega$。\n開迴路：$V_i = I_i(100\\,\\text{k})$，閘極 $\\mu V_i$（取大小）；Q 汲極交流接地，源極退化 9 kΩ、計入 $r_o$：\n$I_o = g_m(v_g - 9I_o) - \\dfrac{9I_o}{r_o} \\Rightarrow I_o = \\dfrac{5v_g}{1 + 45 + 0.45} \\approx 0.1076v_g$（mA，V）。\n$A = 100\\times 100\\,\\text{k}\\times 0.1076\\,\\text{mS} \\approx 1076$ A/A，$A\\beta = 107.6$。\n9-1 $A_f = \\dfrac{1076}{108.6} \\approx 9.91$ A/A（理想 $1/\\beta = 10$）。\n9-2 $R_{in} = \\dfrac{100\\,\\text{k}}{108.6} \\approx 921\\,\\Omega$。\n9-3 開迴路從汲極看入 $R_o = r_o + 9\\,\\text{k}(1 + g_mr_o) = 20 + 9\\times 101 = 929\\,\\text{k}\\Omega$，$R_{out} = R_o(1 + A\\beta) \\approx 929\\,\\text{k}\\times 108.6 \\approx 101\\,\\text{M}\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ncuee-09.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
