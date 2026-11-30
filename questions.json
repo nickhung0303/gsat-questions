@@ -334653,5 +334653,249 @@
     ],
     "explanation": "【共基極放大器】（$V_T = 25$ mV、$\\alpha \\approx 1$）\n(a) $I_E = 1$ mA，$r_e = 25\\,\\Omega$：$R_{in} = r_e = 25\\,\\Omega$，$R_o = R_C = 5\\,\\text{k}\\Omega$，$A_{vo} = \\dfrac{\\alpha R_C}{r_e} \\approx 200$。\n(b) 負載 $5\\,\\text{k}\\|5\\,\\text{k} = 2.5\\,\\text{k}\\Omega$：\n$$\\frac{v_o}{v_s} = \\frac{2.5\\,\\text{k}}{100 + r_e} = 15 \\Rightarrow r_e = 66.7\\ \\Omega \\Rightarrow I = \\frac{25\\,\\text{mV}}{66.7\\,\\Omega} \\approx 0.375\\ \\text{mA}.$$",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ntuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckuee-01",
+    "points": 12,
+    "question": "Each diode cut-in voltage in the circuit in Figure 1 is 0.7V. Determine $I_{D1}$, $I_{D2}$, $I_{D3}$, and $v_O$ for $v_I = 3.0$ V. (12%)",
+    "blanks": [
+      "$v_O \\approx 2.07$ V，$I_{D1} \\approx 0.171$ mA，$I_{D2} \\approx 0.062$ mA，$I_{D3} = 0$"
+    ],
+    "explanation": "【多個二極體分支：假設再驗證】\n先假設三個都導通：$\\dfrac{3 - v_O}{4} = \\dfrac{v_O - 0.7}{8} + \\dfrac{v_O - 1.7}{6} + \\dfrac{v_O - 2.7}{4}$，得 $v_O = 2.27$ V $< 2.7$ V，$D_3$ 不可能導通。\n改設 $D_3$ 截止：$\\dfrac{3 - v_O}{4} = \\dfrac{v_O - 0.7}{8} + \\dfrac{v_O - 1.7}{6} \\Rightarrow 13v_O = 26.9 \\Rightarrow v_O = 2.07$ V。\n$I_{D1} = \\dfrac{2.07 - 0.7}{8} = 0.171$ mA，$I_{D2} = \\dfrac{2.07 - 1.7}{6} = 0.062$ mA，$I_{D3} = 0$（$v_O < 2.7$ V，驗證成立）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-nckuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckuee-02",
+    "points": 18,
+    "question": "Consider the circuit shown in Figure 2. The threshold voltages of the n-channel transistors are $V_{TN} = 0.8$ V, and the threshold voltages of the p-channel transistors are $V_{TP} = -0.8$ V. The conduction parameters are all equal. If $v_{O2} = 0.6$V, determine the values of $v_{O3}$, $v_{O1}$, and $v_I$. (18%)",
+    "blanks": [
+      "$v_{O3} = 5$ V，$v_{O1} \\approx 2.78$ V，$v_I \\approx 2.5$ V"
+    ],
+    "explanation": "【CMOS 反相器串接】（$I_D = K(V_{GS} - V_T)^2$，三極區 $I_D = K[2(V_{GS} - V_T)V_{DS} - V_{DS}^2]$）\n$v_{O3}$：$N_3$ 的閘極 $v_{O2} = 0.6$ V $< 0.8$ V，$N_3$ 截止，$v_{O3} = 5$ V。\n$v_{O1}$：第二級輸出 0.6 V（低），$N_2$ 三極、$P_2$ 飽和，電流相等：\n$$2(v_{O1} - 0.8)(0.6) - 0.36 = (4.2 - v_{O1})^2 \\Rightarrow v_{O1}^2 - 9.6v_{O1} + 18.96 = 0 \\Rightarrow v_{O1} \\approx 2.78\\ \\text{V}.$$\n$v_I$：$v_{O1} = 2.78$ V 時，$N_1$、$P_1$ 都在飽和區（$V_{DS1} = 2.78 > v_I - 0.8$、$V_{SD1} = 2.22 > 4.2 - v_I$），兩管參數對稱，電流相等只能 $v_I - 0.8 = 4.2 - v_I$，即 $v_I = 2.5$ V（第一級處在轉態點，輸出在此區間內都可能）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-nckuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckuee-03",
+    "points": 20,
+    "question": "Consider the circuit shown in Figure 3 with transistor parameters of $\\beta_1 = \\beta_2 = 120$, $V_{BE1(on)} = V_{BE2(on)} = 0.7$V, and $V_{A1} = V_{A2} = \\infty$. (a) Determine the overall small-signal voltage gain $A_v = v_o/v_s$. (b) Determine the input resistance $R_{is}$ and the output resistance $R_o$. (c) Determine the maximum undistorted swing in the output voltage. (20%)",
+    "blanks": [
+      "(a) $A_v \\approx -95$；(b) $R_{is} \\approx 3.6\\,\\text{k}\\Omega$，$R_o \\approx 48\\,\\Omega$；(c) 約 $\\pm 1.06$ V（受 $Q_2$ 截止限制）"
+    ],
+    "explanation": "【共射極＋射極隨耦器】（$V_T = 26$ mV）\n直流：$Q_1$：$V_{Th} = 12\\cdot\\dfrac{12.7}{80} = 1.905$ V，$R_{Th} = 10.68\\,\\text{k}\\Omega$，$I_{B1} = \\dfrac{1.205}{10.68 + 121\\times 2} = 4.77\\,\\mu$A，$I_{C1} = 0.572$ mA。\n$Q_2$：$V_{Th} = 9$ V，$R_{Th} = 11.25\\,\\text{k}\\Omega$，$I_{B2} = \\dfrac{8.3}{11.25 + 121\\times 1.6} = 40.5\\,\\mu$A，$I_{C2} = 4.86$ mA。\n小訊號：$g_{m1} = 22.0$ mA/V，$r_{\\pi1} = 5.45\\,\\text{k}\\Omega$；$r_{\\pi2} = 0.642\\,\\text{k}\\Omega$；$R_{E2}\\|R_L = 0.216\\,\\text{k}\\Omega$。\n第二級輸入電阻 $R_{i2} = 11.25\\,\\|\\,(0.642 + 121\\times 0.216) = 7.93\\,\\text{k}\\Omega$。\n(a) $A_{v1} = -22.0\\times(10\\|7.93) = -97.3$，$A_{v2} = \\dfrac{26.2}{26.8} = 0.976$，$A_v \\approx -95$。\n(b) $R_{is} = R_{Th1}\\|r_{\\pi1} = 10.68\\|5.45 \\approx 3.6\\,\\text{k}\\Omega$；$R_o = 1.6\\,\\text{k}\\,\\Big\\|\\,\\dfrac{r_{\\pi2} + (10\\|11.25)}{121} = 1.6\\,\\text{k}\\|49\\,\\Omega \\approx 48\\,\\Omega$。\n(c) $Q_2$ 交流負載 $0.216\\,\\text{k}\\Omega$，負半週電流降到 0 時截止：$I_{E2}\\times 0.216 = 4.91\\times 0.216 \\approx 1.06$ V；$Q_1$ 的限制（約 2.5 V）較寬鬆，所以最大不失真輸出約 $\\pm 1.06$ V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-nckuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckuee-04",
+    "points": 15,
+    "question": "Consider the amplifier whose small-signal AC equivalent circuit is shown in Figure 4, assume that the parameter values for the circuit are given as follows.\n$C_c = 1\\,\\mu$F, $C_1 = 10$ pF, $C_2 = 1$ pF, $R_s = 75\\,\\Omega$, $R_{in} = 2.5\\,\\text{k}\\Omega$, $R_L = 1\\,\\text{k}\\Omega$, $g_m = 0.04$ A/V.\n(a) Find the upper and lower 3-dB frequencies of the frequency response. (10%)\n(b) What is the gain-bandwidth product for this amplifier? (5%)",
+    "blanks": [
+      "(a) $f_L \\approx 62$ Hz，$f_H \\approx 43$ MHz；(b) 約 1.67 GHz"
+    ],
+    "explanation": "【米勒效應估算頻寬】\n(a) 低頻：$C_c$ 看到 $R_s + R_{in} = 2.575\\,\\text{k}\\Omega$，$f_L = \\dfrac{1}{2\\pi(2.575\\,\\text{k})(1\\,\\mu\\text{F})} \\approx 62$ Hz。\n高頻：$C_2$ 跨在輸入輸出間，增益 $g_mR_L = 40$，米勒電容 $C_2(1 + 40) = 41$ pF，輸入總電容 51 pF，看到 $R_s\\|R_{in} = 72.8\\,\\Omega$：\n$$f_H = \\frac{1}{2\\pi(72.8)(51\\,\\text{pF})} \\approx 43\\ \\text{MHz}$$\n（輸出端極點約 155 MHz，遠高於此）。\n(b) 中頻增益 $\\dfrac{R_{in}}{R_s + R_{in}}g_mR_L = 0.971\\times 40 = 38.8$，GBW $\\approx 38.8\\times 43\\,\\text{MHz} \\approx 1.67$ GHz。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-nckuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckuee-05",
+    "points": 15,
+    "question": "An amplifier has a dc gain of $10^5$ and poles at $10^4$ Hz, $10^6$ Hz, and $10^8$ Hz. If this amplifier is operated in a closed negative feedback loop with a frequency-independent feedback factor $\\beta$.\n(a) Is this amplifier unity-gain stable? Please explain the reason for your answer. (7%)\n(b) What are the gain and phase margins if the amplifier is operated with $\\beta = \\frac{1}{100}$? (8%)",
+    "blanks": [
+      "(a) 不穩定；(b) 增益裕度約 20 dB，相位裕度約 16°"
+    ],
+    "explanation": "【三極點放大器的穩定性】\n(a) $\\beta = 1$ 時迴路增益直流 $10^5$；增益降到 1 的頻率約 30 MHz（$10^5\\cdot 10^4\\cdot 10^6/f^2 = 1$），此時相位約 $-90° - 90° - 17° \\approx -198°$，超過 $-180°$，所以不是單位增益穩定。\n(b) $\\beta = 0.01$，迴路增益直流 1000。數值求解：\n- 增益交越頻率約 3.08 MHz，相位約 $-163.6°$，相位裕度約 16°；\n- 相位 $-180°$ 的頻率約 10.05 MHz，此處迴路增益約 $-20.2$ dB，增益裕度約 20 dB。\n系統穩定但相位裕度很小（響應會有明顯振鈴）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckuee-06",
+    "points": 20,
+    "question": "It is required to design a class B amplifier with the output voltage across a load $R_L = 8\\,\\Omega$ shown in the Figure 5. Neglecting the effects of finite $V_{BE}$ and $V_{CEsat}$.\n(a) Determine the load power, the supply power, and the power-conversion efficiency. (12%)\n(b) Find the maximum power dissipation $P_D$ in the transistors. (8%)",
+    "blanks": [
+      "(a) $P_L = 6$ W，$P_S = 13.5$ W，$\\eta \\approx 44.4\\%$；(b) $P_{D,\\max} \\approx 7.6$ W（兩管合計，每管約 3.8 W）"
+    ],
+    "explanation": "【三角波輸出的 B 類放大器】（$V_p = 12$ V、$V_{CC} = 18$ V）\n(a) 三角波有效值 $V_p/\\sqrt3$：$P_L = \\dfrac{V_p^2}{3R_L} = \\dfrac{144}{24} = 6$ W。\n$|v_o|$ 的平均值為 $V_p/2$，電源平均電流 $\\dfrac{V_p}{2R_L} = 0.75$ A：$P_S = 18\\times 0.75 = 13.5$ W，$\\eta = 6/13.5 \\approx 44.4\\%$。\n(b) 一般峰值 $V_p$：$P_D = \\dfrac{V_{CC}V_p}{2R_L} - \\dfrac{V_p^2}{3R_L}$，對 $V_p$ 微分為 0 得 $V_p = \\dfrac34V_{CC} = 13.5$ V：\n$$P_{D,\\max} = \\frac{18\\times 13.5}{16} - \\frac{13.5^2}{24} \\approx 7.6\\ \\text{W（兩管合計）}.$$\n（在題中 12 V 峰值時 $P_D = 13.5 - 6 = 7.5$ W。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-nckuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckuee-01",
+    "points": 12,
+    "question": "A doped silicon sample is 3 mm long and has a rectangular cross section of $50\\times 100\\,\\mu\\text{m}^2$. The donor concentration is $5\\times 10^{14}\\,\\text{cm}^{-3}$. A steady current of 1 µA exists in the bar. Determine the conductivity and voltage across the bar. (if the related parameters are: $\\mu_n = 1500\\,\\text{cm}^2/\\text{V·s}$, $\\mu_p = 475\\,\\text{cm}^2/\\text{V·s}$, and $n_i = 1.5\\times 10^{10}\\,\\text{cm}^{-3}$) (12%)",
+    "blanks": [
+      "$\\sigma \\approx 0.12\\,(\\Omega\\cdot\\text{cm})^{-1}$，$V \\approx 0.05$ V"
+    ],
+    "explanation": "【半導體電導率】\n$N_D \\gg n_i$，$n \\approx 5\\times 10^{14}$、$p = n_i^2/n \\approx 4.5\\times 10^5$（可忽略）：\n$$\\sigma = q(n\\mu_n + p\\mu_p) \\approx 1.6\\times 10^{-19}\\times 5\\times 10^{14}\\times 1500 = 0.12\\ (\\Omega\\cdot\\text{cm})^{-1}.$$\n$R = \\dfrac{L}{\\sigma A} = \\dfrac{0.3}{0.12\\times 5\\times 10^{-5}} = 5\\times 10^4\\ \\Omega$，$V = IR = 1\\,\\mu\\text{A}\\times 50\\,\\text{k}\\Omega = 0.05$ V。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckuee-02",
+    "points": 20,
+    "question": "An NMOS inverter with a depletion-type load is shown in Fig. 1. The related parameters of this circuit are $V_{DD} = 5$ V, $K_D = 90\\,\\mu\\text{A/V}^2$, $V_{TD} = 1$ V, $K_L = 30\\,\\mu\\text{A/V}^2$, and $V_{TL} = -2$ V. Determine the noise margins ($NM_L$ and $NM_H$) of this circuit. (20%)",
+    "blanks": [
+      "$NM_L \\approx 1.41$ V，$NM_H \\approx 2.67$ V"
+    ],
+    "explanation": "【空乏型負載 NMOS 反相器】（$I_D = K(V_{GS} - V_T)^2$，三極區 $K[2(V_{GS} - V_T)V_{DS} - V_{DS}^2]$；負載 $V_{GS} = 0$）\n$V_{OH} = 5$ V。負載飽和時電流 $K_L(2)^2 = 120\\,\\mu$A。\n$V_{OL}$（$v_I = 5$，驅動管三極、負載飽和）：$90(8v_O - v_O^2) = 120 \\Rightarrow v_O \\approx 0.17$ V。\n$V_{IL}$（驅動管飽和、負載三極，令 $x = v_I - 1$、$u = 5 - v_O$）：$3x^2 = 4u - u^2$，斜率 $-1$ 得 $u = 2 - 3x$，代回 $12x^2 = 4$，$x = 0.577$，$V_{IL} \\approx 1.58$ V。\n$V_{IH}$（驅動管三極、負載飽和）：$3[2(v_I - 1)v_O - v_O^2] = 4$，斜率 $-1$ 得 $v_I - 1 = 2v_O$，代回 $9v_O^2 = 4$，$v_O = 0.667$，$V_{IH} \\approx 2.33$ V。\n$NM_L = V_{IL} - V_{OL} \\approx 1.41$ V，$NM_H = V_{OH} - V_{IH} \\approx 2.67$ V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nckuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckuee-03",
+    "points": 16,
+    "question": "Calculate gain-bandwidth product (GBP) and cutoff frequency of the amplifier shown in Fig. 2 for the case of $R_E = 0\\,k\\Omega$ and $R_E = 0.1\\,\\text{k}\\Omega$, respectively. Assume $R_s = 0.5\\,k\\Omega$, $R_L = r_\\pi = 1\\,k\\Omega$, $C_\\pi = 50\\,pF$, $C_\\mu = 1\\,pF$, and $\\beta = 100$. (16%)",
+    "blanks": [
+      "$R_E = 0$：增益 66.7、$f_H \\approx 3.1$ MHz、GBP $\\approx 207$ MHz；$R_E = 0.1\\,\\text{k}$：增益 8.6、$f_H \\approx 19$ MHz、GBP $\\approx 164$ MHz"
+    ],
+    "explanation": "【射極退化對頻寬的影響（開路時間常數法）】$g_m = \\beta/r_\\pi = 100$ mA/V。\n$R_E = 0$：中頻增益 $\\dfrac{\\beta R_L}{R_s + r_\\pi} = 66.7$。$R_\\pi = R_s\\|r_\\pi = 0.333\\,\\text{k}$，$\\tau_\\pi = 16.7$ ns；$R_\\mu = R_s' + R_L + g_mR_s'R_L = 0.333 + 1 + 33.3 = 34.7\\,\\text{k}$，$\\tau_\\mu = 34.7$ ns。$f_H = \\dfrac{1}{2\\pi(51.4\\,\\text{ns})} \\approx 3.1$ MHz，GBP $\\approx 207$ MHz。\n$R_E = 0.1\\,\\text{k}$：增益 $\\dfrac{\\beta R_L}{R_s + r_\\pi + (\\beta + 1)R_E} = \\dfrac{100}{11.6} \\approx 8.6$。\n$R_\\pi = r_\\pi\\,\\Big\\|\\,\\dfrac{R_s + R_E}{1 + g_mR_E} = 1\\|0.0545 = 0.0517\\,\\text{k}$，$\\tau_\\pi = 2.6$ ns；\n$R_s' = R_s\\|[r_\\pi + (\\beta + 1)R_E] = 0.479\\,\\text{k}$，$G_m = \\dfrac{\\beta}{r_\\pi + (\\beta + 1)R_E} = 9.0$ mA/V，$R_\\mu = 0.479 + 1 + 9.0\\times 0.479 = 5.79\\,\\text{k}$，$\\tau_\\mu = 5.8$ ns。\n$f_H = \\dfrac{1}{2\\pi(8.4\\,\\text{ns})} \\approx 19$ MHz，GBP $\\approx 164$ MHz。退化電阻以增益換取頻寬。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nckuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckuee-04",
+    "points": 18,
+    "question": "(a) Find the midband gain in dB and bandwidth in Hz for the amplifier described by $A(s) = \\dfrac{2.5\\times 10^7(s + 2\\times 10^5)}{(s + 10^5)(s + 5\\times 10^5)}$. What type of amplifier is this? (6%)\n(b) Write the g-parameter description of the common-gate amplifier shown in Fig. 3. What are the values of $g_{12}$ and $g_{21}$ if $R_S = 20\\,k\\Omega$, $R_D = 100\\,k\\Omega$, $g_m = 400\\,\\mu$S, and $r_o = 400\\,k\\Omega$. (12%)",
+    "blanks": [
+      "(a) 40 dB，約 20.5 kHz，直接耦合低通放大器；(b) $g_{12} = -0.2$，$g_{21} \\approx 32.2$"
+    ],
+    "explanation": "【(a) 頻率響應】$s \\to 0$：$A(0) = \\dfrac{2.5\\times 10^7\\times 2\\times 10^5}{10^5\\times 5\\times 10^5} = 100$（40 dB）；高頻 $A \\approx 2.5\\times 10^7/s$ 下降，是直接耦合（低通）放大器。\n解 $|A(j\\omega)| = 100/\\sqrt2$：$\\omega^4 + 1.35\\times 10^{11}\\omega^2 - 2.5\\times 10^{21} = 0$，$\\omega \\approx 1.29\\times 10^5$ rad/s，頻寬約 20.5 kHz。\n【(b) g 參數】$i_1 = g_{11}v_1 + g_{12}i_2$，$v_2 = g_{21}v_1 + g_{22}i_2$。\n$g_{12}$（$v_1 = 0$）：源極接地，$v_{gs} = 0$，$i_2$ 在 $R_D$ 與 $r_o$ 間分流，流經 $r_o$ 的部分流入埠 1 短路：$g_{12} = -\\dfrac{R_D}{R_D + r_o} = -0.2$。\n$g_{21}$（$i_2 = 0$）：$v_{gs} = -v_1$，汲極 KCL：$v_2\\left(\\dfrac{1}{R_D} + \\dfrac{1}{r_o}\\right) = v_1\\left(g_m + \\dfrac{1}{r_o}\\right) \\Rightarrow g_{21} = \\dfrac{402.5}{12.5} \\approx 32.2$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nckuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckuee-05",
+    "points": 16,
+    "question": "An amplifier with a single-pole low-pass transfer function with a DC gain of 400 and a pole at 1 kHz also has $R_i = 1\\,k\\Omega$ and $R_o = 750\\,\\Omega$. We want to use this amplifier in a negative-feedback connection to produce a close-loop amplifier with a gain of 10. We want to achieve the smallest input resistance and largest output resistance possible\n(a) What type of feedback connection should we use? (4%)\n(b) What value of feedback factor, $\\beta$, is required? (4%)\n(c) What are the resulting values of the input resistance and output resistance for the feedback amplifier? (4%)\n(d) What is the resulting closed-loop bandwidth? (4%)",
+    "blanks": [
+      "(a) shunt–series（電流放大）；(b) $\\beta = 0.0975$；(c) $R_{if} = 25\\,\\Omega$，$R_{of} = 30\\,\\text{k}\\Omega$；(d) 40 kHz"
+    ],
+    "explanation": "【回授拓撲選擇】\n(a) 輸入電阻要最小 → 輸入端並聯（shunt）混合；輸出電阻要最大 → 輸出端串聯（series，取樣電流）。即 shunt–series（電流放大器）。\n(b) $\\dfrac{A}{1 + A\\beta} = 10 \\Rightarrow 1 + A\\beta = 40 \\Rightarrow \\beta = \\dfrac{39}{400} = 0.0975$。\n(c) $R_{if} = \\dfrac{R_i}{1 + A\\beta} = 25\\,\\Omega$，$R_{of} = R_o(1 + A\\beta) = 30\\,\\text{k}\\Omega$。\n(d) 頻寬擴大 $1 + A\\beta$ 倍：$1\\,\\text{kHz}\\times 40 = 40$ kHz。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckuee-06",
+    "points": 6,
+    "question": "Consider the circuit shown in Fig. 4. Assume that the diodes are ideal. Plot the transfer characteristic of this circuit, $v_o/v_i$, for $-2V \\le v_i \\le 2V$. (6%)",
+    "blanks": [
+      "$|v_i| \\le 1$：$v_o = v_i$；$1 \\le |v_i| \\le 1.75$：斜率 2/3；$|v_i| \\ge 1.75$：$v_o = \\pm 1.5$ V"
+    ],
+    "explanation": "【二極體限幅電路】\n$|v_o| < 1$ V 時所有二極體截止，$v_o = v_i$。\n$v_o > 1$ V：$D_1$ 導通，$R_2 = 2\\,\\text{k}$ 接到 1 V，$v_o = 1 + \\dfrac{2}{3}(v_i - 1)$；到 $v_o = 1.5$ V（$v_i = 1.75$ V）時 $D_3$ 導通把輸出箝在 1.5 V。\n負方向對稱：$D_2$ 在 $v_o < -1$ V 導通，$D_4$ 把輸出箝在 $-1.5$ V。\n所以 $v_i = \\pm 2$ V 時 $v_o = \\pm 1.5$ V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nckuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電子學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckuee-07",
+    "points": 12,
+    "question": "Consider the OP-Amp circuit shown in Fig. 5. Assume that the OP-Amp is ideal.\n(a) Find the transfer function, $T(s) = \\dfrac{v_o(s)}{v_i(s)}$. (6%)\n(b) Sketch the Bode plots of the magnitude and phase of the transfer function for $R = 100\\,k\\Omega$, $C_1 = 56.3$ pF, $C_2 = 113$ pF. (6%)",
+    "blanks": [
+      "$T(s) = \\dfrac{1}{s^2R^2C_1C_2 + 2sRC_1 + 1}$；$f_0 \\approx 20$ kHz，$Q \\approx 0.707$（Butterworth 低通）"
+    ],
+    "explanation": "【單位增益 Sallen–Key 低通】\n中點 KCL 與 $C_1$ 節點分壓（運放為電壓隨耦器）可得\n$$T(s) = \\frac{1}{s^2R^2C_1C_2 + 2sRC_1 + 1},\\quad \\omega_0 = \\frac{1}{R\\sqrt{C_1C_2}},\\quad Q = \\frac12\\sqrt{\\frac{C_2}{C_1}}.$$\n代入：$\\omega_0 = \\dfrac{1}{10^5\\times 79.8\\,\\text{pF}} \\approx 1.25\\times 10^5$ rad/s（約 20 kHz），$Q = \\tfrac12\\sqrt{2.007} \\approx 0.707$。\nBode 圖：低頻 0 dB 平坦，20 kHz 處 $-3$ dB（最大平坦），之後 $-40$ dB/dec；相位由 0° 降到 $-180°$，在 20 kHz 處為 $-90°$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nckuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
