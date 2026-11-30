@@ -362390,5 +362390,451 @@
       "令 $k_1^2 = \\omega^2\\mu\\varepsilon_1 - \\beta^2$、$\\alpha_2^2 = \\beta^2 - \\omega^2\\mu\\varepsilon_2$、$\\alpha_3^2 = \\beta^2 - \\omega^2\\mu\\varepsilon_3$（皆取正）：$\\tan(k_1d) = \\dfrac{k_1(\\alpha_2 + \\alpha_3)}{k_1^2 - \\alpha_2\\alpha_3}$，等價於 $k_1d = m\\pi + \\tan^{-1}\\dfrac{\\alpha_2}{k_1} + \\tan^{-1}\\dfrac{\\alpha_3}{k_1}$（m = 0, 1, 2, …）；導波條件 $\\omega\\sqrt{\\mu\\varepsilon_2} < \\beta < \\omega\\sqrt{\\mu\\varepsilon_1}$"
     ],
     "explanation": "TE（$E_z = 0$，場只有 $E_y$、$H_x$、$H_z$；沿 z 傳播 $e^{-j\\beta z}$，板在 0 < x < d）：\n介質 3（x < 0）：$E_y = Ae^{\\alpha_3x}$；板內：$E_y = B\\cos k_1x + C\\sin k_1x$；介質 2（x > d）：$E_y = De^{-\\alpha_2(x - d)}$。\n邊界上 $E_y$ 與 $H_z \\propto \\partial E_y/\\partial x$ 連續（μ 相同）。x = 0：B = A、$k_1C = \\alpha_3A$；x = d：$B\\cos k_1d + C\\sin k_1d = D$、$-k_1B\\sin k_1d + k_1C\\cos k_1d = -\\alpha_2D$。\n消去係數：$\\frac{-k_1\\sin k_1d + \\alpha_3\\cos k_1d}{\\cos k_1d + (\\alpha_3/k_1)\\sin k_1d} = -\\alpha_2$，整理即得。\n因 ε₃ < ε₂，最低 TE₀ 模有截止頻率（對稱板沒有），截止時 α₂ → 0：$k_1d = \\tan^{-1}\\frac{\\alpha_3}{k_1}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電磁學（中正）",
+    "id": "112-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "1. (5%) Find ∇V for the scalar function $V = 2r^2\\cos^2\\phi$.（圓柱座標）",
+    "blanks": [
+      "$\\nabla V = \\mathbf a_r4r\\cos^2\\phi - \\mathbf a_\\phi2r\\sin2\\phi$"
+    ],
+    "explanation": "圓柱座標 $\\nabla V = \\mathbf a_r\\frac{\\partial V}{\\partial r} + \\mathbf a_\\phi\\frac1r\\frac{\\partial V}{\\partial\\phi} + \\mathbf a_z\\frac{\\partial V}{\\partial z}$。\n$\\frac{\\partial V}{\\partial\\phi} = -4r^2\\cos\\phi\\sin\\phi = -2r^2\\sin2\\phi$，除以 r。\n（若 r 為球座標半徑，結果形式相同，只是 $\\mathbf a_\\phi$ 項的係數要再除以 sin θ：$-\\mathbf a_\\phi\\frac{2r\\sin2\\phi}{\\sin\\theta}$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電磁學（中正）",
+    "id": "112-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "2. (15%) An dc voltage $V_0$ is applied across a parallel-plate capacitor of area S as shown in Fig. 1. The space between the metal plates is filled with two different lossy dielectrics of thickness $d_1$ and $d_2$, dielectric constants $\\varepsilon_{r1}$ and $\\varepsilon_{r2}$, and conductivities σ₁ and σ₂, respectively. Given $V_0$ = 5 V, $d_1$ = 1 mm, $d_2$ = 0.5 mm, σ₁ = 2 S/m, σ₁ = 5 S/m, $\\varepsilon_{r1}$ = 4.4 and $\\varepsilon_{r2}$ = 2.2, respectively, determine\n(a) (3%) The current density J between the plates.\n(b) (4%) The electric field intensities E in both dielectrics.\n(c) (4%) The surface charge densities on the metal plates\n(d) (4%) The surface charge density at the interface.\n（原卷將兩個導電率都寫成 σ₁；此處依順序取 σ₁ = 2 S/m、σ₂ = 5 S/m。上板 y = d 接正端，介質 1 在上）",
+    "blanks": [
+      "（σ₁ = 2、σ₂ = 5 S/m）(a) $J = \\dfrac{V_0}{d_1/\\sigma_1 + d_2/\\sigma_2} = \\dfrac{5}{5\\times10^{-4} + 10^{-4}} \\approx 8.33\\times10^3$ A/m²，方向 −y；(b) $E_1 = J/\\sigma_1 \\approx 4167$ V/m、$E_2 = J/\\sigma_2 \\approx 1667$ V/m（皆 −y）；(c) 上板 $\\rho_s = \\varepsilon_1E_1 \\approx 1.62\\times10^{-7}$ C/m²，下板 $\\rho_s = -\\varepsilon_2E_2 \\approx -3.25\\times10^{-8}$ C/m²；(d) 介面 $\\rho_s = \\varepsilon_2E_2 - \\varepsilon_1E_1 \\approx -1.30\\times10^{-7}$ C/m²"
+    ],
+    "explanation": "穩態時電流連續：$J_1 = J_2 = J$；$V_0 = E_1d_1 + E_2d_2 = J\\left(\\frac{d_1}{\\sigma_1} + \\frac{d_2}{\\sigma_2}\\right)$。\n驗算：4167 × 10⁻³ + 1667 × 0.5×10⁻³ = 4.17 + 0.83 = 5 V ✓。\n(c) 導體表面 $\\rho_s = \\hat{\\mathbf n}\\cdot\\mathbf D$（$\\hat{\\mathbf n}$ 由導體指向介質）：上板 $\\hat{\\mathbf n} = -\\mathbf a_y$、D 沿 −y ⇒ 正；下板 $\\hat{\\mathbf n} = +\\mathbf a_y$ ⇒ 負。ε₁ = 4.4ε₀、ε₂ = 2.2ε₀。\n(d) $\\rho_s = \\mathbf a_y\\cdot(\\mathbf D_1 - \\mathbf D_2) = -\\varepsilon_1E_1 + \\varepsilon_2E_2$，也可寫成 $J\\left(\\frac{\\varepsilon_2}{\\sigma_2} - \\frac{\\varepsilon_1}{\\sigma_1}\\right)$。三處電荷總和為零。\n（若兩導電率確實照原卷 σ₁ = 5、σ₂ = 2：J ≈ 1.11×10⁴ A/m²，E₁ ≈ 2222、E₂ ≈ 5556 V/m，上板 8.66×10⁻⁸、下板 −1.08×10⁻⁷、介面 2.16×10⁻⁸ C/m²。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電磁學（中正）",
+    "id": "112-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) Given a 4.0 cm radius solid wire centered on the z-axis with a volume current density $\\mathbf J = \\mathbf a_z8r$ A/cm² (for r in cm), calculate and plot the magnetic field intensity H versus radial distance from the z-axis over the range 0 ≤ r ≤ 10 cm.",
+    "blanks": [
+      "r ≤ 4 cm：$H_\\phi = \\dfrac{8r^2}{3}$ A/cm（≈ 267r² A/m，r 以 cm 計），在 r = 4 cm 達最大 42.7 A/cm（4267 A/m）；r ≥ 4 cm：$H_\\phi = \\dfrac{512}{3r}$ A/cm（≈ 17067/r A/m），r = 10 cm 時 17.1 A/cm（1707 A/m）；圖形：0～4 cm 拋物線上升，之後以 1/r 衰減"
+    ],
+    "explanation": "安培定律：$H\\cdot2\\pi r = I_{enc}$。\nr ≤ 4：$I_{enc} = \\int_0^r8r'\\cdot2\\pi r'dr' = \\frac{16\\pi r^3}{3}$ A ⇒ $H = \\frac{8r^2}{3}$ A/cm。\nr ≥ 4：總電流 $\\frac{16\\pi\\times64}{3} = 1072$ A ⇒ $H = \\frac{1072}{2\\pi r}$ A/cm。\n單位換算：1 A/cm = 100 A/m。H 在導體表面連續（無面電流）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電磁學（中正）",
+    "id": "112-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (10%) A rectangular loop is moving with velocity v radially away from a wire that carries a dc current $I_0$ as shown in Fig. 2. Determine:\n(a) (5%) The magnetic flux through the loop as a function of time.\n(b) (5%) An expression for the current induced in the loop as a function of time.（迴路寬 w、高 l、電阻 R；t = 0 時近側距導線 r₀，r(t) = r₀ + vt）",
+    "blanks": [
+      "(a) $\\Phi(t) = \\dfrac{\\mu_0I_0l}{2\\pi}\\ln\\dfrac{r(t) + w}{r(t)}$，r(t) = r₀ + vt；(b) $i(t) = \\dfrac{\\mu_0I_0lwv}{2\\pi R\\,r(t)[r(t) + w]}$（忽略迴路自感；方向使迴路內磁通維持原方向，即近導線一邊的電流與 I₀ 同向）"
+    ],
+    "explanation": "導線磁場 $B = \\frac{\\mu_0I_0}{2\\pi r}$，對 r 從 r(t) 積到 r(t) + w、乘高度 l。\n$\\mathcal V = -\\frac{d\\Phi}{dt} = -\\frac{\\mu_0I_0l}{2\\pi}\\left(\\frac{1}{r + w} - \\frac1r\\right)v = \\frac{\\mu_0I_0lwv}{2\\pi r(r + w)}$。\n也可用運動電動勢：兩條平行導線的邊各產生 vBl，差值 $vl[B(r) - B(r + w)]$，結果相同。迴路遠離，磁通減少，依冷次定律感應電流補充原磁通。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電磁學（中正）",
+    "id": "112-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "5. (10%) An electric dipole as shown in Fig. 3 consists of positive charge +q = 10e and negative charge −q = −10e with a small separation of 5×10⁻¹² m, where e = 1.6×10⁻¹⁹ C is the elementary charge. Find:\n(a) (3%) The dipole moment of the electric dipole.\n(b) (3%) The electric potential V at P as R ≫ d in terms of spherical coordinates.\n(c) (4%) The electric field intensity E at P as R ≫ d in terms of spherical coordinates.",
+    "blanks": [
+      "(a) $\\mathbf p = qd\\,\\mathbf a_z = 8\\times10^{-30}\\mathbf a_z$ C·m；(b) $V = \\dfrac{p\\cos\\theta}{4\\pi\\varepsilon_0R^2} \\approx \\dfrac{7.2\\times10^{-20}\\cos\\theta}{R^2}$ V；(c) $\\mathbf E = \\dfrac{p}{4\\pi\\varepsilon_0R^3}(2\\cos\\theta\\,\\mathbf a_R + \\sin\\theta\\,\\mathbf a_\\theta) \\approx \\dfrac{7.2\\times10^{-20}}{R^3}(2\\cos\\theta\\,\\mathbf a_R + \\sin\\theta\\,\\mathbf a_\\theta)$ V/m"
+    ],
+    "explanation": "(a) q = 10 × 1.6×10⁻¹⁹ = 1.6×10⁻¹⁸ C，p = qd，方向由 −q 指向 +q（+z）。\n(b) $V = \\frac{q}{4\\pi\\varepsilon_0}\\left(\\frac1{R_+} - \\frac1{R_-}\\right) \\approx \\frac{qd\\cos\\theta}{4\\pi\\varepsilon_0R^2}$；$\\frac{1}{4\\pi\\varepsilon_0} = 9\\times10^9$。\n(c) $\\mathbf E = -\\nabla V$：$E_R = -\\partial_RV = \\frac{2p\\cos\\theta}{4\\pi\\varepsilon_0R^3}$，$E_\\theta = -\\frac1R\\partial_\\theta V = \\frac{p\\sin\\theta}{4\\pi\\varepsilon_0R^3}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電磁學（中正）",
+    "id": "112-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 24,
+    "question": "6. (24%) An EM-wave (frequency = 1×10⁹ Hz) traveling in a dielectric medium (medium-1) impinges normally upon a perfect conductor (medium-2). Figure below shows the magnitude plot of E-field standing waves generated in medium-1（Fig. 4：相鄰零點相距 5 cm，最大值 377 V/m，z = 0 為導體面）\n(a) (3%) Find the standing wave ratio (SWR)\n(b) (3%) Determine the wavelength λ of this wave.\n(c) (3%) Find the propagation velocity $v_p$.\n(d) (3%) Determine the propagation constant β of this wave.\n(e) (3%) What is the dielectric constant of medium-1?\n(f) (3%) What is the characteristic impedance of medium-1?\n(g) (6%) Find the mathematical expressions for the incident E-field and H-field.",
+    "blanks": [
+      "(a) SWR = ∞；(b) λ = 10 cm；(c) $v_p = 10^8$ m/s；(d) β = 20π ≈ 62.8 rad/m；(e) $\\varepsilon_r = 9$；(f) $\\eta_1 = 120\\pi/3 \\approx 125.7\\,\\Omega$；(g) 取 E 沿 x：$\\mathbf E_i = \\mathbf a_x188.5\\cos(2\\pi\\times10^9t - 20\\pi z)$ V/m，$\\mathbf H_i = \\mathbf a_y1.5\\cos(2\\pi\\times10^9t - 20\\pi z)$ A/m（z < 0，往 +z 入射）"
+    ],
+    "explanation": "(a) 理想導體全反射 |Γ| = 1，駐波零點為零 ⇒ SWR → ∞。\n(b) 相鄰零點相距 λ/2 = 5 cm。\n(c) $v_p = f\\lambda = 10^9\\times0.1$。(d) β = 2π/λ。\n(e) $\\sqrt{\\varepsilon_r} = c/v_p = 3$。(f) $\\eta_1 = \\eta_0/\\sqrt{\\varepsilon_r}$。\n(g) 總場最大值 $2E_0 = 377$ ⇒ $E_0 = 188.5$ V/m；$H_0 = E_0/\\eta_1 = 188.5/125.7 = 1.5$ A/m。E 與 H 的方向依題目未指定，取 $\\mathbf a_x \\times \\mathbf a_y = \\mathbf a_z$ 為傳播方向。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電磁學（中正）",
+    "id": "112-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 26,
+    "question": "7. (26%) A 100-Ohm dielectric-filled ($\\varepsilon_r$ = 2) transmission line is excited by connecting it to the voltage source at t = 0 shown as below. The voltage V(z = 0, t) observed at the input of the line is given by Fig. 5（0 < t < 4 μs 為 12 V，t > 4 μs 起維持 8 V）:\n(a) (3%) What is the length L of this line?\n(b) (3%) What is the value of the load $R_L$?\n(c) (3%) What is the value of the load $R_S$?\n(d) (3%) What is the value of generator voltage $V_0$?\n(e) (3%) What is the capacitance C per meter of this transmission line?\n(f) (5%) Plot the bounce (Reflection) diagram (Time vs. z).\n(g) (6%) Plot voltage vs. time observed at z = 0.4L.",
+    "blanks": [
+      "(a) L ≈ 424 m；(b) $R_L$ = 50 Ω；(c) $R_S$ = 100 Ω；(d) $V_0$ = 24 V；(e) C ≈ 47.1 pF/m；(f) t = 0 由 z = 0 出發 +12 V 波，t = 2 μs 到達負載，反射 −4 V 波，t = 4 μs 回到電源端被完全吸收（Γ_S = 0），之後無反射；(g) z = 0.4L：t < 0.8 μs 為 0，0.8 μs ≤ t < 3.2 μs 為 12 V，t ≥ 3.2 μs 為 8 V"
+    ],
+    "explanation": "$u = c/\\sqrt2 = 2.12\\times10^8$ m/s。輸入端在 4 μs 才變化 ⇒ 來回 4 μs、單程 2 μs ⇒ L = uT = 424 m。\n初始 $V^+ = 12$ V。t = 4 μs：$V = 12(1 + \\Gamma_L + \\Gamma_L\\Gamma_S) = 8$；之後完全不變 ⇒ 再下一個反射 $\\Gamma_L\\Gamma_S$ 項為 0 ⇒ Γ_S = 0（$R_S = Z_0$），且 $\\Gamma_L = -\\frac13$ ⇒ $R_L = 100\\frac{1 - 1/3}{1 + 1/3} = 50\\,\\Omega$。\n$12 = V_0\\frac{Z_0}{R_S + Z_0} = \\frac{V_0}2$ ⇒ V₀ = 24 V；穩態 $24\\times\\frac{50}{150} = 8$ V ✓。\n(e) $C = \\frac{1}{Z_0u} = \\frac{\\sqrt{\\varepsilon_r}}{Z_0c}$；L′ = Z₀/u ≈ 0.47 μH/m。\n(g) 入射波到 0.4L 需 0.4 × 2 = 0.8 μs；反射波從負載回到 0.4L 需再 0.6 × 2 = 1.2 μs，即 t = 3.2 μs。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電磁學（中正）",
+    "id": "111-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "1. (8%) The potential field in a uniform material with dielectric constant $\\varepsilon_r$ = 80 is $V = 2x^2y^4$ (V). Find\n(a) (4%) The electric field intensity $\\vec E$.\n(b) (4%) The polarization vector $\\vec P$.",
+    "blanks": [
+      "(a) $\\vec E = -4xy^4\\mathbf a_x - 8x^2y^3\\mathbf a_y$ V/m；(b) $\\vec P = 79\\varepsilon_0\\vec E = -79\\varepsilon_0(4xy^4\\mathbf a_x + 8x^2y^3\\mathbf a_y) \\approx -(2.80xy^4\\mathbf a_x + 5.60x^2y^3\\mathbf a_y)\\times10^{-9}$ C/m²"
+    ],
+    "explanation": "$\\vec E = -\\nabla V$。$\\vec P = \\varepsilon_0\\chi_e\\vec E = \\varepsilon_0(\\varepsilon_r - 1)\\vec E$。\n（此電位的 $\\nabla^2V = 4y^4 + 24x^2y^2 \\ne 0$，表示材料內有自由電荷 $\\rho_v = -\\varepsilon\\nabla^2V$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電磁學（中正）",
+    "id": "111-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "2. (12%) A boundary separating two dielectric media with permittivities ε₁ = 23ε₀ (z > 0) and ε₂ = 4ε₀ (z < 0) lies in the x-y plane. The boundary has a surface charge density $\\rho_s$ = 2.653×10⁻¹⁰ C/m² and the electric field intensity in medium 1 at the boundary is $\\vec E_1 = \\hat a_x5 + \\hat a_y10 + \\hat a_z2$ (V/m). Find:\n(a) (4%) The tangential electric field in medium 2.\n(b) (4%) The normal electric field in medium 2.\n(c) (4%) The angle between $\\vec E_2$ and z axis.",
+    "blanks": [
+      "(a) $\\vec E_{2t} = 5\\hat a_x + 10\\hat a_y$ V/m；(b) $E_{2z} = 4$ V/m（$\\vec E_{2n} = 4\\hat a_z$）；(c) $\\cos^{-1}\\dfrac{4}{\\sqrt{141}} \\approx 70.3^\\circ$"
+    ],
+    "explanation": "切向 E 連續。法向：$\\hat a_z\\cdot(\\vec D_1 - \\vec D_2) = \\rho_s$ ⇒ $23\\varepsilon_0\\times2 - 4\\varepsilon_0E_{2z} = 2.653\\times10^{-10}$。\n$\\rho_s/\\varepsilon_0 = 2.653\\times10^{-10}/8.854\\times10^{-12} \\approx 30$ ⇒ $46 - 4E_{2z} = 30$ ⇒ $E_{2z} = 4$。\n$|\\vec E_2| = \\sqrt{25 + 100 + 16} = \\sqrt{141}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電磁學（中正）",
+    "id": "111-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) A coaxial cable as shown in Fig. 1 consists of two concentric, conducting cylindrical surfaces of inner and outer radii a and b, respectively. An insulating material of dielectric constant $\\varepsilon_r$ fills the space between the two surfaces. Two charges +Q and −Q uniformly distribute on the inner and outer surfaces. Given $\\varepsilon_r$ = 2.3, a = 0.5 cm, b = 2cm, l = 100 cm, and Q = 0.2 nC. determine:\n(a) (3%) The electric field in the dielectric medium.\n(b) (3%) The unit-length capacitance of the cable.\n(c) (4%) The stored electrostatic energy in the dielectric medium",
+    "blanks": [
+      "(a) $\\vec E = \\hat a_r\\dfrac{Q}{2\\pi\\varepsilon lr} \\approx \\hat a_r\\dfrac{1.56}{r}$ V/m（r 以 m 計，0.005 < r < 0.02）；(b) $C' = \\dfrac{2\\pi\\varepsilon}{\\ln(b/a)} \\approx 92.3$ pF/m；(c) $W_e = \\dfrac{Q^2}{2C} \\approx 2.17\\times10^{-10}$ J"
+    ],
+    "explanation": "(a) 高斯定律（忽略端效應）$D\\cdot2\\pi rl = Q$，ε = 2.3ε₀。\n(b) $V = \\frac{Q}{2\\pi\\varepsilon l}\\ln\\frac ba$，ln 4 = 1.386。\n(c) l = 1 m，C = 92.3 pF：$W = \\frac{(0.2\\times10^{-9})^2}{2\\times92.3\\times10^{-12}}$；也可用 $\\frac\\varepsilon2\\int E^2dv = \\frac{Q^2}{4\\pi\\varepsilon l}\\ln\\frac ba$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電磁學（中正）",
+    "id": "111-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "4. (12%) An infinitely long conductor wire carrying current I is situated next to a rectangular loop as shown in Fig. 2. Given I = 5 A, d = 1 cm, a = 2 cm, b = 8 cm, determine:\n(a) (4%) The net magnetic force acting on the loop.\n(b) (4%) The magnetic flux that penetrates the loop.\n(c) (4%) The mutual inductance between the wire and the loop.",
+    "blanks": [
+      "(a) 題目未給迴路電流；若迴路本身沒有電流，淨力為 0。若迴路也通 I₂，$F = \\dfrac{\\mu_0II_2b}{2\\pi}\\left(\\dfrac1d - \\dfrac1{d + a}\\right)$，I₂ = 5 A 時約 2.67×10⁻⁵ N（近側邊與 I 同向時為吸引）；(b) $\\Phi = \\dfrac{\\mu_0Ib}{2\\pi}\\ln\\dfrac{d + a}{d} \\approx 8.79\\times10^{-8}$ Wb；(c) $M = \\dfrac{\\mu_0b}{2\\pi}\\ln3 \\approx 1.76\\times10^{-8}$ H"
+    ],
+    "explanation": "(a) 平行導線間力 $\\frac{\\mu_0I_1I_2}{2\\pi r}$ 每單位長度；迴路兩條平行邊電流相反，近邊與遠邊力方向相反，取差；垂直的兩邊受力大小相等方向相反，抵消。\n(b) $B = \\frac{\\mu_0I}{2\\pi x}$，x 從 d 積到 d + a，乘 b：$2\\times10^{-7}\\times5\\times0.08\\times\\ln3$。\n(c) M = Φ/I。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電磁學（中正）",
+    "id": "111-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "5. (8%) Two infinite insulated conducting plates maintained at potentials 0 and $V_0$ form a wedge-shaped configuration, as shown in Fig. 3. Determine the potential distributions for the regions:\n(a) (4%) 0 < φ < α\n(b) (4%) α < φ < 2π",
+    "blanks": [
+      "(a) $V = \\dfrac{V_0\\phi}{\\alpha}$；(b) $V = \\dfrac{V_0(2\\pi - \\phi)}{2\\pi - \\alpha}$"
+    ],
+    "explanation": "只與 φ 有關：$\\frac1{r^2}\\frac{d^2V}{d\\phi^2} = 0$ ⇒ V = Aφ + B。\n(a) V(0) = 0、V(α) = V₀。(b) V(α) = V₀、V(2π) = 0（φ = 2π 與 φ = 0 是同一片接地板）。\n電場 $\\mathbf E = -\\frac1r\\frac{dV}{d\\phi}\\mathbf a_\\phi$，隨 1/r 增大往交線處集中（兩板在交線處絕緣）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電磁學（中正）",
+    "id": "111-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "6. (18%) A 75-Ω transmission line is terminated with a complex impedance $Z_L$ = 45 + j60. Please determine:\n(a) (3%) Is this load an inductive load or capacitive load?\n(b) (3%) The load reflection coefficient $\\Gamma_L$.\n(c) (3%) The voltage standing wave ratio VSWR?\n(d) (3%) Find the first $V_{min}$ position nearest to the load (in wavelength).\n(e) (6%) To match this load, please design your matching network that includes a quarter-wavelength transformer.",
+    "blanks": [
+      "(a) 電感性（X = +60 Ω）；(b) $\\Gamma_L = j0.5 = 0.5\\angle90^\\circ$；(c) VSWR = 3；(d) $d_{min} = 0.375\\lambda$；(e) 在距負載 0.125λ 的電壓極大處（該處阻抗為純電阻 225 Ω）接一段 λ/4、特性阻抗 $\\sqrt{75\\times225} \\approx 129.9\\,\\Omega$ 的轉換線；或在 0.375λ 的電壓極小處（25 Ω）接 λ/4、$\\sqrt{75\\times25} \\approx 43.3\\,\\Omega$ 的轉換線"
+    ],
+    "explanation": "(b) $\\Gamma_L = \\frac{-30 + j60}{120 + j60} = \\frac{(-30 + j60)(120 - j60)}{18000} = \\frac{j9000}{18000}$。\n(c) $S = \\frac{1 + 0.5}{1 - 0.5}$。\n(d) 電壓極小：$\\theta_\\Gamma - 2\\beta d = -\\pi$ ⇒ $2\\beta d = \\frac{3\\pi}{2}$ ⇒ d = 3λ/8；極大在 $2\\beta d = \\frac\\pi2$ ⇒ d = λ/8。\n(e) λ/4 轉換器只能匹配純電阻，所以先用一段 75 Ω 線把負載轉到極大（$Z_0S$）或極小（$Z_0/S$）處，再接 $Z_1 = \\sqrt{Z_0R}$ 的 λ/4 線。選極大處線長較短。"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電磁學（中正）",
+    "id": "111-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "7. (10%) In a material for which conductivity σ = 6 S/m and $\\varepsilon_r$ = 4, the electric field intensity is $\\vec E(t) = 150\\sin(10^{10}t)$ (V/m). Find:\n(a) (3%) Conductor current $J_c$\n(b) (3%) Displacement current $J_d$\n(c) (4%) The frequency (Hz) at which $J_c$ and $J_d$ have equal magnitude",
+    "blanks": [
+      "(a) $J_c = \\sigma E = 900\\sin(10^{10}t)$ A/m²；(b) $J_d = \\varepsilon\\dfrac{\\partial E}{\\partial t} \\approx 53.1\\cos(10^{10}t)$ A/m²；(c) $f = \\dfrac{\\sigma}{2\\pi\\varepsilon} \\approx 2.70\\times10^{10}$ Hz（27 GHz）"
+    ],
+    "explanation": "(b) $4\\times8.854\\times10^{-12}\\times150\\times10^{10} = 53.1$。\n(c) $|J_c| = |J_d|$ ⇒ σ = ωε ⇒ $\\omega = \\frac{6}{4\\times8.854\\times10^{-12}} = 1.69\\times10^{11}$ rad/s。方向與 E 相同（向量方向題目未給）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電磁學（中正）",
+    "id": "111-grad-ccuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "8. (10%) Consider a light ray normally incidents on one side of the 45°-90°-45° right-angled prism ($\\varepsilon_r$ = 2.3), and exits the prism through two reflective surfaces. Assume that due to manufacturing error, one of the angles of this prism is 46°, and the other complementary angle is 44°, as shown in Fig. 4. Determine the angle θ where the light exits the prism. (hint: sin(46°) = 0.719)",
+    "blanks": [
+      "θ ≈ 3.0°（相對出射面法線，偏向上方）"
+    ],
+    "explanation": "n = √2.3 = 1.517，臨界角 $\\sin^{-1}(1/1.517) = 41.2^\\circ$。\n光由底面垂直進入（不偏折），射到斜面時入射角等於斜面與底面夾角 46°；$n\\sin46^\\circ = 1.517\\times0.719 = 1.09 > 1$ ⇒ 全反射。\n斜面方向角 180° − 46° = 134°，鉛直向上的光反射後方向 2 × 134° − 90° = 178°，即幾乎水平往左、偏離水平 2°。\n射到直立的另一直角邊，入射角 2°：$\\sin\\theta = 1.517\\sin2^\\circ = 0.0529$ ⇒ θ ≈ 3.03°。理想 45° 稜鏡時 θ = 0。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電磁學（中正）",
+    "id": "111-grad-ccuem-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "9. (12%) Please answer the following questions:\n(a) (4%) Will it make sense to define VSWR in a conductive medium? Cite reasons to justify your answers.\n(b) (4%) Why is the underwater communication using EM wave so difficult? Cite reasons to justify your answers.\n(c) (4%) The ray trace between the satellite (in space) and GPS antenna (on earth surface) is likely shown as below (Fig. 5). Why is it a curved path instead of a straight path? Cite reasons to justify your answers.",
+    "blanks": [
+      "(a) 意義不大：有損介質中入射波與反射波都隨距離指數衰減，|V| 的極大極小比值隨位置改變，不是常數；離反射面越遠反射波越小，駐波比趨近 1，所以 VSWR 只能在無損（或低損）線上定義為單一數值；(b) 海水導電率約 4 S/m，為良導體，集膚深度 $\\delta = 1/\\sqrt{\\pi f\\mu\\sigma}$ 很小（1 MHz 約 0.25 m），高頻衰減極大，只能用極低頻（頻寬很小、天線巨大）；水面也有很大的阻抗不匹配反射；(c) 大氣（對流層）與電離層的折射率隨高度變化，不是均勻介質，電波依 Snell 定律連續折射而彎曲；電離層折射率 $n = \\sqrt{1 - (f_p/f)^2}$ 隨電子密度變化，對流層折射率隨氣壓、溫度、濕度變化，所以路徑是彎的，也造成 GPS 的電離層與對流層延遲誤差"
+    ],
+    "explanation": "(a) 有損線 $V(z) = V^+e^{-\\gamma z}(1 + \\Gamma_Le^{2\\gamma z})$（z 由負載量起為負），有效反射係數大小 $|\\Gamma_L|e^{-2\\alpha d}$ 隨距離 d 改變。\n(b) 也可用聲波或藍綠光（海水在 450–550 nm 有較低的吸收）作水下通訊。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（中正）",
+    "id": "110-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "1. (10%) Two parallel wires with infinite length carry 5-ampere currents in opposite directions. The distance between them is 5 meters. Please determine the magnetic flux density at the position of point P.（依圖：兩導線平行 y 軸、位在 xy 平面，左線在 x = 0、電流沿 −y，右線在 x = 5 m、電流沿 +y；P 在兩線之間、距左線 1 m）",
+    "blanks": [
+      "$\\mathbf B = \\hat a_z\\dfrac{\\mu_0I}{2\\pi}\\left(\\dfrac11 + \\dfrac14\\right) = 1.25\\times10^{-6}\\hat a_z$ T（1.25 μT，沿 +z）"
+    ],
+    "explanation": "無限長直導線 $B = \\frac{\\mu_0I}{2\\pi r}$，$\\frac{\\mu_0I}{2\\pi} = 2\\times10^{-7}\\times5 = 10^{-6}$。\n左線（−y 方向電流）在其右側 1 m：$(-\\hat a_y)\\times\\hat a_x = +\\hat a_z$；右線（+y）在其左側 4 m：$\\hat a_y\\times(-\\hat a_x) = +\\hat a_z$。\n電流方向相反，兩線之間的磁場同向相加。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（中正）",
+    "id": "110-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "2. An electromagnetic wave with $\\vec E = \\hat a_z\\cos\\left(2\\pi\\times10^9t - \\dfrac{2\\pi}{250}x\\right)$ V/m, please determine\na. (2%) the direction of propagation\nb. (2%) frequency\nc. (3%) phase constant\nd. (3%) phase velocity",
+    "blanks": [
+      "a. +x 方向；b. f = 1 GHz；c. $\\beta = \\dfrac{2\\pi}{250} \\approx 0.0251$ rad/m；d. $u_p = \\dfrac\\omega\\beta = 2.5\\times10^{11}$ m/s（照題目數字計算；此值大於光速，一般介質中的平面波不可能，原題數字可能有誤，例如頻率若為 10⁶ Hz 則 $u_p = 2.5\\times10^8$ m/s）"
+    ],
+    "explanation": "形式 $\\cos(\\omega t - \\beta x)$ 為往 +x 前進的波，E 沿 z（線極化）。\nω = 2π × 10⁹ ⇒ f = 10⁹ Hz；$u_p = \\frac{2\\pi\\times10^9}{2\\pi/250} = 250\\times10^9$。波長 λ = 2π/β = 250 m。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（中正）",
+    "id": "110-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) A sliding rod moves toward to the +x direction at 3 m/s. This moving takes place along two rails that are separated by 1 meter and terminated with a 10 Ω resistor. If a magnetic flux density of $-5\\hat a_z$ T generates, what is the current flowing through the resistor?",
+    "blanks": [
+      "emf = 15 V，I = 1.5 A；棒中電流沿 +y，經上方軌道流到左端，通過電阻時由上往下（沿 −y）"
+    ],
+    "explanation": "運動電動勢 $\\oint(\\mathbf v\\times\\mathbf B)\\cdot d\\mathbf l$：$\\mathbf v\\times\\mathbf B = 3\\hat a_x\\times(-5\\hat a_z) = 15\\hat a_y$ V/m，乘棒長 1 m 得 15 V。\nI = 15/10。冷次定律檢查：迴路面積增大，−z 方向磁通增加，感應電流產生 +z 磁通，由 +z 看為逆時針，棒（右邊）中電流往 +y ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（中正）",
+    "id": "110-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. A 300-MHz, left-hand circularly polarized plane wave with an electric field modulus of 5 V/m is normally incident in air upon a dielectric medium of $\\varepsilon_r$ = 3 which occupies the region defined by z ≥ 0.\na. (5%) What are the reflection and transmission coefficients.\nb. (5%) Determine the percentages of the incident average power reflected by the boundary and transmitted into the second medium.\nc. (5%) Please express the electric field phasor of the incident wave, assume the field is positive maximum at z = 0 and t = 0.\nd. (5%) Please express the electric field phasors of the reflected wave in the region z ≤ 0.",
+    "blanks": [
+      "a. $\\Gamma = \\dfrac{1 - \\sqrt3}{1 + \\sqrt3} \\approx -0.268$，$\\tau = \\dfrac{2}{1 + \\sqrt3} \\approx 0.732$；b. 反射 $|\\Gamma|^2 \\approx 7.2\\%$，透射 ≈ 92.8%；c. $\\tilde{\\mathbf E}_i = 5(\\hat a_x + j\\hat a_y)e^{-j2\\pi z}$ V/m；d. $\\tilde{\\mathbf E}_r = -1.34(\\hat a_x + j\\hat a_y)e^{j2\\pi z}$ V/m（往 −z 傳播，變為右旋圓極化）"
+    ],
+    "explanation": "$\\eta_2 = \\eta_0/\\sqrt3$，$\\Gamma = \\frac{\\eta_2 - \\eta_0}{\\eta_2 + \\eta_0}$、$\\tau = 1 + \\Gamma$。\nb. 透射比例 $= \\frac{\\eta_0}{\\eta_2}|\\tau|^2 = \\sqrt3\\times0.536 = 0.928 = 1 - |\\Gamma|^2$ ✓。\nc. 300 MHz ⇒ β₀ = 2π rad/m。往 +z 的左旋（IEEE）：$\\hat a_x + j\\hat a_y$，即 $\\mathbf E(t) = 5[\\hat a_x\\cos(\\omega t - 2\\pi z) - \\hat a_y\\sin(\\omega t - 2\\pi z)]$，z = 0、t = 0 時為 +5x̂ 的最大值，|E| 恆為 5 V/m。\nd. 每個分量都乘上 Γ 並改為往 −z 傳播；旋轉方向在空間中不變，但傳播方向反轉，相對於新的傳播方向成為右旋。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（中正）",
+    "id": "110-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "5. An infinitely long line charge ($\\rho_L$ = 100π μC/m) lies along the z-axis. An infinite area sheet charge ($\\rho_S$ = 25 μC/m²) lies in the x-z plane at y = 12 m. Determine\na. (5%) The electric field intensity $E_L$ resulted from the line charge.\nb. (5%) The electric field intensity $E_S$ resulted from the sheet charge.\nc. (5%) A point on the y-axis where the total electric field intensity is zero.",
+    "blanks": [
+      "a. $\\mathbf E_L = \\hat a_r\\dfrac{\\rho_L}{2\\pi\\varepsilon_0r} = \\hat a_r\\dfrac{5\\times10^{-5}}{\\varepsilon_0r} \\approx \\hat a_r\\dfrac{5.65\\times10^6}{r}$ V/m（r 為到 z 軸距離）；b. $\\mathbf E_S = \\pm\\hat a_y\\dfrac{\\rho_S}{2\\varepsilon_0} \\approx \\pm1.41\\times10^6\\hat a_y$ V/m（y > 12 取 +，y < 12 取 −）；c. (0, 4, 0) m"
+    ],
+    "explanation": "c. 在 y 軸上 0 < y < 12：$\\mathbf E_L = \\frac{50\\times10^{-6}}{\\varepsilon_0y}\\hat a_y$、$\\mathbf E_S = -\\frac{12.5\\times10^{-6}}{\\varepsilon_0}\\hat a_y$，相消 ⇒ 50/y = 12.5 ⇒ y = 4 m。\ny > 12 時兩者都沿 +y，y < 0 時都沿 −y，不可能為零。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（中正）",
+    "id": "110-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "6. (10%) A 50 Ω lossless transmission line is terminated in a load of impedance $Z_L$. Find:\na. (5%) Reflection coefficient and voltage standing wave ratio at load as $Z_L$ = 20 − j30 Ω.\nb. (5%) Input impedance for a length of line equal to λ/4 as $Z_L$ = 100 Ω.",
+    "blanks": [
+      "a. $\\Gamma_L = \\dfrac{-30 - j30}{70 - j30} \\approx -0.207 - j0.517 = 0.557\\angle-111.8^\\circ$，VSWR ≈ 3.52；b. $Z_{in} = \\dfrac{Z_0^2}{Z_L} = 25\\,\\Omega$"
+    ],
+    "explanation": "a. $\\Gamma_L = \\frac{(-30 - j30)(70 + j30)}{70^2 + 30^2} = \\frac{-1200 - j3000}{5800}$；$S = \\frac{1 + |\\Gamma|}{1 - |\\Gamma|}$。\nb. 四分之一波長轉換：$Z_{in} = Z_0\\frac{Z_L + jZ_0\\tan(\\pi/2)}{Z_0 + jZ_L\\tan(\\pi/2)} \\to \\frac{Z_0^2}{Z_L}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（中正）",
+    "id": "110-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "7. A parallel-plate capacitor shown in Fig. 3 has two dielectrics filling the region between the plates with $A_1$ = 50 cm², $A_2$ = 200 cm², $V_0$ = 5 V, d = 1 mm, $\\varepsilon_{r1}$ = 3, $\\varepsilon_{r2}$ = 6. Determine:\na. (5%) The capacitance of the structure.\nb. (5%) The total charge stored in the structure.\nc. (5%) The electric fields in the two regions.",
+    "blanks": [
+      "a. $C = \\dfrac{\\varepsilon_0(\\varepsilon_{r1}A_1 + \\varepsilon_{r2}A_2)}{d} \\approx 1.20$ nF；b. Q = CV₀ ≈ 5.98 nC；c. 兩區都是 $E = V_0/d = 5000$ V/m（由正極板指向負極板）"
+    ],
+    "explanation": "兩種介質並排，電場平行於介面、切向 E 連續，兩區電壓同為 V₀ ⇒ E 相同，相當於兩電容並聯。\n$C = \\frac{8.854\\times10^{-12}(3\\times0.005 + 6\\times0.02)}{0.001}$。兩區 D 不同：$D_1 = 3\\varepsilon_0E$、$D_2 = 6\\varepsilon_0E$，電荷 $Q_1 \\approx 0.66$ nC、$Q_2 \\approx 5.31$ nC。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（中正）",
+    "id": "110-grad-ccuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "8. (10%) As shown in Fig. 4, a point charge Q in a free space is located at a distance d/2 above a grounded conducting plate of infinite area located in the x-y plane (z = 0). In the region z > 0, use the image method to find the electric potential V at an arbitrary point P(x, y, z).",
+    "blanks": [
+      "$V = \\dfrac{Q}{4\\pi\\varepsilon_0}\\left[\\dfrac1{\\sqrt{x^2 + y^2 + (z - d/2)^2}} - \\dfrac1{\\sqrt{x^2 + y^2 + (z + d/2)^2}}\\right]$（z ≥ 0）"
+    ],
+    "explanation": "拿掉接地平面，在 (0, 0, −d/2) 放鏡像電荷 −Q；z = 0 平面上兩項相消，滿足 V = 0；由唯一性定理即為 z > 0 的解。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
