@@ -361200,5 +361200,263 @@
       "(a) $f_{c02} = \\dfrac{c}{b} \\approx 157.8$ MHz；(b) $P_{max} = \\dfrac{E_{cr0}^2ab}{4\\eta_0}\\sqrt{1 - (f_c/f)^2} \\approx 4.3\\times10^9$ W（約 4.3 GW）"
     ],
     "explanation": "（原卷 a、b 數值的大小關係與 WR-1500 標準尺寸 a = 38.1 cm、b = 19.05 cm 不同，此處依題目數字計算；若 b = 19.05 cm，則 $f_{c02} = 1.575$ GHz、$P_{max} \\approx 2.1\\times10^8$ W。）\n(a) $f_{c,mn} = \\frac c2\\sqrt{(m/a)^2 + (n/b)^2}$，m = 0、n = 2 ⇒ c/b。\n(b) TE₀ₙ 只有 $E_x = E_m\\sin\\frac{n\\pi y}{b}$（沿 x 不變）；$P = \\frac{E_m^2}{2Z_{TE}}\\cdot a\\cdot\\frac b2$，$Z_{TE} = \\frac{\\eta_0}{\\sqrt{1 - (f_c/f)^2}}$。\n令 $E_m = 3\\times10^6$：$\\frac{9\\times10^{12}\\times0.381\\times1.9005\\times0.996}{4\\times376.7}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中山）",
+    "id": "99-grad-nsysuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "1. A spherical conducting shell of radius a, centered at the origin, is maintained at a potential $V_0$ (zero potential at infinity) in air. Denote $r = \\sqrt{x^2 + y^2 + z^2}$.\n(a) Determine potential function V(r) for r < a and r > a. (10%)\n(b) Determine the electric field intensity E for r < a and r > a. (10%)\n(c) Find the energy stored in the electric field. (5%)",
+    "blanks": [
+      "(a) r < a：$V = V_0$；r > a：$V = \\dfrac{V_0a}{r}$；(b) r < a：E = 0；r > a：$\\mathbf E = \\mathbf a_r\\dfrac{V_0a}{r^2}$；(c) $W_e = 2\\pi\\varepsilon_0aV_0^2$"
+    ],
+    "explanation": "導體殼為等位體，殼內沒有電荷，拉普拉斯方程在內部的解只能是常數 $V_0$。\n殼外 $V = \\frac{Q}{4\\pi\\varepsilon_0r}$，r = a 時等於 $V_0$ ⇒ $Q = 4\\pi\\varepsilon_0aV_0$。\n(c) $W_e = \\frac{\\varepsilon_0}{2}\\int_a^\\infty\\frac{V_0^2a^2}{r^4}4\\pi r^2dr = 2\\pi\\varepsilon_0aV_0^2$，也等於 $\\frac12QV_0 = \\frac12CV_0^2$（$C = 4\\pi\\varepsilon_0a$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中山）",
+    "id": "99-grad-nsysuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "2. A very long, straight wire is along the z-axis. The tips of a triangular loop are located at (d, 0, 0), (d + b, 0, 0), and (d, 0, d + b). Find the mutual inductance between the straight wire and the loop. (15%)",
+    "blanks": [
+      "$M = \\dfrac{\\mu_0(d + b)}{2\\pi b}\\left[(d + b)\\ln\\dfrac{d + b}{d} - b\\right]$"
+    ],
+    "explanation": "三角形在 xz 平面：一邊沿 x 從 d 到 d + b，一邊在 x = d 沿 z 從 0 到 d + b，斜邊為 $z = \\frac{(d + b)(d + b - x)}{b}$。\n直導線電流 I 在 xz 平面上 $B = \\frac{\\mu_0I}{2\\pi x}$（垂直於平面）。\n$\\Phi = \\int_d^{d + b}\\frac{\\mu_0I}{2\\pi x}\\cdot\\frac{(d + b)(d + b - x)}{b}dx = \\frac{\\mu_0I(d + b)}{2\\pi b}\\left[(d + b)\\ln\\frac{d + b}{d} - b\\right]$，$M = \\Phi/I$。\n檢查：b ≪ d 時 ≈ $\\frac{\\mu_0}{2\\pi d}\\cdot\\frac{b(d + b)}{2}$（場 × 面積）✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中山）",
+    "id": "99-grad-nsysuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. The three regions shown in Fig.P3 contain perfect dielectrics. For a wave in medium 1 incident normally upon the boundary at z = −d, what combination of $\\varepsilon_{r2}$ and d produces no reflection? Express the answer in terms of $\\varepsilon_{r1}$, $\\varepsilon_{r3}$ and f of the wave. (20%)",
+    "blanks": [
+      "$\\varepsilon_{r2} = \\sqrt{\\varepsilon_{r1}\\varepsilon_{r3}}$，$d = \\dfrac{(2n + 1)c}{4f\\sqrt{\\varepsilon_{r2}}} = \\dfrac{(2n + 1)c}{4f(\\varepsilon_{r1}\\varepsilon_{r3})^{1/4}}$（n = 0, 1, 2, …，即四分之一波長的奇數倍）；（若 $\\varepsilon_{r1} = \\varepsilon_{r3}$，另有 $d = \\dfrac{mc}{2f\\sqrt{\\varepsilon_{r2}}}$ 任意 $\\varepsilon_{r2}$ 的半波長解）"
+    ],
+    "explanation": "把中間層看成傳輸線：$\\eta_k = \\eta_0/\\sqrt{\\varepsilon_{rk}}$。z = −d 處往右看 $Z_{in} = \\eta_2\\frac{\\eta_3 + j\\eta_2\\tan\\beta_2d}{\\eta_2 + j\\eta_3\\tan\\beta_2d}$，要求 $Z_{in} = \\eta_1$（實數）。\n當 $\\tan\\beta_2d \\to \\infty$（$\\beta_2d = (2n + 1)\\pi/2$）時 $Z_{in} = \\eta_2^2/\\eta_3$，令其等於 $\\eta_1$ ⇒ $\\eta_2 = \\sqrt{\\eta_1\\eta_3}$ ⇒ $\\varepsilon_{r2} = \\sqrt{\\varepsilon_{r1}\\varepsilon_{r3}}$。\n$\\lambda_2 = \\frac{c}{f\\sqrt{\\varepsilon_{r2}}}$，$d = (2n + 1)\\lambda_2/4$。（抗反射鍍膜原理。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-nsysuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中山）",
+    "id": "99-grad-nsysuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. Fig.P4 shows an open-circuited transmission line connected to a source with internal resistance of 50Ω and source voltage $V_g(t) = V_0\\cos(3f_0t)\\cos(f_0t)$ with ℓ = λ/4 at f = f₀. Find the root-mean-square (rms) values of the line voltage and current at z = 0, z = −ℓ/2 and z = ℓ.（線長 ℓ、$Z_0$ = 100 Ω，負載端 z = 0 開路，電源在 z = −ℓ；式中 $f_0t$ 視為相角 $\\omega_0t$）",
+    "blanks": [
+      "z = 0：$V_{rms} = \\dfrac{V_0}2$，$I_{rms} = 0$；z = −ℓ/2：$V_{rms} = \\dfrac{V_0}{2\\sqrt2}$，$I_{rms} = \\dfrac{V_0}{200\\sqrt2}$ A；z = −ℓ：$V_{rms} = \\dfrac{V_0}2$，$I_{rms} = 0$"
+    ],
+    "explanation": "$V_g = \\frac{V_0}2[\\cos2\\omega_0t + \\cos4\\omega_0t]$：兩個頻率成分 2f₀ 與 4f₀，各自振幅 V₀/2。\nℓ = λ₀/4，所以在 2f₀ 時線長 λ/2、在 4f₀ 時線長 λ；開路線長度為 λ/2 整數倍時輸入阻抗 = ∞，電源不輸出電流，內阻上沒有壓降，輸入端電壓 = $V_g$。\n開路線上 $V(z) = V_L\\cos\\beta z$、$I(z) = j\\frac{V_L}{Z_0}\\sin\\beta z$（z ≤ 0），$|V_L|$ = 輸入端振幅 V₀/2。\n2f₀：z = −ℓ/2 處 βz = −π/2 ⇒ V = 0、|I| = V₀/200。4f₀：βz = −π ⇒ |V| = V₀/2、I = 0。\n不同頻率成分的有效值平方相加：z = 0 與 z = −ℓ：$\\sqrt{2\\times\\frac12(V_0/2)^2} = V_0/2$；z = −ℓ/2：$V_{rms} = \\frac{V_0/2}{\\sqrt2}$、$I_{rms} = \\frac{V_0/200}{\\sqrt2}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-nsysuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中山）",
+    "id": "99-grad-nsysuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. A rectangular air-filled waveguide has a cross-section of 45×90 mm. Find\n(a) cutoff wavelength $\\lambda_c$ for the dominant mode,\n(b) relative phase velocity $u_p/c$ in the guide at a frequency of 1.6$f_c$,\n(c) cutoff wavelength if the guide is filled with a dielectric of $\\varepsilon_r$ = 1.7, and\n(d) relative phase velocity $u_p/c$ with the dielectric at 1.6$f_c$. (20%)",
+    "blanks": [
+      "(a) TE₁₀，$\\lambda_c = 2a = 180$ mm；(b) $u_p/c = \\dfrac1{\\sqrt{1 - 1/1.6^2}} \\approx 1.28$；(c) 介質中截止波長仍為 2a = 180 mm，但截止頻率降為 $1/\\sqrt{1.7}$ 倍，對應的自由空間截止波長 $2a\\sqrt{\\varepsilon_r} \\approx 235$ mm；(d) $u_p/c = \\dfrac{1}{\\sqrt{1.7}}\\cdot1.28 \\approx 0.98$（1.6 倍「填介質後」的截止頻率）"
+    ],
+    "explanation": "a = 90 mm、b = 45 mm，主模 TE₁₀ 只與 a 有關。\n$u_p = \\frac{u}{\\sqrt{1 - (f_c/f)^2}}$，$\\sqrt{1 - 1/2.56} = 0.781$。\n填介質後 $u = c/\\sqrt{1.7}$，$f_c' = \\frac{u}{2a}$；在 $1.6f_c'$ 時 $\\sqrt{\\cdots}$ 仍為 0.781，$u_p = \\frac{c}{1.304\\times0.781}$。\n相速大於介質中的光速但可小於 c；群速 $u_g = u^2/u_p$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電磁學（中山）",
+    "id": "98-grad-nsysuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "1. (25%) The inner conducting spherical shell of radius a is held at a potential $V_1$ and the outer shell of radius b at $V_2$. The region between these two concentric shells is filled with an insulating material. Determine the potential distribution between the shells.",
+    "blanks": [
+      "$V(R) = \\dfrac{ab(V_1 - V_2)}{(b - a)R} + \\dfrac{bV_2 - aV_1}{b - a}$（a ≤ R ≤ b）"
+    ],
+    "explanation": "球對稱、無自由電荷的均勻介質：$\\frac1{R^2}\\frac{d}{dR}\\left(R^2\\frac{dV}{dR}\\right) = 0$ ⇒ $V = \\frac{A}{R} + B$。\n邊界 V(a) = V₁、V(b) = V₂：$A\\left(\\frac1a - \\frac1b\\right) = V_1 - V_2$ ⇒ $A = \\frac{ab(V_1 - V_2)}{b - a}$，$B = V_2 - \\frac Ab = \\frac{bV_2 - aV_1}{b - a}$。\n結果與介質的 ε 無關（ε 只影響電荷量）。電場 $\\mathbf E = \\mathbf a_R\\frac{ab(V_1 - V_2)}{(b - a)R^2}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電磁學（中山）",
+    "id": "98-grad-nsysuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "2. (25%) Determine the inductance per unit length of an air coaxial transmission line with a solid inner conductor of radius $R_i$ and a very thin outer conductor of inner radius $R_o$. ($R_o/R_i$ = 5 and μ₀ = 4π×10⁻⁷ H/m)",
+    "blanks": [
+      "$L' = \\dfrac{\\mu_0}{8\\pi} + \\dfrac{\\mu_0}{2\\pi}\\ln\\dfrac{R_o}{R_i} = 0.05 + 0.2\\ln5 \\approx 0.372$ μH/m"
+    ],
+    "explanation": "（低頻、電流均勻分布在內導體。）\n磁能法：r < $R_i$，$H = \\frac{Ir}{2\\pi R_i^2}$；$R_i$ < r < $R_o$，$H = \\frac{I}{2\\pi r}$。\n$W' = \\frac{\\mu_0I^2}{16\\pi} + \\frac{\\mu_0I^2}{4\\pi}\\ln\\frac{R_o}{R_i}$，$L' = 2W'/I^2$。\n$\\frac{\\mu_0}{8\\pi} = 0.5\\times10^{-7}$，$\\frac{\\mu_0}{2\\pi}\\ln5 = 2\\times10^{-7}\\times1.609 = 3.22\\times10^{-7}$ H/m。"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電磁學（中山）",
+    "id": "98-grad-nsysuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "3. The transmission line circuit shown below has $V_g$ = 1∠0°, $Z_g$ = 50 Ω, $Z_0$ = 50 Ω, $Z_L$ = 30 − j20 Ω, and l = 0.6λ. Calculate the power delivered to the load (denoted as $P_L$) using three different ways as follows.\n(a) (10%) Find the reflection coefficient (Γ) by which $P_L$ can be further calculated.\n(b) (10%) Find the input impedance ($Z_{in}$) by which $P_L$ can be further calculated.\n(c) (10%) Find the load voltage ($V_L$) by which $P_L$ can be further calculated.",
+    "blanks": [
+      "（$V_g$ 視為峰值）(a) $\\Gamma = -\\dfrac{3 + j5}{17} \\approx 0.343\\angle-121^\\circ$，$P_L = \\dfrac{|V_g/2|^2}{2Z_0}(1 - |\\Gamma|^2) = 2.5\\times\\dfrac{255}{289} \\approx 2.21$ mW；(b) $Z_{in} \\approx 24.7 + j4.31\\,\\Omega$，$P_L = P_{in} = \\dfrac12|I_{in}|^2\\mathrm{Re}(Z_{in}) \\approx 2.21$ mW；(c) $V_L \\approx 0.437\\angle124.3^\\circ$ V，$P_L = \\dfrac12\\dfrac{|V_L|^2}{|Z_L|^2}R_L \\approx 2.21$ mW"
+    ],
+    "explanation": "(a) $\\Gamma = \\frac{-20 - j20}{80 - j20} = \\frac{(-20 - j20)(80 + j20)}{6800}$。電源內阻 = Z₀，入射波 $V^+ = V_g/2$，入射功率 $\\frac{0.25}{100} = 2.5$ mW；$|\\Gamma|^2 = \\frac{34}{289}$。\n(b) βl = 1.2π = 216°，tan βl = 0.7265；$Z_{in} = 50\\frac{Z_L + j50\\tan\\beta l}{50 + jZ_L\\tan\\beta l}$。$I_{in} = \\frac{V_g}{Z_g + Z_{in}}$，無損線輸入功率 = 負載功率。\n(c) $V_L = V^+e^{-j\\beta l}(1 + \\Gamma) = 0.5e^{-j216^\\circ}(0.824 - j0.294)$。\n三種方法結果一致（若 $V_g$ 為有效值，功率改為 4.41 mW）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-nsysuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電磁學（中山）",
+    "id": "98-grad-nsysuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. (a) (10%) A standard WG-16 air-filled rectangular waveguide for X-band applications has the dimensions: a = 2.29 cm and b = 1.02 cm. If this WG-16 waveguide operates only in the dominant mode (TE₁₀ mode), what is the allowable operating-frequency range?\n(b) (10%) An attenuator connected between the input and output WG-16 waveguides is made using a section of rectangular waveguide with a width of a/2 and a length of l, and this waveguide section operates below its dominant mode cutoff frequency. At the operating frequency of 12 GHz, determine the required length, l, of this waveguide section to achieve an attenuation of 100 dB between the input and output WG-16 waveguides.",
+    "blanks": [
+      "(a) 6.55 GHz < f < 13.1 GHz（TE₁₀ 截止 6.55 GHz，下一個為 TE₂₀ 13.1 GHz；TE₀₁ 為 14.7 GHz）；(b) 寬 a/2 段截止 13.1 GHz，12 GHz 時衰減常數 α ≈ 110 Np/m（≈ 956 dB/m），所需 l ≈ 10.5 cm"
+    ],
+    "explanation": "(a) $f_{c10} = \\frac{c}{2a} = \\frac{3\\times10^8}{0.0458}$，$f_{c20} = \\frac ca$，$f_{c01} = \\frac{c}{2b}$。\n(b) 寬度 a/2 = 1.145 cm，TE₁₀ 截止 $\\frac{c}{2(a/2)} = 13.1$ GHz > 12 GHz，為消逝模：$\\gamma = \\alpha = \\sqrt{k_c^2 - k^2} = \\frac{2\\pi}{c}\\sqrt{f_c^2 - f^2}$。\n$\\alpha = \\frac{2\\pi}{3\\times10^8}\\sqrt{13.1^2 - 12^2}\\times10^9 = 110$ Np/m。\n$8.686\\,\\alpha l = 100$ ⇒ l = 0.105 m（忽略兩端介面的反射損耗）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-nsysuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（中山）",
+    "id": "97-grad-nsysuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. A spherical dielectric shell of an inner radius $r_i$ and an outer radius $r_o$ is centered at the origin and has a dielectric constant of $\\varepsilon_r$. Given a charge distribution $\\rho_v$ (C/m³) = $\\rho_0(1 - r^2/r_i^2)$ for $r < r_i$, 0 else, where $r = \\sqrt{x^2 + y^2 + z^2}$, determine (20%)\n(a) $\\vec E$ in 0 ≤ r < $r_o$, (10%)\n(b) V and $\\vec P$ inside the dielectric shell. (10%)",
+    "blanks": [
+      "（球殼內部 r < $r_i$ 為真空）(a) r < $r_i$：$\\vec E = \\mathbf a_r\\dfrac{\\rho_0}{\\varepsilon_0}\\left(\\dfrac r3 - \\dfrac{r^3}{5r_i^2}\\right)$；$r_i$ < r < $r_o$：$\\vec E = \\mathbf a_r\\dfrac{2\\rho_0r_i^3}{15\\varepsilon_r\\varepsilon_0r^2}$；(b) $V(r) = \\dfrac{2\\rho_0r_i^3}{15\\varepsilon_0}\\left[\\dfrac1{r_o} + \\dfrac1{\\varepsilon_r}\\left(\\dfrac1r - \\dfrac1{r_o}\\right)\\right]$，$\\vec P = \\mathbf a_r\\dfrac{(\\varepsilon_r - 1)}{\\varepsilon_r}\\cdot\\dfrac{2\\rho_0r_i^3}{15r^2}$"
+    ],
+    "explanation": "高斯定律 $D_r\\cdot4\\pi r^2 = Q(r)$：$Q(r) = \\int_0^r\\rho_0\\left(1 - \\frac{r'^2}{r_i^2}\\right)4\\pi r'^2dr' = 4\\pi\\rho_0\\left(\\frac{r^3}3 - \\frac{r^5}{5r_i^2}\\right)$；總電荷 $Q = \\frac{8\\pi\\rho_0r_i^3}{15}$。\n殼內 $E = D/(\\varepsilon_r\\varepsilon_0)$。\n(b) 以無窮遠為零電位：r > $r_o$ 時 $V = \\frac{Q}{4\\pi\\varepsilon_0r}$；殼內再加上 $\\int_r^{r_o}E\\,dr$。\n$\\vec P = \\varepsilon_0(\\varepsilon_r - 1)\\vec E = \\frac{\\varepsilon_r - 1}{\\varepsilon_r}\\vec D$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（中山）",
+    "id": "97-grad-nsysuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. (20pts) An air coaxial line with the z-axis as its axis has a hollow inner conductor of radius a and a very thin outer conductor of radius b. Assume a current I flows in the inner conductor and returns in the outer conductor. Denote $\\rho = \\sqrt{x^2 + y^2}$. Calculate (20%)\n(a) the magnetic flux density B in ρ < a and a < ρ < b, respectively, (10%)\n(c) the magnetic energy per unit length stored in the line, (5%)\n(d) the inductance per unit length. (5%)",
+    "blanks": [
+      "(a) ρ < a：B = 0；a < ρ < b：$\\mathbf B = \\mathbf a_\\phi\\dfrac{\\mu_0I}{2\\pi\\rho}$；(c) $W_m' = \\dfrac{\\mu_0I^2}{4\\pi}\\ln\\dfrac ba$；(d) $L' = \\dfrac{\\mu_0}{2\\pi}\\ln\\dfrac ba$"
+    ],
+    "explanation": "內導體是空心薄管，電流在管壁上：ρ < a 的安培迴路不包圍電流，B = 0（沒有內電感）。\n(c) $W_m' = \\int_a^b\\frac{B^2}{2\\mu_0}2\\pi\\rho\\,d\\rho = \\frac{\\mu_0I^2}{4\\pi}\\int_a^b\\frac{d\\rho}\\rho$。\n(d) $L' = 2W_m'/I^2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（中山）",
+    "id": "97-grad-nsysuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. Determine the polarization of the following electric fields: (4% each)\n(a) $\\mathbf E = \\mathbf a_zE_0\\cos(\\omega t - \\beta y) + \\mathbf a_xE_0\\sin(\\omega t - \\beta y)$\n(b) $\\mathbf E = \\mathbf a_yE_0\\cos(\\omega t + \\beta x) + \\mathbf a_zE_0\\sin(\\omega t + \\beta x)$\n(c) $\\mathbf E = \\mathbf a_xE_0\\cos(\\omega t - \\beta y) - \\mathbf a_zE_0\\sin(\\omega t + \\beta y)$\n(d) $\\mathbf E = \\mathbf a_zE_0\\cos(\\omega t - \\beta x) - \\mathbf a_yE_0\\sin(\\omega t - \\beta x + \\pi/4)$\n(e) $\\mathbf E = \\mathbf a_xE_0\\cos(\\omega t - \\beta y) + \\mathbf a_zE_0\\cos(\\omega t - \\beta y)$",
+    "blanks": [
+      "(a) 右旋圓極化（+y 傳播）；(b) 左旋圓極化（−x 傳播）；(c) 不是單一平面波：x 分量往 +y、z 分量往 −y 傳播，為兩道方向相反的線極化波疊加；(d) 右旋橢圓極化（+x 傳播，兩分量等幅、相位差 135°）；(e) 線極化，沿 $(\\mathbf a_x + \\mathbf a_z)/\\sqrt2$（+y 傳播）"
+    ],
+    "explanation": "（IEEE 定義）把相量寫成 $\\mathbf a_1 + e^{-j\\delta}\\mathbf a_2$，$\\mathbf a_1\\times\\mathbf a_2$ = 傳播方向：0 < δ < π 為右旋、−π < δ < 0 為左旋；δ = ±π/2 且等幅為圓。\n(a) $\\mathbf a_z - j\\mathbf a_x$，$\\mathbf a_z\\times\\mathbf a_x = \\mathbf a_y$，δ = 90° ⇒ 右旋圓。\n(b) $\\mathbf a_y - j\\mathbf a_z$，$\\mathbf a_y\\times\\mathbf a_z = \\mathbf a_x$，但傳播方向 −x ⇒ 左旋圓。\n(d) $\\sin(\\theta + \\pi/4) = \\cos(\\theta - \\pi/4)$：相量 $\\mathbf a_zE_0 - \\mathbf a_yE_0e^{-j\\pi/4} = E_0e^{j135^\\circ}\\left[\\mathbf a_y + e^{-j135^\\circ}\\mathbf a_z\\right]$，$\\mathbf a_y\\times\\mathbf a_z = \\mathbf a_x$ 與傳播方向相同，δ = 135° ⇒ 右旋橢圓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（中山）",
+    "id": "97-grad-nsysuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. Consider the partially-filled parallel plate waveguide shown in Fig. P.4. Derive the expressions of electric and magnetic fields inside the waveguide and the cutoff frequency for the TM modes. Can a TEM wave exist in the structure? Ignore fringing fields at the sides with w ≫ d. (20%)（導體板在 y = 0 與 y = d；0 < y < t 為 $\\varepsilon_r\\varepsilon_0$，t < y < d 為空氣，沿 z 傳播）",
+    "blanks": [
+      "TM 模（$e^{-j\\beta z}$）：介質區 $E_z = A\\sin k_1y$，空氣區 $E_z = B\\sin k_2(d - y)$，$k_1^2 = \\varepsilon_rk_0^2 - \\beta^2$、$k_2^2 = k_0^2 - \\beta^2$；橫向場 $E_y = -\\dfrac{j\\beta}{k_i^2}\\dfrac{\\partial E_z}{\\partial y}$、$H_x = \\dfrac{j\\omega\\varepsilon_i}{k_i^2}\\dfrac{\\partial E_z}{\\partial y}$；在 y = t 令 $E_z$、$H_x$ 連續得特徵方程 $\\dfrac{\\varepsilon_r}{k_1}\\cot k_1t + \\dfrac{1}{k_2}\\cot k_2(d - t) = 0$；截止頻率由 β = 0 時 $\\sqrt{\\varepsilon_r}\\cot(\\sqrt{\\varepsilon_r}k_0t) + \\cot(k_0(d - t)) = 0$ 求 $k_0 = 2\\pi f_c/c$ 的根（超越方程，需數值解）。不能有純 TEM 波：兩區光速不同，TEM 要求場在兩區以同一相速傳播，且界面的邊界條件無法同時滿足；最低的 TM₀（準 TEM）模截止頻率為零"
+    ],
+    "explanation": "推導：由 Maxwell 方程，TM（$H_z = 0$）模的橫向場全部由 $E_z$ 決定。導體板上切向 E 為零 ⇒ $E_z(0) = E_z(d) = 0$，所以介質區取 sin k₁y、空氣區取 sin k₂(d − y)。\n界面 y = t：切向 $E_z$ 連續 ⇒ $A\\sin k_1t = B\\sin k_2(d - t)$；切向 $H_x$ 連續 ⇒ $\\frac{\\varepsilon_r}{k_1}A\\cos k_1t = -\\frac{1}{k_2}B\\cos k_2(d - t)$，相除得特徵方程。\nβ 介於 $k_0$ 與 $\\sqrt{\\varepsilon_r}k_0$ 之間時 $k_2$ 為虛數，空氣區改為 sinh；TM₀ 模在低頻時接近 TEM（準 TEM），但 $E_z \\ne 0$。\n若 εr = 1，回到一般平行板：$k_1 = k_2 = n\\pi/d$，$f_c = \\frac{nc}{2d}$，n = 0 為 TEM。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nsysuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（中山）",
+    "id": "97-grad-nsysuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. Consider the quarter-wave impedance matching circuit shown in Fig. P5. Derive the expressions for the amplitude of forward and reverse traveling waves on the quarter-wave line section, $V^+$ and $V^-$, in terms of the amplitude of the incident voltage, $V_i$. (20%)（四分之一波長段特性阻抗為 $Z_1 = \\sqrt{Z_0R_L}$，負載在 z = 0，段起點 z = −ℓ = −λ/4）",
+    "blanks": [
+      "$V^+ = -j\\dfrac{V_i}{2}\\left(1 + \\sqrt{\\dfrac{R_L}{Z_0}}\\right)$，$V^- = -j\\dfrac{V_i}{2}\\left(\\sqrt{\\dfrac{R_L}{Z_0}} - 1\\right)$（段上 $V(z) = V^+e^{-j\\beta z} + V^-e^{j\\beta z}$；負載電壓 $V(0) = -jV_i\\sqrt{R_L/Z_0}$）"
+    ],
+    "explanation": "匹配後主線上沒有反射，z = −ℓ 處電壓就是入射電壓 $V_i$。\n段內負載反射係數 $\\Gamma_L = \\frac{R_L - Z_1}{R_L + Z_1}$，$V^- = \\Gamma_LV^+$。\nz = −λ/4：$V(-\\ell) = V^+e^{j\\pi/2} + V^-e^{-j\\pi/2} = jV^+(1 - \\Gamma_L) = V_i$ ⇒ $V^+ = \\frac{V_i}{j(1 - \\Gamma_L)} = -jV_i\\frac{R_L + Z_1}{2Z_1}$。\n代 $Z_1 = \\sqrt{Z_0R_L}$：$\\frac{R_L}{Z_1} = \\sqrt{\\frac{R_L}{Z_0}}$。\n檢查功率：$\\frac{|V(0)|^2}{2R_L} = \\frac{V_i^2}{2Z_0}$，入射功率全部送到負載 ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nsysuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
