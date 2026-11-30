@@ -335706,5 +335706,764 @@
     ],
     "explanation": "【並-並回授（轉阻放大器）】\n回授網路 $R_f$ 的負載效應：輸入端 $R_s\\|R_f = 1.667\\,\\text{k}\\Omega$，輸出端 $r_o\\|R_f = 8.33\\,\\text{k}\\Omega$。\n(a) $A = \\dfrac{V_o}{I_s} = -(R_s\\|R_f)\\,g_m(r_o\\|R_f) = -1.667\\times 5\\times 8.33 \\approx -69.4\\,\\text{k}\\Omega$（閘極到汲極的電壓增益為 $-g_m(r_o\\|R_f) = -41.7$）。\n(b) $\\beta = -\\dfrac{1}{R_f} = -0.1$ mA/V，$1 + A\\beta = 1 + 6.94 = 7.94$：\n$$A_f = \\frac{-69.4}{7.94} \\approx -8.74\\,\\text{k}\\Omega\\ (\\approx -R_f).$$\n(c) $R_{if} = \\dfrac{1.667\\,\\text{k}}{7.94} = 210\\,\\Omega$（含 $R_s$）；圖中 $R_{in}$ 在 $R_s$ 之後看入，扣掉 $R_s$：$R_{in} = \\dfrac{1}{1/210 - 1/2000} \\approx 235\\,\\Omega$。\n(d) $R_{out} = \\dfrac{8.33\\,\\text{k}}{7.94} \\approx 1.05\\,\\text{k}\\Omega$。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuee-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckumath-01",
+    "points": 15,
+    "question": "Find the curve y(x) that passes through (1, 0.5) and is such that at each point (x, y) the intercept of the tangent on the y-axis is equal to $2xy^2$. (15%)",
+    "blanks": [
+      "$y = \\dfrac{x}{x^2 + 1}$"
+    ],
+    "explanation": "【切線截距 → Bernoulli 方程】\n點 $(x, y)$ 的切線 $Y - y = y'(X - x)$，令 $X = 0$ 得 y 截距 $y - xy'$。\n$$y - xy' = 2xy^2 \\Rightarrow y' - \\frac yx = -2y^2.$$\n令 $u = 1/y$（$u' = -y'/y^2$），同除 $y^2$：$-u' - \\dfrac ux = -2 \\Rightarrow u' + \\dfrac ux = 2$。\n積分因子 $x$：$(xu)' = 2x \\Rightarrow xu = x^2 + C$，$u = x + \\dfrac Cx$。\n過 $(1, 0.5)$：$u = 2 = 1 + C \\Rightarrow C = 1$，所以 $\\dfrac1y = x + \\dfrac1x$，$y = \\dfrac{x}{x^2 + 1}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckumath-02",
+    "points": 20,
+    "question": "Solve the following initial value problems.\n(a) $x^2y'' - 4xy' + 4y = 0$, $y(1) = 4$, $y'(1) = 13$. (10%)\n(b) $(x^2D^2 - 5xD + 8)y = 0$, $y(1) = 5$, $y'(1) = 18$. (10%)",
+    "blanks": [
+      "(a) $y = x + 3x^4$；(b) $y = x^2 + 4x^4$"
+    ],
+    "explanation": "【Cauchy–Euler 方程】令 $y = x^m$。\n(a) $m(m - 1) - 4m + 4 = m^2 - 5m + 4 = 0 \\Rightarrow m = 1, 4$，$y = c_1x + c_2x^4$。\n$c_1 + c_2 = 4$，$c_1 + 4c_2 = 13 \\Rightarrow c_2 = 3$，$c_1 = 1$：$y = x + 3x^4$。\n(b) $m(m - 1) - 5m + 8 = m^2 - 6m + 8 = 0 \\Rightarrow m = 2, 4$，$y = c_1x^2 + c_2x^4$。\n$c_1 + c_2 = 5$，$2c_1 + 4c_2 = 18 \\Rightarrow c_2 = 4$，$c_1 = 1$：$y = x^2 + 4x^4$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckumath-03",
+    "points": 15,
+    "question": "Compute\n$$\\int_0^\\infty \\frac{\\sin^2 x}{x^2}\\,dx \\qquad (15\\%)$$",
+    "blanks": [
+      "$\\dfrac{\\pi}{2}$"
+    ],
+    "explanation": "【分部積分化成 Dirichlet 積分】\n$$\\int_0^\\infty \\frac{\\sin^2x}{x^2}dx = \\left[-\\frac{\\sin^2x}{x}\\right]_0^\\infty + \\int_0^\\infty \\frac{2\\sin x\\cos x}{x}dx = \\int_0^\\infty \\frac{\\sin 2x}{x}dx.$$\n令 $u = 2x$：$\\displaystyle\\int_0^\\infty \\frac{\\sin u}{u}du = \\frac\\pi2$。\n（也可用 Parseval：$\\sin x/x$ 的傅立葉轉換是矩形脈波。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckumath-04",
+    "points": 15,
+    "question": "What is the order of the pole at $z = 0$ of the following function? Why?\n$$f(z) = \\frac{1}{\\left(2\\cos z - 2 + z^2\\right)^2} \\qquad (15\\%)$$",
+    "blanks": [
+      "8 階極點"
+    ],
+    "explanation": "【由泰勒展開找零點階數】\n$$2\\cos z - 2 + z^2 = 2\\left(1 - \\frac{z^2}{2} + \\frac{z^4}{24} - \\frac{z^6}{720} + \\cdots\\right) - 2 + z^2 = \\frac{z^4}{12} - \\frac{z^6}{360} + \\cdots$$\n所以分母裡的 $2\\cos z - 2 + z^2 = z^4 g(z)$，$g(0) = \\tfrac1{12} \\ne 0$，是 4 階零點；平方後為 8 階零點。\n$f(z) = \\dfrac{1}{z^8g(z)^2}$，$z = 0$ 是 **8 階極點**。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckumath-05",
+    "points": 15,
+    "question": "Find the Singular-Value Decomposition (SVD) of the matrix\n$$A = \\begin{bmatrix} 5 & 0 & 1 & 0 \\\\ 1 & 0 & 5 & 0 \\\\ 0 & 4 & 0 & -4 \\end{bmatrix}. \\qquad (15\\%)$$",
+    "blanks": [
+      "奇異值 $6, 4\\sqrt2, 4$；$A = U\\Sigma V^T$，$U = \\begin{bmatrix} \\tfrac1{\\sqrt2} & 0 & \\tfrac1{\\sqrt2} \\\\ \\tfrac1{\\sqrt2} & 0 & -\\tfrac1{\\sqrt2} \\\\ 0 & 1 & 0 \\end{bmatrix}$，$V$ 的行為 $\\tfrac1{\\sqrt2}(1,0,1,0)$、$\\tfrac1{\\sqrt2}(0,1,0,-1)$、$\\tfrac1{\\sqrt2}(1,0,-1,0)$、$\\tfrac1{\\sqrt2}(0,1,0,1)$"
+    ],
+    "explanation": "【先算 $AA^T$（3×3 較小）】\n$$AA^T = \\begin{bmatrix} 26 & 10 & 0 \\\\ 10 & 26 & 0 \\\\ 0 & 0 & 32 \\end{bmatrix},$$\n特徵值 36、32、16，對應單位特徵向量 $\\tfrac1{\\sqrt2}(1, 1, 0)$、$(0, 0, 1)$、$\\tfrac1{\\sqrt2}(1, -1, 0)$ ⇒ 奇異值 $\\sigma = 6, 4\\sqrt2, 4$，這三個向量就是 $U$ 的行。\n$v_i = \\dfrac{A^Tu_i}{\\sigma_i}$：\n- $v_1 = \\tfrac16\\cdot\\tfrac1{\\sqrt2}(6, 0, 6, 0) = \\tfrac1{\\sqrt2}(1, 0, 1, 0)$\n- $v_2 = \\tfrac{1}{4\\sqrt2}(0, 4, 0, -4) = \\tfrac1{\\sqrt2}(0, 1, 0, -1)$\n- $v_3 = \\tfrac14\\cdot\\tfrac1{\\sqrt2}(4, 0, -4, 0) = \\tfrac1{\\sqrt2}(1, 0, -1, 0)$\n- $v_4$ 補成正交基底（$A$ 的零空間）：$\\tfrac1{\\sqrt2}(0, 1, 0, 1)$\n$$A = U\\begin{bmatrix} 6 & 0 & 0 & 0 \\\\ 0 & 4\\sqrt2 & 0 & 0 \\\\ 0 & 0 & 4 & 0 \\end{bmatrix}V^T,\\quad V = [v_1\\ v_2\\ v_3\\ v_4].$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "97-grad-nckumath-06",
+    "points": 20,
+    "question": "Let $f(t) = e^{-|t|}$, and $g(t) = \\begin{cases} 1, & -1 \\le t < 1 \\\\ 0, & \\text{otherwise} \\end{cases}$ (20%)\n(a) Compute $y(t) = f(t) * g(t)$, where $*$ denotes convolution.\n(b) Find the Fourier transform of $y(t)$.",
+    "blanks": [
+      "(a) $y(t) = 2 - 2e^{-1}\\cosh t$（$|t| < 1$），$y(t) = (e - e^{-1})e^{-|t|}$（$|t| \\ge 1$）；(b) $Y(\\omega) = \\dfrac{4\\sin\\omega}{\\omega(1 + \\omega^2)}$"
+    ],
+    "explanation": "【摺積與摺積定理】\n$y(t) = \\displaystyle\\int_{t-1}^{t+1} e^{-|\\tau|}d\\tau$。\n(a)\n- $t \\ge 1$：$\\displaystyle\\int_{t-1}^{t+1}e^{-\\tau}d\\tau = e^{-t}(e - e^{-1})$；\n- $|t| < 1$：$\\displaystyle\\int_{t-1}^0 e^\\tau d\\tau + \\int_0^{t+1}e^{-\\tau}d\\tau = (1 - e^{t-1}) + (1 - e^{-t-1}) = 2 - 2e^{-1}\\cosh t$；\n- $t \\le -1$：對稱，$(e - e^{-1})e^{t}$。\n（在 $t = \\pm 1$ 兩式都等於 $1 - e^{-2}$，連續。）\n(b) $\\mathcal F\\{e^{-|t|}\\} = \\dfrac{2}{1 + \\omega^2}$，$\\mathcal F\\{g\\} = \\dfrac{2\\sin\\omega}{\\omega}$，摺積變乘積：\n$$Y(\\omega) = \\frac{4\\sin\\omega}{\\omega(1 + \\omega^2)}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckumath-01",
+    "points": 20,
+    "question": "Find the general solutions of the following differential equations. (20%)\n(a) $y' = (y - 1)\\cot x$ ; (b) $y' + y = \\dfrac xy$",
+    "blanks": [
+      "(a) $y = 1 + C\\sin x$；(b) $y^2 = x - \\dfrac12 + Ce^{-2x}$"
+    ],
+    "explanation": "(a)【分離變數】$\\dfrac{dy}{y - 1} = \\cot x\\,dx \\Rightarrow \\ln|y - 1| = \\ln|\\sin x| + c$，$y = 1 + C\\sin x$（$C = 0$ 時含常數解 $y = 1$）。\n(b)【Bernoulli，$n = -1$】同乘 $y$：$yy' + y^2 = x$。令 $w = y^2$，$w' = 2yy'$：\n$$\\frac{w'}{2} + w = x \\Rightarrow w' + 2w = 2x.$$\n積分因子 $e^{2x}$：$(we^{2x})' = 2xe^{2x} \\Rightarrow we^{2x} = \\left(x - \\tfrac12\\right)e^{2x} + C$，\n$y^2 = x - \\dfrac12 + Ce^{-2x}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckumath-02",
+    "points": 15,
+    "question": "Solve the following initial value problems: (15%)\n$5y'' + 16y' + 12.8y = 0$; $y(0) = 0$, $y'(0) = -2.3$",
+    "blanks": [
+      "$y = -2.3x\\,e^{-1.6x}$"
+    ],
+    "explanation": "【常係數齊次，重根】\n特徵方程 $5r^2 + 16r + 12.8 = 0 \\Rightarrow r^2 + 3.2r + 2.56 = (r + 1.6)^2 = 0$，$r = -1.6$（重根）。\n$y = (c_1 + c_2x)e^{-1.6x}$；$y(0) = c_1 = 0$；$y'(0) = c_2 - 1.6c_1 = -2.3 \\Rightarrow c_2 = -2.3$。\n$y = -2.3x\\,e^{-1.6x}$（臨界阻尼）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckumath-03",
+    "points": 15,
+    "question": "Let $\\mathbf x(t)$ be a 2×1 vector. Solve the initial value problem $\\dfrac{d}{dt}\\mathbf x(t) = \\mathbf A\\mathbf x(t) + \\mathbf b$;\n$\\mathbf x(0) = \\begin{bmatrix} -1 \\\\ -2 \\end{bmatrix}$, where the matrix $\\mathbf A = \\begin{bmatrix} 1 & 2 \\\\ -4 & -5 \\end{bmatrix}$ and the vector $\\mathbf b = \\begin{bmatrix} 2 \\\\ 1 \\end{bmatrix}$. (15%)",
+    "blanks": [
+      "$\\mathbf x(t) = \\begin{bmatrix} 4 - 9e^{-t} + 4e^{-3t} \\\\ -3 + 9e^{-t} - 8e^{-3t} \\end{bmatrix}$"
+    ],
+    "explanation": "【特解（平衡點）＋齊次解】\n特徵值：$\\lambda^2 + 4\\lambda + 3 = 0 \\Rightarrow \\lambda = -1, -3$；\n$\\lambda = -1$：$(A + I)v = 0 \\Rightarrow v_1 = (1, -1)^T$；$\\lambda = -3$：$(A + 3I)v = 0 \\Rightarrow v_2 = (1, -2)^T$。\n常數特解 $\\mathbf x_p = -A^{-1}\\mathbf b$：$A^{-1} = \\dfrac13\\begin{bmatrix} -5 & -2 \\\\ 4 & 1 \\end{bmatrix}$，$A^{-1}\\mathbf b = (-4, 3)^T$，$\\mathbf x_p = (4, -3)^T$。\n$\\mathbf x = \\mathbf x_p + c_1e^{-t}v_1 + c_2e^{-3t}v_2$，代入 $\\mathbf x(0)$：$c_1 + c_2 = -5$，$-c_1 - 2c_2 = 1 \\Rightarrow c_2 = 4$，$c_1 = -9$。\n$$\\mathbf x(t) = \\begin{bmatrix} 4 - 9e^{-t} + 4e^{-3t} \\\\ -3 + 9e^{-t} - 8e^{-3t} \\end{bmatrix}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckumath-04",
+    "points": 15,
+    "question": "Solve the following partial differential equation for $u(x, t)$, defined on the interval $-\\infty < x < \\infty$, $t > 0$:\n$$\\frac{\\partial u(x,t)}{\\partial t} = \\frac{\\partial^2 u(x,t)}{\\partial x^2};\\quad u(x, 0) = e^{-x^2}. \\qquad (15\\%)$$",
+    "blanks": [
+      "$u(x, t) = \\dfrac{1}{\\sqrt{1 + 4t}}\\,e^{-x^2/(1 + 4t)}$"
+    ],
+    "explanation": "【無限長熱傳導，傅立葉轉換】\n對 $x$ 做傅立葉轉換：$\\hat u_t = -\\omega^2\\hat u \\Rightarrow \\hat u(\\omega, t) = \\hat f(\\omega)e^{-\\omega^2t}$，\n$\\hat f(\\omega) = \\mathcal F\\{e^{-x^2}\\} = \\sqrt\\pi\\,e^{-\\omega^2/4}$，所以 $\\hat u = \\sqrt\\pi\\,e^{-\\omega^2(1 + 4t)/4}$。\n這是寬度參數 $1 + 4t$ 的高斯函數，反轉換：\n$$u(x, t) = \\frac{1}{\\sqrt{1 + 4t}}\\exp\\!\\left(-\\frac{x^2}{1 + 4t}\\right).$$\n驗證：$t = 0$ 時回到 $e^{-x^2}$，且直接代入滿足 $u_t = u_{xx}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckumath-05",
+    "points": 15,
+    "question": "Evaluate the following integral\n$$\\int_0^1 e^{t}\\cos at\\,dt \\qquad (15\\%)$$\n（原卷掃描的指數不清楚，此處依 $e^{t}$ 作答。）",
+    "blanks": [
+      "$\\dfrac{e(\\cos a + a\\sin a) - 1}{1 + a^2}$"
+    ],
+    "explanation": "【取實部或兩次分部積分】\n$\\displaystyle\\int_0^1 e^{t}\\cos at\\,dt = \\text{Re}\\int_0^1 e^{(1 + ia)t}dt = \\text{Re}\\,\\frac{e^{1 + ia} - 1}{1 + ia}$。\n$\\dfrac{1}{1 + ia} = \\dfrac{1 - ia}{1 + a^2}$，$e^{1 + ia} - 1 = e\\cos a - 1 + ie\\sin a$，取實部：\n$$\\frac{(e\\cos a - 1) + ae\\sin a}{1 + a^2} = \\frac{e(\\cos a + a\\sin a) - 1}{1 + a^2}.$$\n（$a = 0$ 時為 $e - 1$，正確。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "100-grad-nckumath-06",
+    "points": 20,
+    "question": "Let $a, b > 0$. By considering a path along the ellipse $\\{a\\cos t + ib\\sin t \\mid 0 \\le t \\le 2\\pi\\}$, evaluate\n$$\\int_0^{2\\pi}\\frac{dt}{a^2\\cos^2t + b^2\\sin^2t} \\qquad (20\\%)$$",
+    "blanks": [
+      "$\\dfrac{2\\pi}{ab}$"
+    ],
+    "explanation": "【沿橢圓積分 $\\oint dz/z$】\n橢圓圍住原點，$\\displaystyle\\oint_C\\frac{dz}{z} = 2\\pi i$。令 $z = a\\cos t + ib\\sin t$，$dz = (-a\\sin t + ib\\cos t)dt$：\n$$\\frac{dz}{z} = \\frac{(-a\\sin t + ib\\cos t)(a\\cos t - ib\\sin t)}{a^2\\cos^2t + b^2\\sin^2t}dt = \\frac{(b^2 - a^2)\\sin t\\cos t + iab}{a^2\\cos^2t + b^2\\sin^2t}dt.$$\n比較虛部：$ab\\displaystyle\\int_0^{2\\pi}\\frac{dt}{a^2\\cos^2t + b^2\\sin^2t} = 2\\pi$，\n$$\\int_0^{2\\pi}\\frac{dt}{a^2\\cos^2t + b^2\\sin^2t} = \\frac{2\\pi}{ab}.$$\n（實部給出 $\\int \\frac{(b^2 - a^2)\\sin t\\cos t}{\\cdots}dt = 0$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "101-grad-nckumath-01",
+    "points": 15,
+    "question": "(15%) Use separation of variables to find the general solution. Then, obtain the particular satisfying the given initial condition. Sketch the graph of the solution, showing the key features, and label any key values\n$$y' = (y^2 - y)e^x;\\quad y(0) = 2$$",
+    "blanks": [
+      "通解 $y = \\dfrac{1}{1 - Ke^{e^x}}$（另有 $y = 0$）；特解 $y = \\dfrac{2}{2 - e^{e^x - 1}}$，遞增，$x \\to -\\infty$ 時 $y \\to \\dfrac{2e}{2e - 1} \\approx 1.23$，在 $x = \\ln(1 + \\ln 2) \\approx 0.527$ 發散"
+    ],
+    "explanation": "【分離變數＋部分分式】\n$\\dfrac{dy}{y(y - 1)} = e^xdx$，$\\dfrac{1}{y(y - 1)} = \\dfrac{1}{y - 1} - \\dfrac1y$：\n$$\\ln\\left|\\frac{y - 1}{y}\\right| = e^x + c \\Rightarrow \\frac{y - 1}{y} = Ke^{e^x} \\Rightarrow y = \\frac{1}{1 - Ke^{e^x}}.$$\n（平衡解 $y = 0$、$y = 1$；$y = 1$ 對應 $K = 0$。）\n$y(0) = 2$：$\\tfrac12 = Ke \\Rightarrow K = \\dfrac{1}{2e}$，\n$$y = \\frac{1}{1 - \\tfrac12e^{e^x - 1}} = \\frac{2}{2 - e^{e^x - 1}}.$$\n圖形重點：\n- $y > 1$ 時 $y' > 0$，曲線遞增，過 $(0, 2)$；\n- $x \\to -\\infty$：$e^x \\to 0$，$y \\to \\dfrac{2}{2 - e^{-1}} = \\dfrac{2e}{2e - 1} \\approx 1.23$（水平漸近線）；\n- 分母為 0：$e^{e^x - 1} = 2 \\Rightarrow x = \\ln(1 + \\ln 2) \\approx 0.527$，垂直漸近線，解只存在於 $x < 0.527$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "101-grad-nckumath-02",
+    "points": 20,
+    "question": "(20%) To solve $x^2y'' - 2xy' + 4y = 0$",
+    "blanks": [
+      "$y = x^{3/2}\\left[c_1\\cos\\left(\\tfrac{\\sqrt7}{2}\\ln x\\right) + c_2\\sin\\left(\\tfrac{\\sqrt7}{2}\\ln x\\right)\\right]$（$x > 0$）"
+    ],
+    "explanation": "【Cauchy–Euler，複數根】\n令 $y = x^m$：$m(m - 1) - 2m + 4 = m^2 - 3m + 4 = 0$，\n$$m = \\frac{3 \\pm \\sqrt{9 - 16}}{2} = \\frac32 \\pm \\frac{\\sqrt7}{2}i.$$\n$x^{\\alpha + i\\beta} = x^\\alpha e^{i\\beta\\ln x}$，取實部虛部：\n$$y = x^{3/2}\\left[c_1\\cos\\left(\\frac{\\sqrt7}{2}\\ln x\\right) + c_2\\sin\\left(\\frac{\\sqrt7}{2}\\ln x\\right)\\right],\\ x > 0.$$\n（$x < 0$ 時把 $\\ln x$ 換成 $\\ln|x|$、$x^{3/2}$ 換成 $|x|^{3/2}$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "101-grad-nckumath-03",
+    "points": 20,
+    "question": "(20%) If $f(z)$ is analytic for $|z| < 1$ and $|f(z)| \\le \\dfrac{1}{1 - |z|}$\nFind the best estimated value of $f^{(n)}(0)$ that Cauchy's formula will yield, express it in terms of n. (Hint: Use Cauchy's formula in each $|z| < r$, ($r < 1$)).",
+    "blanks": [
+      "$|f^{(n)}(0)| \\le (n + 1)!\\left(1 + \\dfrac1n\\right)^n = \\dfrac{n!\\,(n + 1)^{n + 1}}{n^n}$（$< e\\,(n + 1)!$）"
+    ],
+    "explanation": "【Cauchy 不等式再對 r 最佳化】\n在 $|z| = r$（$0 < r < 1$）上 $|f| \\le \\dfrac{1}{1 - r}$，由 Cauchy 積分公式\n$$|f^{(n)}(0)| = \\left|\\frac{n!}{2\\pi i}\\oint_{|z| = r}\\frac{f(z)}{z^{n + 1}}dz\\right| \\le \\frac{n!}{r^n(1 - r)}.$$\n對每個 $r$ 都成立，取最小：最大化 $h(r) = r^n(1 - r)$，$h' = nr^{n - 1} - (n + 1)r^n = 0 \\Rightarrow r = \\dfrac{n}{n + 1}$，\n$h = \\left(\\dfrac{n}{n + 1}\\right)^n\\dfrac{1}{n + 1}$。\n$$|f^{(n)}(0)| \\le \\frac{n!\\,(n + 1)^{n + 1}}{n^n} = (n + 1)!\\left(1 + \\frac1n\\right)^n < e\\,(n + 1)!.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "101-grad-nckumath-04",
+    "points": 15,
+    "question": "(15%) Find the smallest positive integers m and n such that\n$$(\\sqrt3 - i)^m = (1 + i)^n$$",
+    "blanks": [
+      "$m = 3$，$n = 6$"
+    ],
+    "explanation": "【極式比較模與幅角】\n$\\sqrt3 - i = 2e^{-i\\pi/6}$，$1 + i = \\sqrt2\\,e^{i\\pi/4}$。\n模：$2^m = 2^{n/2} \\Rightarrow n = 2m$。\n幅角：$-\\dfrac{m\\pi}{6} \\equiv \\dfrac{n\\pi}{4} = \\dfrac{m\\pi}{2} \\pmod{2\\pi} \\Rightarrow \\dfrac{2m\\pi}{3} = 2k\\pi \\Rightarrow m$ 為 3 的倍數。\n最小 $m = 3$、$n = 6$。驗證：$(\\sqrt3 - i)^3 = 8e^{-i\\pi/2} = -8i$，$(1 + i)^6 = 8e^{i3\\pi/2} = -8i$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "101-grad-nckumath-05",
+    "points": 15,
+    "question": "(15%) For the following figure, the Fourier Transform of $f(t)$ is denoted as $\\hat f(\\omega)$.\n(A). Find $\\hat f(\\omega)$. (B). Evaluate $\\displaystyle\\int_{-\\infty}^{\\infty}|\\hat f(\\omega)|^2d\\omega$",
+    "blanks": [
+      "(A) $\\hat f(\\omega) = \\dfrac{8\\sin 5\\omega\\sin\\omega}{\\omega^2} = \\dfrac{4(\\cos 4\\omega - \\cos 6\\omega)}{\\omega^2}$；(B) $\\dfrac{896\\pi}{3} \\approx 938$"
+    ],
+    "explanation": "【梯形 = 兩個矩形的摺積；Parseval】（$\\hat f(\\omega) = \\int f(t)e^{-i\\omega t}dt$）\n(A) 梯形：$|t| \\le 4$ 時為 4，$4 \\le |t| \\le 6$ 線性降到 0。它等於「高 2、寬 10（$|t| \\le 5$）的矩形」與「高 1、寬 2（$|t| \\le 1$）的矩形」的摺積（平台值 $2\\times 1\\times 2 = 4$，斜坡寬 2）。\n$$\\hat f(\\omega) = \\frac{4\\sin 5\\omega}{\\omega}\\cdot\\frac{2\\sin\\omega}{\\omega} = \\frac{8\\sin 5\\omega\\sin\\omega}{\\omega^2}.$$\n檢查：$\\hat f(0) = 40 =$ 梯形面積 $\\tfrac{(12 + 8)}{2}\\times 4$。\n(B) Parseval：$\\displaystyle\\int|\\hat f|^2d\\omega = 2\\pi\\int f^2dt$。\n$\\int f^2dt = 16\\times 8 + 2\\int_0^2(2s)^2ds = 128 + \\tfrac{64}{3} = \\tfrac{448}{3}$，所以結果 $= \\dfrac{896\\pi}{3} \\approx 938.3$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-nckumath-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "101-grad-nckumath-06",
+    "points": 15,
+    "question": "(15%) Consider the problem\n$$\\frac{\\partial^2u}{\\partial x^2} + \\frac{\\partial^2u}{\\partial y^2} = 0 \\quad\\text{for } 0 < x < a,\\ 0 < y < b$$\n$$\\frac{\\partial u}{\\partial y}(x, 0) = f(x)\\ \\text{for } 0 \\le x \\le a,\\qquad \\frac{\\partial u}{\\partial y}(x, b) = g(x)\\ \\text{for } 0 \\le x \\le a$$\n$$\\frac{\\partial u}{\\partial x}(0, y) = \\frac{\\partial u}{\\partial x}(a, y) = 0\\quad\\text{for } 0 \\le y \\le b$$\n(A). State the necessary condition for existence of a solution.\n(B). Solve the problem for $a = b = \\pi$, $f(x) = \\cos(2x)\\cos(x) - \\sin(2x)\\sin(x)$, $g(x) = 3x - \\dfrac32\\pi$.",
+    "blanks": [
+      "(A) $\\displaystyle\\int_0^af(x)dx = \\int_0^ag(x)dx$；(B) $u = C - \\dfrac{\\cosh 3(\\pi - y)}{3\\sinh 3\\pi}\\cos 3x - \\dfrac{12}{\\pi}\\sum_{n\\ \\text{odd}}\\dfrac{\\cosh ny}{n^3\\sinh n\\pi}\\cos nx$"
+    ],
+    "explanation": "【矩形 Neumann 問題】\n(A) 對 Laplace 方程在矩形上用散度定理，邊界外法向導數總和為 0：左右兩邊為 0，下邊外法向 $-u_y$、上邊 $+u_y$ ⇒ $\\int_0^a g\\,dx - \\int_0^a f\\,dx = 0$。（解存在時只到差一個常數為止唯一。）\n(B) $f = \\cos(2x + x) = \\cos 3x$；$\\int_0^\\pi\\cos 3x\\,dx = 0 = \\int_0^\\pi(3x - \\tfrac32\\pi)dx$，條件成立。\n$x$ 方向 Neumann ⇒ $u = C + \\sum_n\\cos nx\\,[a_n\\cosh ny + b_n\\sinh ny]$。\n$g$ 的餘弦級數：$g_n = \\dfrac2\\pi\\int_0^\\pi(3x - \\tfrac32\\pi)\\cos nx\\,dx = \\dfrac{6}{\\pi}\\cdot\\dfrac{(-1)^n - 1}{n^2}$，即奇數 $n$ 為 $-\\dfrac{12}{\\pi n^2}$，偶數為 0。\n分成兩部分：\n- 滿足 $u_y(x, 0) = \\cos 3x$、$u_y(x, \\pi) = 0$：$-\\dfrac{\\cosh 3(\\pi - y)}{3\\sinh 3\\pi}\\cos 3x$；\n- 滿足 $u_y(x, 0) = 0$、$u_y(x, \\pi) = g$：$\\sum\\dfrac{g_n\\cosh ny}{n\\sinh n\\pi}\\cos nx = -\\dfrac{12}{\\pi}\\sum_{n\\ \\text{odd}}\\dfrac{\\cosh ny}{n^3\\sinh n\\pi}\\cos nx$。\n相加再加任意常數 $C$ 即為解。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "102-grad-nckumath-01",
+    "points": 20,
+    "question": "(20%) Solve the following initial value problems.\n(a) $y' = \\dfrac{2y}{x} + x^2e^x$, $y(2) = 0$\n(b) $y' + 3x^2y = xe^{-x^3}$, $y(0) = -1$",
+    "blanks": [
+      "(a) $y = x^2(e^x - e^2)$；(b) $y = \\left(\\dfrac{x^2}{2} - 1\\right)e^{-x^3}$"
+    ],
+    "explanation": "【一階線性，積分因子】\n(a) $y' - \\dfrac2xy = x^2e^x$，積分因子 $x^{-2}$：$\\left(\\dfrac{y}{x^2}\\right)' = e^x \\Rightarrow \\dfrac{y}{x^2} = e^x + C$。\n$y(2) = 0 \\Rightarrow C = -e^2$，$y = x^2(e^x - e^2)$。\n(b) 積分因子 $e^{x^3}$：$(ye^{x^3})' = x \\Rightarrow ye^{x^3} = \\dfrac{x^2}{2} + C$；$y(0) = -1 \\Rightarrow C = -1$，\n$y = \\left(\\dfrac{x^2}{2} - 1\\right)e^{-x^3}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "102-grad-nckumath-02",
+    "points": 13,
+    "question": "(13%) Solve the following initial value problem.\n$y'' + 3.7y' = 0$, $y(-2) = 4$, $y'(-2) = 0$",
+    "blanks": [
+      "$y = 4$"
+    ],
+    "explanation": "【特徵方程】$r^2 + 3.7r = 0 \\Rightarrow r = 0, -3.7$，$y = c_1 + c_2e^{-3.7x}$。\n$y'(-2) = -3.7c_2e^{7.4} = 0 \\Rightarrow c_2 = 0$；$y(-2) = c_1 = 4$。\n所以 $y \\equiv 4$（初始斜率為 0，整個解就是常數）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "102-grad-nckumath-03",
+    "points": 17,
+    "question": "(17%) As we know, the Fourier series of $f(x)\\ \\forall x \\in [-L, L]$ can be expressed as\n$$f(x) = \\frac12a_0 + \\sum_{n=1}^{\\infty}a_n\\cos\\left(\\frac{n\\pi x}{L}\\right) + b_n\\sin\\left(\\frac{n\\pi x}{L}\\right).$$\nNow please answer the following questions.\n(a) (3%) In what condition of f(x), we should use Fourier integral to express f(x) instead of Fourier series?\n(b) (7%) Under the condition you express in (a), derive the Fourier integral of f(x). Be sure to indicate the Fourier integral coefficients.\n(c) (7%) Similar to (b), derive the complex Fourier integral of f(x). Also, indicate the complex Fourier integral coefficients specifically.",
+    "blanks": [
+      "(a) $f$ 定義在整條實數線上且不是週期函數（$L \\to \\infty$），分段平滑且 $\\int_{-\\infty}^\\infty|f|dx < \\infty$；(b) $f(x) = \\int_0^\\infty[A(\\omega)\\cos\\omega x + B(\\omega)\\sin\\omega x]d\\omega$，$A = \\frac1\\pi\\int_{-\\infty}^\\infty f(v)\\cos\\omega v\\,dv$，$B = \\frac1\\pi\\int_{-\\infty}^\\infty f(v)\\sin\\omega v\\,dv$；(c) $f(x) = \\frac{1}{2\\pi}\\int_{-\\infty}^\\infty C(\\omega)e^{i\\omega x}d\\omega$，$C(\\omega) = \\int_{-\\infty}^\\infty f(v)e^{-i\\omega v}dv$"
+    ],
+    "explanation": "【由傅立葉級數取 $L \\to \\infty$】\n(a) 傅立葉級數只能表示週期 $2L$ 的函數；若 $f$ 定義在 $(-\\infty, \\infty)$ 且不具週期性，就要用傅立葉積分。條件：分段連續、分段平滑，且絕對可積 $\\int_{-\\infty}^\\infty|f(x)|dx < \\infty$。\n(b) 把係數代回級數，令 $\\omega_n = \\dfrac{n\\pi}{L}$、$\\Delta\\omega = \\dfrac\\pi L$：\n$$f(x) = \\frac{1}{2L}\\int_{-L}^Lf\\,dv + \\frac1\\pi\\sum_{n}\\left[\\cos\\omega_nx\\int_{-L}^Lf(v)\\cos\\omega_nv\\,dv + \\sin\\omega_nx\\int_{-L}^Lf(v)\\sin\\omega_nv\\,dv\\right]\\Delta\\omega.$$\n$L \\to \\infty$：第一項 $\\to 0$（絕對可積），和變積分：\n$$f(x) = \\int_0^\\infty[A(\\omega)\\cos\\omega x + B(\\omega)\\sin\\omega x]d\\omega,\\quad A(\\omega) = \\frac1\\pi\\int_{-\\infty}^\\infty f(v)\\cos\\omega v\\,dv,\\ B(\\omega) = \\frac1\\pi\\int_{-\\infty}^\\infty f(v)\\sin\\omega v\\,dv.$$\n在跳躍點收斂到左右極限的平均。\n(c) 合併：$f(x) = \\dfrac1\\pi\\int_0^\\infty\\int_{-\\infty}^\\infty f(v)\\cos\\omega(x - v)\\,dv\\,d\\omega$。被積函數對 $\\omega$ 為偶函數，$\\sin\\omega(x - v)$ 對 $\\omega$ 為奇函數（積分為 0），所以\n$$f(x) = \\frac{1}{2\\pi}\\int_{-\\infty}^\\infty\\int_{-\\infty}^\\infty f(v)e^{i\\omega(x - v)}dv\\,d\\omega = \\frac{1}{2\\pi}\\int_{-\\infty}^\\infty C(\\omega)e^{i\\omega x}d\\omega,\\quad C(\\omega) = \\int_{-\\infty}^\\infty f(v)e^{-i\\omega v}dv.$$\n（係數也可對稱寫成各帶 $1/\\sqrt{2\\pi}$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "102-grad-nckumath-04",
+    "points": 15,
+    "question": "(15%) Find the solution for the following problem.\n$$u_{tt} = 9u_{xx} + xt\\ \\text{ for } -\\infty < x < \\infty,\\ t > 0,$$\n$$u(x, 0) = x\\cos(x),\\ u_t(x, 0) = \\sin(x)\\ \\text{ for } -\\infty < x < \\infty$$\nNote that $\\dfrac{\\partial u}{\\partial t} = u_t$, $\\dfrac{\\partial u}{\\partial x} = u_x$, $\\dfrac{\\partial^2u}{\\partial t^2} = u_{tt}$\n（原卷 $u_{xx}$ 前的係數印刷字型不清，此處依 9 作答。）",
+    "blanks": [
+      "$u = x\\cos x\\cos 3t - 3t\\sin x\\sin 3t + \\dfrac13\\sin x\\sin 3t + \\dfrac{xt^3}{6}$"
+    ],
+    "explanation": "【d'Alembert ＋ 非齊次項的特解】（$c = 3$）\n非齊次項 $xt$ 與 $x$ 呈線性，$u_p = \\dfrac{xt^3}{6}$ 滿足 $u_{p,tt} = xt$、$u_{p,xx} = 0$，且 $u_p(x, 0) = u_{p,t}(x, 0) = 0$。\n剩下齊次波動方程，用 d'Alembert：\n$$u_h = \\frac{\\varphi(x + 3t) + \\varphi(x - 3t)}{2} + \\frac16\\int_{x - 3t}^{x + 3t}\\sin s\\,ds,\\quad \\varphi = x\\cos x.$$\n- $\\tfrac12[(x + 3t)\\cos(x + 3t) + (x - 3t)\\cos(x - 3t)] = x\\cos x\\cos 3t - 3t\\sin x\\sin 3t$；\n- $\\tfrac16[\\cos(x - 3t) - \\cos(x + 3t)] = \\tfrac13\\sin x\\sin 3t$。\n$$u = x\\cos x\\cos 3t - 3t\\sin x\\sin 3t + \\frac13\\sin x\\sin 3t + \\frac{xt^3}{6}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "102-grad-nckumath-05",
+    "points": 15,
+    "question": "(15%) Use the inversion formula and the residue theorem to evaluate the inverse of the given Fourier transform\n$$\\hat f(\\omega) = \\frac{1}{\\omega^2 + 1}$$",
+    "blanks": [
+      "$f(x) = \\dfrac12e^{-|x|}$"
+    ],
+    "explanation": "【留數求傅立葉反轉換】（$f(x) = \\frac{1}{2\\pi}\\int\\hat f(\\omega)e^{i\\omega x}d\\omega$）\n$x > 0$：在上半平面閉合（Jordan 引理），極點 $\\omega = i$，$\\text{Res} = \\dfrac{e^{i(i)x}}{2i} = \\dfrac{e^{-x}}{2i}$：\n$$f(x) = \\frac{1}{2\\pi}\\cdot 2\\pi i\\cdot\\frac{e^{-x}}{2i} = \\frac12e^{-x}.$$\n$x < 0$：下半平面閉合（順時針），極點 $\\omega = -i$，得 $\\dfrac12e^{x}$。\n合併：$f(x) = \\dfrac12e^{-|x|}$（驗證：$\\mathcal F\\{e^{-|x|}\\} = \\dfrac{2}{1 + \\omega^2}$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "102-grad-nckumath-06",
+    "points": 20,
+    "question": "(20%) Use the inversion formula and the residue theorem to evaluate the inverse of the given Laplace transform\n$$F(s) = \\frac{1}{(s - 2)^3}$$",
+    "blanks": [
+      "$f(t) = \\dfrac{t^2}{2}e^{2t}$"
+    ],
+    "explanation": "【Bromwich 積分＋高階極點留數】\n$f(t) = \\dfrac{1}{2\\pi i}\\displaystyle\\int_{\\gamma - i\\infty}^{\\gamma + i\\infty}\\frac{e^{st}}{(s - 2)^3}ds$（$\\gamma > 2$），向左閉合，只有 $s = 2$ 的 3 階極點：\n$$f(t) = \\text{Res}_{s=2} = \\frac{1}{2!}\\frac{d^2}{ds^2}e^{st}\\Big|_{s=2} = \\frac{t^2}{2}e^{2t}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "103-grad-nckumath-01",
+    "points": 15,
+    "question": "(15 %) Solve the boundary value problem.\n$y'' - 9y = 0$, $y(-4) = y(4) = \\cosh 12$",
+    "blanks": [
+      "$y = \\cosh 3x$"
+    ],
+    "explanation": "【雙曲函數形式的通解】\n$r^2 - 9 = 0 \\Rightarrow r = \\pm 3$，寫成 $y = A\\cosh 3x + B\\sinh 3x$。\n$y(4) = A\\cosh 12 + B\\sinh 12$，$y(-4) = A\\cosh 12 - B\\sinh 12$，兩者相等 ⇒ $B = 0$；再由 $A\\cosh 12 = \\cosh 12$ 得 $A = 1$。\n$y = \\cosh 3x$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "103-grad-nckumath-02",
+    "points": 20,
+    "question": "(20%) Solve the initial value problem\n$y''' - y'' - 4y' + 4y = 6e^{-x}$, $y(0) = 2$, $y'(0) = 3$, $y''(0) = -1$",
+    "blanks": [
+      "$y = 2e^x - e^{-2x} + e^{-x}$"
+    ],
+    "explanation": "【三階常係數，未定係數法】\n特徵方程 $r^3 - r^2 - 4r + 4 = (r - 1)(r^2 - 4) = 0 \\Rightarrow r = 1, 2, -2$。\n特解 $y_p = Ae^{-x}$：$(-1 - 1 + 4 + 4)A = 6A = 6 \\Rightarrow A = 1$。\n$y = c_1e^x + c_2e^{2x} + c_3e^{-2x} + e^{-x}$，代入初始條件：\n$c_1 + c_2 + c_3 = 1$，$c_1 + 2c_2 - 2c_3 = 4$，$c_1 + 4c_2 + 4c_3 = -2$\n⇒ $c_2 - 3c_3 = 3$，$c_2 + c_3 = -1$ ⇒ $c_3 = -1$，$c_2 = 0$，$c_1 = 2$。\n$y = 2e^x - e^{-2x} + e^{-x}$（驗證 $y''(0) = 2 - 4 + 1 = -1$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "103-grad-nckumath-03",
+    "points": 15,
+    "question": "(5%) (a) What kind of singularity (if any) does\n$$f(z) = \\frac{1}{2z} + \\frac{1}{(2z)^2} + \\frac{1}{(2z)^3} + \\cdots$$\nhave at $z = 0$\n(10%) (b) Let $f(z) = \\dfrac{1}{z^2(z + 2i)}$\nFind a Laurent series in powers of z which converges to f in region on $0 < |z| < 2$",
+    "blanks": [
+      "(a) $z = 0$ 不是奇異點（級數和為 $\\dfrac{1}{2z - 1}$，在 0 解析；唯一奇點是 $z = \\tfrac12$ 的單極點）；(b) $f = \\sum_{n=0}^\\infty\\dfrac{(-1)^nz^{n-2}}{(2i)^{n+1}} = -\\dfrac{i}{2z^2} + \\dfrac{1}{4z} + \\dfrac i8 - \\dfrac{z}{16} + \\cdots$"
+    ],
+    "explanation": "【Laurent 級數的收斂區域】\n(a) 這是公比 $\\dfrac{1}{2z}$ 的等比級數，只在 $|z| > \\tfrac12$ 收斂，和為\n$$\\frac{1/(2z)}{1 - 1/(2z)} = \\frac{1}{2z - 1}.$$\n它是在 $|z| > \\tfrac12$ 的 Laurent 展開，不是 $z = 0$ 附近的展開，所以雖然有無限多負冪項，並不代表本質奇點。函數 $\\dfrac{1}{2z - 1}$ 在 $z = 0$ 解析（$z = 0$ 沒有奇異點），唯一奇點是 $z = \\tfrac12$ 的單極點。\n(b) $|z| < 2$ 時 $\\left|\\dfrac{z}{2i}\\right| < 1$：\n$$\\frac{1}{z + 2i} = \\frac{1}{2i}\\cdot\\frac{1}{1 + z/(2i)} = \\sum_{n=0}^\\infty\\frac{(-1)^nz^n}{(2i)^{n+1}},$$\n$$f(z) = \\sum_{n=0}^\\infty\\frac{(-1)^nz^{n-2}}{(2i)^{n+1}} = -\\frac{i}{2z^2} + \\frac{1}{4z} + \\frac i8 - \\frac{z}{16} + \\cdots\\quad(0 < |z| < 2).$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "103-grad-nckumath-04",
+    "points": 20,
+    "question": "(20%) Evaluate $I = \\displaystyle\\int_0^\\infty\\frac{x^{1/3}}{(x + 1)^2}dx$",
+    "blanks": [
+      "$I = \\dfrac{2\\pi}{3\\sqrt3} = \\dfrac{2\\sqrt3\\,\\pi}{9} \\approx 1.209$"
+    ],
+    "explanation": "【鑰匙孔圍線（或 Beta 函數）】\n令 $a = \\tfrac43$，$I = \\displaystyle\\int_0^\\infty\\frac{x^{a-1}}{(1 + x)^2}dx$。\n鑰匙孔圍線取 $z^{1/3}$ 主枝（$0 < \\arg z < 2\\pi$），上下岸相減：$(1 - e^{2\\pi i/3})I = 2\\pi i\\,\\text{Res}_{z=-1}$。\n$z = -1$ 為二階極點：$\\text{Res} = \\dfrac{d}{dz}z^{1/3}\\Big|_{z=-1} = \\dfrac13(-1)^{-2/3} = \\dfrac13e^{-2\\pi i/3}$。\n$$I = \\frac{2\\pi i\\cdot\\frac13e^{-2\\pi i/3}}{1 - e^{2\\pi i/3}} = \\frac{2\\pi i}{3}\\cdot\\frac{1}{e^{2\\pi i/3} - e^{4\\pi i/3}} = \\frac{2\\pi i}{3}\\cdot\\frac{1}{i\\sqrt3} = \\frac{2\\pi}{3\\sqrt3}.$$\n檢查（Beta 函數）：$I = B\\!\\left(\\tfrac43, \\tfrac23\\right) = \\Gamma\\!\\left(\\tfrac43\\right)\\Gamma\\!\\left(\\tfrac23\\right) = \\tfrac13\\cdot\\dfrac{\\pi}{\\sin(\\pi/3)} = \\dfrac{2\\pi}{3\\sqrt3}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "103-grad-nckumath-05",
+    "points": 10,
+    "question": "(10%) Let f be continuous on $[-L, L]$ and let $f'$ be piecewise continuous. Suppose $f(-L) = f(L)$. Prove that the Fourier series of f uniformly and absolutely converges to f.",
+    "blanks": [
+      "證明要點：$f'$ 的係數 $=\\frac{n\\pi}{L}\\times$（$f$ 的係數），由 Bessel 不等式 $\\sum n^2(a_n^2 + b_n^2) < \\infty$，Cauchy–Schwarz 得 $\\sum(|a_n| + |b_n|) < \\infty$，Weierstrass M 檢定 ⇒ 一致且絕對收斂；再由收斂定理，極限為 $f$"
+    ],
+    "explanation": "【用 $f'$ 的 Bessel 不等式控制係數】\n設 $f$ 的係數為 $a_n, b_n$，$f'$ 的係數為 $\\alpha_n, \\beta_n$。分部積分（$f$ 連續且 $f(-L) = f(L)$，邊界項抵消）：\n$$\\alpha_n = \\frac{n\\pi}{L}b_n,\\quad \\beta_n = -\\frac{n\\pi}{L}a_n.$$\n$f'$ 分段連續 ⇒ 平方可積，Bessel 不等式：$\\sum(\\alpha_n^2 + \\beta_n^2) \\le \\dfrac1L\\int_{-L}^L(f')^2dx < \\infty$。\nCauchy–Schwarz：\n$$\\sum_{n\\ge1}(|a_n| + |b_n|) = \\frac{L}{\\pi}\\sum\\frac1n(|\\alpha_n| + |\\beta_n|) \\le \\frac L\\pi\\sqrt{\\sum\\frac{2}{n^2}}\\sqrt{\\sum(\\alpha_n^2 + \\beta_n^2)} < \\infty.$$\n每項 $|a_n\\cos\\frac{n\\pi x}{L} + b_n\\sin\\frac{n\\pi x}{L}| \\le |a_n| + |b_n|$，由 Weierstrass M 檢定，傅立葉級數在 $[-L, L]$ 上一致且絕對收斂。\n極限為 $f$：$f$ 的週期延拓連續（因 $f(-L) = f(L)$）且分段平滑，由 Dirichlet 收斂定理級數在每點收斂到 $f(x)$；一致收斂的極限即為 $f$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "103-grad-nckumath-06",
+    "points": 20,
+    "question": "(20%) Consider a circular membrance. Using polar coordinates, the particle of membrane at $(r, \\theta)$ is assumed to vibrate vertical to the x,y plane, and its displacement from the rest position at time t is $z(r, \\theta, t)$. The wave equation for this displacement function can be expressed as\n$$\\frac{\\partial^2z}{\\partial t^2} = c^2\\left(\\frac{\\partial^2z}{\\partial r^2} + \\frac1r\\frac{\\partial z}{\\partial r} + \\frac{1}{r^2}\\frac{\\partial^2z}{\\partial\\theta^2}\\right)$$\nWhere c is a constant. Assume that:\n甲、The rest position of the membrane be in the x,y plane with origin at the center with radius R.\n乙、The motion of the membrane is symmetric about origin, in which case z depends only on r and t, i.e. $z(r, \\theta, t) = z(r, t)$ and $\\partial^2z/\\partial\\theta^2 = 0$.\n丙、It is fastened onto a circular frame, i.e. $z(R, t) = 0$.\n丁、It is set in motion with given initial position $z(r, 0) = f(r)$ and velocity $\\partial z(r, 0)/\\partial t = g(r)$.\nSolve this boundary value problem, i.e. find $z(r, t)$.",
+    "blanks": [
+      "$z = \\sum_{n=1}^\\infty J_0\\!\\left(\\dfrac{\\alpha_nr}{R}\\right)\\left[a_n\\cos\\dfrac{c\\alpha_nt}{R} + b_n\\sin\\dfrac{c\\alpha_nt}{R}\\right]$，$\\alpha_n$ 為 $J_0$ 的正零點，$a_n = \\dfrac{2}{R^2J_1^2(\\alpha_n)}\\int_0^Rrf(r)J_0\\!\\left(\\dfrac{\\alpha_nr}{R}\\right)dr$，$b_n = \\dfrac{2}{c\\alpha_nRJ_1^2(\\alpha_n)}\\int_0^Rrg(r)J_0\\!\\left(\\dfrac{\\alpha_nr}{R}\\right)dr$"
+    ],
+    "explanation": "【圓膜徑向對稱振動：分離變數＋Fourier–Bessel 級數】\n$z_{tt} = c^2\\left(z_{rr} + \\tfrac1rz_r\\right)$。令 $z = W(r)T(t)$：\n$$\\frac{T''}{c^2T} = \\frac{W'' + W'/r}{W} = -k^2.$$\n- $r^2W'' + rW' + k^2r^2W = 0$：0 階 Bessel 方程，$W = AJ_0(kr) + BY_0(kr)$；中心有界 ⇒ $B = 0$。\n- 邊界 $W(R) = 0$ ⇒ $J_0(kR) = 0$，$k_n = \\dfrac{\\alpha_n}{R}$（$\\alpha_n$ 為 $J_0$ 第 n 個正零點，2.405, 5.520, …）。\n- $T_n = a_n\\cos(ck_nt) + b_n\\sin(ck_nt)$。\n疊加：$z(r, t) = \\sum_n J_0(k_nr)[a_n\\cos ck_nt + b_n\\sin ck_nt]$。\n初始條件用 $J_0(k_nr)$ 在權函數 $r$ 下的正交性（$\\int_0^RrJ_0^2(k_nr)dr = \\tfrac{R^2}{2}J_1^2(\\alpha_n)$）：\n$$a_n = \\frac{2}{R^2J_1^2(\\alpha_n)}\\int_0^Rrf(r)J_0\\!\\left(\\frac{\\alpha_nr}{R}\\right)dr,\\quad b_n = \\frac{2}{c\\alpha_nRJ_1^2(\\alpha_n)}\\int_0^Rrg(r)J_0\\!\\left(\\frac{\\alpha_nr}{R}\\right)dr.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "104-grad-nckumath-01",
+    "points": 17,
+    "question": "(17%) Solve\n$$\\frac{\\partial^2z}{\\partial t^2} = 4\\left(\\frac{\\partial^2z}{\\partial x^2} + \\frac{\\partial^2z}{\\partial y^2}\\right)$$\nfor $0 < x < 2\\pi$, $0 < y < 2\\pi$, $t > 0$ with following initial and boundary conditions.\n$z(x, 0, t) = z(x, 2\\pi, t) = 0$ for $0 < x < 2\\pi$, $t > 0$,\n$z(0, y, t) = z(2\\pi, y, t) = 0$ for $0 < y < 2\\pi$, $t > 0$,\n$z(x, y, 0) = 0$ for $0 < x < 2\\pi$, $0 < y < 2\\pi$,\n$\\dfrac{\\partial z}{\\partial t}(x, y, 0) = 1$ for $0 < x < 2\\pi$, $0 < y < 2\\pi$.",
+    "blanks": [
+      "$z = \\dfrac{16}{\\pi^2}\\sum_{n,m\\ \\text{odd}}\\dfrac{\\sin\\left(\\sqrt{n^2 + m^2}\\,t\\right)}{nm\\sqrt{n^2 + m^2}}\\sin\\dfrac{nx}{2}\\sin\\dfrac{my}{2}$"
+    ],
+    "explanation": "【矩形膜的二維波動方程】（$c = 2$，邊長 $2\\pi$）\n分離變數得模態 $\\sin\\dfrac{nx}{2}\\sin\\dfrac{my}{2}$，對應頻率\n$$\\omega_{nm} = c\\sqrt{\\left(\\tfrac n2\\right)^2 + \\left(\\tfrac m2\\right)^2} = \\sqrt{n^2 + m^2}.$$\n初始位移為 0 ⇒ 只剩 $\\sin\\omega_{nm}t$：$z = \\sum B_{nm}\\sin(\\omega_{nm}t)\\sin\\frac{nx}{2}\\sin\\frac{my}{2}$。\n初速 1 的二重正弦係數：\n$$\\frac{4}{(2\\pi)^2}\\int_0^{2\\pi}\\sin\\frac{nx}{2}dx\\int_0^{2\\pi}\\sin\\frac{my}{2}dy = \\frac{1}{\\pi^2}\\cdot\\frac4n\\cdot\\frac4m = \\frac{16}{\\pi^2nm}\\quad(n, m\\ \\text{皆奇數，否則 } 0).$$\n$B_{nm}\\omega_{nm} = \\dfrac{16}{\\pi^2nm} \\Rightarrow B_{nm} = \\dfrac{16}{\\pi^2nm\\sqrt{n^2 + m^2}}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "104-grad-nckumath-02",
+    "points": 15,
+    "question": "(15%) Consider Bessel function $J_\\nu(x)$ of order $\\nu \\ge 0$ with $j_n$ as its n-th zero. Prove that the functions $\\sqrt x J_\\nu(j_nx)$, for n = 1, 2, 3, ..., are orthogonal on [0,1] in the sense that\n$$\\int_0^1xJ_\\nu(j_nx)J_\\nu(j_mx)dx = 0\\quad\\text{if } n \\ne m.$$",
+    "blanks": [
+      "證明要點：$u = J_\\nu(j_nx)$、$v = J_\\nu(j_mx)$ 滿足 $(xu')' + (j_n^2x - \\nu^2/x)u = 0$；交叉相減得 $[x(u'v - uv')]' = (j_m^2 - j_n^2)xuv$，積分 0 到 1 邊界項為 0，故 $n \\ne m$ 時積分為 0"
+    ],
+    "explanation": "【Sturm–Liouville 型的交叉相減】\n$J_\\nu(s)$ 滿足 $s^2J'' + sJ' + (s^2 - \\nu^2)J = 0$。令 $u(x) = J_\\nu(j_nx)$，換變數 $s = j_nx$ 得\n$$(xu')' + \\left(j_n^2x - \\frac{\\nu^2}{x}\\right)u = 0,\\qquad (xv')' + \\left(j_m^2x - \\frac{\\nu^2}{x}\\right)v = 0\\ \\ (v = J_\\nu(j_mx)).$$\n第一式乘 $v$、第二式乘 $u$ 相減：\n$$v(xu')' - u(xv')' = \\frac{d}{dx}\\big[x(u'v - uv')\\big] = (j_m^2 - j_n^2)\\,x\\,uv.$$\n從 0 積到 1：\n- $x = 1$：$u(1) = J_\\nu(j_n) = 0$、$v(1) = 0$，邊界項為 0；\n- $x = 0$：$\\nu \\ge 0$ 時 $J_\\nu$ 及其導數乘上 $x$ 趨於 0（$xJ_\\nu'(j_nx) \\sim x\\cdot x^{\\nu-1} \\to 0$ 或有界乘 $x$），邊界項為 0。\n所以 $(j_m^2 - j_n^2)\\displaystyle\\int_0^1xuv\\,dx = 0$；$n \\ne m$ 時 $j_n \\ne j_m$（零點皆為正且相異），得 $\\displaystyle\\int_0^1xJ_\\nu(j_nx)J_\\nu(j_mx)dx = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "104-grad-nckumath-03",
+    "points": 15,
+    "question": "(15%) Find a general solution of the following differential equation\n$$y'' - 2y' + y = e^x\\sin x$$",
+    "blanks": [
+      "$y = (c_1 + c_2x)e^x - e^x\\sin x$"
+    ],
+    "explanation": "【重根＋指數移位】\n齊次：$(r - 1)^2 = 0$，$y_h = (c_1 + c_2x)e^x$。\n令 $y = e^xw$：$y'' - 2y' + y = e^xw''$，所以 $w'' = \\sin x \\Rightarrow w_p = -\\sin x$。\n$y = (c_1 + c_2x)e^x - e^x\\sin x$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "104-grad-nckumath-04",
+    "points": 18,
+    "question": "(18%) Find the following initial value problem\n$$y^{IV} + 3y'' - 4y = 0$$\n$y(0) = 0$, $y'(0) = -20$, $y''(0) = 0$, $y'''(0) = 80$",
+    "blanks": [
+      "$y = -10\\sin 2x$"
+    ],
+    "explanation": "【四階常係數】\n$r^4 + 3r^2 - 4 = (r^2 - 1)(r^2 + 4) = 0 \\Rightarrow r = \\pm 1, \\pm 2i$。\n$y = c_1e^x + c_2e^{-x} + c_3\\cos 2x + c_4\\sin 2x$。\n- $y(0) = c_1 + c_2 + c_3 = 0$，$y''(0) = c_1 + c_2 - 4c_3 = 0$ ⇒ $c_3 = 0$，$c_1 + c_2 = 0$；\n- $y'(0) = c_1 - c_2 + 2c_4 = -20$，$y'''(0) = c_1 - c_2 - 8c_4 = 80$ ⇒ $10c_4 = -100$，$c_4 = -10$，$c_1 - c_2 = 0$。\n所以 $c_1 = c_2 = 0$，$y = -10\\sin 2x$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "104-grad-nckumath-05",
+    "points": 20,
+    "question": "Evaluate the Cauchy principal value of\n(a) $\\displaystyle\\int_{-\\infty}^\\infty\\frac{1}{x^4 + 1}dx$ (10%)\n(b) $\\displaystyle\\int_0^\\infty\\frac{x\\sin x}{x^2 + 9}dx$ (10%)",
+    "blanks": [
+      "(a) $\\dfrac{\\pi}{\\sqrt2}$；(b) $\\dfrac{\\pi}{2}e^{-3}$"
+    ],
+    "explanation": "【上半平面留數】\n(a) 上半平面極點 $z_1 = e^{i\\pi/4}$、$z_2 = e^{3i\\pi/4}$，$\\text{Res} = \\dfrac{1}{4z^3} = -\\dfrac{z}{4}$（因 $z^4 = -1$）：\n$$I = 2\\pi i\\cdot\\left(-\\frac{z_1 + z_2}{4}\\right) = 2\\pi i\\cdot\\left(-\\frac{i\\sqrt2}{4}\\right) = \\frac{\\pi}{\\sqrt2}.$$\n(b) 被積函數為偶函數，$\\displaystyle\\int_0^\\infty = \\frac12\\text{Im}\\int_{-\\infty}^\\infty\\frac{xe^{ix}}{x^2 + 9}dx$。\n上半平面極點 $z = 3i$：$\\text{Res} = \\dfrac{3ie^{-3}}{6i} = \\dfrac{e^{-3}}{2}$（Jordan 引理讓大半圓貢獻為 0）。\n$\\displaystyle\\int_{-\\infty}^\\infty\\frac{xe^{ix}}{x^2 + 9}dx = 2\\pi i\\cdot\\frac{e^{-3}}{2} = \\pi ie^{-3}$，取虛部再除以 2：$\\dfrac\\pi2e^{-3}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "104-grad-nckumath-06",
+    "points": 15,
+    "question": "Use contour integration to evaluate\n$$\\int_0^\\infty\\frac{(\\ln x)^2}{x^2 + 1}dx \\quad (15\\%)$$",
+    "blanks": [
+      "$\\dfrac{\\pi^3}{8}$"
+    ],
+    "explanation": "【上半平面的缺口半圓圍線】\n取 $f(z) = \\dfrac{(\\log z)^2}{z^2 + 1}$（$-\\tfrac\\pi2 < \\arg z < \\tfrac{3\\pi}{2}$），圍線為實軸加上半大圓、避開原點的小半圓（兩者貢獻皆 $\\to 0$）。\n負實軸 $z = xe^{i\\pi}$：$(\\ln x + i\\pi)^2 = (\\ln x)^2 + 2i\\pi\\ln x - \\pi^2$。令\n$I = \\int_0^\\infty\\frac{(\\ln x)^2}{x^2 + 1}dx$、$J = \\int_0^\\infty\\frac{\\ln x}{x^2 + 1}dx$、$K = \\int_0^\\infty\\frac{dx}{x^2 + 1} = \\frac\\pi2$，\n$$2I + 2\\pi iJ - \\pi^2K = 2\\pi i\\,\\text{Res}_{z=i} = 2\\pi i\\cdot\\frac{(i\\pi/2)^2}{2i} = -\\frac{\\pi^3}{4}.$$\n實部：$2I - \\dfrac{\\pi^3}{2} = -\\dfrac{\\pi^3}{4} \\Rightarrow I = \\dfrac{\\pi^3}{8}$（虛部順便得 $J = 0$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "105-grad-nckumath-01",
+    "points": 15,
+    "question": "(15%) Evaluate $I = \\displaystyle\\int_\\Gamma\\vec v\\cdot d\\vec R$,\nwhere $\\vec v = 2x^2\\hat i - 2yz\\hat j - (y^2 + 3)\\hat k$, and $\\Gamma$ is some rather complicated path from (0, 0, 0) to (0, 0, 4) as sketched in Fig. 1.",
+    "blanks": [
+      "$I = -12$"
+    ],
+    "explanation": "【保守場：找位勢函數，與路徑無關】\n$\\nabla\\times\\vec v$：$\\dfrac{\\partial v_z}{\\partial y} - \\dfrac{\\partial v_y}{\\partial z} = -2y + 2y = 0$，其餘分量也為 0，所以 $\\vec v$ 為保守場。\n找 $\\varphi$：$\\varphi_x = 2x^2 \\Rightarrow \\varphi = \\tfrac23x^3 + g(y, z)$；$g_y = -2yz \\Rightarrow g = -y^2z + h(z)$；$g_z = -y^2 + h' = -y^2 - 3 \\Rightarrow h = -3z$。\n$$\\varphi = \\frac23x^3 - y^2z - 3z,\\qquad I = \\varphi(0, 0, 4) - \\varphi(0, 0, 0) = -12.$$\n路徑再複雜都不影響結果。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckumath-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "105-grad-nckumath-02",
+    "points": 20,
+    "question": "(15%) (a) Find the Fourier integral representation of the Rectangular pulse f shown in Fig. 2.\n(5%) (b) Evaluate the value of f(x) at points $x = \\pm L$ where f has jump discontinuities.",
+    "blanks": [
+      "(a) $f(x) = \\dfrac{2k}{\\pi}\\displaystyle\\int_0^\\infty\\dfrac{\\sin\\omega L\\cos\\omega x}{\\omega}d\\omega$；(b) $f(\\pm L) = \\dfrac k2$"
+    ],
+    "explanation": "【偶函數的傅立葉餘弦積分】（脈波高度 $k$，$|x| < L$）\n$f$ 為偶函數，$B(\\omega) = 0$：\n$$A(\\omega) = \\frac1\\pi\\int_{-L}^Lk\\cos\\omega v\\,dv = \\frac{2k\\sin\\omega L}{\\pi\\omega},\\qquad f(x) = \\frac{2k}{\\pi}\\int_0^\\infty\\frac{\\sin\\omega L\\cos\\omega x}{\\omega}d\\omega.$$\n(b) 傅立葉積分在跳躍點收斂到左右極限的平均：$f(\\pm L) = \\dfrac{k + 0}{2} = \\dfrac k2$。\n（驗證：$x = L$ 時 $\\dfrac{2k}{\\pi}\\int_0^\\infty\\dfrac{\\sin 2\\omega L}{2\\omega}d\\omega = \\dfrac{k}{\\pi}\\cdot\\dfrac\\pi2 = \\dfrac k2$。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckumath-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "105-grad-nckumath-03",
+    "points": 15,
+    "question": "(15%) How many roots does the equation\n$$z^7 - 2z^5 + 6z^3 - z + 1 = 0$$\nhave inside $|z| = 2$? (Hint: use Rouche's theorem)",
+    "blanks": [
+      "7 個"
+    ],
+    "explanation": "【Rouché 定理】\n在 $|z| = 2$ 上取 $f = z^7$，$g = -2z^5 + 6z^3 - z + 1$：\n$$|f| = 128,\\qquad |g| \\le 2(32) + 6(8) + 2 + 1 = 115 < 128.$$\n所以 $f + g$ 與 $z^7$ 在 $|z| < 2$ 內的零點數相同：7 個（全部的根都在圓內）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "105-grad-nckumath-04",
+    "points": 15,
+    "question": "(15 %) Solve the following differential equations.\n$$\\begin{cases} x'(t) = x(t) - 3y(t) \\\\ y'(t) = -x(t) - y(t) - 4t^2 \\end{cases}$$",
+    "blanks": [
+      "$x = 3c_1e^{2t} + c_2e^{-2t} - 3t^2 - \\dfrac32$，$y = -c_1e^{2t} + c_2e^{-2t} - t^2 + 2t - \\dfrac12$"
+    ],
+    "explanation": "【聯立一階：特徵向量＋多項式特解】\n係數矩陣 $\\begin{bmatrix} 1 & -3 \\\\ -1 & -1 \\end{bmatrix}$，$\\lambda^2 - 4 = 0$，$\\lambda = \\pm 2$：\n$\\lambda = 2$：$v = (3, -1)^T$；$\\lambda = -2$：$v = (1, 1)^T$。\n特解設 $x_p = at^2 + bt + c$、$y_p = dt^2 + et + f$，比較係數：\n$t^2$：$a = 3d$，$a + d = -4$ ⇒ $d = -1$、$a = -3$；\n$t$：$2a = b - 3e$，$2d = -b - e$ ⇒ $e = 2$、$b = 0$；\n常數：$b = c - 3f$，$e = -c - f$ ⇒ $f = -\\tfrac12$、$c = -\\tfrac32$。\n$$x = 3c_1e^{2t} + c_2e^{-2t} - 3t^2 - \\tfrac32,\\qquad y = -c_1e^{2t} + c_2e^{-2t} - t^2 + 2t - \\tfrac12.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "105-grad-nckumath-05",
+    "points": 20,
+    "question": "(20%) Solve the following differential equation\n$$x\\frac{dy}{dx} - (x + 1)y - x^2 + x^3 = 0$$",
+    "blanks": [
+      "$y = x^2 + Cxe^x$"
+    ],
+    "explanation": "【一階線性】\n同除 $x$：$y' - \\left(1 + \\dfrac1x\\right)y = x - x^2$。\n積分因子 $e^{-\\int(1 + 1/x)dx} = \\dfrac{e^{-x}}{x}$：\n$$\\left(\\frac{e^{-x}}{x}y\\right)' = (1 - x)e^{-x} \\Rightarrow \\frac{e^{-x}}{x}y = xe^{-x} + C$$\n（因 $(xe^{-x})' = (1 - x)e^{-x}$）。所以 $y = x^2 + Cxe^x$。\n驗證 $y = x^2$：$x(2x) - (x + 1)x^2 - x^2 + x^3 = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "105-grad-nckumath-06",
+    "points": 15,
+    "question": "(15%) Solve the following differential equation\n$$4y'' - 20y' + 25y = 0$$",
+    "blanks": [
+      "$y = (c_1 + c_2x)e^{5x/2}$"
+    ],
+    "explanation": "【重根】$4r^2 - 20r + 25 = (2r - 5)^2 = 0$，$r = \\tfrac52$（重根），$y = (c_1 + c_2x)e^{5x/2}$。"
   }
 ]
