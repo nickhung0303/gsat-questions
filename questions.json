@@ -364065,5 +364065,264 @@
       "$\\nabla\\times\\mathbf E = -j\\omega\\mathbf B$；$\\nabla\\times\\mathbf H = \\mathbf J + j\\omega\\mathbf D$；$\\nabla\\cdot\\mathbf D = \\rho_v$；$\\nabla\\cdot\\mathbf B = 0$（E、H、D、B、J、ρv 為相量，時間因子 $e^{j\\omega t}$）"
     ],
     "explanation": "由時域方程把 ∂/∂t 換成 jω 得到；在線性介質中 D = εE、B = μH、J = σE，第二式可寫成 $\\nabla\\times\\mathbf H = (\\sigma + j\\omega\\varepsilon)\\mathbf E$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中正）",
+    "id": "100-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Note: ε₀ = 8.854×10⁻¹² F/m, μ₀ = 1.26×10⁻⁶ H/m\n1. (10%) The position-dependent electric potential in the material of relative dielectric constant $\\varepsilon_r$ = 8 is V(x, y) = 10xy. Please find the electric field, polarization vector, electric susceptibility and electric flux density ($\\vec E$, $\\vec P$, $\\chi_e$, and $\\vec D$), respectively",
+    "blanks": [
+      "$\\vec E = -10y\\hat x - 10x\\hat y$ V/m；$\\chi_e = 7$；$\\vec P = \\varepsilon_0\\chi_e\\vec E = -70\\varepsilon_0(y\\hat x + x\\hat y) \\approx -6.20\\times10^{-10}(y\\hat x + x\\hat y)$ C/m²；$\\vec D = 8\\varepsilon_0\\vec E = -80\\varepsilon_0(y\\hat x + x\\hat y) \\approx -7.08\\times10^{-10}(y\\hat x + x\\hat y)$ C/m²"
+    ],
+    "explanation": "$\\vec E = -\\nabla V$；$\\chi_e = \\varepsilon_r - 1$；$\\vec D = \\varepsilon_0\\vec E + \\vec P$。（∇²V = 0，材料內沒有自由電荷。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中正）",
+    "id": "100-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "2. (10%) An infinitely long cylindrical wire of radius ρ₀ aligned along the z-axis is non-uniformly charged. The volume charge density distribution could be represented by $\\rho_v(\\rho, \\varphi, z) = K\\rho$ (C/m³), where ρ is the distance away from the axis of the wire.\na) Please find the electric field for ρ > ρ₀ and ρ ≤ ρ₀.\nb) Please sketch the electric field strength as a function of ρ.",
+    "blanks": [
+      "（介電常數取 ε₀）a) ρ ≤ ρ₀：$\\vec E = \\hat\\rho\\dfrac{K\\rho^2}{3\\varepsilon_0}$；ρ > ρ₀：$\\vec E = \\hat\\rho\\dfrac{K\\rho_0^3}{3\\varepsilon_0\\rho}$；b) 由 0 開始以 ρ² 拋物線上升，在 ρ = ρ₀ 達最大值 $\\dfrac{K\\rho_0^2}{3\\varepsilon_0}$（連續），之後以 1/ρ 衰減"
+    ],
+    "explanation": "高斯定律，長 ℓ 的同軸圓柱面：$D\\cdot2\\pi\\rho\\ell = \\int_0^\\rho K\\rho'\\cdot2\\pi\\rho'\\ell\\,d\\rho' = \\frac{2\\pi K\\rho^3\\ell}{3}$。\n外部以總電荷（每單位長度 $\\frac{2\\pi K\\rho_0^3}{3}$）代入，等同線電荷。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中正）",
+    "id": "100-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) A conical section of material extends over the range 2cm < r < 8cm and 0 < θ < 30° with $\\varepsilon_r$ = 9 and σ = 0.02 S/m. Two conductive plates are placed at each radial end of this section. Please determine the capacitance of this conical section.",
+    "blanks": [
+      "$C = \\dfrac{\\varepsilon\\Omega}{1/a - 1/b} = \\dfrac{9\\varepsilon_0\\cdot2\\pi(1 - \\cos30^\\circ)}{1/0.02 - 1/0.08} \\approx 1.79$ pF（附帶：漏電阻 $R = \\dfrac{1/a - 1/b}{\\sigma\\Omega} \\approx 2.23$ kΩ）"
+    ],
+    "explanation": "兩端導體為 r = a 與 r = b 的球冠，電場沿徑向。立體角 $\\Omega = 2\\pi(1 - \\cos30^\\circ) = 0.842$ sr。\n$E = \\frac{Q}{\\varepsilon\\Omega r^2}$（只在錐體內），$V = \\frac{Q}{\\varepsilon\\Omega}\\left(\\frac1a - \\frac1b\\right)$，1/a − 1/b = 37.5 m⁻¹。RC = ε/σ。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ccuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中正）",
+    "id": "100-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (10%) Two infinitely large sheets carry currents with linear current densities $\\pm J_0\\mathbf a_y$ (A/m) respectively.\na) Please find the magnetic field B at different position (between the sheets and outside them)\nb) Please plot its magnitude as a function of z.\n（取上方 z = d 的面為 $+J_0\\mathbf a_y$、下方 z = 0 的面為 $-J_0\\mathbf a_y$）",
+    "blanks": [
+      "a) 0 < z < d：$\\mathbf B = -\\mu_0J_0\\mathbf a_x$（大小 μ₀J₀，方向依兩面電流的指定而定）；z > d 與 z < 0：B = 0；b) 兩面之間為常數 μ₀J₀，兩面之外為零，在兩面處跳變"
+    ],
+    "explanation": "單一無限大面電流 $\\mathbf K$ 在兩側產生 $\\mathbf B = \\frac{\\mu_0}{2}\\mathbf K\\times\\hat{\\mathbf n}$（$\\hat{\\mathbf n}$ 由面指向觀察點），大小 μ₀K/2，與距離無關。\n兩面電流相反：外側兩者相消，中間相加。（若上下兩面電流方向對調，中間的 B 改為 +x 方向。）這與平行板傳輸線、螺線管的磁場分布相同。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ccuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中正）",
+    "id": "100-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "5. (10%) A parallel-plate circular capacitor of radius a is filled with a perfect and homogeneous dielectric of permittivity ε. It is connected to a slowly time-varying voltage v(t) = V₀cosωt.\na) As the distance between the plate electrodes d, is much lesser than the dimensions of the plates (so the fringing effects can be neglected). Please find the displacement current density in the dielectric.\nb) As the dielectric between the plates is imperfect, with parameters ε, σ and μ₀. Under these circumstances, please find the magnetic field intensity vector in the dielectric.",
+    "blanks": [
+      "a) $\\mathbf J_d = \\varepsilon\\dfrac{\\partial\\mathbf E}{\\partial t} = -\\dfrac{\\varepsilon\\omega V_0}{d}\\sin\\omega t$（沿兩板法向，由高電位板指向低電位板為正）；b) $\\mathbf H = \\hat\\phi\\dfrac{rV_0}{2d}(\\sigma\\cos\\omega t - \\omega\\varepsilon\\sin\\omega t)$（0 ≤ r ≤ a，r 為到中心軸距離）"
+    ],
+    "explanation": "準靜態：板間均勻電場 $E = v(t)/d$。\nb) 總電流密度 $J = \\sigma E + \\varepsilon\\partial_tE = \\frac{V_0}{d}(\\sigma\\cos\\omega t - \\omega\\varepsilon\\sin\\omega t)$；安培定律 $H\\cdot2\\pi r = J\\pi r^2$。方向依右手定則（J 沿 +z 時 H 沿 +φ）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ccuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中正）",
+    "id": "100-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 24,
+    "question": "6. (24%) A 3.875λ-long lossless transmission line has an open-circuit impedance Zoc = 104∠17° and a short-circuit impedance Zsc = 24∠−16°. Now this line is connected with a voltage generator that has an impedance of 25 Ω. The input impedance is measured to be (10 + j25) Ω. Use the attached Smith Chart if necessary.\na) What is the characteristic impedance $Z_0$ of the line?\nb) What is the voltage standing wave ratio on the line?\nc) What is the load impedance $Z_L$?\nd) What is the reflection coefficient at the load?\ne) How far is the first voltage minimum from the load?\nf) If the first voltage maximum from the load is 24 cm, what is the frequency?\ng) What length of the line (the shortest) can be added between the original line and the generator in order to make the input impedance purely resistive\n(h) Continue with (g), design a quarter-wavelength transformer to match this real impedance to the 25-Ω voltage generator.",
+    "blanks": [
+      "a) $Z_0 = \\sqrt{Z_{oc}Z_{sc}} \\approx 50\\,\\Omega$；b) VSWR ≈ 6.29；c) $Z_L \\approx 69.0 + j122.4\\,\\Omega$；d) $\\Gamma_L \\approx 0.726\\angle35.4^\\circ$；e) ≈ 0.299λ；f) λ ≈ 4.88 m，f ≈ 61.4 MHz；g) 0.174λ（此時輸入阻抗為 $Z_0S \\approx 315\\,\\Omega$）；h) λ/4 轉換段 $Z_T = \\sqrt{25\\times315} \\approx 88.7\\,\\Omega$（若改加 0.424λ 到電壓極小點 7.95 Ω，則 $Z_T \\approx 14.1\\,\\Omega$）"
+    ],
+    "explanation": "a) $\\sqrt{104\\times24}\\angle\\frac{17^\\circ - 16^\\circ}{2} = 49.96\\angle0.5^\\circ \\approx 50\\,\\Omega$（無損線理論上 Zoc、Zsc 應為純虛數，量測值帶小相角）。\nb) $\\Gamma_{in} = \\frac{-40 + j25}{60 + j25} = 0.726\\angle125.4^\\circ$，$S = \\frac{1 + 0.726}{1 - 0.726}$。\nc) 3.875λ = 3.5λ + 0.375λ，往負載方向移動 0.375λ（βl = 135°）：$Z_L = Z_0\\frac{Z_{in} - jZ_0\\tan\\beta l}{Z_0 - jZ_{in}\\tan\\beta l} = 50\\frac{10 + j75}{25 + j10}$。\nd) $\\Gamma_L = \\Gamma_{in}e^{+j2\\beta l}$。e) 電壓極小 $\\theta_\\Gamma - 2\\beta d = -\\pi$ ⇒ $d = \\frac{35.4^\\circ + 180^\\circ}{720^\\circ}\\lambda$。\nf) 極大 $d_{max} = \\frac{35.4}{720}\\lambda = 0.0491\\lambda = 24$ cm。g) 從輸入點往電源方向轉 125.4°/720° = 0.174λ 到實軸右端（電壓極大）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中正）",
+    "id": "100-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "7. (16%) A 2-kHz plane wave propagates in sea water ($\\varepsilon_r$ = 80, $\\mu_r$ = 1, σ = 4 S/m), which the sea water can be treated as a good conductor. (hint: ln(0.5) = −0.693)\na) What is the attenuation constant α?\nb) How far can the wave propagates before its power is reduced by 50%?\nc) How much has its phase changed in this distance?\nd) How far can the wave propagates (the penetration depth) in the ice as sea water freezes ($\\varepsilon_r$ = 3.2, $\\mu_r$ = 1, σ = 10⁻⁶ S/m)?",
+    "blanks": [
+      "a) $\\alpha = \\sqrt{\\pi f\\mu\\sigma} \\approx 0.178$ Np/m；b) $z = \\dfrac{0.693}{2\\alpha} \\approx 1.95$ m；c) βz = αz ≈ 0.347 rad ≈ 19.9°；d) 冰的 σ/ωε ≈ 2.8（不是低損也不是良導體），用完整公式 α ≈ 7.46×10⁻⁵ Np/m，穿透深度 δ = 1/α ≈ 13.4 km"
+    ],
+    "explanation": "a) 良導體 α = β = $\\sqrt{\\pi\\times2000\\times4\\pi\\times10^{-7}\\times4}$。\nb) 功率 ∝ $e^{-2\\alpha z}$ = 0.5。\nc) 良導體 β = α。\nd) $\\frac{\\sigma}{\\omega\\varepsilon} = \\frac{10^{-6}}{2\\pi\\times2000\\times3.2\\times8.854\\times10^{-12}} = 2.81$，$\\alpha = \\omega\\sqrt{\\frac{\\mu\\varepsilon}{2}}\\left[\\sqrt{1 + 2.81^2} - 1\\right]^{1/2}$。冰的導電率低得多，電磁波可以穿得很深（冰層雷達探測原理）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電磁學（中正）",
+    "id": "100-grad-ccuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "8. (10%) Please answer the following questions with brief explanation.\na) A uniform plane wave impinges normally from medium-1 (intrinsic impedance = 50 Ω) to medium-2 (intrinsic impedance = 200 Ω). It can be found that the transmission coefficient is larger than 1. Is this result against the law of conservation of energy?\nb) Coaxial cable may be viewed as a type of waveguide. Power is transmitted through the radial electric field and the circumferential magnetic field. As we know, the dominant mode of coaxial cable is TEM mode which has zero (DC) cutoff frequency. In practical use, however, a limited operating frequency range is usually recommended for a cable with certain dimensions. Can you explain why?",
+    "blanks": [
+      "a) 不違反：τ = 2η₂/(η₁ + η₂) = 1.6 是電場振幅比，功率還要除以本質阻抗：穿透功率比 $|\\tau|^2\\dfrac{\\eta_1}{\\eta_2} = 2.56\\times0.25 = 0.64$，反射功率比 $|\\Gamma|^2 = 0.6^2 = 0.36$，兩者相加為 1；b) 頻率夠高時同軸線會出現高階模（最先為 TE₁₁，截止頻率約 $f_c \\approx \\dfrac{c}{\\pi(a + b)\\sqrt{\\varepsilon_r}}$），多模同時傳播會造成色散與不可預期的阻抗；此外導體損耗（集膚效應，∝ √f）與介質損耗（∝ f）隨頻率增加，所以建議工作頻率低於 TE₁₁ 截止頻率"
+    ],
+    "explanation": "a) 由 $E_1 + E_r = E_t$（切向 E 連續）：Γ = 0.6 時 τ = 1 + Γ = 1.6。能量守恆比較的是功率 $\\frac{|E|^2}{2\\eta}$，不是場振幅。\nb) TE₁₁ 的截止波數約 $k_c \\approx \\frac{2}{a + b}$（截止波長約等於平均周長 π(a + b) 乘 √εr）；例如 RG-58（a ≈ 0.45 mm、b ≈ 1.5 mm、εr = 2.3）約 32 GHz；尺寸越大，可用的最高頻率越低。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中正）",
+    "id": "99-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. One dielectric material (paraffin wax) is inserted between two identical metal plates. All of them have the same shape and area (200cm²). The metal plates are separated with each other by a distance of 1.0 cm. The thickness of the dielectric material (paraffin wax) is 5.0mm and its relative dielectric constant $\\varepsilon_r$ is 2.0. Initially, the upper metal plate carries 1.2×10⁻¹⁰ C electric charge and the lower one takes 2.4×10⁻¹⁰ C. (ε₀ = 8.854×10⁻¹² F/m) (Neglecting the edge effect).\na) (5%) Please indicate the electric charge densities of the upper side and bottom side over the upper metal plate.\nb) (5%) What's the electric field strength within the dielectric material (paraffin wax)?\nc) (5%) What's the electric potential between two metal plates?\nd) (5%) What's the bounded surface charge density over the dielectric material (paraffin wax)?",
+    "blanks": [
+      "a) 上板上表面 $+9\\times10^{-9}$ C/m²，上板下表面 $-3\\times10^{-9}$ C/m²；b) 蠟中 $E = \\dfrac{D}{2\\varepsilon_0} \\approx 169$ V/m（向上，由下板指向上板）；空氣中 ≈ 339 V/m；c) $V \\approx 339\\times0.005 + 169\\times0.005 \\approx 2.54$ V（下板電位較高）；d) 蠟的上下表面束縛電荷 $\\pm P = \\pm\\dfrac D2 = \\pm1.5\\times10^{-9}$ C/m²（上表面 +、下表面 −）"
+    ],
+    "explanation": "a) 兩塊孤立導體板：外側表面各帶 $\\frac{Q_1 + Q_2}{2} = 1.8\\times10^{-10}$ C，內側表面帶 $\\pm\\frac{Q_1 - Q_2}{2}$：上板內側 −0.6×10⁻¹⁰、下板內側 +0.6×10⁻¹⁰ C。除以 0.02 m²。（這樣兩板外側的場相同、板內部場為零。）\nb) 板間 $D = 3\\times10^{-9}$ C/m²（由下往上），空氣 $E = D/\\varepsilon_0$，蠟 $E = D/(2\\varepsilon_0)$。\nc) 空氣總厚 5 mm、蠟 5 mm。\nd) $P = (\\varepsilon - \\varepsilon_0)E = \\varepsilon_0E_{wax} = D/2$；束縛面電荷 $\\mathbf P\\cdot\\hat{\\mathbf n}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ccuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中正）",
+    "id": "99-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "2. (10%) Please calculate the magnetic flux density at the position O in the current loop as shown in the figure. This current loop consists of a three-quarter circle with radius a and an open-end square in width b. The location O is at the center of the three-quarter circle. The current flow is I.",
+    "blanks": [
+      "$B_O = \\mu_0I\\left(\\dfrac{3}{8a} + \\dfrac{\\sqrt2}{4\\pi b}\\right)$，方向垂直紙面向內（電流依圖為順時針）"
+    ],
+    "explanation": "O 位於正方形左下角。通過 O 的兩條直線（左側直邊與下方長 b − a 的直邊）延長線都經過 O，貢獻為零。\n3/4 圓弧：$\\frac34\\cdot\\frac{\\mu_0I}{2a}$。\n上邊（y = b，從 x = 0 到 b）與右邊（x = b，從 y = b 到 0）：垂直距離皆為 b，一端在垂足、另一端張角 45°：各 $\\frac{\\mu_0I}{4\\pi b}\\sin45^\\circ$。\n三者方向相同（電流沿上→右→下→弧的順時針方向，在 O 產生向內的磁場）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ccuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中正）",
+    "id": "99-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) Two linear, homogeneous and isotropic conducting media are separated by a plane S. The physical properties of each medium are depicted as shown in the figure. If a time-invariant current $\\vec J_1$ flows from one medium into another, please find out the surface charge density over the interface S.",
+    "blanks": [
+      "$\\rho_s = J_1\\cos\\theta_1\\left(\\dfrac{\\varepsilon_2}{\\sigma_2} - \\dfrac{\\varepsilon_1}{\\sigma_1}\\right)$（$\\hat n$ 由介質 1 指向介質 2）；另 $\\tan\\theta_2 = \\dfrac{\\sigma_2}{\\sigma_1}\\tan\\theta_1$"
+    ],
+    "explanation": "穩態 ∇·J = 0 ⇒ 法向 J 連續：$J_{2n} = J_{1n} = J_1\\cos\\theta_1$。\n∇×E = 0 ⇒ 切向 E 連續：$\\frac{J_{1t}}{\\sigma_1} = \\frac{J_{2t}}{\\sigma_2}$。\n$\\rho_s = D_{2n} - D_{1n} = \\varepsilon_2\\frac{J_n}{\\sigma_2} - \\varepsilon_1\\frac{J_n}{\\sigma_1}$。只有 ε/σ（鬆弛時間）相同時介面才沒有電荷。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ccuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中正）",
+    "id": "99-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (10%) One-meter long metal rod revolves around an axle of which being located at the one-fifth of the rod. The rotation speed is 10 rounds per second. Please calculate the electric potential difference between two ends of the metal rod as the magnetic flux density perpendicular to the metal rod being 1Gauss.",
+    "blanks": [
+      "$\\Delta V = \\dfrac12\\omega B(0.8^2 - 0.2^2) = 6\\pi\\times10^{-4} \\approx 1.88\\times10^{-3}$ V"
+    ],
+    "explanation": "ω = 2π × 10 = 20π rad/s，B = 10⁻⁴ T。\n距轉軸 r 的一段速度 ωr，運動電動勢 $\\int_0^L\\omega rB\\,dr = \\frac12\\omega BL^2$：長端（0.8 m）2.01 mV、短端（0.2 m）0.126 mV，兩端相對轉軸的電位同號，相減即兩端電位差。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ccuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中正）",
+    "id": "99-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 32,
+    "question": "5. Consider a 150-MHz wave is normal incident from medium-1 to medium-2. Both mediums are dielectric. The transmitted magnetic field is given only: $\\tilde H_t = (20\\hat z)e^{+j(2\\pi y)}$（medium-1：$\\varepsilon_{r1}$、$\\mu_{r1}$ = 1；medium-2：$\\varepsilon_{r2}$ = 4$\\varepsilon_{r1}$、$\\mu_{r2}$ = 1）\nDetermine the answers of the following questions:\na) (3%) The propagation velocity of the transmitted wave\nb) (6%) The wave impedance η1, η2\nc) (14%) All the electrical field components in those two mediums: $\\vec E_i(t), \\vec E_r(t), \\vec E_t(t)$\nd) (3%) The time-average power density of the reflected wave $\\vec P^r_{avg}$\ne) (3%) The standing wave ratio SWR in medium-1\nf) (3%) If medium-2 is replaced by a good conductor (σ = 5×10⁷ S/m), find the skin depth.",
+    "blanks": [
+      "a) $u_2 = \\omega/\\beta_2 = 1.5\\times10^8$ m/s（往 −y）；b) $\\varepsilon_{r2} = 4$、$\\varepsilon_{r1} = 1$：$\\eta_1 = 120\\pi \\approx 377\\,\\Omega$，$\\eta_2 = 60\\pi \\approx 188.5\\,\\Omega$；c) ω = 3π×10⁸ rad/s：$\\vec E_t = 1200\\pi\\cos(3\\pi\\times10^8t + 2\\pi y)\\hat x \\approx 3770\\cos(\\cdot)\\hat x$ V/m，$\\vec E_i = 1800\\pi\\cos(3\\pi\\times10^8t + \\pi y)\\hat x \\approx 5655\\cos(\\cdot)\\hat x$ V/m，$\\vec E_r = -600\\pi\\cos(3\\pi\\times10^8t - \\pi y)\\hat x \\approx -1885\\cos(\\cdot)\\hat x$ V/m；d) $\\vec P^r_{avg} = \\dfrac{(600\\pi)^2}{2\\times120\\pi}\\hat y = 1500\\pi\\,\\hat y \\approx 4712\\,\\hat y$ W/m²；e) SWR = 2；f) δ ≈ 5.8 μm"
+    ],
+    "explanation": "$e^{+j2\\pi y}$ 表示往 −y 傳播，β₂ = 2π rad/m，λ₂ = 1 m，$u_2 = f\\lambda_2$ ⇒ $\\sqrt{\\varepsilon_{r2}} = 2$；介質 1 在 y > 0，β₁ = π rad/m。\n$\\vec E = \\eta\\vec H\\times\\hat k$，$\\hat k = -\\hat y$：$\\hat z\\times(-\\hat y) = \\hat x$；$E_t = 60\\pi\\times20 = 1200\\pi$。\n$\\tau = \\frac{2\\eta_2}{\\eta_1 + \\eta_2} = \\frac23$ ⇒ $E_i = 1800\\pi$；$\\Gamma = \\frac{\\eta_2 - \\eta_1}{\\eta_2 + \\eta_1} = -\\frac13$ ⇒ $E_r = -600\\pi$，反射波往 +y。\n檢查功率：入射 $\\frac{(1800\\pi)^2}{240\\pi} = 13500\\pi$；反射 1500π；穿透 $\\frac{(1200\\pi)^2}{120\\pi} = 12000\\pi$，相加相符。\nf) $\\delta = 1/\\sqrt{\\pi f\\mu_0\\sigma}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電磁學（中正）",
+    "id": "99-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "6. A 50-Ω transmission (3.875λ-long) is connected to a voltage generator that has an impedance of 25Ω. It's know that input impedance at z = 0 (at generator) is $Z_{in}(z = 0) = (10 + j25)\\,\\Omega$\na) (3%) What is the voltage standing wave ratio on this line?\nb) (3%) What is the load impedance?\nc) (3%) What is the reflection coefficient at the load?\nd) (3%) How far is the first voltage minimum from the load?\ne) (3%) What length of line can be added between the original line and the generator in order to make the input impedance purely resistive?\nf) (3%) Design a quarter wave transformer to match this real impedance to the 25Ω voltage generator.\nUse the attached Smith Chart if necessary",
+    "blanks": [
+      "a) VSWR ≈ 6.29；b) $Z_L \\approx 69.0 + j122.4\\,\\Omega$；c) $\\Gamma_L \\approx 0.726\\angle35.4^\\circ$；d) ≈ 0.299λ；e) 最短加 0.174λ（輸入阻抗變為 ≈ 315 Ω）；或加 0.424λ（≈ 7.95 Ω）；f) 配 315 Ω：λ/4 段 $Z_T = \\sqrt{25\\times315} \\approx 88.7\\,\\Omega$（配 7.95 Ω 則 ≈ 14.1 Ω）"
+    ],
+    "explanation": "$\\Gamma_{in} = \\frac{10 + j25 - 50}{60 + j25} = 0.726\\angle125.4^\\circ$，$S = \\frac{1.726}{0.274}$。\n3.875λ = 3.5λ + 0.375λ，往負載方向轉 0.375λ（角度 +270° ≡ −90°）：$\\Gamma_L = 0.726\\angle35.4^\\circ$；$Z_L = 50\\frac{1 + \\Gamma_L}{1 - \\Gamma_L}$。\nd) $d_{min} = \\frac{35.4^\\circ + 180^\\circ}{720^\\circ}\\lambda$。\ne) 從輸入點往電源方向轉 125.4° 到正實軸（電壓極大，$Z = Z_0S$）：125.4/720 = 0.174λ。\nf) $Z_T = \\sqrt{Z_gR}$。（與 100 年第 6 題相同的結構。）"
   }
 ]
