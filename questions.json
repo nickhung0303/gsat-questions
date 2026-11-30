@@ -358055,5 +358055,117 @@
     ],
     "explanation": "積化和差：$\\mathbf E_i = \\frac{E_0}2[\\cos(60\\pi\\times10^8t - 20\\pi z) + \\cos(30\\pi\\times10^8t - 10\\pi z)]\\mathbf a_x$，兩個等振幅成分：3 GHz 與 1.5 GHz，各佔入射功率一半。\n$\\eta_1 = \\eta_0$、$\\eta_2 = \\eta_0/2$、$\\eta_3 = \\eta_0/4$；介質 2 中波長：3 GHz 為 5 cm、1.5 GHz 為 10 cm。\n3 GHz：2.5 cm = λ/2，輸入阻抗 = η₃ = η₀/4，$\\Gamma = \\frac{1/4 - 1}{1/4 + 1} = -0.6$，反射 36%。\n1.5 GHz：2.5 cm = λ/4，$Z_{in} = \\frac{\\eta_2^2}{\\eta_3} = \\eta_0$，完全匹配，反射 0。\n總反射比例 $\\frac12(0.36) + \\frac12(0) = 0.18$，無損耗時其餘 82% 進入介質 3。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-nckuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（成大）",
+    "id": "97-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. Write down the Maxwell's equations in integration and differential forms, respectively. And for each of the Maxwell's equations, write down the corresponding boundary condition in vector form for two different media and the corresponding equation in terms of the scalar potential and the vector potential. (20 分)",
+    "blanks": [
+      "法拉第：$\\oint\\mathbf E\\cdot d\\mathbf l = -\\frac{d}{dt}\\int\\mathbf B\\cdot d\\mathbf s$、$\\nabla\\times\\mathbf E = -\\partial_t\\mathbf B$，邊界 $\\hat{\\mathbf n}\\times(\\mathbf E_1 - \\mathbf E_2) = 0$，位勢 $\\mathbf E = -\\nabla V - \\partial_t\\mathbf A$；安培：$\\oint\\mathbf H\\cdot d\\mathbf l = I + \\frac{d}{dt}\\int\\mathbf D\\cdot d\\mathbf s$、$\\nabla\\times\\mathbf H = \\mathbf J + \\partial_t\\mathbf D$，邊界 $\\hat{\\mathbf n}\\times(\\mathbf H_1 - \\mathbf H_2) = \\mathbf J_s$，位勢 $\\nabla^2\\mathbf A - \\mu\\varepsilon\\partial_t^2\\mathbf A = -\\mu\\mathbf J$；電場高斯：$\\oint\\mathbf D\\cdot d\\mathbf s = Q$、$\\nabla\\cdot\\mathbf D = \\rho_v$，邊界 $\\hat{\\mathbf n}\\cdot(\\mathbf D_1 - \\mathbf D_2) = \\rho_s$，位勢 $\\nabla^2V - \\mu\\varepsilon\\partial_t^2V = -\\rho_v/\\varepsilon$；磁場高斯：$\\oint\\mathbf B\\cdot d\\mathbf s = 0$、$\\nabla\\cdot\\mathbf B = 0$，邊界 $\\hat{\\mathbf n}\\cdot(\\mathbf B_1 - \\mathbf B_2) = 0$，位勢 $\\mathbf B = \\nabla\\times\\mathbf A$（自動滿足）（$\\hat{\\mathbf n}$ 由介質 2 指向介質 1，位勢方程用 Lorenz 規範）"
+    ],
+    "explanation": "積分形式與微分形式由散度定理、Stokes 定理互換。\n邊界條件：在界面取極薄的柱形高斯面得法向條件，取極窄的矩形迴路得切向條件。\n位勢：$\\nabla\\cdot\\mathbf B = 0$ ⇒ $\\mathbf B = \\nabla\\times\\mathbf A$；代入法拉第定律 ⇒ $\\mathbf E = -\\nabla V - \\partial_t\\mathbf A$；再代入高斯定律與安培定律，選 Lorenz 規範 $\\nabla\\cdot\\mathbf A = -\\mu\\varepsilon\\partial_tV$，得兩條非齊次波動方程（靜態時退化為 Poisson 方程）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（成大）",
+    "id": "97-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "2. The electric field of a uniform plane wave propagating in a perfect dielectric medium having μ = μ₀ is given by $\\mathbf E = 10\\cos(3\\pi\\times10^7t - 0.2\\pi x)\\mathbf a_z$. Find: (a) the frequency; (b) the wavelength; (c) the phase velocity; (d) the relative permittivity of the medium; and (e) the associated magnetic-field vector H. (10 分)",
+    "blanks": [
+      "(a) 15 MHz；(b) 10 m；(c) 1.5×10⁸ m/s；(d) εr = 4；(e) $\\mathbf H = -\\dfrac{1}{6\\pi}\\cos(3\\pi\\times10^7t - 0.2\\pi x)\\mathbf a_y \\approx -0.053\\cos(\\cdot)\\mathbf a_y$ A/m"
+    ],
+    "explanation": "(a) $f = \\frac{3\\pi\\times10^7}{2\\pi}$。(b) $\\lambda = \\frac{2\\pi}{0.2\\pi}$。(c) $u_p = \\omega/\\beta$。(d) $\\varepsilon_r = (c/u_p)^2 = 4$。\n(e) $\\eta = \\eta_0/2 = 60\\pi$，往 +x 傳播：$\\mathbf H = \\frac1\\eta\\mathbf a_x\\times\\mathbf E = \\frac{10}{60\\pi}(\\mathbf a_x\\times\\mathbf a_z)\\cos(\\cdot) = -\\frac{1}{6\\pi}\\mathbf a_y\\cos(\\cdot)$；驗算 $\\mathbf E\\times\\mathbf H = \\mathbf a_z\\times(-\\mathbf a_y) = \\mathbf a_x$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（成大）",
+    "id": "97-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "3. The region z < 0 is a perfect dielectric, whereas the region z > 0 is a perfect conductor, as shown below. For a uniform plane wave having the electric and magnetic fields $\\mathbf E_i = E_0\\cos(\\omega t - \\beta z)\\mathbf a_x$, $\\mathbf H_i = \\frac{E_0}{\\eta}\\cos(\\omega t - \\beta z)\\mathbf a_y$ where $\\beta = \\omega\\sqrt{\\mu\\varepsilon}$ and $\\eta = \\sqrt{\\mu/\\varepsilon}$, obtain the expressions for the reflected wave electric and magnetic fields and hence the expressions for the total (incident + reflected) electric and magnetic fields in the dielectric, and the current density on the surface of the perfect conductor. (15 分)",
+    "blanks": [
+      "$\\mathbf E_r = -E_0\\cos(\\omega t + \\beta z)\\mathbf a_x$，$\\mathbf H_r = \\dfrac{E_0}{\\eta}\\cos(\\omega t + \\beta z)\\mathbf a_y$；總場 $\\mathbf E = 2E_0\\sin\\beta z\\sin\\omega t\\,\\mathbf a_x$，$\\mathbf H = \\dfrac{2E_0}{\\eta}\\cos\\beta z\\cos\\omega t\\,\\mathbf a_y$；表面電流 $\\mathbf J_s = \\dfrac{2E_0}{\\eta}\\cos\\omega t\\,\\mathbf a_x$"
+    ],
+    "explanation": "完全導體表面切向 E 為 0 ⇒ Γ = −1，反射波往 −z：$\\mathbf H_r = \\frac1\\eta(-\\mathbf a_z)\\times\\mathbf E_r = \\frac{E_0}{\\eta}\\cos(\\omega t + \\beta z)\\mathbf a_y$。\n和差化積：$\\cos(\\omega t - \\beta z) - \\cos(\\omega t + \\beta z) = 2\\sin\\omega t\\sin\\beta z$；H 兩項相加為 $2\\cos\\omega t\\cos\\beta z$。駐波，E 在 z = 0 為零、H 在 z = 0 最大。\n$\\mathbf J_s = \\hat{\\mathbf n}\\times\\mathbf H|_{z=0}$，$\\hat{\\mathbf n} = -\\mathbf a_z$（由導體指向介質）：$-\\mathbf a_z\\times\\mathbf a_y = \\mathbf a_x$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nckuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（成大）",
+    "id": "97-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "4. A filamentary wire carrying current I is closely wound around a toroidal magnetic core of rectangular cross section, as shown below. The mean radius of the toroidal core is a and the number of turns per unit length along the mean circumference of the toroid is N. Find the inductance of the toroid. (15 分)（圖中 b 為截面徑向寬度、c 為高度，核心磁導率記為 μ。）",
+    "blanks": [
+      "$L = 2\\pi\\mu N^2a^2c\\ln\\dfrac{2a + b}{2a - b}$；b ≪ a 時 $L \\approx \\mu N^2(2\\pi a)bc$"
+    ],
+    "explanation": "總匝數 $N_t = 2\\pi aN$。安培定律：半徑 r 處 $H = \\frac{N_tI}{2\\pi r} = \\frac{NaI}{r}$。\n磁通 $\\Phi = \\int_{a - b/2}^{a + b/2}\\frac{\\mu NaI}{r}c\\,dr = \\mu NaIc\\ln\\frac{2a + b}{2a - b}$。\n$L = \\frac{N_t\\Phi}{I}$。b ≪ a 時 $\\ln\\frac{2a + b}{2a - b} \\approx \\frac ba$，回到「長螺線管彎成環」的近似 $\\mu N^2\\times$ 體積。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nckuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（成大）",
+    "id": "97-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. Assume that the region between the coaxial cylindrical conductors shown below is filled with a dielectric of nonuniform permittivity ε = ε₀b/r. Obtain the solution for the potential between the conductors and the expression for the capacitance per unit length of the cylinders. (20 分)（內導體半徑 a、電位 V₀；外導體半徑 b、接地。）",
+    "blanks": [
+      "$V(r) = V_0\\dfrac{b - r}{b - a}$；$C' = \\dfrac{2\\pi\\varepsilon_0b}{b - a}$"
+    ],
+    "explanation": "無自由電荷：$\\nabla\\cdot(\\varepsilon\\nabla V) = 0$，只與 r 有關：$\\frac1r\\frac{d}{dr}\\left(r\\varepsilon\\frac{dV}{dr}\\right) = 0 \\Rightarrow \\varepsilon_0b\\frac{dV}{dr} = C_1$，V 為 r 的一次式。\n邊界 V(a) = V₀、V(b) = 0 得答案。$E_r = \\frac{V_0}{b - a}$ 均勻。\n內導體表面 $\\rho_s = \\varepsilon(a)E_r = \\frac{\\varepsilon_0bV_0}{a(b - a)}$，每單位長度電荷 $\\rho_l = 2\\pi a\\rho_s$，$C' = \\rho_l/V_0$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nckuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（成大）",
+    "id": "97-grad-nckuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "6. An open-ended stepped impedance resonator consisting of three sections of transmission lines is shown below. The characteristic impedances are $Z_1$ and $Z_2$, associated with the propagation constants $\\beta_1$ and $\\beta_2$ and the lengths $2l_1$ and $l_2$, respectively. Show that the resonant conditions for the resonator can be expressed as $Z_1\\tan\\beta_1l_1 = Z_2\\cot\\beta_2l_2$ and $Z_1\\cot\\beta_1l_1 = -Z_2\\cot\\beta_2l_2$. (20 分)",
+    "blanks": [
+      "結構對中心對稱，模態分奇、偶兩類：中心為電壓零點（等效短路）時得 $Z_1\\tan\\beta_1l_1 = Z_2\\cot\\beta_2l_2$；中心為電流零點（等效開路）時得 $Z_1\\cot\\beta_1l_1 = -Z_2\\cot\\beta_2l_2$"
+    ],
+    "explanation": "共振條件：在任一節點，向左看與向右看的輸入阻抗之和為 0（或導納和為 0）。取 $Z_1$、$Z_2$ 的接點。\n向外看：長 $l_2$ 的開路線 $Z_a = -jZ_2\\cot\\beta_2l_2$。\n向中心看：長 $l_1$ 的 $Z_1$ 線，末端（中心）依對稱性為短路或開路：\n奇模（中心短路）$Z_b = jZ_1\\tan\\beta_1l_1$，$Z_a + Z_b = 0 \\Rightarrow Z_1\\tan\\beta_1l_1 = Z_2\\cot\\beta_2l_2$；\n偶模（中心開路）$Z_b = -jZ_1\\cot\\beta_1l_1$，$Z_a + Z_b = 0 \\Rightarrow Z_1\\cot\\beta_1l_1 = -Z_2\\cot\\beta_2l_2$。\n（$Z_1 = Z_2$ 時退化為均勻半波長開路諧振器。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nckuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
