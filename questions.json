@@ -338608,5 +338608,328 @@
     ],
     "explanation": "【CR 相移振盪器】第三個電容串 R 接到虛接地，三段都是「串 C、並 R」。\n在 $v_o$ 處斷開，令 $x = sCR$，由虛接地端往回推：\n$$L(s) = -\\frac{R_f}{R}\\cdot\\frac{x^3}{x^3 + 6x^2 + 5x + 1}.$$\n7-1 $x = jy$：分母 $= (1 - 6y^2) + j(5y - y^3)$，要 $L$ 為正實數，分母須為純虛數 ⇒ $y^2 = \\tfrac16$：\n$$\\omega_0 = \\frac{1}{\\sqrt6RC},\\quad f_0 = \\frac{1}{2\\pi\\sqrt6RC}.$$\n7-2 此時 $|L| = \\dfrac{R_f}{R}\\cdot\\dfrac{y^3}{5y - y^3} = \\dfrac{R_f}{R}\\cdot\\dfrac{y^2}{5 - y^2} = \\dfrac{R_f}{29R}$，起振需 $R_f \\ge 29R$。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/98-grad-ncuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（中央）",
+    "id": "99-grad-ncuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "In the circuit of Fig.1, we wish $D_1$ to carry a current of 0.52 mA for $I_x = 1.3$ mA. Determine the required saturation current $I_S$ of $D_1$. (提示：$e^{30} = 1.07\\times 10^{13}$)",
+    "blanks": [
+      "$I_S \\approx 4.86\\times 10^{-17}$ A"
+    ],
+    "explanation": "【二極體與電阻並聯分流】\n$R_1$ 分到 $1.3 - 0.52 = 0.78$ mA，所以二極體電壓 $V_D = 0.78\\ \\text{mA}\\times 1\\,\\text{k}\\Omega = 0.78$ V。\n$V_T = 26$ mV：$V_D/V_T = 30$，\n$$I_S = \\frac{I_D}{e^{V_D/V_T}} = \\frac{0.52\\times 10^{-3}}{1.07\\times 10^{13}} \\approx 4.86\\times 10^{-17}\\ \\text{A}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（中央）",
+    "id": "99-grad-ncuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 7,
+    "question": "Consider the circuit shown in Fig. 2, plot $V_{out}$ as a function of $V_{in}$, assuming the diodes are ideal.",
+    "blanks": [
+      "$V_{out} = |V_{in}|$（全波整流，V 字形，斜率 ±1，經過原點）"
+    ],
+    "explanation": "【橋式全波整流】\n二極體理想。$V_{in} > 0$ 時兩顆二極體導通，電流由上端經 $R_L$（由右向左）再回到下端；$V_{in} < 0$ 時另外兩顆導通，流過 $R_L$ 的方向不變。\n所以依圖中 $V_{out}$ 的極性，$V_{out} = |V_{in}|$：$V_{in} \\ge 0$ 時 $V_{out} = V_{in}$，$V_{in} < 0$ 時 $V_{out} = -V_{in}$，畫成以原點為頂點、斜率 ±1 的 V 字形。\n（原卷掃描的二極體方向不易辨識，以上依標準橋式整流的接法作答；若兩個輸入端各接一個陽極、一個陰極才構成整流橋，作答時應先檢查每顆二極體的方向。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（中央）",
+    "id": "99-grad-ncuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Assume $V_t = 0.4$ V, $\\mu_nC_{ox} = 200\\,\\mu\\text{A/V}^2$, and $\\lambda = 0$ (or $V_A = \\infty$), compute W/L of $M_1$ in Fig. 3 such that the device operates at the edge of saturation.",
+    "blanks": [
+      "$W/L \\approx 33.3$"
+    ],
+    "explanation": "【飽和邊界】$V_{GS} = 1$ V，$V_{OV} = 0.6$ V。\n邊界：$V_{DS} = V_{OV} = 0.6$ V ⇒ $I_D = \\dfrac{1.8 - 0.6}{1\\,\\text{k}\\Omega} = 1.2$ mA。\n$I_D = \\dfrac12\\mu_nC_{ox}\\dfrac WL V_{OV}^2 = 100\\,\\mu\\text{A/V}^2\\cdot\\dfrac WL(0.36) = 1.2\\ \\text{mA} \\Rightarrow \\dfrac WL = \\dfrac{1200}{36} \\approx 33.3$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（中央）",
+    "id": "99-grad-ncuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "Please specify the corresponding configuration (common-emitter, common-base, or emitter-follower?) for each amplifer in Fig. 4. Assuming identical transistors in Fig. 4(a), Fig. 4(b), and Fig. 4(c), which $R_{out}$ is the smallest? Which $R_{in}$ is the smallest?\n(1) Specify the configuration of each amplifier.",
+    "blanks": [
+      "(a) 共基極；(b) 共射極；(c) 射極隨耦器"
+    ],
+    "explanation": "(a) 基極接地、信號經 $C_{C1}$ 進射極、集極輸出 ⇒ 共基極；(b) 信號進基極、射極以 $C_E$ 旁路、集極輸出 ⇒ 共射極；(c) 信號進基極、射極輸出 ⇒ 射極隨耦器。\n",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:640px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（中央）",
+    "id": "99-grad-ncuee-05",
+    "type": "single",
+    "points": 5,
+    "question": "Please specify the corresponding configuration (common-emitter, common-base, or emitter-follower?) for each amplifer in Fig. 4. Assuming identical transistors in Fig. 4(a), Fig. 4(b), and Fig. 4(c), which $R_{out}$ is the smallest? Which $R_{in}$ is the smallest?\n(2) Which $R_{out}$ is the smallest?",
+    "options": [
+      "Fig. 4(a)",
+      "Fig. 4(b)",
+      "Fig. 4(c)"
+    ],
+    "answerIndex": 2,
+    "explanation": "(a) 基極接地、信號經 $C_{C1}$ 進射極、集極輸出 ⇒ 共基極；(b) 信號進基極、射極以 $C_E$ 旁路、集極輸出 ⇒ 共射極；(c) 信號進基極、射極輸出 ⇒ 射極隨耦器。\n共基與共射的輸出端看到 $R_C$（並聯很大的 $r_o$ 或更大），射極隨耦器輸出電阻約 $r_e + \\dfrac{R_{sig}\\|R_B}{\\beta + 1}$（再並 $R_L$），最小。故選 (C)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:640px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（中央）",
+    "id": "99-grad-ncuee-06",
+    "type": "single",
+    "points": 5,
+    "question": "Please specify the corresponding configuration (common-emitter, common-base, or emitter-follower?) for each amplifer in Fig. 4. Assuming identical transistors in Fig. 4(a), Fig. 4(b), and Fig. 4(c), which $R_{out}$ is the smallest? Which $R_{in}$ is the smallest?\n(3) Which $R_{in}$ is the smallest?",
+    "options": [
+      "Fig. 4(a)",
+      "Fig. 4(b)",
+      "Fig. 4(c)"
+    ],
+    "answerIndex": 0,
+    "explanation": "(a) 基極接地、信號經 $C_{C1}$ 進射極、集極輸出 ⇒ 共基極；(b) 信號進基極、射極以 $C_E$ 旁路、集極輸出 ⇒ 共射極；(c) 信號進基極、射極輸出 ⇒ 射極隨耦器。\n共基極由射極看入約 $r_e = \\alpha/g_m$；共射極約 $r_\\pi = (\\beta + 1)r_e$；射極隨耦器約 $(\\beta + 1)(r_e + R_L')$。共基極最小。故選 (A)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:640px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（中央）",
+    "id": "99-grad-ncuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Figure 5 shows a current-source circuit that is required to output a dc current $I_O$ of 1 mA with $V_{GS} = 0.8$ V. The MOSFET has $V_t = 0.55$ V, $V_A = 20$ V, and the body transconductance factor $\\chi = 0.2$.\n5-1 (10分) Find the value of $R_S$ that results in a current-source output-resistance of 200 kΩ.\n5-2 (5分) Determine the required dc voltage $V_{BIAS}$.",
+    "blanks": [
+      "5-1 $R_S \\approx 0.93\\,\\text{k}\\Omega$；5-2 $V_{BIAS} \\approx 1.73$ V"
+    ],
+    "explanation": "【源極退化提高輸出電阻】\n$V_{OV} = 0.25$ V，$g_m = \\dfrac{2I_O}{V_{OV}} = 8$ mA/V，$g_{mb} = \\chi g_m = 1.6$ mA/V，$r_o = \\dfrac{20}{1} = 20\\,\\text{k}\\Omega$。\n5-1 $R_o = r_o + R_S + (g_m + g_{mb})r_oR_S = 20 + R_S(1 + 9.6\\times 20) = 20 + 193R_S\\ (\\text{k}\\Omega)$。\n$R_o = 200\\,\\text{k}\\Omega \\Rightarrow R_S = \\dfrac{180}{193} \\approx 0.93\\,\\text{k}\\Omega$。\n5-2 $V_{BIAS} = V_{GS} + I_OR_S = 0.8 + 0.93 \\approx 1.73$ V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:160px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（中央）",
+    "id": "99-grad-ncuee-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Figure 6 shows a shunt-shunt feedback amplifer. The transistor has $\\beta = 100$, and $V_{BE} = 0.7$ V. ($R_F = 47\\,\\text{k}\\Omega$；原卷此處數值被遮蔽，依可辨識部分作答)\n6-1 (10分) Calculate the voltage gain $v_o/v_s$.\n6-2 (5分) Calculate the input resistance $R_{in}$.\n6-3 (5分) Calculate the output resistance $R_{out} = R_{of}$.",
+    "blanks": [
+      "6-1 $v_o/v_s \\approx -4.18$ V/V；6-2 $R_{in} \\approx 114\\,\\Omega$；6-3 $R_{out} \\approx 476\\,\\Omega$"
+    ],
+    "explanation": "【集極-基極電阻回授（並-並）】\n直流：$\\dfrac{12 - V_C}{4.7} = 101I_B$，$I_B = \\dfrac{V_C - 0.7}{47}$ ⇒ $12 - V_C = 10.1(V_C - 0.7)$，$V_C \\approx 1.72$ V，$I_C \\approx 2.17$ mA。\n$g_m \\approx 86.6$ mA/V，$r_\\pi \\approx 1.155\\,\\text{k}\\Omega$。\n回授網路 $R_F$：$\\beta = -\\dfrac{1}{R_F}$；負載效應：輸入端、輸出端各並聯 $R_F$。\n信號源改成諾頓 $I_s = V_s/R_s$：$R_i = R_s\\|R_F\\|r_\\pi = 10\\|47\\|1.155 \\approx 1.013\\,\\text{k}\\Omega$，$R_o = R_C\\|R_F = 4.27\\,\\text{k}\\Omega$。\n$A = -g_mR_iR_o \\approx -375\\,\\text{k}\\Omega$，$1 + A\\beta = 1 + \\dfrac{375}{47} \\approx 8.98$。\n6-1 $A_f = \\dfrac{-375}{8.98} \\approx -41.8\\,\\text{k}\\Omega$，$\\dfrac{v_o}{v_s} = \\dfrac{A_f}{R_s} \\approx -4.18$ V/V。\n6-2 $R_{if} = \\dfrac{1.013\\,\\text{k}}{8.98} \\approx 113\\,\\Omega$（含 $R_s$），扣掉 $R_s$：$R_{in} = \\dfrac{1}{1/113 - 1/10\\,\\text{k}} \\approx 114\\,\\Omega$。\n6-3 $R_{of} = \\dfrac{4.27\\,\\text{k}}{8.98} \\approx 476\\,\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（中央）",
+    "id": "99-grad-ncuee-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 13,
+    "question": "Figure 7 shows a Wien-bridge oscillator having an ideal OA. ($Z_s$ 為 R 與 C 串聯，$Z_p$ 為 R 與 C 並聯；原卷此兩元件被遮蔽)\n7-1 (7分) Find the loop gain $L(j\\omega)$ in terms of $\\omega$, R, $R_1$, $R_2$ and C.\n7-2 (6分) For R = 12 kΩ, $R_1 = 10\\,\\text{k}\\Omega$, find $R_2$ and C to obtain a sinusoidal oscillation at 30 kHz.",
+    "blanks": [
+      "7-1 $L(j\\omega) = \\dfrac{1 + R_2/R_1}{3 + j\\left(\\omega RC - \\frac{1}{\\omega RC}\\right)}$；7-2 $R_2 = 20\\,\\text{k}\\Omega$，$C \\approx 442$ pF"
+    ],
+    "explanation": "【Wien 電橋】\n非反相放大器增益 $1 + \\dfrac{R_2}{R_1}$；回授網路 $\\dfrac{Z_p}{Z_s + Z_p}$，$Z_s = R + \\dfrac{1}{j\\omega C}$、$Z_p = \\dfrac{R}{1 + j\\omega RC}$：\n$$\\frac{Z_p}{Z_s + Z_p} = \\frac{1}{3 + j\\left(\\omega RC - \\frac{1}{\\omega RC}\\right)},\\qquad L(j\\omega) = \\frac{1 + R_2/R_1}{3 + j\\left(\\omega RC - \\frac{1}{\\omega RC}\\right)}.$$\n7-2 振盪條件：相位 0 ⇒ $\\omega_0 = \\dfrac{1}{RC}$；大小 1 ⇒ $1 + \\dfrac{R_2}{R_1} = 3$，$R_2 = 2R_1 = 20\\,\\text{k}\\Omega$。\n$C = \\dfrac{1}{2\\pi(30\\times 10^3)(12\\times 10^3)} \\approx 442$ pF。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "電子學（中央）",
+    "id": "99-grad-ncuee-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "Figure 8 shows a CMOS logic circuit. Let n and p denote the (W/L) ratios of NMOS and PMOS transistors, respectively, of a basic inverter. Assume that for the basic inverter n = 1.5 and p = 5 and that the channel length is 0.25 µm. For transistor $Q_{NA}$, the selected (W/L) ratio is equal to that of the NMOS transistor in the basic inverter: W/L = n = 1.5 = 0.375 µm/0.25 µm. Please provide the proper transistor (W/L) ratios of $Q_{NB}$, $Q_{NC}$, $Q_{ND}$, $Q_{PA}$, $Q_{PB}$, $Q_{PC}$, and $Q_{PD}$ for the shown logic circuit to have current-driving capability in both directions at least equal to that of the basic inverter.",
+    "blanks": [
+      "$Q_{NB} = Q_{NC} = Q_{ND} = 3$（0.75 µm/0.25 µm）；$Q_{PA} = Q_{PC} = Q_{PD} = 15$（3.75 µm/0.25 µm）；$Q_{PB} = 7.5$（1.875 µm/0.25 µm）"
+    ],
+    "explanation": "【複合閘尺寸：最差路徑等效於基本反相器】\n電路：$Y = \\overline{A + B(C + D)}$。\n- 下拉網路：$Q_{NA}$ 單獨一條（$n = 1.5$）；另一條為 $Q_{NB}$ 串聯（$Q_{NC}\\|Q_{ND}$），最差情形兩顆串聯，每顆需 $2n = 3$。\n- 上拉網路：$Q_{PA}$ 串聯（$Q_{PB}\\|(Q_{PC}$ 串 $Q_{PD})$）。最長路徑 $Q_{PA}$–$Q_{PC}$–$Q_{PD}$ 三顆串聯，每顆 $3p = 15$。\n另一條路徑 $Q_{PA}$–$Q_{PB}$：$\\dfrac{1}{15} + \\dfrac{1}{x} = \\dfrac15 \\Rightarrow x = 7.5$。\n寬度 = W/L × 0.25 µm：$Q_{NB}, Q_{NC}, Q_{ND}$ 為 0.75 µm；$Q_{PA}, Q_{PC}, Q_{PD}$ 為 3.75 µm；$Q_{PB}$ 為 1.875 µm。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuee-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中央）",
+    "id": "100-grad-ncuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "Consider the BJT circuits in Fig. 1 (A), (B), (C).\n1-1 please specify the corresponding configuration for each circuit (common-emitter, common-base, or emitter-follower?) (6分)",
+    "blanks": [
+      "(A) 共射極；(B) 共基極；(C) 射極隨耦器"
+    ],
+    "explanation": "(A) PNP 射極接電流源並以電容交流接地，基極輸入、集極輸出 ⇒ 共射極；(B) 基極以電容交流接地，信號經 $R_{sig}$ 進射極、集極輸出 ⇒ 共基極；(C) 基極輸入、射極輸出 ⇒ 射極隨耦器。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ncuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:640px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中央）",
+    "id": "100-grad-ncuee-02",
+    "type": "multiple",
+    "points": 15,
+    "question": "(Fig. 1) 1-2 Which of the following statements are true? (15分)",
+    "options": [
+      "Fig. 1.1 A amplifier has a voltage gain $|A_v| > 1$",
+      "Fig. 1.1 B amplifier has a current gain $|A_i| > 1$",
+      "Fig. 1.1 C amplifier has a voltage gain $|A_v| < 1$",
+      "Fig. 1.1 B amplifier has the highest $R_{in}$",
+      "Fig. 1.1 amplifier C has the lowest $R_o$"
+    ],
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "(a) 共射極：$I_E = 10$ mA，$r_\\pi = 250\\,\\Omega$，$R_{in} = 10\\,\\text{k}\\|250 \\approx 244\\,\\Omega$，$|A_v| \\approx \\dfrac{244}{1244}\\times g_m(100\\,\\Omega) = 0.196\\times 40 \\approx 7.8 > 1$，正確。\n(b) 共基極電流增益 $\\alpha < 1$，錯誤。\n(c) 射極隨耦器電壓增益恆小於 1，正確。\n(d) 共基極輸入電阻約 $r_e$（約 76 Ω，加 $R_E$ 也只有約 150 Ω），最高的是射極隨耦器（約 34 kΩ），錯誤。\n(e) 射極隨耦器輸出電阻約 $r_e + \\dfrac{R_{sig}'}{\\beta + 1}$，最低，正確。\n故選 (A)(C)(E)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ncuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:640px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中央）",
+    "id": "100-grad-ncuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "For the circuits in Fig. 2, $\\mu_nC_{ox} = 2.5\\mu_pC_{ox} = 20\\,\\mu\\text{A/V}^2$, $|V_{TH}| = 1$ V, $\\lambda = 0$ (or $V_A = \\infty$), and L = 1 µm and W = 4 µm for all MOSFETs. Find the labeled currents and voltages, $I_1$, $V_2$, $I_3$, and $V_4$.",
+    "blanks": [
+      "$I_1 = 10\\,\\mu$A，$V_2 = 1.5$ V；$I_3 \\approx 6.0\\,\\mu$A，$V_4 \\approx 1.39$ V"
+    ],
+    "explanation": "【二極體接法 MOSFET 串聯】$W/L = 4$，$k_n = \\tfrac12(20)(4) = 40\\,\\mu\\text{A/V}^2$，$k_p = \\tfrac12(8)(4) = 16\\,\\mu\\text{A/V}^2$（$I = k(V_{GS} - V_t)^2$）。\n(a) 兩顆相同 NMOS 都是二極體接法，電流相同 ⇒ $V_{GS}$ 相同：$V_2 = 1.5$ V，$I_1 = 40(0.5)^2 = 10\\,\\mu$A。\n(b) 上 PMOS、下 NMOS 都是二極體接法：$V_{SG} + V_{GS} = 3$，\n$16(V_{SG} - 1)^2 = 40(V_{GS} - 1)^2 \\Rightarrow V_{SG} - 1 = 1.581(V_{GS} - 1)$，\n兩者相加 $= 1$ ⇒ $V_{GS} - 1 = 0.387$，$V_4 = V_{GS} \\approx 1.39$ V，$I_3 = 40(0.387)^2 \\approx 6.0\\,\\mu$A。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ncuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中央）",
+    "id": "100-grad-ncuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "A second-order filter is shown in Fig. 3.\n3-1 Please derive the transfer function $T(s) = V_o(s)/V_i(s)$ in terms of R, L, and C. (12分)\n3-2 What is the filter type of this circuit? (4分)",
+    "blanks": [
+      "3-1 $T(s) = \\dfrac{s^2LC - sRC + 1}{s^2LC + sRC + 1}$；3-2 二階全通（all-pass）濾波器"
+    ],
+    "explanation": "【差動結構：$v_o = 2v_+ - v_i$】\n兩個 $R_1$ 相等，$v_o = \\left(1 + \\dfrac{R_1}{R_1}\\right)v_+ - v_i = 2v_+ - v_i$。\n同相端：$v_+ = v_i\\dfrac{Z}{R + Z}$，$Z = sL + \\dfrac{1}{sC}$（L、C 串聯接地）。\n$$T = \\frac{2Z}{R + Z} - 1 = \\frac{Z - R}{Z + R} = \\frac{s^2LC - sRC + 1}{s^2LC + sRC + 1}.$$\n3-2 零點與極點對虛軸鏡像，$|T(j\\omega)| = 1$，只改變相位（$\\omega_0 = 1/\\sqrt{LC}$ 時相移 180°），是二階全通濾波器（相位等化器）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ncuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中央）",
+    "id": "100-grad-ncuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "Fig. 4 shows a current-steering circuit. The reference current $I_{REF} = 10\\,\\mu$A and the device (W/L) ratios of NMOS and PMOS are $(W/L)_1:(W/L)_2 = 1:2$, $(W/L)_3:(W/L)_4 = 1:2$, respectively. Neglect the channel length modulation effect, find $I_O$.",
+    "blanks": [
+      "$I_O = 40\\,\\mu$A"
+    ],
+    "explanation": "【電流鏡串接】\n$Q_1$（二極體接法）與 $Q_2$ 構成 NMOS 電流鏡：$I_{D2} = 2I_{REF} = 20\\,\\mu$A。\n這 20 µA 流過二極體接法的 PMOS $Q_3$，$Q_4$ 鏡像兩倍：$I_O = 2\\times 20 = 40\\,\\mu$A。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ncuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中央）",
+    "id": "100-grad-ncuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "Fig. 5 shows an inverting op-amp with shunt-shunt feedback configuration. Let the op-amp have open-loop gain $\\mu = 10^4$ V/V, differential input resistance $R_{id} = 100\\,\\text{k}\\Omega$, and output resistance $r_o = 1\\,\\text{k}\\Omega$. ($R_s = 1\\,\\text{k}\\Omega$，$R_f = 1\\,\\text{M}\\Omega$，$R_L = 2\\,\\text{k}\\Omega$)\n5-1 Find the voltage gain $V_o/V_s$. (6分)\n5-2 Find the input resistance $R_{in}$. (6分)\n5-3 Find the output resistance $R_{out}$. (6分)",
+    "blanks": [
+      "5-1 $V_o/V_s \\approx -868$ V/V；5-2 $R_{in} \\approx 150\\,\\Omega$；5-3 $R_{out} \\approx 92\\,\\Omega$"
+    ],
+    "explanation": "【並-並回授的反相放大器】$\\beta = -\\dfrac{1}{R_f}$。\n負載效應：輸入端 $R_i = R_s\\|R_{id}\\|R_f = 1\\|100\\|1000 \\approx 0.989\\,\\text{k}\\Omega$；輸出端 $R_L' = R_L\\|R_f \\approx 1.996\\,\\text{k}\\Omega$。\n開迴路轉阻：$A = -\\mu\\dfrac{R_L'}{r_o + R_L'}R_i = -10^4(0.666)(0.989\\,\\text{k}) \\approx -6589\\,\\text{k}\\Omega$，$1 + A\\beta = 1 + 6.59 = 7.59$。\n5-1 $A_f = \\dfrac{-6589}{7.59} \\approx -868\\,\\text{k}\\Omega$，$\\dfrac{V_o}{V_s} = \\dfrac{A_f}{R_s} \\approx -868$ V/V（理想值 $-R_f/R_s = -1000$）。\n5-2 $R_{if} = \\dfrac{989}{7.59} \\approx 130\\,\\Omega$（含 $R_s$），圖中 $R_{in}$ 在 $R_s$ 之後：$\\dfrac{1}{1/130 - 1/1000} \\approx 150\\,\\Omega$。\n5-3 開迴路 $R_o = r_o\\|R_L' \\approx 666\\,\\Omega$，$R_{of} = \\dfrac{666}{7.59} \\approx 88\\,\\Omega$；圖中 $R_{out}$ 不含 $R_L$：$\\dfrac{1}{1/88 - 1/2000} \\approx 92\\,\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ncuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中央）",
+    "id": "100-grad-ncuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Fig. 6 shows a CMOS logic-gate OR circuit with six input variables. Assume that the transistors in circuit are properly sized to provide each gate with a current-driving capability equal to that of a matched inverter, and the basic transistors have a $(W/L)_n$ ratio of 1.2 µm/0.8 µm and a $(W/L)_p$ ratio of 3.6 µm/0.8 µm.\n6-1 Find the number of transistors. (10分)\n6-2 Find the total area of the circuit. (5分)",
+    "blanks": [
+      "6-1 16 顆；6-2 約 $67.2\\,\\mu\\text{m}^2$"
+    ],
+    "explanation": "【兩個 3 輸入 NOR ＋ 2 輸入 NAND】$Y = \\overline{\\overline{A_1 + A_2 + A_3}\\cdot\\overline{A_4 + A_5 + A_6}} = A_1 + \\cdots + A_6$。\n6-1 每個 3 輸入 NOR 6 顆、2 輸入 NAND 4 顆：$6 + 6 + 4 = 16$ 顆。\n6-2 依最差路徑與基本反相器等強度定尺寸（$L = 0.8\\,\\mu$m）：\n- NOR3：NMOS 並聯 $W = 1.2\\,\\mu$m；PMOS 三顆串聯 $W = 3\\times 3.6 = 10.8\\,\\mu$m。面積 $3(1.2)(0.8) + 3(10.8)(0.8) = 28.8\\,\\mu\\text{m}^2$，兩個共 $57.6\\,\\mu\\text{m}^2$。\n- NAND2：NMOS 兩顆串聯 $W = 2.4\\,\\mu$m；PMOS 並聯 $W = 3.6\\,\\mu$m。面積 $2(2.4)(0.8) + 2(3.6)(0.8) = 9.6\\,\\mu\\text{m}^2$。\n總面積（只計閘極面積 W×L）$= 57.6 + 9.6 = 67.2\\,\\mu\\text{m}^2$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-ncuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
