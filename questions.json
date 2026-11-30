@@ -362836,5 +362836,409 @@
     ],
     "explanation": "拿掉接地平面，在 (0, 0, −d/2) 放鏡像電荷 −Q；z = 0 平面上兩項相消，滿足 V = 0；由唯一性定理即為 z > 0 的解。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（中正）",
+    "id": "109-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "1. (15%) 有一個矩形波導(waveguide)結構，其尺寸分別為 a = 2 cm，b = 1.5 cm，使用相對介電常數($\\varepsilon_r$) 2.1 的鐵弗龍(Teflon)填充其間。\n(a) (5%) 解釋那種模式具有最低截止頻率(cutoff frequency)？\n(b) (5%) 上述波導，如果操作頻率是截止頻率的兩倍時，相速度(phase velocity)是多少？\n(c) (5%) 同(b)，群速度(group velocity)是多少？",
+    "blanks": [
+      "(a) TE₁₀：$f_c = \\dfrac{c}{2a\\sqrt{\\varepsilon_r}} \\approx 5.17$ GHz（a 為較長邊，m = 1、n = 0 最小；TM 需 m、n ≥ 1）；(b) $u_p = \\dfrac{c/\\sqrt{2.1}}{\\sqrt{1 - 1/4}} \\approx 2.39\\times10^8$ m/s；(c) $u_g = \\dfrac{c}{\\sqrt{2.1}}\\sqrt{1 - \\dfrac14} \\approx 1.79\\times10^8$ m/s"
+    ],
+    "explanation": "$f_{c,mn} = \\frac{1}{2\\sqrt{\\mu\\varepsilon}}\\sqrt{(m/a)^2 + (n/b)^2}$，a > b 時 TE₁₀ 最低；TE₀₁ 為 6.90 GHz。\n介質中光速 $u = c/\\sqrt{2.1} = 2.07\\times10^8$ m/s；$f = 2f_c$ 時 $\\sqrt{1 - (f_c/f)^2} = 0.866$。$u_pu_g = u^2$。\n（10.3 GHz 時 TE₀₁、TE₁₁、TM₁₁ 等也能傳播，題目只問主模。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ccuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（中正）",
+    "id": "109-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "2. (15%) 說明下列電磁波之極化狀態：\n(a) (5%) $\\vec E = (\\hat x + j\\hat y)e^{jkz}$；(b) (5%) $\\vec E = (2\\hat x - j\\hat y)e^{jkz}$；(c) (5%) $\\vec E = (j\\hat x - j2\\hat y)e^{jkz}$",
+    "blanks": [
+      "三者都往 −z 方向傳播。(a) 右旋圓極化；(b) 左旋橢圓極化；(c) 線極化（沿 $\\hat x - 2\\hat y$）"
+    ],
+    "explanation": "（IEEE 定義：沿傳播方向看去，電場順時針旋轉為右旋。）\n往 +z 傳播時 $\\hat x - j\\hat y$ 為右旋、$\\hat x + j\\hat y$ 為左旋；往 −z 傳播時相反。\n(a) 等幅、相差 90°，−z 傳播 ⇒ 右旋圓。驗證：$\\mathbf E(0, t) = \\hat x\\cos\\omega t - \\hat y\\sin\\omega t$，由 +z 往 −z 看（觀察者在 z > 0 面向 −z），旋轉為順時針。\n(b) 振幅不等 ⇒ 橢圓，旋向與 (a) 相反 ⇒ 左旋。\n(c) $j(\\hat x - 2\\hat y)$，兩分量同相 ⇒ 線極化。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（中正）",
+    "id": "109-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) 如果一個在良導體傳播的平面波，其磁場為 $\\vec H = 0.1e^{-15z}\\cos(2\\pi\\times10^8t - 15z)\\hat x$ A/m，請指出\n(a) (5%) 其對應之電場($\\vec E$)。\n(b) (5%) 單位面積之能量損失。",
+    "blanks": [
+      "（μ = μ₀）σ ≈ 0.57 S/m，$\\eta_c = (1 + j)\\dfrac\\alpha\\sigma \\approx 37.2\\angle45^\\circ\\,\\Omega$；(a) $\\vec E \\approx -3.72e^{-15z}\\cos(2\\pi\\times10^8t - 15z + 45^\\circ)\\hat y$ V/m；(b) $P' = \\dfrac12|H_0|^2\\mathrm{Re}(\\eta_c) \\approx 0.132$ W/m²（z = 0 處進入導體並全部轉為熱）"
+    ],
+    "explanation": "良導體 α = β = 15 = $\\sqrt{\\pi f\\mu\\sigma}$ ⇒ $\\sigma = \\frac{225}{\\pi\\times10^8\\times4\\pi\\times10^{-7}} = 0.570$ S/m。\n$\\eta_c = \\sqrt{\\frac{j\\omega\\mu}{\\sigma}} = (1 + j)\\frac{\\alpha}{\\sigma} = 26.3(1 + j)$。\n往 +z 傳播：$\\mathbf H = \\frac1\\eta\\hat z\\times\\mathbf E$，H 沿 +x ⇒ E 沿 −y（$\\hat z\\times(-\\hat y) = \\hat x$），E 相位超前 H 45°。\n(b) $S_{av}(z) = \\frac12|H_0|^2e^{-2\\alpha z}\\mathrm{Re}(\\eta_c)$，z = 0 進入的功率在導體中全部耗散。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（中正）",
+    "id": "109-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (10%) 忽略空氣和水界面間的反射，若空氣中 1 GHz 的入射波在水表面的振幅大小為 20 V/m，水之相對導磁率 $\\mu_r$ = 1 (@1 GHz)，相對介電常數 $\\varepsilon_r$ = 80 及導電度 σ = 1 S/m。試指出\n(a) (5%) 衰減常數\n(b) (5%) 進入水面多深，振幅衰減至 1 μV/m？",
+    "blanks": [
+      "(a) α ≈ 20.9 Np/m（≈ 182 dB/m）；(b) $z = \\dfrac{\\ln(20/10^{-6})}{\\alpha} \\approx 0.80$ m"
+    ],
+    "explanation": "$\\frac{\\sigma}{\\omega\\varepsilon} = \\frac{1}{2\\pi\\times10^9\\times80\\times8.854\\times10^{-12}} = 0.225$，不是良導體也不是低損，用完整式：$\\alpha = \\omega\\sqrt{\\frac{\\mu\\varepsilon}{2}}\\left[\\sqrt{1 + (\\sigma/\\omega\\varepsilon)^2} - 1\\right]^{1/2}$。\n（低損近似 $\\frac\\sigma2\\sqrt{\\mu/\\varepsilon} = 21.1$ Np/m，相差不大。）\n$20e^{-\\alpha z} = 10^{-6}$ ⇒ $z = \\frac{\\ln(2\\times10^7)}{\\alpha} = \\frac{16.81}{20.93}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（中正）",
+    "id": "109-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. (10%) (a) 若 $f = x^4y^3z^2$，求 ∇f。\n(10%) (b) 若 $\\vec F = 5x\\hat x + (3y^2 - z^2)\\hat y + (xz^2)\\hat z$，求 ∇·$\\vec F$。",
+    "blanks": [
+      "(a) $\\nabla f = 4x^3y^3z^2\\hat x + 3x^4y^2z^2\\hat y + 2x^4y^3z\\hat z$；(b) $\\nabla\\cdot\\vec F = 5 + 6y + 2xz$"
+    ],
+    "explanation": "(a) 對各座標偏微分。(b) $\\frac{\\partial(5x)}{\\partial x} + \\frac{\\partial(3y^2 - z^2)}{\\partial y} + \\frac{\\partial(xz^2)}{\\partial z}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（中正）",
+    "id": "109-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "6. 如圖示空間中二個正方形導體邊皆為 a，至於平行於 x-y 平面且相距 2d。若其上皆有相同大小與方向的電流 I，試求\n(10%) (a) Z 軸上任一位置的磁場\n(10%) (b) Z 軸上最大磁場的位置？（兩個正方形迴路中心在 z 軸上，分別位於 z = d 與 z = −d）",
+    "blanks": [
+      "(a) $\\mathbf B(z) = \\hat z\\dfrac{\\mu_0Ia^2}{2\\pi}\\left[\\dfrac{1}{\\left((z - d)^2 + \\dfrac{a^2}4\\right)\\sqrt{(z - d)^2 + \\dfrac{a^2}2}} + \\dfrac{1}{\\left((z + d)^2 + \\dfrac{a^2}4\\right)\\sqrt{(z + d)^2 + \\dfrac{a^2}2}}\\right]$（方向依電流繞向，圖中取 +z）；(b) 若 d ≤ 0.272a（約略，兩迴路靠得夠近），最大值在 z = 0（兩迴路正中間）；若 d 較大，z = 0 變成局部極小，最大值出現在接近 z = ±d（兩個迴路中心附近、略偏向中間）的兩點"
+    ],
+    "explanation": "(a) 單一正方形迴路軸上距中心 h 處：四條邊各為長 a、到軸的垂直距離 $\\rho = \\sqrt{h^2 + a^2/4}$ 的有限直線，$B_{邊} = \\frac{\\mu_0I}{4\\pi\\rho}\\cdot\\frac{a}{\\sqrt{\\rho^2 + a^2/4}}$；只有沿 z 的分量（乘 a/2 ÷ ρ）留下，四邊相加：$B = \\frac{\\mu_0Ia^2}{2\\pi(h^2 + a^2/4)\\sqrt{h^2 + a^2/2}}$。兩迴路疊加。\n(b) 由對稱性 dB/dz 在 z = 0 為零；z = 0 是極大或極小取決於 $f''(d)$ 的正負（f 為單迴路軸上場）：f 在 h ≈ 0.272a 處有反曲點，d 小於此值時兩條曲線疊加在中心形成單一峰；超過時中心下凹。\n（類比圓形 Helmholtz 線圈：間距等於半徑時中心最均勻。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ccuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（中正）",
+    "id": "109-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "7. (5%) (a) 當一個 0 dBm 功率的信號和另一個 0 dBm 功率的信號進入功率合成器後，輸出的功率是幾 dBm？\n(5%) (b) 一個功率 0 dBm 的信號通過一個 20 dB 的放大器，請問輸出為幾 dBm？",
+    "blanks": [
+      "(a) 約 3 dBm（理想無損、兩信號同相或功率相加：1 mW + 1 mW = 2 mW）；(b) 20 dBm"
+    ],
+    "explanation": "dBm = 10 log(P/1 mW)；0 dBm = 1 mW。\n(a) 功率要先換成線性值再相加：2 mW ⇒ 10 log 2 = 3.01 dBm（不是 0 + 0 = 0）。若兩信號頻率相同但相位不同，輸出會在 0～2 mW（同相才是最大值；Wilkinson 合成器反相時功率耗在隔離電阻上）。\n(b) dB 增益直接相加：0 + 20 = 20 dBm（100 mW）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中正）",
+    "id": "108-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "1. (10%) (a) 若 $f = x^5y^2z^3$，求 $\\nabla^2f$。(5%)\n(b) 若 $\\vec F = 3x\\hat x + (4y^3 + z^2)\\hat y + (5z^2 - 2x)\\hat z$，求 $\\nabla\\times\\vec F$。(5%)",
+    "blanks": [
+      "(a) $\\nabla^2f = 20x^3y^2z^3 + 2x^5z^3 + 6x^5y^2z$；(b) $\\nabla\\times\\vec F = -2z\\hat x + 2\\hat y$"
+    ],
+    "explanation": "(a) $\\frac{\\partial^2f}{\\partial x^2} = 20x^3y^2z^3$、$\\frac{\\partial^2f}{\\partial y^2} = 2x^5z^3$、$\\frac{\\partial^2f}{\\partial z^2} = 6x^5y^2z$。\n(b) $\\hat x\\left(\\frac{\\partial F_z}{\\partial y} - \\frac{\\partial F_y}{\\partial z}\\right) = \\hat x(0 - 2z)$；$\\hat y\\left(\\frac{\\partial F_x}{\\partial z} - \\frac{\\partial F_z}{\\partial x}\\right) = \\hat y(0 + 2)$；$\\hat z\\left(\\frac{\\partial F_y}{\\partial x} - \\frac{\\partial F_x}{\\partial y}\\right) = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中正）",
+    "id": "108-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. (20%) 如圖示空間中二個圓形導體半徑皆為 R，至於平行於 x-y 平面且相距 2d。若其上皆有相同大小與方向的電流 I，試求\n(a) Z 軸上任一位置的磁場 (10%)\n(b) Z 軸上最大磁場的位置？(10%)（兩圓環中心在 z 軸上，分別位於 z = ±d）",
+    "blanks": [
+      "(a) $\\mathbf B(z) = \\hat z\\dfrac{\\mu_0IR^2}{2}\\left[\\dfrac{1}{[R^2 + (z - d)^2]^{3/2}} + \\dfrac{1}{[R^2 + (z + d)^2]^{3/2}}\\right]$（方向依電流繞向）；(b) 若 $d \\le R/2$（兩環間距 ≤ R），最大值在 z = 0；若 d > R/2，z = 0 變成局部極小，兩個最大值位於 z = ±z₀（0 < z₀ < d，靠近各環中心、略偏向中間）。d = R/2 即 Helmholtz 線圈，中心附近磁場最均勻"
+    ],
+    "explanation": "(a) 單一圓環軸上距離 h：$B = \\frac{\\mu_0IR^2}{2(R^2 + h^2)^{3/2}}$（Biot–Savart，徑向分量對稱抵消），兩環疊加。\n(b) 由對稱 B′(0) = 0；$B''(0) = 2f''(d)$，$f(h) = (R^2 + h^2)^{-3/2}$ 的二階導數 $f'' \\propto (4h^2 - R^2)$，在 h = R/2 變號。\nd < R/2：f''(d) < 0 ⇒ z = 0 為極大；d = R/2：B″(0) = 0（且三階也為零），中心最平坦；d > R/2：中心為極小。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ccuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中正）",
+    "id": "108-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. (20%) 如圖示環狀圓柱導體。當接上電壓 $V_0$ 時，請計算此導體（σ 為常數）二端的直流電阻？（內半徑 a、外半徑 b、長度 L，電壓接在兩端面）",
+    "blanks": [
+      "$R = \\dfrac{L}{\\sigma\\pi(b^2 - a^2)}$（電流沿長度方向流過環形截面）；（若電壓改加在內外圓柱面之間、電流徑向流動，則 $R = \\dfrac{\\ln(b/a)}{2\\pi\\sigma L}$）"
+    ],
+    "explanation": "電壓加在兩端面：導體內 $E = V_0/L$ 均勻、沿軸向，$J = \\sigma E$，電流 $I = J\\pi(b^2 - a^2)$，$R = V_0/I$。\n徑向情形：$J = \\frac{I}{2\\pi rL}$，$V = \\int_a^b\\frac{I}{2\\pi\\sigma rL}dr$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ccuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中正）",
+    "id": "108-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (10%) 真空中，均一平面波之電場表示式為 $\\tilde E = 20e^{-j\\pi z/6}(\\hat x + j\\hat y)$ (V/m)，\n(a) 試判斷其頻率，(5%)\n(b) 此均一平面波其極化狀況為何？(5%)",
+    "blanks": [
+      "(a) β = π/6 rad/m ⇒ λ = 12 m ⇒ f = c/λ = 25 MHz；(b) 往 +z 傳播的左旋圓極化（IEEE 定義）"
+    ],
+    "explanation": "(a) $\\beta = \\frac{2\\pi}{\\lambda} = \\frac\\pi6$。\n(b) 兩分量等幅、y 分量超前 90°：$\\mathbf E(0, t) = 20(\\hat x\\cos\\omega t - \\hat y\\sin\\omega t)$，沿 +z 方向看去為逆時針 ⇒ 左旋（若用光學定義，從迎面看則稱右旋）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中正）",
+    "id": "108-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. (20%) 真空中，均一平面波之磁場表示式為 $\\mathbf H = \\hat x20\\sin(2\\pi\\times10^7t - ky)$ (mA/m)，試求\n(a) 對應之電場 E (5%)\n(b) 位移電流 $\\vec J_d$ (5%)\n(c) 相速度(Phase velocity) (5%)\n(d) 電流此平面波所帶之平均功率密度為何？(5%)",
+    "blanks": [
+      "k = ω/c ≈ 0.209 rad/m（往 +y 傳播）；(a) $\\mathbf E = \\hat z\\,7.54\\sin(2\\pi\\times10^7t - 0.209y)$ V/m；(b) $\\vec J_d = \\varepsilon_0\\dfrac{\\partial\\mathbf E}{\\partial t} = \\hat z\\,4.19\\cos(2\\pi\\times10^7t - 0.209y)$ mA/m²；(c) $u_p = c = 3\\times10^8$ m/s；(d) $\\mathbf S_{av} = \\hat y\\dfrac12\\eta_0H_0^2 \\approx 0.0754\\,\\hat y$ W/m²"
+    ],
+    "explanation": "(a) $\\mathbf H = \\frac1{\\eta_0}\\hat a_k\\times\\mathbf E$，$\\hat a_k = \\hat y$，H 沿 +x ⇒ E 沿 +z（$\\hat y\\times\\hat z = \\hat x$）；$E_0 = \\eta_0H_0 = 377\\times0.02$。\n(b) 也可由 $\\nabla\\times\\mathbf H = \\vec J_d$（真空無傳導電流）：$-\\hat z\\frac{\\partial H_x}{\\partial y} = \\hat z\\,20k\\cos(\\cdot)$ mA/m²，k × 20 = 4.19 ✓。\n(d) $\\frac12\\times377\\times(0.02)^2$，方向 +y。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中正）",
+    "id": "108-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "6. (20%) 在兩銅電極板間夾有三個不同介質（其厚度及相對介電常數如圖所示：介質 1 厚 0.2 mm、$\\varepsilon_{r1}$ = 10；介質 2 厚 1 mm、$\\varepsilon_{r2}$ = 5；介質 3 厚 0.5 mm、$\\varepsilon_{r3}$ = 15），試問\n(a) 真空中介電常數 ε₀ 為 8.85×10⁻¹² F/m，此結構之電容密度為何？(5%)\n(b) 若三種介質所能承受之最高電場強度皆相同，試問逐步增加 $V_i$，那層介質先損壞？(5%)\n(c) 試解釋其原因？(5%)\n(d) 何謂介質損耗？(5%)",
+    "blanks": [
+      "(a) $C' = \\dfrac{\\varepsilon_0}{d_1/\\varepsilon_{r1} + d_2/\\varepsilon_{r2} + d_3/\\varepsilon_{r3}} \\approx 3.49\\times10^{-8}$ F/m²；(b) 介質 2（εr = 5）；(c) 三層串聯，法向 D 連續（無自由面電荷），$E_i = D/\\varepsilon_i$，介電常數最小的層電場最大，先達到崩潰強度；(d) 交流電場下介質因漏電導 σ 與極化跟不上電場（偶極轉向的摩擦、弛豫）而把電能轉成熱的損失，以複數介電常數 $\\varepsilon = \\varepsilon' - j\\varepsilon''$ 與損耗正切 $\\tan\\delta = \\dfrac{\\varepsilon'' + \\sigma/\\omega}{\\varepsilon'}$ 表示"
+    ],
+    "explanation": "(a) 三層串聯，每單位面積 $\\frac1{C'} = \\sum\\frac{d_i}{\\varepsilon_i}$：$\\frac{0.2\\times10^{-3}}{10} + \\frac{10^{-3}}{5} + \\frac{0.5\\times10^{-3}}{15} = 0.2533\\times10^{-3}$。\n(b) 電場比 $E_1 : E_2 : E_3 = \\frac1{10} : \\frac15 : \\frac1{15}$，E₂ 最大。\n(d) 單位體積平均損耗功率 $\\frac12\\omega\\varepsilon''|E|^2$；微波爐即利用水的介質損耗加熱。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ccuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中正）",
+    "id": "107-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "1. (10%) (a) 若 $f = x^3y^2z$，求 $\\nabla^2f$。\n(b) 若 $\\vec F = 2x^2\\hat x + (3y^2 + z)\\hat y + (z^3 - x)\\hat z$，求 $\\nabla\\cdot\\vec F$。",
+    "blanks": [
+      "(a) $\\nabla^2f = 6xy^2z + 2x^3z$；(b) $\\nabla\\cdot\\vec F = 4x + 6y + 3z^2$"
+    ],
+    "explanation": "(a) $\\partial_x^2f = 6xy^2z$、$\\partial_y^2f = 2x^3z$、$\\partial_z^2f = 0$。\n(b) $\\partial_x(2x^2) + \\partial_y(3y^2 + z) + \\partial_z(z^3 - x)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中正）",
+    "id": "107-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "2. (10%) 通訊信號在介電質中傳播的電場特性為 $E(x, t) = 300e^{-0.05x}\\cos(2\\times10^{15}t - 10^7x)$ (V/m)，試求(a)波速，(b)距離波源 50 m 的波幅大小。",
+    "blanks": [
+      "(a) $u_p = \\dfrac\\omega\\beta = \\dfrac{2\\times10^{15}}{10^7} = 2\\times10^8$ m/s；(b) $300e^{-0.05\\times50} = 300e^{-2.5} \\approx 24.6$ V/m"
+    ],
+    "explanation": "形式 $e^{-\\alpha x}\\cos(\\omega t - \\beta x)$：α = 0.05 Np/m、β = 10⁷ rad/m，往 +x 傳播。\n介質中 $u_p = c/n$ ⇒ n = 1.5（光頻，f ≈ 3.2×10¹⁴ Hz，類似光纖中的光訊號）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中正）",
+    "id": "107-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) 如何利用開路(open)、短路(short)或終端(termination)等方法來得到一條傳輸線的二個重要參數，即特性阻抗 $Z_0$ 與電氣長度 βℓ？",
+    "blanks": [
+      "分別量測同一段線末端開路與短路時的輸入阻抗：$Z_{oc} = -jZ_0\\cot\\beta\\ell$、$Z_{sc} = jZ_0\\tan\\beta\\ell$ ⇒ $Z_0 = \\sqrt{Z_{oc}Z_{sc}}$，$\\tan\\beta\\ell = \\sqrt{-\\dfrac{Z_{sc}}{Z_{oc}}}$（再依線長範圍決定 βℓ 的分支）；也可接匹配終端（$Z_L = Z_0$）確認：此時輸入阻抗等於 Z₀ 且與長度無關，可用來調整/驗證 Z₀，並由輸入、輸出相位差直接得到 βℓ"
+    ],
+    "explanation": "由 $Z_{in} = Z_0\\frac{Z_L + jZ_0\\tan\\beta\\ell}{Z_0 + jZ_L\\tan\\beta\\ell}$：$Z_L \\to \\infty$ 得 $Z_{oc}$；$Z_L = 0$ 得 $Z_{sc}$。\n兩者相乘消去 βℓ，相除消去 Z₀。有損線可用 $Z_{oc} = Z_0\\coth\\gamma\\ell$、$Z_{sc} = Z_0\\tanh\\gamma\\ell$，同樣得 $Z_0 = \\sqrt{Z_{oc}Z_{sc}}$、$\\tanh\\gamma\\ell = \\sqrt{Z_{sc}/Z_{oc}}$。\ntan 的週期為 π，要確定 βℓ 需知道線長大約幾個 λ/2，或在兩個頻率量測。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中正）",
+    "id": "107-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (10%) 邊長為 a 之正方形導線，其上有電流 I，請計算 P 點的磁通密度。（P 為正方形中心）",
+    "blanks": [
+      "$\\mathbf B = \\hat z\\dfrac{2\\sqrt2\\mu_0I}{\\pi a}$（依圖右邊電流向上 ⇒ 逆時針，B 沿 +z）"
+    ],
+    "explanation": "每一邊為長 a 的有限直線，中心到邊的距離 a/2，兩端對中心的張角 ±45°：$B_{邊} = \\frac{\\mu_0I}{4\\pi(a/2)}(\\sin45^\\circ + \\sin45^\\circ) = \\frac{\\sqrt2\\mu_0I}{2\\pi a}$。\n四邊方向相同，相加 $4\\times\\frac{\\sqrt2\\mu_0I}{2\\pi a}$。（比同周長圓環中心 $\\frac{\\mu_0I}{2R}$、$R = \\frac{2a}{\\pi}$ 的 $\\frac{\\pi\\mu_0I}{4a}$ 稍大。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-ccuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中正）",
+    "id": "107-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "5. (10%) 一金屬球殼內半徑與外半徑分別為 b 和 c，而當中有一半徑 a 且均勻分布的正電荷雲。請大致繪製外球殼接地與不接地的電場與半徑距離的趨勢圖。",
+    "blanks": [
+      "設電荷總量 Q：0 ≤ R ≤ a：$E = \\dfrac{QR}{4\\pi\\varepsilon_0a^3}$（線性上升）；a ≤ R ≤ b：$E = \\dfrac{Q}{4\\pi\\varepsilon_0R^2}$（1/R² 下降）；b < R < c（金屬內）：E = 0；R > c：不接地時 $E = \\dfrac{Q}{4\\pi\\varepsilon_0R^2}$（外表面帶 +Q，在 R = c 處跳回再 1/R² 下降），接地時 E = 0（外表面電荷流入大地）。兩種情形在 R < c 完全相同"
+    ],
+    "explanation": "高斯定律。球殼內表面感應 −Q，使金屬內 E = 0；不接地時外表面有 +Q（殼總電荷為零），接地時外表面電荷為零。\n曲線在 R = a 連續且為最大值 $\\frac{Q}{4\\pi\\varepsilon_0a^2}$；在 R = b 由 $\\frac{Q}{4\\pi\\varepsilon_0b^2}$ 跳到 0（內表面面電荷）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-ccuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中正）",
+    "id": "107-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "6. (a)(5%) 外加一電場作用在一懸空中空導體球，電場方向為由左至右，試問導體球內外電力線分佈情形為何？（繪圖作答）\n(b)(5%) 導體球之電荷分佈狀況為何？（繪圖作答）",
+    "blanks": [
+      "(a) 球內（含中空部分）E = 0，沒有電力線；球外電力線被球「吸引」彎曲，垂直進出球面：左半球面電力線終止、右半球面電力線發出，遠處恢復為均勻水平場；(b) 感應面電荷 $\\rho_s = 3\\varepsilon_0E_0\\cos\\theta$（θ 由 +x 方向量起）：左半球為負電荷、右半球為正電荷，在左右兩端（θ = 180°、0°）最多，赤道（θ = 90°）為零，總電荷為零"
+    ],
+    "explanation": "導體靜電平衡：內部 E = 0，表面為等位面，外部電場垂直於表面。\n解拉普拉斯方程：球外 $V = -E_0\\left(r - \\frac{a^3}{r^2}\\right)\\cos\\theta$（取球電位 0），$E_r(a) = 3E_0\\cos\\theta$，$\\rho_s = \\varepsilon_0E_r(a)$。\n等效於球心處的電偶極 $p = 4\\pi\\varepsilon_0a^3E_0$；中空與否不影響外部場（電荷只在外表面）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中正）",
+    "id": "107-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "7. (10%) 使用鑄鐵板隔離低頻磁場(1 kHz)時，如果衰減程度需達 30 dB 以上，則所需鑄鐵板厚度至少為何？（鑄鐵之材料參數：相對導磁率 $\\mu_r$ = 200，導電度 σ = 1×10⁷ S/m）",
+    "blanks": [
+      "δ ≈ 0.356 mm；$t \\ge \\delta\\ln(10^{1.5}) \\approx 3.45\\delta \\approx 1.23$ mm"
+    ],
+    "explanation": "$\\delta = \\frac{1}{\\sqrt{\\pi f\\mu\\sigma}} = \\frac{1}{\\sqrt{\\pi\\times10^3\\times200\\times4\\pi\\times10^{-7}\\times10^7}}$。\n場強在導體中 $e^{-t/\\delta}$ 衰減，每 δ 衰減 8.686 dB；30 dB ⇒ $t/\\delta = 30/8.686 = 3.45$。\n（只計吸收損耗，忽略兩表面的反射損耗；實際屏蔽效果會更好。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中正）",
+    "id": "107-grad-ccuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "8. (a)(5%) 何謂集膚效應(Skin Effect)？除文字描述外，對於高頻訊號沿微帶線(microstrip line)銅箔走線傳遞時，以橫截面繪圖表示高頻電流訊號之主要分佈區。\n(b)(5%) 印刷電路板 1 oz 製程的銅箔厚度約 35 μm，微帶線結構於 200 MHz 頻率操作時，請計算其對應之集膚深度(Skin Depth)。（銅之材料參數：相對導磁率 $\\mu_r$ = 1，電阻率 ρ = 1.7 μΩ·cm）",
+    "blanks": [
+      "(a) 時變電流在導體中集中於表面附近，電流密度隨深度 $e^{-z/\\delta}$ 衰減，$\\delta = 1/\\sqrt{\\pi f\\mu\\sigma}$，頻率越高越集中；微帶線的高頻電流主要分布在上方導體帶的底面（面向接地面）與兩側邊緣，以及接地面上導體帶正下方附近的頂面（回流電流），導體帶上表面與遠處接地面電流很小；(b) $\\delta = \\sqrt{\\dfrac{\\rho}{\\pi f\\mu_0}} \\approx 4.6$ μm（遠小於 35 μm 銅厚）"
+    ],
+    "explanation": "(b) ρ = 1.7 μΩ·cm = 1.7×10⁻⁸ Ω·m（σ ≈ 5.9×10⁷ S/m）：$\\delta = \\sqrt{\\frac{1.7\\times10^{-8}}{\\pi\\times2\\times10^8\\times4\\pi\\times10^{-7}}}$。\n電流只走表面約 4.6 μm，所以高頻電阻比直流大很多；銅箔表面粗糙度也會增加損耗。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-ccuem-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中正）",
+    "id": "107-grad-ccuem-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "9. 在真空環境中，如果已知一個電磁波其磁場為 $\\vec H = \\dfrac{12}{r}\\cos(5\\times10^9t + kz)\\hat\\phi$ mA/m（圓柱座標）\n(a) (5%) 其頻率為何？（標示對應之單位）；\n(b) (5%) 對應之電場 $\\vec E$ 為何？\n(c) (5%) 對應之位移電流密度 $\\vec J$ 為何？\n(d) (5%) 相速度(phase velocity)為何？",
+    "blanks": [
+      "(a) $f = \\dfrac{5\\times10^9}{2\\pi} \\approx 7.96\\times10^8$ Hz（796 MHz），k = ω/c ≈ 16.7 rad/m，往 −z 傳播；(b) $\\vec E = -\\hat r\\dfrac{4.52}{r}\\cos(5\\times10^9t + 16.7z)$ V/m（$= -\\eta_0H_\\phi\\hat r$）；(c) $\\vec J_d = \\nabla\\times\\vec H = \\hat r\\dfrac{200}{r}\\sin(5\\times10^9t + 16.7z)$ mA/m²；(d) $u_p = 3\\times10^8$ m/s（沿 −z）"
+    ],
+    "explanation": "(b) 往 −z：$\\mathbf H = \\frac1{\\eta_0}(-\\hat z)\\times\\mathbf E$；取 $\\mathbf E = -\\eta_0H_\\phi\\hat r$ 驗證：$(-\\hat z)\\times(-\\hat r) = \\hat z\\times\\hat r = \\hat\\phi$ ✓。η₀ × 12 mA = 4.52 V。（這是同軸線中 TEM 波的場形。）\n(c) 真空無傳導電流：$(\\nabla\\times\\mathbf H)_r = -\\frac{\\partial H_\\phi}{\\partial z} = \\frac{12k}{r}\\sin(\\cdot)$，$(\\nabla\\times\\mathbf H)_z = \\frac1r\\frac{\\partial(rH_\\phi)}{\\partial r} = 0$；12 × 16.7 = 200。也等於 $\\varepsilon_0\\partial_t\\mathbf E$。"
   }
 ]
