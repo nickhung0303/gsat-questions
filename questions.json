@@ -341025,5 +341025,155 @@
     ],
     "explanation": "【射極隨耦器的輸入耦合】（$V_{BE} = 0.7$ V，$V_T = 25$ mV，信號源內阻視為 0）\n直流：$V_{Th} = 7.5$ V，$R_{Th} = 75\\,\\text{k}\\Omega$：$I_E = \\dfrac{7.5 - 0.7}{7.5\\,\\text{k} + 75\\,\\text{k}/101} \\approx 0.825$ mA，$r_e \\approx 30\\,\\Omega$。\n從基極看入（負載為高阻抗）：$(\\beta + 1)(r_e + 7.5\\,\\text{k}) \\approx 761\\,\\text{k}\\Omega$；\n$R_{in} = 150\\,\\text{k}\\|150\\,\\text{k}\\|761\\,\\text{k} = 75\\|761 \\approx 68.3\\,\\text{k}\\Omega$。\n$$C_1 = \\frac{1}{2\\pi(1\\,\\text{kHz})(68.3\\,\\text{k}\\Omega)} \\approx 2.3\\ \\text{nF}.$$",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nsysuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電子學（中山）",
+    "id": "108-grad-nsysuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "We want to analyze the circuit of Fig. 1 to determine the collector voltage $V_C$, collector current $I_C$, and emitter voltage $V_E$. The minimum value of $\\beta$ is specified to be 30. (5%*3)",
+    "blanks": [
+      "PNP 電晶體飽和：$V_E \\approx 3.83$ V，$V_C \\approx 3.63$ V，$I_C \\approx 0.86$ mA（$I_E \\approx 1.18$ mA，$I_B \\approx 0.31$ mA）"
+    ],
+    "explanation": "【PNP：先假設主動區，再檢查】射極經 1 kΩ 接 +5 V，集極經 10 kΩ 接 −5 V，基極經 10 kΩ 接地（$|V_{BE}| = 0.7$ V、$V_{EC,sat} = 0.2$ V）。\n假設主動、$\\beta = 30$：基極電流流出基極經 10 kΩ 到地，$V_B = 10\\,\\text{k}\\cdot I_B$，$V_E = V_B + 0.7$：\n$5 - 0.7 - \\dfrac{10I_E}{31} = I_E \\Rightarrow I_E \\approx 3.25$ mA，$I_C \\approx 3.15$ mA ⇒ $V_C = -5 + 31.5 = 26.5$ V，比射極還高，不可能 ⇒ 飽和。\n飽和：$V_C = V_E - 0.2$，$I_E = \\dfrac{5 - V_E}{1\\,\\text{k}}$，$I_C = \\dfrac{V_C + 5}{10\\,\\text{k}}$，$I_B = I_E - I_C$，$V_E = 10\\,\\text{k}\\cdot I_B + 0.7$：\n$$V_E = 10\\left[(5 - V_E) - \\frac{V_E + 4.8}{10}\\right] + 0.7 \\Rightarrow 12V_E = 45.9 \\Rightarrow V_E \\approx 3.83\\ \\text{V}.$$\n$I_E \\approx 1.18$ mA，$V_C \\approx 3.63$ V，$I_C \\approx 0.86$ mA，$I_B \\approx 0.31$ mA；$I_C/I_B \\approx 2.8 < 30$（強迫 β 遠小於 β），確認飽和。\n（β 再大也一樣是飽和，所以題目給最小 β 正是要檢查這點。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-nsysuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電子學（中山）",
+    "id": "108-grad-nsysuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "As shown in Fig. 2, a bipolar differential amplifier utilizes a current source (i.e., a single CE transistor $Q_5$) to supply a bias current 240 µA, and current-source loads formed by pnp transistors ($Q_3$ and $Q_4$). For all transistors, $\\beta = 100$ and early voltage $|V_A| = 10$ V. Find (a) $g_m$ of $Q_1$, (b) differential gain $A_d$, (c) input resistance of differential mode $R_{id}$ and common mode $R_{icm}$, (d) CMRR(dB) if the two load transistors exhibit a 1% mismatch in their $r_o$. Thermal voltage is 25 mV. (5%*5)",
+    "blanks": [
+      "(a) $g_m = 4.8$ mA/V；(b) $A_d = g_m(r_{o1}\\|r_{o3}) = 200$ V/V；(c) $R_{id} \\approx 41.7\\,\\text{k}\\Omega$，$R_{icm} \\approx (\\beta + 1)R_{EE} \\approx 4.2\\,\\text{M}\\Omega$（每一端 8.4 MΩ）；(d) CMRR $\\approx 8\\times 10^4$（約 98 dB）"
+    ],
+    "explanation": "【電流源負載的 BJT 差動對（差動輸出）】每管 120 µA。\n(a) $g_m = \\dfrac{0.12}{0.025} = 4.8$ mA/V，$r_\\pi = \\dfrac{100}{4.8} \\approx 20.8\\,\\text{k}\\Omega$，$r_o = \\dfrac{10}{0.12} \\approx 83.3\\,\\text{k}\\Omega$。\n(b) $A_d = \\dfrac{v_{o2} - v_{o1}}{v_{id}} = g_m(r_{o1}\\|r_{o3}) = 4.8\\times 41.7 \\approx 200$ V/V。\n(c) $R_{id} = 2r_\\pi \\approx 41.7\\,\\text{k}\\Omega$。$R_{EE} = r_{o5} = \\dfrac{10}{0.24} \\approx 41.7\\,\\text{k}\\Omega$；共模時兩基極並接：$R_{icm} \\approx (\\beta + 1)R_{EE} \\approx 4.2\\,\\text{M}\\Omega$（每一端看入約 $(\\beta + 1)2R_{EE} \\approx 8.4\\,\\text{M}\\Omega$，未計 $r_\\mu$）。\n(d) 共模時每邊電流 $\\dfrac{v_{cm}}{2R_{EE}}$，輸出電阻 $R = r_{o1}\\|r_{o3}$；負載 $r_o$ 差 1% 使 $R$ 差約 0.5%：\n$A_{cm} \\approx \\dfrac{\\Delta R}{2R_{EE}} = \\dfrac{0.005\\times 41.7}{83.3} \\approx 0.0025$；\n$\\text{CMRR} = \\dfrac{200}{0.0025} \\approx 8\\times 10^4$，約 98 dB。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-nsysuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電子學（中山）",
+    "id": "108-grad-nsysuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "A MOSFET differential amplifier as shown in Fig. 3 is biased with a current I = 1 mA. The transistors $Q_1$ and $Q_2$ have W/L = 100, $\\mu_nC_{ox} = 0.25\\ \\text{mA/V}^2$, $V_A = 20$ V, $C_{gs} = 60$ fF, $C_{gd} = 15$ fF, and $C_{db} = 15$ fF. The drain resistors $R_D$ are 5 kΩ each. $R_{SS} = 25\\,\\text{k}\\Omega$. Also, there is a 100-fF capacitive load between each drain and ground. (a) Find the overdrive voltage $V_{OV}$ and $g_m$ of $Q_1$. (b) Find the differential gain $A_d$ and common mode gain $A_{icm}$ if the drain resistors have 1% mismatch. (c) If the input signal source has a small resistance $R_{sig}$ and thus the frequency response is determined primarily by the output pole, estimate the 3-dB frequency $f_H$. (d) If, in a different situation, the amplifier is fed symmetrically with a signal source of 20 kΩ resistance (i.e., 10 kΩ in series with each gate terminal), use the open-circuit time-constants method to estimate $f_H$. (5%*6)",
+    "blanks": [
+      "(a) $V_{OV} = 0.2$ V，$g_m = 5$ mA/V；(b) $A_d \\approx 22.2$，$|A_{cm}| \\approx 1\\times 10^{-3}$；(c) $f_H \\approx 275$ MHz；(d) $f_H \\approx 34$ MHz"
+    ],
+    "explanation": "【MOS 差動對】每管 0.5 mA，$k_n = 0.25\\times 100 = 25\\ \\text{mA/V}^2$。\n(a) $V_{OV} = \\sqrt{\\dfrac{2(0.5)}{25}} = 0.2$ V，$g_m = \\dfrac{2(0.5)}{0.2} = 5$ mA/V，$r_o = \\dfrac{20}{0.5} = 40\\,\\text{k}\\Omega$。\n(b) $A_d = g_m(R_D\\|r_o) = 5\\times 4.44 \\approx 22.2$（差動輸出）。\n$R_D$ 失配 1%：$A_{cm} \\approx \\dfrac{\\Delta R_D}{2R_{SS}} = \\dfrac{0.05}{50} = 1\\times 10^{-3}$（CMRR 約 $2.2\\times 10^4$，87 dB）。\n(c) 輸出節點電容 $C_{gd} + C_{db} + C_L = 15 + 15 + 100 = 130$ fF，電阻 $R_D\\|r_o = 4.44\\,\\text{k}\\Omega$：\n$f_H = \\dfrac{1}{2\\pi(4.44\\,\\text{k})(130\\,\\text{f})} \\approx 275$ MHz。\n(d) 半電路為 $R_{sig} = 10\\,\\text{k}\\Omega$ 的 CS 放大器（源極交流接地），$R_L' = 4.44\\,\\text{k}\\Omega$，$g_mR_L' = 22.2$：\n- $\\tau_{gs} = 60\\,\\text{f}\\times 10\\,\\text{k} = 0.6$ ns；\n- $\\tau_{gd} = 15\\,\\text{f}\\times[10\\,\\text{k}(23.2) + 4.44\\,\\text{k}] \\approx 3.55$ ns；\n- $\\tau_{out} = (15 + 100)\\,\\text{f}\\times 4.44\\,\\text{k} \\approx 0.51$ ns。\n$f_H \\approx \\dfrac{1}{2\\pi(4.66\\,\\text{ns})} \\approx 34$ MHz。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-nsysuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電子學（中山）",
+    "id": "108-grad-nsysuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Consider a bipolar active-loaded CE amplifier having the load current source implemented with a pnp transistor, Let the circuit be operating at a 1-mA bias current. The transistors are specified as follows: β(npn) = 200, early voltage $V_{An} = 150$ V, $|V_{Ap}| = 100$ V, $C_\\pi = 15$ pF, $C_\\mu = 0.4$ pF, $C_L = 5$ pF, and base resistance $r_x = 200\\,\\Omega$. The amplifier is fed with a signal source having a resistance of 30 kΩ. Determine (a) midband gain $A_M$, (b) input capacitor $C_{in}$ and high-frequency response $f_H$ using the Miller effect, (c) $f_H$ using open-circuit time constants, (d) the frequency of the transmission zero $f_Z$, and (e) the gain-bandwidth product. Thermal voltage is 25 mV. (5%*6)",
+    "blanks": [
+      "(a) $A_M \\approx -341$ V/V；(b) $C_{in} \\approx 975$ pF，$f_H \\approx 38$ kHz；(c) $f_H \\approx 35$ kHz；(d) $f_Z \\approx 15.9$ GHz；(e) GBW $\\approx 12$ MHz"
+    ],
+    "explanation": "【主動負載 CE 放大器的頻率響應】\n$g_m = 40$ mA/V，$r_\\pi = \\dfrac{200}{40} = 5\\,\\text{k}\\Omega$；$r_{on} = 150\\,\\text{k}\\Omega$，$r_{op} = 100\\,\\text{k}\\Omega$，$R_L' = 60\\,\\text{k}\\Omega$。\n$R'_{sig} = (R_{sig} + r_x)\\|r_\\pi = 30.2\\|5 \\approx 4.29\\,\\text{k}\\Omega$。\n(a) $A_M = -\\dfrac{r_\\pi}{r_\\pi + r_x + R_{sig}}g_mR_L' = -\\dfrac{5}{35.2}\\times 2400 \\approx -341$ V/V。\n(b) $C_{in} = C_\\pi + C_\\mu(1 + g_mR_L') = 15 + 0.4(2401) \\approx 975$ pF；$f_H = \\dfrac{1}{2\\pi(4.29\\,\\text{k})(975\\,\\text{p})} \\approx 38$ kHz。\n(c) $\\tau_\\pi = 15\\,\\text{p}\\times 4.29\\,\\text{k} \\approx 64$ ns；$\\tau_\\mu = 0.4\\,\\text{p}[4.29\\,\\text{k}(2401) + 60\\,\\text{k}] \\approx 4.14\\,\\mu$s；$\\tau_L = 5\\,\\text{p}\\times 60\\,\\text{k} = 0.3\\,\\mu$s。\n$\\sum\\tau \\approx 4.51\\,\\mu$s，$f_H \\approx 35$ kHz（米勒法忽略了 $C_L$ 與 $C_\\mu$ 在輸出端的效應，略為高估）。\n(d) $f_Z = \\dfrac{g_m}{2\\pi C_\\mu} = \\dfrac{0.04}{2\\pi(0.4\\,\\text{p})} \\approx 15.9$ GHz（右半平面）。\n(e) $\\text{GBW} = |A_M|f_H \\approx 341\\times 35\\,\\text{k} \\approx 12$ MHz。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中山）",
+    "id": "109-grad-nsysuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A second-order filter has its poles at $s = -(1/2) \\pm j(\\sqrt3/2)$. The transmission is zero at ω = 2 rad/s and is unity at dc (ω = 0). Find the transfer function. (15%*1)",
+    "blanks": [
+      "$T(s) = \\dfrac{0.25(s^2 + 4)}{s^2 + s + 1}$"
+    ],
+    "explanation": "【由極零點寫轉移函數】\n極點 $-\\tfrac12 \\pm j\\tfrac{\\sqrt3}{2}$ ⇒ 分母 $(s + \\tfrac12)^2 + \\tfrac34 = s^2 + s + 1$（$\\omega_0 = 1$，$Q = 1$）。\n$\\omega = 2$ 處傳輸為零 ⇒ 零點 $\\pm j2$，分子 $k(s^2 + 4)$。\n直流增益 $T(0) = 4k = 1 \\Rightarrow k = \\tfrac14$：\n$$T(s) = \\frac{0.25(s^2 + 4)}{s^2 + s + 1}$$\n（低通凹口濾波器：高頻增益趨近 0.25）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中山）",
+    "id": "109-grad-nsysuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "For the common-emitter amplifier shown in Fig. 1, let $V_{CC} = 9$ V, $R_1 = 27\\,\\text{k}\\Omega$, $R_2 = 15\\,\\text{k}\\Omega$, $R_E = 1.2\\,\\text{k}\\Omega$, and $R_C = 2.2\\,\\text{k}\\Omega$. The transistor has $\\beta = 100$ and $V_A = 100$ V. (a) Calculate the dc bias current $I_E$. If the amplifier operates between a source for which $R_s = 10\\,\\text{k}\\Omega$ and a load of 2 kΩ, (b) replace the transistor with its hybrid-π model, and (c) find the values of $R_i$, (d) the voltage gain $v_o/v_s$, and (e) the current gain $i_o/i_i$. (5%*5)",
+    "blanks": [
+      "(a) $I_E \\approx 1.94$ mA；(b) $g_m \\approx 76.9$ mA/V，$r_\\pi \\approx 1.30\\,\\text{k}\\Omega$，$r_o \\approx 52\\,\\text{k}\\Omega$；(c) $R_i \\approx 1.15\\,\\text{k}\\Omega$；(d) $v_o/v_s \\approx -8.1$；(e) $i_o/i_i \\approx -45$"
+    ],
+    "explanation": "【分壓偏壓、射極旁路的 CE 放大器】（$V_{BE} = 0.7$ V，$V_T = 25$ mV）\n(a) $V_{Th} = 9\\cdot\\dfrac{15}{42} = 3.214$ V，$R_{Th} = 9.64\\,\\text{k}\\Omega$：$I_E = \\dfrac{3.214 - 0.7}{1.2 + 9.64/101} \\approx 1.94$ mA。\n(b) $I_C \\approx 1.92$ mA：$g_m \\approx 76.9$ mA/V，$r_\\pi = \\dfrac{\\beta}{g_m} \\approx 1.30\\,\\text{k}\\Omega$，$r_o = \\dfrac{V_A}{I_C} \\approx 52\\,\\text{k}\\Omega$。混合 π 模型：B–E 間 $r_\\pi$，C–E 間 $g_mv_\\pi$ 並 $r_o$；射極被旁路接地。\n(c) $R_i = R_1\\|R_2\\|r_\\pi = 9.64\\|1.30 \\approx 1.15\\,\\text{k}\\Omega$。\n(d) $R_L' = r_o\\|R_C\\|R_L \\approx 1.027\\,\\text{k}\\Omega$：$\\dfrac{v_o}{v_s} = -\\dfrac{1.146}{11.146}\\times 76.9\\times 1.027 \\approx -8.1$。\n(e) $i_i = \\dfrac{v_s}{R_s + R_i}$，$i_o = \\dfrac{v_o}{R_L}$：$\\dfrac{i_o}{i_i} = \\dfrac{v_o}{v_s}\\cdot\\dfrac{R_s + R_i}{R_L} \\approx -8.12\\times\\dfrac{11.15}{2} \\approx -45$\n（也可寫成 $-\\dfrac{R_{Th}}{R_{Th} + r_\\pi}\\beta\\dfrac{r_o\\|R_C}{(r_o\\|R_C) + R_L}$）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-nsysuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中山）",
+    "id": "109-grad-nsysuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "The current-steering circuit of Fig. 2 is fabricated in a CMOS technology for which $k_n' = 90\\,\\mu\\text{A/V}^2$, $k_p' = 30\\,\\mu\\text{A/V}^2$, $V_{tn} = 0.8$ V, and $V_{tp} = -0.9$ V. If all devices have L = 2 µm, design the circuit so that $I_{REF} = 20\\,\\mu$A, $I_2 = 100\\,\\mu$A, and $I_5 = 40\\,\\mu$A. Use the minimum width of 2 µm for as many of the devices as possible. (a) Give the required width for each transistor and the value of R required. (10%) (b) What is the highest voltage possible at the drain of $Q_2$? (c) What is the lowest voltage possible at the drain of $Q_5$? If $V_{An} = 8L$ and $|V_{Ap}| = 12L$, where L is in µm and $V_{An}$ and $V_{Ap}$ are in volts, (d) find the output resistance of the current source $Q_2$, and (e) the output resistance of the current sink $Q_5$. (5%*4)",
+    "blanks": [
+      "(a) $W_1 = 2$，$W_2 = 10$，$W_3 = 4$，$W_4 = W_5 = 2\\,\\mu$m，$R \\approx 147\\,\\text{k}\\Omega$；(b) 約 3.85 V；(c) 約 −4.06 V；(d) $r_{o2} = 240\\,\\text{k}\\Omega$；(e) $r_{o5} = 400\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【電流導引電路設計】$L = 2\\,\\mu$m，最小 $W = 2\\,\\mu$m ⇒ $W/L = 1$。\n(a) $Q_1$（PMOS 二極體接法，最小尺寸）：$20 = \\tfrac12(30)(1)V_{OV}^2 \\Rightarrow |V_{OV}| = 1.155$ V，$V_{SG} = 2.055$ V，\n$R = \\dfrac{5 - 2.055}{20\\,\\mu\\text{A}} \\approx 147\\,\\text{k}\\Omega$。\n$Q_2$：$I_2 = 5I_{REF}$ ⇒ $W_2 = 10\\,\\mu$m；$Q_3$：要送 40 µA ⇒ $W_3 = 4\\,\\mu$m。\n$Q_4$（二極體）與 $Q_5$ 都流 40 µA，取最小 $W_4 = W_5 = 2\\,\\mu$m（$I_5 = I_4$）。\n(b) $Q_2$ 飽和：$V_{D2} \\le 5 - |V_{OV}| = 5 - 1.155 \\approx 3.85$ V。\n(c) $Q_5$：$40 = \\tfrac12(90)(1)V_{OV}^2 \\Rightarrow V_{OV} \\approx 0.943$ V，$V_{D5} \\ge -5 + 0.943 \\approx -4.06$ V。\n(d) $|V_{Ap}| = 24$ V：$r_{o2} = \\dfrac{24}{100\\,\\mu} = 240\\,\\text{k}\\Omega$。\n(e) $V_{An} = 16$ V：$r_{o5} = \\dfrac{16}{40\\,\\mu} = 400\\,\\text{k}\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-nsysuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電子學（中山）",
+    "id": "109-grad-nsysuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "For the common-base circuit in Fig. 3, assuming the bias current to be about 1 mA, β = 100, $C_\\mu = 0.8$ pF, $r_e = 25\\,\\Omega$, and $f_T = 600$ MHz:\n(a) Estimate the midband gain $V_o/V_s$.\n(b) Use the short-circuit time-constants method to estimate the lower 3-dB frequency, $f_L$. (Hint: In determining the resistance seen by $C_1$, the effect of the 47-kΩ resistor must be taken into account.)\n(c) Find the high-frequency poles, and estimate the upper 3-dB frequency, $f_H$. (10%*3)",
+    "blanks": [
+      "(a) $V_o/V_s \\approx 5.2$；(b) $f_L \\approx 21$ Hz；(c) 輸入極點約 810 MHz，輸出極點約 300 MHz，$f_H \\approx 280$ MHz（開路時間常數法約 220 MHz）"
+    ],
+    "explanation": "【共基極放大器】基極經 47 kΩ 接集極（偏壓）、經 $C_1$ 交流接地；信號經 100 Ω 進射極。\n(a) 中頻：基極交流接地，集極負載 $R_L' = 2\\,\\text{k}\\|1\\,\\text{k}\\|47\\,\\text{k} \\approx 658\\,\\Omega$：\n$$\\frac{V_o}{V_s} = \\frac{\\alpha R_L'}{r_e + R_s} = \\frac{0.99\\times 658}{125} \\approx 5.2.$$\n(b) 短路時間常數：\n- $C_1$：基極看入 $(\\beta + 1)(r_e + 100) = 101\\times 125 \\approx 12.6\\,\\text{k}\\Omega$，另一路經 47 kΩ 到集極再經 $2\\,\\text{k}\\|1\\,\\text{k}$ 到地 $\\approx 47.7\\,\\text{k}\\Omega$（集極看入為電流源，不影響）：$R \\approx 12.6\\|47.7 \\approx 10.0\\,\\text{k}\\Omega$，$\\omega_1 \\approx \\dfrac{1}{10^{-6}\\times 10^4} = 100$ rad/s。\n- 10 µF：$R = 1\\,\\text{k} + (2\\,\\text{k}\\|47\\,\\text{k}) \\approx 2.92\\,\\text{k}\\Omega$，$\\omega_2 \\approx 34$ rad/s。\n$\\omega_L \\approx 134$ rad/s，$f_L \\approx 21$ Hz。\n(c) $C_\\pi + C_\\mu = \\dfrac{g_m}{2\\pi f_T} = \\dfrac{0.04}{2\\pi(6\\times 10^8)} \\approx 10.6$ pF ⇒ $C_\\pi \\approx 9.8$ pF。\n- 輸入極點（射極）：$C_\\pi$ 看到 $r_e\\|R_s = 20\\,\\Omega$，$f_{P1} \\approx \\dfrac{1}{2\\pi(20)(9.8\\,\\text{p})} \\approx 810$ MHz；\n- 輸出極點（集極）：$C_\\mu$ 看到 $R_L' \\approx 658\\,\\Omega$，$f_{P2} \\approx \\dfrac{1}{2\\pi(658)(0.8\\,\\text{p})} \\approx 302$ MHz。\n$f_H \\approx \\left(\\dfrac{1}{f_{P1}^2} + \\dfrac{1}{f_{P2}^2}\\right)^{-1/2} \\approx 283$ MHz（兩極點相差不到 4 倍，用開路時間常數 $\\tau = 196 + 526$ ps 估計則約 220 MHz）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-nsysuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
