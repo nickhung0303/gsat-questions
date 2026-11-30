@@ -336465,5 +336465,708 @@
       "$y = (c_1 + c_2x)e^{5x/2}$"
     ],
     "explanation": "【重根】$4r^2 - 20r + 25 = (2r - 5)^2 = 0$，$r = \\tfrac52$（重根），$y = (c_1 + c_2x)e^{5x/2}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "106-grad-nckumath-01",
+    "points": 20,
+    "question": "Let $f(x, y) = e^{xy}\\sin(x + y)$.\n(a) In what direction, starting at $(0, \\pi/2)$, is f changing the fastest? (10%)\n(b) In what direction, starting at $(0, \\pi/2)$, is f changing at 50% of its maximum rate? (10%)",
+    "blanks": [
+      "(a) $\\nabla f = (\\pi/2, 0)$，沿 $+x$ 方向 $\\hat i$（最大變化率 $\\pi/2$）；(b) 與 $\\hat i$ 夾 60° 的方向：$\\left(\\tfrac12, \\pm\\tfrac{\\sqrt3}{2}\\right)$"
+    ],
+    "explanation": "【梯度與方向導數】\n$f_x = e^{xy}[y\\sin(x + y) + \\cos(x + y)]$，$f_y = e^{xy}[x\\sin(x + y) + \\cos(x + y)]$。\n在 $(0, \\pi/2)$：$e^0 = 1$、$\\sin\\tfrac\\pi2 = 1$、$\\cos\\tfrac\\pi2 = 0$ ⇒ $\\nabla f = \\left(\\tfrac\\pi2, 0\\right)$。\n(a) 增加最快的方向為梯度方向 $\\hat i$，最大變化率 $|\\nabla f| = \\pi/2$（減少最快為 $-\\hat i$）。\n(b) $D_uf = |\\nabla f|\\cos\\theta = \\tfrac12|\\nabla f| \\Rightarrow \\theta = \\pm 60°$，單位向量 $u = \\left(\\tfrac12, \\pm\\tfrac{\\sqrt3}{2}\\right)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "106-grad-nckumath-02",
+    "points": 15,
+    "question": "In the solution to the problem\n$u_{xx} + u_{yy} = 0$ for $0 < x < \\pi/2$, $y > 0$\n$u_x(0, y) = 0$, $u_x(\\pi/2, y) = 0$\n$u(x, 0) = 1 - x$, $u(x, y)$ is bounded as $y \\to \\infty$\nfind the coefficient on $\\cos(6x)e^{-6y}$. (Skip $\\lambda < 0$ case) (15%)",
+    "blanks": [
+      "$\\dfrac{2}{9\\pi}$"
+    ],
+    "explanation": "【半無限帶狀的 Laplace 方程】\n$x$ 方向 Neumann：$X = \\cos\\mu x$，$X'(\\pi/2) = 0 \\Rightarrow \\mu = 2n$；$y$ 方向有界 ⇒ $e^{-2ny}$。\n$$u = a_0 + \\sum_{n\\ge1}a_n\\cos(2nx)e^{-2ny},\\qquad a_n = \\frac{2}{\\pi/2}\\int_0^{\\pi/2}(1 - x)\\cos 2nx\\,dx.$$\n$\\int_0^{\\pi/2}\\cos 2nx\\,dx = 0$，$\\int_0^{\\pi/2}x\\cos 2nx\\,dx = \\dfrac{\\cos n\\pi - 1}{4n^2}$，所以 $a_n = -\\dfrac4\\pi\\cdot\\dfrac{(-1)^n - 1}{4n^2} = \\dfrac{1 - (-1)^n}{\\pi n^2}$。\n$\\cos 6x\\,e^{-6y}$ 對應 $n = 3$：$a_3 = \\dfrac{2}{9\\pi}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "106-grad-nckumath-03",
+    "points": 15,
+    "question": "Evaluate\n$$\\oint_\\gamma\\frac{dz}{e^z - 1}$$\nWhere $\\gamma$ is the circle $|z| = 9$. (15%)",
+    "blanks": [
+      "$6\\pi i$"
+    ],
+    "explanation": "【留數定理】\n奇點 $e^z = 1 \\Rightarrow z = 2k\\pi i$。$|2k\\pi| < 9$ ⇒ $k = 0, \\pm 1$（$2\\pi \\approx 6.28 < 9 < 4\\pi$），共 3 個單極點。\n每個留數 $\\dfrac{1}{(e^z)'}\\Big|_{z = 2k\\pi i} = \\dfrac{1}{e^{2k\\pi i}} = 1$。\n$$\\oint_\\gamma\\frac{dz}{e^z - 1} = 2\\pi i\\times 3 = 6\\pi i.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "106-grad-nckumath-04",
+    "points": 15,
+    "question": "Find the general solution of the following equation: (15%)\n$$y' = \\frac{y - x}{y + x}$$",
+    "blanks": [
+      "$\\dfrac12\\ln(x^2 + y^2) + \\tan^{-1}\\dfrac yx = C$"
+    ],
+    "explanation": "【齊次方程，令 $y = vx$】\n$v + xv' = \\dfrac{v - 1}{v + 1} \\Rightarrow xv' = \\dfrac{v - 1 - v^2 - v}{v + 1} = -\\dfrac{1 + v^2}{v + 1}$。\n$$\\frac{v + 1}{1 + v^2}dv = -\\frac{dx}{x} \\Rightarrow \\frac12\\ln(1 + v^2) + \\tan^{-1}v = -\\ln|x| + C.$$\n代回 $v = y/x$：$\\dfrac12\\ln(x^2 + y^2) + \\tan^{-1}\\dfrac yx = C$（極座標下為對數螺線 $r = Ce^{-\\theta}$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "106-grad-nckumath-05",
+    "points": 15,
+    "question": "Solve the following initial value problem: (15%)\n$y'' + 3.7y' = 0$, $y(-2) = 4$, $y'(-2) = 0$",
+    "blanks": [
+      "$y = 4$"
+    ],
+    "explanation": "【特徵方程】$r^2 + 3.7r = 0 \\Rightarrow r = 0, -3.7$，$y = c_1 + c_2e^{-3.7x}$。\n$y'(-2) = -3.7c_2e^{7.4} = 0 \\Rightarrow c_2 = 0$；$y(-2) = c_1 = 4$。所以 $y \\equiv 4$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "106-grad-nckumath-06",
+    "points": 20,
+    "question": "Find the radius of convergence of the following series: (20%)\n$$\\sum_{m=0}^\\infty\\frac{(-1)^m}{5^m}(x - 5)^m$$",
+    "blanks": [
+      "$R = 5$"
+    ],
+    "explanation": "【比值（或根值）檢定】\n$\\left|\\dfrac{a_{m+1}}{a_m}\\right| = \\dfrac15$，所以 $R = 5$，收斂區間 $0 < x < 10$（端點時一般項絕對值為 1 不趨於 0，發散）。\n在區間內級數和為 $\\dfrac{1}{1 + (x - 5)/5} = \\dfrac5x$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "107-grad-nckumath-01",
+    "points": 20,
+    "question": "10% (a) Find the eigenvalues of\n$$C = \\begin{bmatrix} 0 & 0 & 0 & 1 \\\\ 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 \\\\ 0 & 0 & 1 & 0 \\end{bmatrix}\\quad\\text{and}\\quad C^2 = \\begin{bmatrix} 0 & 0 & 1 & 0 \\\\ 0 & 0 & 0 & 1 \\\\ 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 \\end{bmatrix}$$\n10% (b) Find the determinants of C + I and C + 2I, where I is the 4×4 identity matrix.",
+    "blanks": [
+      "(a) $C$：$1, i, -1, -i$；$C^2$：$1, 1, -1, -1$；(b) $\\det(C + I) = 0$，$\\det(C + 2I) = 15$"
+    ],
+    "explanation": "【循環置換矩陣】\n(a) $C$ 把座標循環移位，$C^4 = I$；特徵多項式 $\\det(\\lambda I - C) = \\lambda^4 - 1$，特徵值為四次單位根 $1, i, -1, -i$。\n$C^2$ 的特徵值為其平方：$1, -1, 1, -1$（即 1、1、−1、−1；也可由 $\\det(\\lambda I - C^2) = (\\lambda^2 - 1)^2$ 得到）。\n(b) $\\det(C + tI) = \\prod(\\lambda_k + t) = (t + 1)(t + i)(t - 1)(t - i) = t^4 - 1$。\n$\\det(C + I) = 0$（$\\lambda = -1$ 是特徵值）；$\\det(C + 2I) = 16 - 1 = 15$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "107-grad-nckumath-02",
+    "points": 20,
+    "question": "10% (a) Find the Fourier sine series expansion in $[0, \\pi]$ of the function h(x) defined in $[0, \\pi]$ by $h(x) = -1$ in $[0, \\pi/2]$ and $h(x) = 1$ in $[\\pi/2, \\pi]$. Sketch the function represented by the sine series in the symmetric interval $[-\\pi, \\pi]$.\n10% (b) Find the Fourier cosine series expansion in $[0, \\pi]$ of the function h(x) defined in part (a). Sketch the function represented by the cosine series in the symmetric interval $[-\\pi, \\pi]$.",
+    "blanks": [
+      "(a) $h \\sim -\\dfrac8\\pi\\left(\\dfrac{\\sin 2x}{2} + \\dfrac{\\sin 6x}{6} + \\dfrac{\\sin 10x}{10} + \\cdots\\right)$（奇延拓）；(b) $h \\sim -\\dfrac4\\pi\\left(\\cos x - \\dfrac{\\cos 3x}{3} + \\dfrac{\\cos 5x}{5} - \\cdots\\right)$（偶延拓）"
+    ],
+    "explanation": "【半幅展開】\n(a) $b_n = \\dfrac2\\pi\\left[-\\int_0^{\\pi/2}\\sin nx\\,dx + \\int_{\\pi/2}^\\pi\\sin nx\\,dx\\right] = \\dfrac{2}{n\\pi}\\left[2\\cos\\frac{n\\pi}{2} - 1 - (-1)^n\\right]$。\n$n$ 奇數或 $n \\equiv 0 \\pmod 4$ 時為 0；$n \\equiv 2 \\pmod 4$ 時 $b_n = -\\dfrac{8}{n\\pi}$：\n$$h(x) \\sim -\\frac8\\pi\\sum_{n = 2, 6, 10, \\ldots}\\frac{\\sin nx}{n}.$$\n圖形（奇延拓）：$(-\\pi, -\\tfrac\\pi2)$ 為 $-1$，$(-\\tfrac\\pi2, 0)$ 為 $+1$，$(0, \\tfrac\\pi2)$ 為 $-1$，$(\\tfrac\\pi2, \\pi)$ 為 $+1$；在 $0, \\pm\\tfrac\\pi2, \\pm\\pi$ 的跳躍點級數值為 0。\n(b) $a_0 = \\dfrac2\\pi\\int_0^\\pi h\\,dx = 0$；$a_n = \\dfrac2\\pi\\left[-\\int_0^{\\pi/2}\\cos nx\\,dx + \\int_{\\pi/2}^\\pi\\cos nx\\,dx\\right] = -\\dfrac{4\\sin(n\\pi/2)}{n\\pi}$：\n$$h(x) \\sim -\\frac4\\pi\\left(\\cos x - \\frac{\\cos 3x}{3} + \\frac{\\cos 5x}{5} - \\cdots\\right).$$\n圖形（偶延拓）：$|x| < \\tfrac\\pi2$ 為 $-1$，$\\tfrac\\pi2 < |x| \\le \\pi$ 為 $+1$；在 $x = \\pm\\tfrac\\pi2$ 級數值為 0。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "107-grad-nckumath-03",
+    "points": 10,
+    "question": "10% Determine the constant A so that the following function is analytic everywhere.\n$$f(z) = \\begin{cases} A\\dfrac{\\cosh z - 1}{z^2} & \\text{if } z \\ne 0 \\\\ 1 & \\text{if } z = 0 \\end{cases}$$",
+    "blanks": [
+      "$A = 2$"
+    ],
+    "explanation": "【可去奇點】\n$\\cosh z - 1 = \\dfrac{z^2}{2!} + \\dfrac{z^4}{4!} + \\cdots$，所以 $\\dfrac{\\cosh z - 1}{z^2} = \\dfrac12 + \\dfrac{z^2}{24} + \\cdots$ 為整函數，在 0 的值為 $\\tfrac12$。\n要在 $z = 0$ 連續（進而解析）需 $A\\cdot\\tfrac12 = 1$，$A = 2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "107-grad-nckumath-04",
+    "points": 10,
+    "question": "10% 解下列微分方程式:\n$$(2xy + 3y)dx + (4y^3 + x^2 + 3x + 4)dy = 0,\\quad y(0) = 1$$",
+    "blanks": [
+      "$x^2y + 3xy + y^4 + 4y = 5$"
+    ],
+    "explanation": "【正合方程】\n$M = 2xy + 3y$，$N = 4y^3 + x^2 + 3x + 4$：$M_y = 2x + 3 = N_x$，正合。\n$\\varphi = \\int M\\,dx = x^2y + 3xy + g(y)$，$\\varphi_y = x^2 + 3x + g' = N \\Rightarrow g' = 4y^3 + 4$，$g = y^4 + 4y$。\n通解 $x^2y + 3xy + y^4 + 4y = C$，$y(0) = 1 \\Rightarrow C = 5$：\n$$x^2y + 3xy + y^4 + 4y = 5.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "107-grad-nckumath-05",
+    "points": 16,
+    "question": "16% 解方程式:\n$$y'' + 9y = x^2\\sin 3x$$",
+    "blanks": [
+      "$y = c_1\\cos 3x + c_2\\sin 3x + \\dfrac{x^2}{36}\\sin 3x + \\left(\\dfrac{x}{108} - \\dfrac{x^3}{18}\\right)\\cos 3x$"
+    ],
+    "explanation": "【共振：複數化＋指數移位】\n齊次 $y_h = c_1\\cos 3x + c_2\\sin 3x$。解 $Y'' + 9Y = x^2e^{3ix}$ 再取虛部。\n令 $Y = e^{3ix}w$：$w'' + 6iw' = x^2$。設 $w = ax^3 + bx^2 + cx$：\n$x^2$：$18ia = 1 \\Rightarrow a = -\\dfrac{i}{18}$；$x$：$12ib + 6a = 0 \\Rightarrow b = \\dfrac1{36}$；常數：$6ic + 2b = 0 \\Rightarrow c = \\dfrac{i}{108}$。\n$Y = (\\cos 3x + i\\sin 3x)\\left[\\dfrac{x^2}{36} + i\\left(\\dfrac{x}{108} - \\dfrac{x^3}{18}\\right)\\right]$，取虛部：\n$$y_p = \\frac{x^2}{36}\\sin 3x + \\left(\\frac{x}{108} - \\frac{x^3}{18}\\right)\\cos 3x.$$\n$y = y_h + y_p$（已代回原式數值驗證）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "107-grad-nckumath-06",
+    "points": 24,
+    "question": "24% 矩陣 $A = \\begin{bmatrix} 5 & -4 & 2 \\\\ 3 & -2 & 2 \\\\ 2 & -2 & 3 \\end{bmatrix}$ 求矩陣 A 的特徵值 (5%)、特徵向量 (9%) 及 $e^{At}$ (10%)",
+    "blanks": [
+      "特徵值 1、2、3；特徵向量 $(1,1,0)^T$、$(0,1,2)^T$、$(1,1,1)^T$；$e^{At} = e^t\\begin{bmatrix} -1 & 2 & -1 \\\\ -1 & 2 & -1 \\\\ 0 & 0 & 0 \\end{bmatrix} + e^{2t}\\begin{bmatrix} 0 & 0 & 0 \\\\ -1 & 1 & 0 \\\\ -2 & 2 & 0 \\end{bmatrix} + e^{3t}\\begin{bmatrix} 2 & -2 & 1 \\\\ 2 & -2 & 1 \\\\ 2 & -2 & 1 \\end{bmatrix}$"
+    ],
+    "explanation": "【對角化求矩陣指數】\n特徵多項式 $\\lambda^3 - 6\\lambda^2 + 11\\lambda - 6 = (\\lambda - 1)(\\lambda - 2)(\\lambda - 3)$（跡 6、行列式 6）。\n- $\\lambda = 1$：$A - I$ 得 $z = 0$、$x = y$ ⇒ $v_1 = (1, 1, 0)^T$\n- $\\lambda = 2$：得 $x = 0$、$z = 2y$ ⇒ $v_2 = (0, 1, 2)^T$\n- $\\lambda = 3$：得 $x = y = z$ ⇒ $v_3 = (1, 1, 1)^T$\n$P = [v_1\\ v_2\\ v_3]$，$\\det P = 1$，$P^{-1} = \\begin{bmatrix} -1 & 2 & -1 \\\\ -1 & 1 & 0 \\\\ 2 & -2 & 1 \\end{bmatrix}$。\n$e^{At} = P\\,\\text{diag}(e^t, e^{2t}, e^{3t})P^{-1} = \\sum_k e^{\\lambda_kt}v_kw_k^T$（$w_k^T$ 為 $P^{-1}$ 第 k 列）：\n$$e^{At} = e^t\\begin{bmatrix} -1 & 2 & -1 \\\\ -1 & 2 & -1 \\\\ 0 & 0 & 0 \\end{bmatrix} + e^{2t}\\begin{bmatrix} 0 & 0 & 0 \\\\ -1 & 1 & 0 \\\\ -2 & 2 & 0 \\end{bmatrix} + e^{3t}\\begin{bmatrix} 2 & -2 & 1 \\\\ 2 & -2 & 1 \\\\ 2 & -2 & 1 \\end{bmatrix}.$$\n驗證：$t = 0$ 時三個矩陣相加為 $I$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "108-grad-nckumath-01",
+    "points": 20,
+    "question": "20% Let matrix\n$$A = \\begin{bmatrix} 0 & -1 \\\\ 4 & 0 \\end{bmatrix}$$\nFind its eigenvalues and eigenvectors and write the vector $u(0) = \\begin{bmatrix} 2 \\\\ 0 \\end{bmatrix}$ as a combination of those eigenvectors.\n(a) Solve the equation du/dt = Au starting with the same vector u(0) at time t = 0.",
+    "blanks": [
+      "$\\lambda = \\pm 2i$，$v_{1,2} = (1, \\mp 2i)^T$，$u(0) = v_1 + v_2$；(a) $u(t) = \\begin{bmatrix} 2\\cos 2t \\\\ 4\\sin 2t \\end{bmatrix}$"
+    ],
+    "explanation": "【複數特徵值】\n$\\det(A - \\lambda I) = \\lambda^2 + 4 = 0 \\Rightarrow \\lambda = \\pm 2i$。\n$\\lambda = 2i$：$-y = 2ix \\Rightarrow v_1 = (1, -2i)^T$；$\\lambda = -2i$：$v_2 = (1, 2i)^T$。\n$u(0) = (2, 0)^T = v_1 + v_2$。\n(a) $u(t) = e^{2it}v_1 + e^{-2it}v_2 = \\begin{bmatrix} e^{2it} + e^{-2it} \\\\ -2i(e^{2it} - e^{-2it}) \\end{bmatrix} = \\begin{bmatrix} 2\\cos 2t \\\\ 4\\sin 2t \\end{bmatrix}$。\n驗證：$u_1' = -4\\sin 2t = -u_2$，$u_2' = 8\\cos 2t = 4u_1$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "108-grad-nckumath-02",
+    "points": 10,
+    "question": "10% Let $f(z) = \\dfrac{1}{(2 - z)(z + 3)}$\nWrite the Laurent series expansion of f(z) for $5 < |z - 2| < \\infty$ as a power series of $(z - 2)$",
+    "blanks": [
+      "$f(z) = -\\sum_{n=0}^\\infty\\dfrac{(-5)^n}{(z - 2)^{n+2}} = -\\dfrac{1}{(z-2)^2} + \\dfrac{5}{(z-2)^3} - \\dfrac{25}{(z-2)^4} + \\cdots$"
+    ],
+    "explanation": "【以 $w = z - 2$ 展開】\n$2 - z = -w$，$z + 3 = w + 5$，$f = -\\dfrac{1}{w(w + 5)}$。\n$|w| > 5$ 時 $\\left|\\dfrac5w\\right| < 1$：$\\dfrac{1}{w + 5} = \\dfrac1w\\sum_{n=0}^\\infty\\left(-\\dfrac5w\\right)^n$，\n$$f(z) = -\\sum_{n=0}^\\infty\\frac{(-5)^n}{(z - 2)^{n+2}} = -\\frac{1}{(z - 2)^2} + \\frac{5}{(z - 2)^3} - \\frac{25}{(z - 2)^4} + \\cdots$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "108-grad-nckumath-03",
+    "points": 20,
+    "question": "20% (a) Let a and b in equation (1) are given constants. what will the equation be transformed to if $z = \\ln x$ is substituted in it.\n$$x^2y'' + axy' + by = 0\\quad(x > 0)\\qquad(1)$$\n(b) Use the result of part (a) to find the general solution of\n$$x^2y'' - 3xy' + 3y = 0$$",
+    "blanks": [
+      "(a) $\\dfrac{d^2y}{dz^2} + (a - 1)\\dfrac{dy}{dz} + by = 0$；(b) $y = c_1x + c_2x^3$"
+    ],
+    "explanation": "【Euler 方程化為常係數】\n$z = \\ln x$：$xy' = \\dfrac{dy}{dz}$，$x^2y'' = \\dfrac{d^2y}{dz^2} - \\dfrac{dy}{dz}$。\n(a) 代入：$\\ddot y - \\dot y + a\\dot y + by = 0$，即 $\\ddot y + (a - 1)\\dot y + by = 0$（常係數）。\n(b) $a = -3$、$b = 3$：$\\ddot y - 4\\dot y + 3y = 0$，$r = 1, 3$，$y = c_1e^z + c_2e^{3z} = c_1x + c_2x^3$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "108-grad-nckumath-04",
+    "points": 15,
+    "question": "15% Solve the following differential equation:\n$$(x - 4x^2y^3)dy + (4x^4 - y)dx = 0$$",
+    "blanks": [
+      "$\\dfrac yx + \\dfrac43x^3 - y^4 = C$"
+    ],
+    "explanation": "【重組成全微分（積分因子 $1/x^2$）】\n$M_y = -1 \\ne N_x = 1 - 8xy^3$，不正合。重組：\n$$(x\\,dy - y\\,dx) + 4x^4dx - 4x^2y^3dy = 0.$$\n同除 $x^2$：$\\dfrac{x\\,dy - y\\,dx}{x^2} + 4x^2dx - 4y^3dy = 0$，即 $d\\!\\left(\\dfrac yx\\right) + d\\!\\left(\\dfrac43x^3\\right) - d(y^4) = 0$。\n$$\\frac yx + \\frac43x^3 - y^4 = C.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "108-grad-nckumath-05",
+    "points": 15,
+    "question": "15% Solve the following differential equation, using Laplace transformation method. y(t) is a function of t and u(t) is the unit step function.\n$$y'' + 2y = u\\!\\left(t - \\frac{\\pi}{\\sqrt2}\\right) - u(t - \\sqrt2\\pi),\\quad y(0) = 1,\\ y'(0) = 0$$",
+    "blanks": [
+      "$y = \\cos\\sqrt2t + \\tfrac12(1 + \\cos\\sqrt2t)u\\!\\left(t - \\tfrac{\\pi}{\\sqrt2}\\right) - \\tfrac12(1 - \\cos\\sqrt2t)u(t - \\sqrt2\\pi)$；即 $t < \\frac{\\pi}{\\sqrt2}$：$\\cos\\sqrt2t$；$\\frac{\\pi}{\\sqrt2} < t < \\sqrt2\\pi$：$\\frac12 + \\frac32\\cos\\sqrt2t$；$t > \\sqrt2\\pi$：$2\\cos\\sqrt2t$"
+    ],
+    "explanation": "【Laplace 轉換＋第二平移定理】\n$(s^2 + 2)Y - s = \\dfrac{e^{-as} - e^{-bs}}{s}$（$a = \\frac{\\pi}{\\sqrt2}$、$b = \\sqrt2\\pi$）：\n$$Y = \\frac{s}{s^2 + 2} + \\left(e^{-as} - e^{-bs}\\right)\\frac{1}{s(s^2 + 2)},\\qquad \\frac{1}{s(s^2 + 2)} = \\frac12\\left(\\frac1s - \\frac{s}{s^2 + 2}\\right) \\to \\frac12(1 - \\cos\\sqrt2t).$$\n$$y = \\cos\\sqrt2t + \\tfrac12[1 - \\cos\\sqrt2(t - a)]u(t - a) - \\tfrac12[1 - \\cos\\sqrt2(t - b)]u(t - b).$$\n$\\sqrt2a = \\pi$、$\\sqrt2b = 2\\pi$：$\\cos\\sqrt2(t - a) = -\\cos\\sqrt2t$，$\\cos\\sqrt2(t - b) = \\cos\\sqrt2t$，化簡得\n- $0 \\le t < \\frac{\\pi}{\\sqrt2}$：$y = \\cos\\sqrt2t$\n- $\\frac{\\pi}{\\sqrt2} \\le t < \\sqrt2\\pi$：$y = \\frac12 + \\frac32\\cos\\sqrt2t$\n- $t \\ge \\sqrt2\\pi$：$y = 2\\cos\\sqrt2t$"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "108-grad-nckumath-06",
+    "points": 20,
+    "question": "20% Find the general solution of the following equation:\n$$y' = \\frac{y - x}{y + x}$$",
+    "blanks": [
+      "$\\dfrac12\\ln(x^2 + y^2) + \\tan^{-1}\\dfrac yx = C$"
+    ],
+    "explanation": "【齊次方程，令 $y = vx$】\n$v + xv' = \\dfrac{v - 1}{v + 1} \\Rightarrow xv' = -\\dfrac{1 + v^2}{v + 1}$，\n$$\\frac{v + 1}{1 + v^2}dv = -\\frac{dx}{x} \\Rightarrow \\frac12\\ln(1 + v^2) + \\tan^{-1}v = -\\ln|x| + C.$$\n代回 $v = y/x$：$\\dfrac12\\ln(x^2 + y^2) + \\tan^{-1}\\dfrac yx = C$（極座標：$r = Ce^{-\\theta}$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "109-grad-nckumath-01",
+    "points": 15,
+    "question": "Solve $4y'' + 4(e^x - 1)y' + e^{2x}y = 0$ (15%)",
+    "blanks": [
+      "$y = (c_1 + c_2e^x)e^{-e^x/2}$"
+    ],
+    "explanation": "【變數變換 $t = e^x$ 化成常係數】\n$\\dfrac{dy}{dx} = t\\dfrac{dy}{dt}$，$\\dfrac{d^2y}{dx^2} = t^2\\dfrac{d^2y}{dt^2} + t\\dfrac{dy}{dt}$。代入：\n$$4(t^2y_{tt} + ty_t) + 4(t - 1)ty_t + t^2y = 4t^2y_{tt} + 4t^2y_t + t^2y = 0 \\Rightarrow 4y_{tt} + 4y_t + y = 0.$$\n$(2r + 1)^2 = 0$，$r = -\\tfrac12$（重根）：$y = (c_1 + c_2t)e^{-t/2} = (c_1 + c_2e^x)e^{-e^x/2}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "109-grad-nckumath-02",
+    "points": 15,
+    "question": "Prove the integral as following\n$$\\int_{-\\infty}^\\infty e^{-ax^2}dx = \\sqrt{\\frac\\pi a},\\quad a > 0 \\qquad (15\\%)$$",
+    "blanks": [
+      "令 $I = \\int e^{-ax^2}dx$，$I^2 = \\iint e^{-a(x^2 + y^2)}dx\\,dy$，改極座標 $= \\int_0^{2\\pi}\\int_0^\\infty e^{-ar^2}r\\,dr\\,d\\theta = \\dfrac\\pi a$，$I > 0$ ⇒ $I = \\sqrt{\\pi/a}$"
+    ],
+    "explanation": "【平方後改極座標】\n令 $I = \\displaystyle\\int_{-\\infty}^\\infty e^{-ax^2}dx > 0$（被積函數為正且絕對可積）。\n$$I^2 = \\int_{-\\infty}^\\infty e^{-ax^2}dx\\int_{-\\infty}^\\infty e^{-ay^2}dy = \\iint_{\\mathbb R^2}e^{-a(x^2 + y^2)}dx\\,dy.$$\n改極座標（$dx\\,dy = r\\,dr\\,d\\theta$）：\n$$I^2 = \\int_0^{2\\pi}\\int_0^\\infty e^{-ar^2}r\\,dr\\,d\\theta = 2\\pi\\left[-\\frac{e^{-ar^2}}{2a}\\right]_0^\\infty = \\frac\\pi a.$$\n$I > 0$，所以 $I = \\sqrt{\\dfrac\\pi a}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "109-grad-nckumath-03",
+    "points": 20,
+    "question": "(a) Find the eigenvalues ($\\lambda_1 \\ge \\lambda_2 \\ge \\lambda_3$) of the matrix $A = \\begin{bmatrix} 0 & -1 & 0 \\\\ -1 & 1 & 1 \\\\ 0 & 1 & 0 \\end{bmatrix}$ (10%)\n(b) Obtain an orthogonal matrix P which gives $P^TAP = \\text{diag}(\\lambda_1, \\lambda_2, \\lambda_3)$ (10%)",
+    "blanks": [
+      "(a) $\\lambda_1 = 2$，$\\lambda_2 = 0$，$\\lambda_3 = -1$；(b) $P = \\begin{bmatrix} \\frac1{\\sqrt6} & \\frac1{\\sqrt2} & \\frac1{\\sqrt3} \\\\ -\\frac2{\\sqrt6} & 0 & \\frac1{\\sqrt3} \\\\ -\\frac1{\\sqrt6} & \\frac1{\\sqrt2} & -\\frac1{\\sqrt3} \\end{bmatrix}$"
+    ],
+    "explanation": "【實對稱矩陣的正交對角化】\n(a) $\\det(A - \\lambda I) = -\\lambda(\\lambda^2 - \\lambda - 1) + \\lambda = -\\lambda(\\lambda^2 - \\lambda - 2) = -\\lambda(\\lambda - 2)(\\lambda + 1)$，\n$\\lambda_1 = 2$、$\\lambda_2 = 0$、$\\lambda_3 = -1$。\n(b) 特徵向量：\n- $\\lambda = 2$：$y = -2x$、$y = 2z$ ⇒ $(1, -2, -1)$，單位化除以 $\\sqrt6$；\n- $\\lambda = 0$：$y = 0$、$z = x$ ⇒ $(1, 0, 1)/\\sqrt2$；\n- $\\lambda = -1$：$x = y$、$z = -y$ ⇒ $(1, 1, -1)/\\sqrt3$。\n對稱矩陣不同特徵值的特徵向量互相正交（可驗證內積皆 0），依序排成行即得正交矩陣 $P$，$P^TAP = \\text{diag}(2, 0, -1)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "109-grad-nckumath-04",
+    "points": 20,
+    "question": "Find the eigenvalues and eigenfunctions of the following problem. (20%)\n$$y'' + \\lambda y = 0;\\quad y'(0) = y'(L) = 0$$",
+    "blanks": [
+      "$\\lambda_0 = 0$，$y_0 = 1$；$\\lambda_n = \\left(\\dfrac{n\\pi}{L}\\right)^2$，$y_n = \\cos\\dfrac{n\\pi x}{L}$（$n = 1, 2, \\ldots$）"
+    ],
+    "explanation": "【Neumann 邊界的 Sturm–Liouville 問題】\n- $\\lambda < 0$（$\\lambda = -\\mu^2$）：$y = A\\cosh\\mu x + B\\sinh\\mu x$，$y'(0) = 0 \\Rightarrow B = 0$，$y'(L) = A\\mu\\sinh\\mu L = 0 \\Rightarrow A = 0$，無非零解。\n- $\\lambda = 0$：$y = A + Bx$，$y' = B = 0$ ⇒ $y = 1$，所以 $\\lambda_0 = 0$ 是特徵值。\n- $\\lambda = \\mu^2 > 0$：$y = A\\cos\\mu x + B\\sin\\mu x$，$y'(0) = B\\mu = 0 \\Rightarrow B = 0$；$y'(L) = -A\\mu\\sin\\mu L = 0 \\Rightarrow \\mu = \\dfrac{n\\pi}{L}$。\n特徵值 $\\lambda_n = \\left(\\dfrac{n\\pi}{L}\\right)^2$（$n = 0, 1, 2, \\ldots$），特徵函數 $y_n = \\cos\\dfrac{n\\pi x}{L}$（$n = 0$ 時為常數 1）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "109-grad-nckumath-05",
+    "points": 15,
+    "question": "Determine the inverse Laplace transform of the function $F(s) = \\dfrac{1}{s^2 + 16}e^{-2s}$. (15%)",
+    "blanks": [
+      "$f(t) = \\dfrac14\\sin\\big(4(t - 2)\\big)\\,u(t - 2)$"
+    ],
+    "explanation": "【第二平移定理】\n$\\mathcal L^{-1}\\left\\{\\dfrac{1}{s^2 + 16}\\right\\} = \\dfrac14\\sin 4t$；乘 $e^{-2s}$ 代表延遲 2：\n$$f(t) = \\frac14\\sin\\big(4(t - 2)\\big)u(t - 2) = \\begin{cases} 0, & t < 2 \\\\ \\frac14\\sin(4t - 8), & t \\ge 2 \\end{cases}$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "109-grad-nckumath-06",
+    "points": 15,
+    "question": "Let vector field $\\mathbf F = 2yz\\mathbf i - 4xz\\mathbf j + xy\\mathbf k$. Evaluate the value of the surface integral $\\iint_\\Sigma\\mathbf F\\cdot\\mathbf n\\,d\\sigma$, where $\\Sigma$ is the sphere of radius 5 about $(-1, 3, 1)$. (15%)",
+    "blanks": [
+      "0"
+    ],
+    "explanation": "【散度定理】\n$$\\nabla\\cdot\\mathbf F = \\frac{\\partial(2yz)}{\\partial x} + \\frac{\\partial(-4xz)}{\\partial y} + \\frac{\\partial(xy)}{\\partial z} = 0 + 0 + 0 = 0.$$\n球面為封閉曲面，$\\displaystyle\\oiint_\\Sigma\\mathbf F\\cdot\\mathbf n\\,d\\sigma = \\iiint_V\\nabla\\cdot\\mathbf F\\,dV = 0$，與球心、半徑無關。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "110-grad-nckumath-01",
+    "points": 20,
+    "question": "Please solve the differential equation (20%)\n$$(x^2 + 2xy - y^2)dx + (y^2 + 2xy - x^2)dy = 0$$",
+    "blanks": [
+      "$x^2 + y^2 = C(x + y)$"
+    ],
+    "explanation": "【齊次方程，$y = vx$】\n$\\dfrac{dy}{dx} = -\\dfrac{1 + 2v - v^2}{v^2 + 2v - 1}$，$v + xv' = $ 右式 ⇒\n$$xv' = -\\frac{(v + 1)(v^2 + 1)}{v^2 + 2v - 1}.$$\n部分分式：$\\dfrac{v^2 + 2v - 1}{(v + 1)(v^2 + 1)} = -\\dfrac{1}{v + 1} + \\dfrac{2v}{v^2 + 1}$，積分：\n$$-\\ln|v + 1| + \\ln(v^2 + 1) = -\\ln|x| + c \\Rightarrow \\frac{v^2 + 1}{v + 1} = \\frac Cx.$$\n代回 $v = y/x$：$\\dfrac{x^2 + y^2}{x(x + y)} = \\dfrac Cx$，即 $x^2 + y^2 = C(x + y)$（另有 $y = -x$ 這條解）。\n（也可用積分因子 $\\dfrac{1}{xM + yN} = \\dfrac{1}{(x + y)(x^2 + y^2)}$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "110-grad-nckumath-02",
+    "points": 20,
+    "question": "Solve the following differential equation with zero initial condition. (20%)\n$$t^2y''(t) - 2ty'(t) + 2y(t) = \\cos(2\\ln(t)),\\quad t > 0$$",
+    "blanks": [
+      "（取 $y(1) = y'(1) = 0$）$y = -\\dfrac t5 + \\dfrac{t^2}{4} - \\dfrac1{20}\\cos(2\\ln t) - \\dfrac3{20}\\sin(2\\ln t)$"
+    ],
+    "explanation": "【Euler 方程：$z = \\ln t$】\n$t^2y'' - 2ty' + 2y \\to \\ddot y - 3\\dot y + 2y = \\cos 2z$。\n齊次 $r = 1, 2$：$c_1e^z + c_2e^{2z}$。特解 $A\\cos 2z + B\\sin 2z$：\n$\\cos$：$-2A - 6B = 1$；$\\sin$：$6A - 2B = 0$ ⇒ $A = -\\dfrac1{20}$，$B = -\\dfrac3{20}$。\n$t > 0$，零初始條件取在 $t = 1$（$z = 0$）：$c_1 + c_2 = \\tfrac1{20}$，$c_1 + 2c_2 = \\tfrac{6}{20}$ ⇒ $c_2 = \\tfrac14$，$c_1 = -\\tfrac15$。\n$$y = -\\frac t5 + \\frac{t^2}{4} - \\frac1{20}\\cos(2\\ln t) - \\frac3{20}\\sin(2\\ln t).$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "110-grad-nckumath-03",
+    "points": 10,
+    "question": "Solve the following differential equation (10%)\n$$xy'' - 4y' = x$$",
+    "blanks": [
+      "$y = -\\dfrac{x^2}{6} + C_1x^5 + C_2$"
+    ],
+    "explanation": "【降階：令 $p = y'$】\n$xp' - 4p = x \\Rightarrow p' - \\dfrac4xp = 1$，積分因子 $x^{-4}$：$(px^{-4})' = x^{-4} \\Rightarrow px^{-4} = -\\dfrac{x^{-3}}{3} + C$，\n$p = -\\dfrac x3 + Cx^4$，再積分：$y = -\\dfrac{x^2}{6} + C_1x^5 + C_2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "110-grad-nckumath-04",
+    "points": 20,
+    "question": "Find the value of $\\dfrac12 + \\ln\\left[\\dfrac{x(0.5) - y(0.5)}{3}\\right]$ by solving the initial value problem for the given system of differential equations, where $H(t - a)$ is unit step function or Heaviside function. Show the details. (20%)\n$$\\begin{cases} x' - 2x + 4y = H(t - 1)\\cdot e^t \\\\ -x + y' + 3y = H(t - 1)\\cdot e^t \\end{cases}\\qquad x(0) = 3,\\ y(0) = 0$$",
+    "blanks": [
+      "1"
+    ],
+    "explanation": "【$t < 1$ 時外力為 0】\n$t = 0.5 < 1$，只需解齊次系統 $x' = 2x - 4y$、$y' = x - 3y$。\n矩陣 $\\begin{bmatrix} 2 & -4 \\\\ 1 & -3 \\end{bmatrix}$：$\\lambda^2 + \\lambda - 2 = 0$，$\\lambda = 1$（$v = (4, 1)$）、$\\lambda = -2$（$v = (1, 1)$）。\n$(3, 0) = 1\\cdot(4, 1) - 1\\cdot(1, 1)$ ⇒ $x = 4e^t - e^{-2t}$，$y = e^t - e^{-2t}$（$0 \\le t < 1$）。\n$x - y = 3e^t$，$\\dfrac{x(0.5) - y(0.5)}{3} = e^{0.5}$，\n$$\\frac12 + \\ln e^{0.5} = \\frac12 + \\frac12 = 1.$$\n（也可用 Laplace 轉換整個解，$H(t - 1)e^t$ 項只在 $t \\ge 1$ 才有作用。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "110-grad-nckumath-05",
+    "points": 20,
+    "question": "Let vector field $\\mathbf F = -y\\mathbf i + xy\\mathbf j - xyz\\mathbf k$. Evaluate the value of $-2 + \\sqrt{\\dfrac1\\pi\\iint_\\Sigma(\\nabla\\times\\mathbf F)\\cdot\\mathbf n\\,d\\sigma}$, where $\\Sigma$ is the part of the cone $z = \\sqrt{x^2 + y^2}$ for $0 \\le x^2 + y^2 \\le 9$. Show the details. (20%)",
+    "blanks": [
+      "1（取向上法向量，$\\iint(\\nabla\\times\\mathbf F)\\cdot\\mathbf n\\,d\\sigma = 9\\pi$）"
+    ],
+    "explanation": "【Stokes 定理】\n錐面邊界為 $z = 3$ 上半徑 3 的圓（取向上的法向量，邊界由上往下看為逆時針）。\n$x = 3\\cos\\theta$、$y = 3\\sin\\theta$、$dz = 0$：\n$$\\oint\\mathbf F\\cdot d\\mathbf r = \\int_0^{2\\pi}\\left[(-3\\sin\\theta)(-3\\sin\\theta) + (9\\cos\\theta\\sin\\theta)(3\\cos\\theta)\\right]d\\theta = 9\\pi + 0 = 9\\pi.$$\n所以 $\\iint_\\Sigma(\\nabla\\times\\mathbf F)\\cdot\\mathbf n\\,d\\sigma = 9\\pi$，\n$$-2 + \\sqrt{\\frac{9\\pi}{\\pi}} = -2 + 3 = 1.$$\n（直接算：$\\nabla\\times\\mathbf F = (-xz, yz, y + 1)$，在錐面上積分同樣得 $9\\pi$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "110-grad-nckumath-06",
+    "points": 10,
+    "question": "Evaluate $\\displaystyle\\int_0^\\infty\\frac{x^{1/3}}{\\pi x(x^2 + 1)}dx$. (10%)",
+    "blanks": [
+      "1"
+    ],
+    "explanation": "【$\\int_0^\\infty\\frac{x^{a-1}}{1 + x^2}dx = \\frac{\\pi}{2\\sin(a\\pi/2)}$】\n被積函數 $= \\dfrac1\\pi\\cdot\\dfrac{x^{-2/3}}{1 + x^2}$，$a = \\tfrac13$。\n令 $u = x^2$：$\\displaystyle\\int_0^\\infty\\frac{x^{a-1}}{1 + x^2}dx = \\frac12\\int_0^\\infty\\frac{u^{a/2 - 1}}{1 + u}du = \\frac12\\cdot\\frac{\\pi}{\\sin(a\\pi/2)}$（鑰匙孔圍線的標準結果）。\n$a = \\tfrac13$：$\\dfrac{\\pi}{2\\sin(\\pi/6)} = \\pi$，所以原積分 $= \\dfrac1\\pi\\cdot\\pi = 1$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "111-grad-nckumath-01",
+    "points": 20,
+    "question": "Find the value of $\\dfrac{-2}{3}\\left[y(e^\\pi) - e^\\pi + e^{2\\pi}\\right]$ by solving the initial value problem for the following nonhomogeneous second-order differential equation. Show the details. (20%)\n$$x^2y'' - 2xy' + 2y = 10\\sin(\\ln(x));\\quad y(1) = 3,\\ y'(1) = 0$$",
+    "blanks": [
+      "2（$y = x - x^2 + 3\\cos(\\ln x) + \\sin(\\ln x)$）"
+    ],
+    "explanation": "【Euler 方程：$z = \\ln x$】\n$\\ddot y - 3\\dot y + 2y = 10\\sin z$。齊次 $r = 1, 2$。特解 $A\\cos z + B\\sin z$：\n$\\cos$：$A - 3B = 0$；$\\sin$：$3A + B = 10$ ⇒ $B = 1$，$A = 3$。\n$y = c_1e^z + c_2e^{2z} + 3\\cos z + \\sin z$；$x = 1$ 即 $z = 0$，且 $y'(1) = \\dot y(0)$：\n$c_1 + c_2 + 3 = 3$，$c_1 + 2c_2 + 1 = 0$ ⇒ $c_2 = -1$，$c_1 = 1$。\n$$y = x - x^2 + 3\\cos(\\ln x) + \\sin(\\ln x).$$\n$y(e^\\pi) = e^\\pi - e^{2\\pi} - 3$，所以 $-\\dfrac23[-3] = 2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "111-grad-nckumath-02",
+    "points": 20,
+    "question": "Find the value of $3\\cdot y\\!\\left(\\frac43\\cdot\\ln(2)\\right)$ by solving the system of equations. Show the details. (20%)\n$$x' + 2y' - y = 1,\\quad 2x' + y = 0;\\quad x(0) = y(0) = 0$$",
+    "blanks": [
+      "2（$y = \\frac23(e^{3t/4} - 1)$）"
+    ],
+    "explanation": "【Laplace 轉換解聯立方程】\n$sX + 2sY - Y = \\dfrac1s$，$2sX + Y = 0 \\Rightarrow Y = -2sX$。\n代入：$X(s - 4s^2 + 2s) = \\dfrac1s \\Rightarrow X = \\dfrac{1}{s^2(3 - 4s)}$，\n$$Y = -2sX = \\frac{2}{s(4s - 3)} = \\frac{1/2}{s(s - 3/4)} = \\frac23\\left(\\frac{1}{s - 3/4} - \\frac1s\\right).$$\n$y(t) = \\dfrac23\\left(e^{3t/4} - 1\\right)$。$t = \\tfrac43\\ln 2$ 時 $e^{3t/4} = 2$，$y = \\dfrac23$，$3y = 2$。\n（$x = -\\tfrac12\\int y\\,dt = \\tfrac13t - \\tfrac49(e^{3t/4} - 1)$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "111-grad-nckumath-03",
+    "points": 10,
+    "question": "Find the value of $y(\\pi) - 4e^{-3\\pi} + e^\\pi + 1$ by solving the initial value problem. Show the details. (10%)\n$$y'' + 2y' - 3y = \\cos(2x) - 18\\sin(2x);\\quad y(0) = 4,\\ y'(0) = -9$$",
+    "blanks": [
+      "2（$y = -e^x + 4e^{-3x} + \\cos 2x + 2\\sin 2x$）"
+    ],
+    "explanation": "【未定係數法】\n齊次 $r^2 + 2r - 3 = 0$，$r = 1, -3$。特解 $A\\cos 2x + B\\sin 2x$：\n$\\cos$：$-7A + 4B = 1$；$\\sin$：$-4A - 7B = -18$ ⇒ $A = 1$，$B = 2$。\n$y = c_1e^x + c_2e^{-3x} + \\cos 2x + 2\\sin 2x$：$c_1 + c_2 + 1 = 4$，$c_1 - 3c_2 + 4 = -9$ ⇒ $c_2 = 4$，$c_1 = -1$。\n$y(\\pi) = -e^\\pi + 4e^{-3\\pi} + 1$，代入所求：$(-e^\\pi + 4e^{-3\\pi} + 1) - 4e^{-3\\pi} + e^\\pi + 1 = 2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "111-grad-nckumath-04",
+    "points": 25,
+    "question": "Use the Laplace transform to find the solution (25%)\n$$\\frac{\\partial^2y}{\\partial t^2} = 9\\frac{\\partial^2y}{\\partial x^2}\\ \\text{ for } x > 0,\\ t > 0,$$\n$$y(x, 0) = \\frac{\\partial y}{\\partial t}(x, 0) = 0\\ \\text{ for } x > 0,$$\n$$y(0, t) = f(t),\\ \\lim_{x\\to\\infty}y(x, t) = 0\\ \\text{ for } t \\ge 0.$$",
+    "blanks": [
+      "$y(x, t) = f\\!\\left(t - \\dfrac x3\\right)u\\!\\left(t - \\dfrac x3\\right)$"
+    ],
+    "explanation": "【對 t 做 Laplace 轉換】\n令 $Y(x, s) = \\mathcal L\\{y\\}$，初始條件為 0：$s^2Y = 9Y_{xx}$，\n$$Y = A(s)e^{-sx/3} + B(s)e^{sx/3}.$$\n$x \\to \\infty$ 有界 ⇒ $B = 0$；$Y(0, s) = F(s) \\Rightarrow A = F(s)$。\n$Y = F(s)e^{-sx/3}$，由第二平移定理：\n$$y(x, t) = f\\!\\left(t - \\frac x3\\right)u\\!\\left(t - \\frac x3\\right),$$\n即端點的擾動以速度 3 向右傳播，$t < x/3$ 時該點尚未受影響。"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "111-grad-nckumath-05",
+    "points": 25,
+    "question": "Consider the Bessel's function. Please prove that (25%)\n$$\\int J_3(x)dx = -\\frac4xJ_1(x) + J_0(x) + c.$$",
+    "blanks": [
+      "用 $J_3 = J_1 - 2J_2'$ 得 $\\int J_3 = -J_0 - 2J_2 + c$，再代 $J_2 = \\frac2xJ_1 - J_0$ 即得"
+    ],
+    "explanation": "【Bessel 遞迴關係】\n兩個基本關係：$J_{\\nu-1} - J_{\\nu+1} = 2J_\\nu'$，$J_{\\nu-1} + J_{\\nu+1} = \\dfrac{2\\nu}{x}J_\\nu$，以及 $J_0' = -J_1$。\n取 $\\nu = 2$：$J_3 = J_1 - 2J_2'$，積分：\n$$\\int J_3\\,dx = \\int J_1\\,dx - 2J_2 = -J_0 - 2J_2 + c.$$\n取 $\\nu = 1$：$J_2 = \\dfrac2xJ_1 - J_0$，代入：\n$$\\int J_3\\,dx = -J_0 - \\frac4xJ_1 + 2J_0 + c = -\\frac4xJ_1(x) + J_0(x) + c.\\quad\\blacksquare$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "112-grad-nckumath-01",
+    "points": 20,
+    "question": "(20%) (a)(10%) Find the fundamental sets $y_1(x)$ and $y_2(x)$ of the general solutions to $y'' - 7xy' + 16y = 0$ for $x \\in (-8, 8)$. (b)(10%) Show that $y_1(x)$ and $y_2(x)$ are linearly independent with $W(x) = y_1(x)y_2'(x) - y_2(x)y_1'(x) = 0$ at $x = 0$ and explain why it is not contradict to the Wronskian test.",
+    "blanks": [
+      "(a) $a_{n+2} = \\dfrac{(7n - 16)a_n}{(n + 2)(n + 1)}$，$y_1 = 1 - 8x^2 + \\tfrac43x^4 + \\tfrac8{15}x^6 + \\cdots$，$y_2 = x - \\tfrac32x^3 - \\tfrac38x^5 - \\cdots$；(b) 依印出的方程，$W = W(0)e^{7x^2/2}$，上述 $y_1, y_2$ 的 $W(0) = 1 \\ne 0$；若題意為 $x^2y'' - 7xy' + 16y = 0$，則 $y_1 = x^4$、$y_2 = x^4\\ln|x|$，$W = x^7$ 在 $x = 0$ 為 0，因 $x = 0$ 是奇異點，不違反 Wronskian 判別"
+    ],
+    "explanation": "【冪級數解；Wronskian 判別的前提】\n(a) $x = 0$ 為常點，令 $y = \\sum a_nx^n$ 代入：\n$$\\sum(n + 2)(n + 1)a_{n+2}x^n - \\sum 7na_nx^n + \\sum 16a_nx^n = 0 \\Rightarrow a_{n+2} = \\frac{7n - 16}{(n + 2)(n + 1)}a_n.$$\n- $a_0 = 1, a_1 = 0$：$a_2 = -8$，$a_4 = \\tfrac43$，$a_6 = \\tfrac{8}{15}$，… ⇒ $y_1 = 1 - 8x^2 + \\tfrac43x^4 + \\tfrac8{15}x^6 + \\cdots$\n- $a_0 = 0, a_1 = 1$：$a_3 = -\\tfrac32$，$a_5 = -\\tfrac38$，… ⇒ $y_2 = x - \\tfrac32x^3 - \\tfrac38x^5 - \\cdots$\n$|a_{n+2}/a_n| \\to 0$，級數對所有 $x$ 收斂，當然包含 $(-8, 8)$。\n(b) 依印出的方程（首項係數為 1、係數連續）：由 Abel 公式 $W(x) = W(0)e^{\\int 7x\\,dx} = W(0)e^{7x^2/2}$，上面的 $y_1, y_2$ 有 $W(0) = y_1(0)y_2'(0) - y_2(0)y_1'(0) = 1$，處處不為 0，故線性獨立。對此方程，兩個解的 $W$ 若在某點為 0 就必然處處為 0、兩解相依，所以題目「獨立且 $W(0) = 0$」的情形不可能發生。\n題意應是 Euler 方程 $x^2y'' - 7xy' + 16y = 0$：$m^2 - 8m + 16 = 0$，$m = 4$（重根），$y_1 = x^4$，$y_2 = x^4\\ln|x|$（$y_2$ 在 0 補值 0），\n$$W = x^4(4x^3\\ln|x| + x^3) - x^4\\ln|x|\\cdot 4x^3 = x^7,$$\n在 $x = 0$ 為 0，但 $y_2/y_1 = \\ln|x|$ 不是常數，兩者仍線性獨立。這不違反 Wronskian 判別，因為判別要求化成 $y'' + p(x)y' + q(x)y = 0$ 後 $p, q$ 在區間上連續；這裡 $p = -7/x$、$q = 16/x^2$ 在 $x = 0$ 不連續（$x = 0$ 是奇異點）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "112-grad-nckumath-02",
+    "points": 20,
+    "question": "(20%) Let a function $f(x)$ defined over $[-L, L]$. (a)(5%) What are the conditions for the Fourier series to uniformly and absolutely converge to $f(x)$? (b)(15%) Under the conditions you give in (a), prove that the uniformly and absolutely convergence of the Fourier series.",
+    "blanks": [
+      "(a) $f$ 在 $[-L, L]$ 連續、$f(-L) = f(L)$、$f'$ 分段連續；(b) 由 $f'$ 的 Bessel 不等式與 Cauchy–Schwarz 得 $\\sum(|a_n| + |b_n|) < \\infty$，再用 Weierstrass M 檢定"
+    ],
+    "explanation": "【用 $f'$ 控制係數】\n(a) 充分條件：$f$ 在 $[-L, L]$ 連續、$f(-L) = f(L)$（週期延拓仍連續），且 $f'$ 分段連續。\n(b) 設 $f$ 的係數 $a_n, b_n$，$f'$ 的係數 $\\alpha_n, \\beta_n$。分部積分（邊界項因 $f(-L) = f(L)$ 抵消）：\n$$\\alpha_n = \\frac{n\\pi}{L}b_n,\\qquad \\beta_n = -\\frac{n\\pi}{L}a_n.$$\n$f'$ 分段連續 ⇒ 平方可積，Bessel 不等式 $\\sum(\\alpha_n^2 + \\beta_n^2) \\le \\frac1L\\int_{-L}^L(f')^2dx < \\infty$。\nCauchy–Schwarz：\n$$\\sum_{n\\ge1}(|a_n| + |b_n|) = \\frac L\\pi\\sum\\frac1n(|\\alpha_n| + |\\beta_n|) \\le \\frac L\\pi\\sqrt{2\\sum\\frac{1}{n^2}}\\sqrt{\\sum(\\alpha_n^2 + \\beta_n^2)} < \\infty.$$\n每一項的絕對值 $\\le |a_n| + |b_n|$，由 Weierstrass M 檢定，傅立葉級數在 $[-L, L]$ 一致且絕對收斂；又由收斂定理，它在每點收斂到連續的 $f(x)$，所以一致收斂到 $f$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "112-grad-nckumath-03",
+    "points": 10,
+    "question": "(10%) Determine the Laplace transform of $e^{-3t}\\displaystyle\\int_0^te^{3x}\\cos(2x)dx$.",
+    "blanks": [
+      "$\\dfrac{s}{(s + 3)(s^2 + 4)}$"
+    ],
+    "explanation": "【積分定理＋第一平移】\n$g(x) = e^{3x}\\cos 2x$：$G(s) = \\dfrac{s - 3}{(s - 3)^2 + 4}$；$\\mathcal L\\left\\{\\int_0^tg\\right\\} = \\dfrac{G(s)}{s} = \\dfrac{s - 3}{s[(s - 3)^2 + 4]}$。\n乘 $e^{-3t}$：$s \\to s + 3$，\n$$\\mathcal L = \\frac{s}{(s + 3)(s^2 + 4)}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "工程數學（成大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "112-grad-nckumath-04",
+    "points": 50,
+    "question": "Let $r(x)$ be a periodic triangular wave function with fundamental period $P_a$ as shown in Figure 1 below, and then the phase angle form of the Fourier series of the function r can be known.\n(a) Here we want to approximate the function r with a partial sum of the Fourier series of r. In order to build the partial sum, the strategy here is to include a group of $n^{\\text{th}}$ harmonics $c_n\\cos(n\\omega_0x + \\delta_n)$ with amplitudes not smaller than 15% of the largest amplitude, where $c_n$ is the $n^{\\text{th}}$ harmonic amplitude, $\\delta_n$ is the $n^{\\text{th}}$ phase angle, and $\\omega_0 = \\frac{2\\pi}{P_a}$. Suggest what frequencies $n\\omega_0$ should be included in this partial sum. The frequency $n\\omega_0$ can be zero or positive. Show the details. (25%)\n(b) Now we have a nonhomogeneous 2nd-order differential equation $y''(x) + 3y'(x) + 2y(x) = r(x)$, where $r(x)$ is illustrated in Figure 1. Our strategy here is to first approximate the periodic function r with the partial sum of the Fourier series of r obtained in (a) and then to solve this differential equation. If $P_b$ is fundamental period of the particular solution obtained based on this approach, find the value of $\\frac{2\\pi}{P_b}$. Show the details. (25%)",
+    "blanks": [
+      "(a) 只取 $n\\omega_0 = \\pi$（$n = 1$）；(b) $\\dfrac{2\\pi}{P_b} = \\pi$"
+    ],
+    "explanation": "【三角波的諧波振幅】\n由圖：$P_a = 2$，$\\omega_0 = \\pi$；在 $[-1, 1]$ 上 $r(x) = k|x| - \\dfrac k2$（$x = 0$ 為 $-k/2$，$x = \\pm 1$ 為 $k/2$）。\n(a) $r$ 為偶函數、平均值為 0（$c_0 = 0$）：\n$$a_n = 2\\int_0^1\\left(kx - \\frac k2\\right)\\cos n\\pi x\\,dx = 2k\\cdot\\frac{(-1)^n - 1}{n^2\\pi^2} = \\begin{cases} -\\dfrac{4k}{n^2\\pi^2}, & n\\ \\text{奇} \\\\ 0, & n\\ \\text{偶} \\end{cases}$$\n相角形式：$r = \\sum_{n\\ \\text{odd}}\\dfrac{4k}{\\pi^2n^2}\\cos(n\\pi x + \\pi)$，$c_n = \\dfrac{4k}{\\pi^2n^2}$，最大為 $c_1$。\n$c_n/c_1 = 1/n^2 \\ge 0.15 \\Rightarrow n^2 \\le 6.67$：只有 $n = 1$（$n = 3$ 時 $1/9 \\approx 0.11 < 0.15$），直流項為 0 也不取。\n所以部分和只含頻率 $\\omega = \\pi$：$r \\approx -\\dfrac{4k}{\\pi^2}\\cos\\pi x$。\n(b) $y'' + 3y' + 2y = -\\dfrac{4k}{\\pi^2}\\cos\\pi x$，特解為同頻率的弦波 $y_p = A\\cos\\pi x + B\\sin\\pi x$（齊次解 $e^{-x}, e^{-2x}$ 不是週期函數），基本週期 $P_b = 2$，\n$$\\frac{2\\pi}{P_b} = \\pi.$$\n（係數：$(2 - \\pi^2)A + 3\\pi B = -\\frac{4k}{\\pi^2}$，$-3\\pi A + (2 - \\pi^2)B = 0$。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-nckumath-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
