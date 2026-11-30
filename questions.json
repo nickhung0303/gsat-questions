@@ -365097,5 +365097,509 @@
       "(1) $\\rho_{pv} = -\\nabla\\cdot\\mathbf P = -7P_0$；(2) $\\rho_{ps}(r_o) = P_0r_o(3\\cos^2\\phi + 4\\sin^2\\phi)$；(3) $\\rho_{ps}(r_i) = -P_0r_i(3\\cos^2\\phi + 4\\sin^2\\phi)$；(4) 0（每單位長度：體積 $-7\\pi P_0(r_o^2 - r_i^2)$，外表面 $+7\\pi P_0r_o^2$，內表面 $-7\\pi P_0r_i^2$）"
     ],
     "explanation": "(2)(3) $\\rho_{ps} = \\mathbf P\\cdot\\hat n$，$\\hat n$ 為介質表面向外法向：外表面 $+\\hat r$、內表面 $-\\hat r$。$\\mathbf P\\cdot\\hat r = P_0(3x\\cos\\phi + 4y\\sin\\phi)$，x = r cos φ、y = r sin φ。\n(4) $\\int_0^{2\\pi}(3\\cos^2\\phi + 4\\sin^2\\phi)d\\phi = 7\\pi$；外表面每單位長度 $P_0r_o\\cdot7\\pi\\cdot r_o$。介質整體電中性，總束縛電荷必為零。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中興）",
+    "id": "104-grad-nchuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "1. A simple matching network operated at 1 GHz by adding a reactive element at a suitable location along a $Z_0$ = 50 Ω transmission line terminated with a load impedance $Z_L$ = 120 − j70 Ω. To matching this load to $Z_0$, (i.e., $Z_{in} = Z_0$), there are two matching approaches as depicted in Fig. P1(a) and Fig. P1(b), respectively. Fig. P1(a) uses a series connection of a length of transmission line ($d_1$) with an inductor (L). Fig. P1(b) uses a series connection of a length of transmission line ($d_2$) with a capacitor (C). Please calculate the $d_1$, L and $d_2$, C by using smith chart provided in the page 1 of the answer sheets. (18%)\n(Please answer this problem by directly drawing on the Smith Chart provided in the answer sheet and explain your answer explicitly.)",
+    "blanks": [
+      "$z_L = 2.4 - j1.4$；(a) $d_1 \\approx 0.048\\lambda$，此處 $z = 1 - j1.28$，串聯電感電抗 $\\approx 63.9\\,\\Omega$，$L \\approx 10.2$ nH；(b) $d_2 \\approx 0.389\\lambda$，此處 $z = 1 + j1.28$，串聯電容 $\\dfrac{1}{\\omega C} \\approx 63.9\\,\\Omega$，$C \\approx 2.49$ pF（d 可再加 λ/2 的整數倍；空氣線時 λ = 30 cm，d₁ ≈ 1.45 cm、d₂ ≈ 11.7 cm）"
+    ],
+    "explanation": "Smith 圖：標出 $z_L = 2.4 - j1.4$，以圓心為中心畫等 |Γ| 圓（|Γ| ≈ 0.54，SWR ≈ 3.3），沿圓「往電源方向」（順時針）轉，與 r = 1 圓第一次相交於 $1 - j1.28$（轉過 ≈ 0.048λ），第二次相交於 $1 + j1.28$（≈ 0.389λ）。\n串聯元件要抵消虛部：在 $1 - j1.28$ 處串聯 $+j1.28$（電感 $\\omega L = 1.28\\times50$）；在 $1 + j1.28$ 處串聯 $-j1.28$（電容）。\n解析驗算：$z(d) = \\frac{z_L + j\\tan\\beta d}{1 + jz_L\\tan\\beta d}$，令實部 = 1。ω = 2π×10⁹。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nchuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中興）",
+    "id": "104-grad-nchuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "2. A transformer is composed of two coupling inductors ($L_1$ = 4 nH, $L_2$ = 8 nH) and a mutual inductance (M = 4 nH) as shown in Fig. P2. The load is a series connection of a resistor (R = 8 Ω) with a capacitor (C = 0.25 nF). The voltage source is excited by a sinusoidal voltage with angular frequency 10⁹ rad/sec, i.e., $V_s = 4.0\\cos(10^9t)$ V. Please find the source current ($I_1$), load voltage ($V_2$), load current ($I_2$) and the power deliver to the load. (16%)",
+    "blanks": [
+      "$I_1 = 0.5 - j1 \\approx 1.12\\angle-63.4^\\circ$ A，即 $i_1(t) = 1.12\\cos(10^9t - 63.4^\\circ)$ A；$I_2 = 0.5\\angle0^\\circ$ A；$V_2 = 4 - j2 \\approx 4.47\\angle-26.6^\\circ$ V；$P_L = 1$ W"
+    ],
+    "explanation": "ωL₁ = 4、ωL₂ = 8、ωM = 4 Ω；$Z_L = 8 - j\\frac{1}{\\omega C} = 8 - j4\\,\\Omega$。\n依圖兩個點在上端、$I_1$ 流入點、$I_2$ 由點流出到負載：$V_s = j\\omega L_1I_1 - j\\omega MI_2$；$V_2 = j\\omega MI_1 - j\\omega L_2I_2 = Z_LI_2$。\n⇒ $I_2 = \\frac{j4I_1}{8 + j4}$，$V_s = j4I_1\\left(1 - \\frac{j4}{8 + j4}\\right) = \\frac{j32I_1}{8 + j4}$ ⇒ $I_1 = \\frac{4(8 + j4)}{j32}$。\n$P = \\frac12|I_2|^2R = \\frac12\\times0.25\\times8$；驗算輸入功率 $\\frac12\\mathrm{Re}(V_sI_1^*) = \\frac12\\times4\\times0.5 = 1$ W ✓（耦合係數 $k = M/\\sqrt{L_1L_2} = 0.707$）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nchuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中興）",
+    "id": "104-grad-nchuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "3. An electric field incidents on a copper slab (σ = 5.8×10⁷ S/m, μ₀ = 4π×10⁻⁷ H/m) such that the field is a sinusoidal form with frequency 10⁷ Hz in the slab by $\\vec E(z, t) = \\vec a_x1.0e^{-\\alpha z}\\cos(2\\pi\\times10^7t - \\beta z)$ V/m. Please find (16%)\n(a) the propagation constant, β (1/m),\n(b) the intrinsic impedance, η (Ω),\n(c) the corresponding magnetic field, $\\vec H(z, t)$,\n(d) the Poynting vector, $\\vec P(z, t)$, and\n(e) the average power density, p (W/m²) in the copper slab.",
+    "blanks": [
+      "(a) $\\alpha = \\beta = \\sqrt{\\pi f\\mu_0\\sigma} \\approx 4.79\\times10^4$ m⁻¹；(b) $\\eta_c = (1 + j)\\dfrac\\alpha\\sigma \\approx 1.17\\times10^{-3}\\angle45^\\circ\\,\\Omega$；(c) $\\vec H = \\vec a_y857e^{-\\alpha z}\\cos(2\\pi\\times10^7t - \\beta z - 45^\\circ)$ A/m；(d) $\\vec P = \\vec E\\times\\vec H = \\vec a_z857e^{-2\\alpha z}\\cos(\\omega t - \\beta z)\\cos(\\omega t - \\beta z - 45^\\circ)$ W/m²；(e) $p = \\dfrac{1^2}{2|\\eta_c|}\\cos45^\\circ e^{-2\\alpha z} \\approx 303e^{-2\\alpha z}$ W/m²"
+    ],
+    "explanation": "良導體：$\\gamma = (1 + j)\\sqrt{\\pi f\\mu\\sigma}$，集膚深度 δ = 1/α ≈ 20.9 μm。\n$|\\eta_c| = \\sqrt2\\alpha/\\sigma$；$\\vec H = \\frac1{\\eta_c}\\vec a_z\\times\\vec E$，H 落後 E 45°。\n(d) 也可寫成 $\\vec a_z428.5e^{-2\\alpha z}[\\cos45^\\circ + \\cos(2\\omega t - 2\\beta z - 45^\\circ)]$，時間平均即 (e)。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中興）",
+    "id": "104-grad-nchuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. A spherical capacitor consists of an inner conducting sphere of radius $R_i$ = 2 cm and an outer conductor with a spherical inner wall of radius $R_o$. The space in between is filled with two layers of dielectrics: the inner concentric layer is formed by rubber ($\\varepsilon_{rr}$ = 3.2) and the outer layer is formed by polystyrene ($\\varepsilon_{rp}$ = 2.6). Design this capacitor can be used at a maximum voltage rating of 30 kV. And the maximum field intensity are not to exceed 25% of their dielectric strengths. (Dielectric strength: Polystyrene: 20×10⁶ V/m, rubber: 25×10⁶ V/m) The geometry is as shown in Fig. P4. (Hint: ε₀ = 8.854×10⁻¹² F/m)\n(a) Determine the values of $R_m$ and $R_o$ fitting the above design requirements. (12%)\n(b) Determine the capacitance of this capacitor. (8%)",
+    "blanks": [
+      "(a) $R_m \\approx 2.48$ cm，$R_o \\approx 2.60$ cm；(b) $C = Q/V \\approx 29.7$ pF"
+    ],
+    "explanation": "各層最大場強都在該層內表面：橡膠在 $R_i$、聚苯乙烯在 $R_m$。容許值：橡膠 6.25×10⁶、聚苯乙烯 5×10⁶ V/m。\n令 $k = \\frac{Q}{4\\pi\\varepsilon_0}$：橡膠 $\\frac{k}{3.2R_i^2} = 6.25\\times10^6$ ⇒ k = 8000 V·m。\n聚苯乙烯 $\\frac{k}{2.6R_m^2} = 5\\times10^6$ ⇒ $R_m^2 = 6.15\\times10^{-4}$。\n電壓 $V = k\\left[\\frac{1}{3.2}\\left(\\frac1{R_i} - \\frac1{R_m}\\right) + \\frac1{2.6}\\left(\\frac1{R_m} - \\frac1{R_o}\\right)\\right] = 30000$ ⇒ $\\frac1{R_o} = 38.4$ m⁻¹。\n(b) $C = \\frac{4\\pi\\varepsilon_0k}{V}$。（以兩層場強同時達到上限的最緊湊設計為準。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nchuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中興）",
+    "id": "104-grad-nchuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "5. Three uniform line charges — $\\rho_{\\ell1}$, $\\rho_{\\ell2}$, and $\\rho_{\\ell3}$, each of length L — form an equilateral triangle, as shown in Fig. P5. Assuming that $\\rho_{\\ell1} = \\rho_{\\ell2} = -2\\rho_{\\ell3} = \\rho_0$, determine the electric field intensity at the center of the triangle. (12%)\nHint: For the integral $\\int\\frac{dx}{(y^2 + x^2)^{3/2}}$, you may replace x as y tanθ and thus dx = y sec²θ dθ.（ρℓ₁ 為左邊、ρℓ₂ 為右邊、ρℓ₃ 為底邊）",
+    "blanks": [
+      "$\\vec E = -\\vec a_y\\dfrac{9\\rho_0}{4\\pi\\varepsilon_0L}$"
+    ],
+    "explanation": "中心到各邊的距離 $h = \\frac{L}{2\\sqrt3}$。長 L 的線電荷在其中垂線上距離 h 處：$E = \\frac{\\rho}{4\\pi\\varepsilon_0}\\int_{-L/2}^{L/2}\\frac{h\\,dx}{(h^2 + x^2)^{3/2}} = \\frac{\\rho}{4\\pi\\varepsilon_0h}\\cdot\\frac{L}{\\sqrt{h^2 + L^2/4}} = \\frac{\\rho}{4\\pi\\varepsilon_0}\\cdot\\frac{6}{L}$（$\\sqrt{h^2 + L^2/4} = L/\\sqrt3$），方向垂直於該邊、由邊指向中心（正電荷）。\n左、右兩邊（ρ₀）：方向分別為 −30° 與 210°，x 分量相消，y 分量各 $-\\frac12E_0$，合計 $-E_0$（$E_0 = \\frac{6\\rho_0}{4\\pi\\varepsilon_0L}$）。\n底邊 $\\rho_{\\ell3} = -\\rho_0/2$：場指向底邊，即 −y，大小 $\\frac12E_0$。總和 $-\\frac32E_0\\vec a_y$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nchuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中興）",
+    "id": "104-grad-nchuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "6. (a) An infinitely long, straight conductor with a circular cross section of radius b carries a steady current I. Determine the magnetic flux density both inside and outside the conductor. (10%)\n(b) In certain experiments it is desirable to have a region of constant magnetic flux density. This can be created in an off-center cylindrical cavity that is cut in a very long cylindrical conductor carrying a uniform current density. Refer to the cross section in Fig. P6. The uniform axial current density is $\\vec J = \\vec a_zJ$. Find the magnitude and direction of $\\vec B$ in the cylindrical cavity whose axis is displaced from that of the conducting part by a distance d. (8%)",
+    "blanks": [
+      "(a) r ≤ b：$\\vec B = \\vec a_\\phi\\dfrac{\\mu_0Ir}{2\\pi b^2}$；r ≥ b：$\\vec B = \\vec a_\\phi\\dfrac{\\mu_0I}{2\\pi r}$；(b) $\\vec B = \\dfrac{\\mu_0J}{2}\\vec a_z\\times d\\vec a_x = \\vec a_y\\dfrac{\\mu_0Jd}{2}$，空腔內處處相同（大小 μ₀Jd/2，方向 +y，垂直於兩軸連線）"
+    ],
+    "explanation": "(a) 安培定律，均勻電流：半徑 r 內包圍 $I\\frac{r^2}{b^2}$。\n(b) 疊加：完整實心圓柱（電流密度 J）加上空腔位置電流密度 −J 的圓柱。實心圓柱內 $\\vec B_1 = \\frac{\\mu_0J}{2}\\vec a_z\\times\\vec r$；空腔柱 $\\vec B_2 = -\\frac{\\mu_0J}{2}\\vec a_z\\times\\vec r'$，$\\vec r - \\vec r' = d\\vec a_x$；相加 $\\frac{\\mu_0J}{2}\\vec a_z\\times d\\vec a_x$，與位置無關。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nchuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中興）",
+    "id": "105-grad-nchuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "1. A simple matching network operated at 2 GHz can be adopted by adding a reactive element at a suitable location along a $Z_0$ = 50 Ω transmission line terminated with a load impedance $Z_L$ consisted of series-connected resistor (R = 100 Ω) and capacitor (C = 0.3979 pF). To matching this load to $Z_0$, (i.e., $Z_{in} = Z_0$), there are two matching approaches as depicted in Figs. P1a and P1b, respectively. Fig. P1a uses a length of transmission line ($d_1$) with a shunt-connected inductor (L). And Fig. P1b uses a length of transmission line ($d_2$) with a shunt-connected capacitor (C).\n(a) Plot a mark representing the load impedance ($Z_L$) on the provided Smith chart in the page 1 of the answer sheets. (4%)\n(b) Please calculate the required $d_1$, L and $d_2$, C by using Smith chart as in (a). (8%)\n(c) If the required L and C in (b) are implemented by short-circuited transmission line stubs of characteristic impedance $Z_0$ = 50 Ω, please compute the required lengths of the stubs by using the provided Smith chart too. (length $l_1$ for the case Fig. P1a and length $l_2$ for the case Fig. P1b) (6%)",
+    "blanks": [
+      "(a) $Z_L = 100 - j200\\,\\Omega$，$z_L = 2 - j4$（$y_L = 0.1 + j0.2$）；(b) $d_1 \\approx 0.171\\lambda$，該處 $y = 1 + j2.92$，並聯電感 $L = \\dfrac{Z_0}{2.92\\omega} \\approx 1.36$ nH；$d_2 \\approx 0.266\\lambda$，該處 $y = 1 - j2.92$，並聯電容 $C = \\dfrac{2.92}{Z_0\\omega} \\approx 4.63$ pF；(c) $l_1 \\approx 0.053\\lambda$，$l_2 \\approx 0.447\\lambda$（d、l 皆可再加 λ/2 的整數倍）"
+    ],
+    "explanation": "$\\frac{1}{\\omega C} = \\frac{1}{2\\pi\\times2\\times10^9\\times0.3979\\times10^{-12}} = 200\\,\\Omega$。\n並聯元件用導納圖：$y_L$ 沿等 |Γ| 圓（|Γ| ≈ 0.82）往電源方向轉，與 g = 1 圓相交於 $1 + j2.92$（0.171λ）與 $1 - j2.92$（0.266λ）。\n在 $1 + j2.92$ 處要並聯 $-j2.92$（電感 $\\frac{1}{j\\omega L}$）；在 $1 - j2.92$ 處並聯 $+j2.92$（電容）。\n(c) 短路短截線導納 $-j\\cot\\beta l$：$\\cot\\beta l = 2.92$ ⇒ βl = 0.330 rad；$-\\cot\\beta l = 2.92$ ⇒ βl = π − 0.330。從圖上短路點（導納圖最右端 y = ∞）沿外圈往電源方向轉到 −j2.92 或 +j2.92 讀出。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nchuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中興）",
+    "id": "105-grad-nchuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. The electric field intensity of a linearly polarized uniform plane wave propagating in the +z-direction in a material is $\\vec E = \\vec a_x10\\cos(3\\pi\\times10^6t)$ (V/m) at z = 0. The constitutive parameters of this material are $\\varepsilon_r$ = 12, $\\mu_r$ = 1, and σ = 0.5 (S/m).\n(a) Determine the attenuation constant, phase constant, intrinsic impedance, phase velocity, wavelength, and skin depth. (12%)\n(b) Find the distance at which the amplitude of $\\vec E$ is 1% of its value at z = 0. (4%)\n(c) Write the expression for $\\vec H(z, t)$ at z = 1.6 (m) as function of t. (4%)",
+    "blanks": [
+      "（σ/ωε ≈ 500，良導體）(a) α ≈ 1.72 Np/m，β ≈ 1.72 rad/m，$\\eta_c \\approx 3.44(1 + j) = 4.87\\angle45^\\circ\\,\\Omega$，$u_p \\approx 5.48\\times10^6$ m/s，λ ≈ 3.65 m，δ ≈ 0.581 m；(b) $z = \\dfrac{\\ln100}{\\alpha} \\approx 2.68$ m；(c) $\\vec H(1.6, t) \\approx \\vec a_y0.131\\cos(3\\pi\\times10^6t - 202.8^\\circ) = \\vec a_y0.131\\cos(3\\pi\\times10^6t + 157.2^\\circ)$ A/m"
+    ],
+    "explanation": "f = 1.5 MHz；$\\frac{\\sigma}{\\omega\\varepsilon} = \\frac{0.5}{3\\pi\\times10^6\\times12\\times8.854\\times10^{-12}} \\approx 500$。\n良導體 $\\alpha = \\beta = \\sqrt{\\pi f\\mu\\sigma} = \\sqrt{\\pi\\times1.5\\times10^6\\times4\\pi\\times10^{-7}\\times0.5} = 1.721$；$\\eta_c = (1 + j)\\frac{\\alpha}{\\sigma}$；$u_p = \\omega/\\beta$；λ = 2π/β；δ = 1/α。\n(c) $\\vec H = \\frac1{\\eta_c}\\vec a_z\\times\\vec E$：振幅 $\\frac{10}{4.87}e^{-1.721\\times1.6} = 2.054\\times0.0637$，相位 $-\\beta z - 45^\\circ = -157.8^\\circ - 45^\\circ$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中興）",
+    "id": "105-grad-nchuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "3. (a) Determine the electric field intensity $\\vec E$ caused by a spherical cloud of electrons in free space with a volume charge density ρ = −ρ₀ for 0 ≤ R ≤ a (both ρ₀ and a are positive) and ρ = 0 for R > a. (8%)\n(b) For the electron cloud in (a) and referring to Fig. P3, please evaluate the result of the surface integral $\\int_S\\vec E\\cdot d\\vec S$ over the triangle area ΔABC having the vertices at (b, 0, 0), (0, b, 0), and (0, 0, b), where b = 3a. (4%)",
+    "blanks": [
+      "(a) R ≤ a：$\\vec E = -\\vec a_R\\dfrac{\\rho_0R}{3\\varepsilon_0}$；R ≥ a：$\\vec E = -\\vec a_R\\dfrac{\\rho_0a^3}{3\\varepsilon_0R^2}$；(b) 取遠離原點的法向：$\\displaystyle\\int_S\\vec E\\cdot d\\vec S = -\\dfrac{\\pi\\rho_0a^3}{6\\varepsilon_0}$（總通量的 1/8）"
+    ],
+    "explanation": "(a) 高斯定律，總電荷 $Q = -\\frac43\\pi a^3\\rho_0$。\n(b) 三角形所在平面 x + y + z = b 到原點的距離 $b/\\sqrt3 = \\sqrt3a > a$，不切到電子雲。三角形與三個座標面圍成一個只含第一卦限的封閉區域（不含電荷），所以穿過三角形的通量等於穿過第一卦限那 1/8 的通量；由對稱，總通量 $Q/\\varepsilon_0$ 平均分給 8 個卦限。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nchuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中興）",
+    "id": "105-grad-nchuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "4. A parallel-plate capacitor with two imperfect dielectric layers in Fig. P4. The permittivities of layers are ε₁ and ε₂, their conductivities are σ₁ and σ₂, and the thickness are d₁ and d₂, respectively. The area of each of plates is S. The plates are connected to an ideal generator of time-invariant voltage V. The current I flows into the capacitor.\n(a) Find the conductance (G = I/V) of the capacitor. (5%)\n(b) The surface charge densities on the plates (i.e., $\\rho_{s1}$, $\\rho_{s2}$, $\\rho_{s12}$) as shown in Fig. P4. (9%)",
+    "blanks": [
+      "(a) $G = \\dfrac{\\sigma_1\\sigma_2S}{\\sigma_2d_1 + \\sigma_1d_2}$；(b) 令 $D = \\sigma_2d_1 + \\sigma_1d_2$（左板接 +）：$\\rho_{s1} = \\dfrac{\\varepsilon_1\\sigma_2V}{D}$，$\\rho_{s2} = -\\dfrac{\\varepsilon_2\\sigma_1V}{D}$，介面 $\\rho_{s12} = \\dfrac{(\\varepsilon_2\\sigma_1 - \\varepsilon_1\\sigma_2)V}{D}$"
+    ],
+    "explanation": "穩態電流連續：$J = \\frac{I}{S}$ 兩層相同；$E_1 = J/\\sigma_1$、$E_2 = J/\\sigma_2$；$V = E_1d_1 + E_2d_2$ ⇒ $J = \\frac{\\sigma_1\\sigma_2V}{\\sigma_2d_1 + \\sigma_1d_2}$。\n板上 $\\rho_s = \\hat a_n\\cdot\\mathbf D$（$\\hat a_n$ 由導體指向介質）；介面 $\\rho_{s12} = \\hat a_{n12}\\cdot(\\mathbf D_1 - \\mathbf D_2)$，$\\hat a_{n12}$ 由 2 指向 1（向左），得 $\\varepsilon_2E_2 - \\varepsilon_1E_1$。三者總和為零。只有 ε₁/σ₁ = ε₂/σ₂ 時介面不帶電。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nchuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中興）",
+    "id": "105-grad-nchuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "5. A narrow strip of width (= 2d) and infinite length in free space (μ₀, ε₀) carries a sheet current $\\vec J_sdS = J_{s0}\\,dx\\,dz\\,\\vec a_z$ as depicted in Fig. P5. Please calculate the magnetic field intensity $\\vec H$ at a point centered adjacent with a distance a in this graph. (Hint: you can treat a strip as a collection of infinite length lines of current, $I = J_{s0}dx$ in Fig. P5). (12%)（帶子在 y = 0 平面、−d ≤ x ≤ d，觀察點 (0, a, 0)）",
+    "blanks": [
+      "$\\vec H = -\\vec a_x\\dfrac{J_{s0}}{\\pi}\\tan^{-1}\\dfrac da$"
+    ],
+    "explanation": "位於 x 的線電流 $dI = J_{s0}dx$ 在 (0, a, 0) 產生 $d\\vec H = \\frac{dI}{2\\pi r}\\hat\\phi$，$r^2 = x^2 + a^2$，$\\hat\\phi = \\vec a_z\\times\\frac{(-x, a, 0)}{r} = \\frac{(-a, -x, 0)}{r}$。\ny 分量對 x 為奇函數，積分為零；x 分量 $-\\frac{J_{s0}}{2\\pi}\\int_{-d}^{d}\\frac{a\\,dx}{x^2 + a^2} = -\\frac{J_{s0}}{\\pi}\\tan^{-1}\\frac da$。\n檢查：d → ∞ 得 $J_{s0}/2$（無限大面電流）；a ≫ d 得 $\\frac{2dJ_{s0}}{2\\pi a}$（細線）✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nchuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中興）",
+    "id": "105-grad-nchuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "6. In a thin toroidal core of cross-sectional area S = 1 cm² and length l = 20 cm, a magnetic field is established of intensity $H_m$ = 1 kA/m, and then reduced to H = 0. In this process, the operating point described in Fig. P6, where the initial permeability is $\\mu_a$ = 0.001 H/m. Please find the net magnetic energy spent in the magnetization-demagnetization of the core. (10%)",
+    "blanks": [
+      "$B_m = \\mu_aH_m = 1$ T；每單位體積淨耗能 = 三角形 OPR 面積 $= \\dfrac12H_m\\dfrac{B_m}{2} = 250$ J/m³；體積 $Sl = 2\\times10^{-5}$ m³ ⇒ 淨耗能 $W = 5\\times10^{-3}$ J = 5 mJ"
+    ],
+    "explanation": "單位體積外部做功 $w = \\int H\\,dB$（對 B 軸積分的面積）。\n磁化 O→P：$\\int_0^{B_m}H\\,dB = \\frac12H_mB_m = 500$ J/m³。\n去磁 P→R（H 由 H_m 線性降到 0，B 由 B_m 降到 B_m/2）：歸還 $\\frac12H_m\\cdot\\frac{B_m}{2} = 250$ J/m³。\n差值即 O、P、R 圍成的三角形面積，轉成熱（磁滯損耗）；R 點留下剩磁 B_m/2。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nchuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中興）",
+    "id": "105-grad-nchuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "7. Two infinitely long thin two-wire lines in parallel to each other in air is depicted in Fig. P7a. The cross-section is depicted in Fig. P7b. The first line has conductors denoted as 1 and 1′, the second one as 2 and 2′. The distances between axes of the first and second of the first line and each of conductors of second lines are $r_{12}$, $r_{1'2}$, $r_{12'}$, and $r_{1'2'}$, respectively. Please find the mutual inductance per unit length between the two lines. (14%)",
+    "blanks": [
+      "$L_{12}' = \\dfrac{\\mu_0}{2\\pi}\\ln\\dfrac{r_{12'}\\,r_{1'2}}{r_{12}\\,r_{1'2'}}$（H/m；正負號依兩迴路參考方向而定）"
+    ],
+    "explanation": "第一條線通 i₁（1 出紙面、1′ 入紙面）。一條無限長線電流在兩點間（距離 r_a、r_b）產生的單位長度磁通 $\\frac{\\mu_0i}{2\\pi}\\ln\\frac{r_b}{r_a}$。\n導體 1 對迴路 2–2′ 的磁通：$\\frac{\\mu_0i_1}{2\\pi}\\ln\\frac{r_{12'}}{r_{12}}$；導體 1′ 電流反向：$-\\frac{\\mu_0i_1}{2\\pi}\\ln\\frac{r_{1'2'}}{r_{1'2}}$。相加除以 i₁。\n（由互易性，反過來算 i₂ 對第一條線的磁通得到同一結果。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nchuem-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中興）",
+    "id": "106-grad-nchuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. (20%) A load impedance $Z_L$ = 40 − j80 Ω is connected to a transmission line with the characteristic impedance $Z_0$ = 50 Ω as shown in the Fig. P1(a).\n(a) Plot a marker representing the load impedance ($Z_L$) on the provided Smith chart in the page 1 of the answer sheets and find the reflection coefficient $\\Gamma_L$ from the Smith chart. (6%)\n(b) If $d_1$ = 0.15λ, please find $Z_{in}$ by using Smith chart as in (a). (4%)\n(c) Find the standing wave ratio (SWR) on the line from the Smith chart. (4%)\n(d) If the load impedance $Z_L$ in Fig. P1(a) can be equivalent to a series of a resistor $R_{eq}$ and a section of transmission line of length $d_2$ (< λ/2) as shown in Fig. P1(b), please find the resistance $R_{eq}$ and the length $d_2$ in wavelength by using the provided Smith chart. (6%)\n(Please answer this problem by directly drawing on the Smith Chart provided in the answer sheet and explain your answer explicitly.)",
+    "blanks": [
+      "(a) $z_L = 0.8 - j1.6$，$\\Gamma_L \\approx 0.67\\angle-55.5^\\circ$；(b) $Z_{in} \\approx 10.1 - j7.0\\,\\Omega$；(c) SWR ≈ 5.05；(d) 兩組解：$R_{eq} = Z_0S \\approx 253\\,\\Omega$、$d_2 \\approx 0.077\\lambda$，或 $R_{eq} = Z_0/S \\approx 9.9\\,\\Omega$、$d_2 \\approx 0.327\\lambda$"
+    ],
+    "explanation": "(a) $\\Gamma_L = \\frac{-10 - j80}{90 - j80}$。(b) 沿等 |Γ| 圓往電源方向（順時針）轉 0.15λ（角度 −108°），到 $\\Gamma = 0.67\\angle-163.5^\\circ$，讀 $z \\approx 0.20 - j0.14$。\n(d) 線的另一端接純電阻 $R_{eq}$，從 $R_{eq}$ 點往電源方向走 $d_2$ 要到達 $z_L$。等 |Γ| 圓與實軸的兩個交點：右端 $r = S$（Γ 角 0°），順時針轉 55.5°（55.5/720 = 0.077λ）到 $z_L$；左端 $r = 1/S$（Γ 角 180°），順時針轉 235.5°（0.327λ）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nchuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中興）",
+    "id": "106-grad-nchuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "2. (12%) For the coaxial cable with inner radius a and outer radius b as shown in Fig. P2, the dielectric between these two conductors has conductivity σ and permittivity ε. The inner and outer conductors are perfectly conductors. Determine the conductance (G), the capacitance (C), and the inductance (L) per unit length of this line.",
+    "blanks": [
+      "$G' = \\dfrac{2\\pi\\sigma}{\\ln(b/a)}$，$C' = \\dfrac{2\\pi\\varepsilon}{\\ln(b/a)}$，$L' = \\dfrac{\\mu}{2\\pi}\\ln\\dfrac ba$（完美導體，只有外電感）"
+    ],
+    "explanation": "電容：內導體每單位長度 $\\rho_l$，$E = \\frac{\\rho_l}{2\\pi\\varepsilon r}$，$V = \\frac{\\rho_l}{2\\pi\\varepsilon}\\ln\\frac ba$。\n電導：同樣的場分布，徑向漏電流 $I' = \\sigma E\\cdot2\\pi r$，$G'/C' = \\sigma/\\varepsilon$。\n電感：$B = \\frac{\\mu I}{2\\pi r}$，單位長度磁通 $\\frac{\\mu I}{2\\pi}\\ln\\frac ba$；完美導體內部沒有磁場。檢查 $L'C' = \\mu\\varepsilon$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nchuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中興）",
+    "id": "106-grad-nchuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "3. (18%) The electric field intensity of a linearly polarized uniform plane wave propagating in the +z-direction in seawater is $\\vec E = \\vec a_x100\\cos(6\\pi\\times10^6t)$ (V/m) at z = 0. The constitutive parameters of seawater are $\\varepsilon_r$ = 72, $\\mu_r$ = 1, and σ = 4 (S/m).\n(a) Determine the attenuation constant (α), the phase constant (β), the complex intrinsic impedance (η), the phase velocity ($v_p$), the wavelength (λ), and the skin depth (δ) of the wave. (6%)\n(b) Find the distance at which the amplitude of $\\vec E$ is 1% of its value at z = 0. (4%)\n(c) Write the expressions for $\\vec E(z, t)$ and $\\vec H(z, t)$ at z = 0.2 (m) as functions of t. (8%)",
+    "blanks": [
+      "（σ/ωε ≈ 333，良導體）(a) α = β ≈ 6.88（Np/m、rad/m），$\\eta \\approx 1.72(1 + j) = 2.43\\angle45^\\circ\\,\\Omega$，$v_p \\approx 2.74\\times10^6$ m/s，λ ≈ 0.913 m，δ ≈ 0.145 m；(b) ≈ 0.669 m；(c) $\\vec E(0.2, t) \\approx \\vec a_x25.2\\cos(6\\pi\\times10^6t - 78.9^\\circ)$ V/m，$\\vec H(0.2, t) \\approx \\vec a_y10.4\\cos(6\\pi\\times10^6t - 123.9^\\circ)$ A/m"
+    ],
+    "explanation": "f = 3 MHz；$\\alpha = \\beta = \\sqrt{\\pi f\\mu_0\\sigma} = \\sqrt{\\pi\\times3\\times10^6\\times4\\pi\\times10^{-7}\\times4}$。\n$\\eta = (1 + j)\\alpha/\\sigma$；$v_p = \\omega/\\beta$；λ = 2π/β；δ = 1/α。(b) $e^{-\\alpha z} = 0.01$。\n(c) 振幅 $100e^{-0.2\\alpha} = 25.2$；相位 $-\\beta z = -1.377$ rad = −78.9°；$\\vec H = \\frac1\\eta\\vec a_z\\times\\vec E$，振幅除以 2.43、再落後 45°。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中興）",
+    "id": "106-grad-nchuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "4. (16%) Please write down the four Maxwell's equations for electromagnetism in differential form with the following symbols: Electric field intensity $\\vec E$, Magnetic field intensity vector $\\vec H$, Current density $\\vec J$, Charge density ρ, Permittivity ε, Permeability μ.",
+    "blanks": [
+      "$\\nabla\\times\\vec E = -\\mu\\dfrac{\\partial\\vec H}{\\partial t}$；$\\nabla\\times\\vec H = \\vec J + \\varepsilon\\dfrac{\\partial\\vec E}{\\partial t}$；$\\nabla\\cdot(\\varepsilon\\vec E) = \\rho$；$\\nabla\\cdot(\\mu\\vec H) = 0$"
+    ],
+    "explanation": "依規定只能用這些符號，D、B 寫成 εE、μH（線性等向介質）；均勻介質時可寫 $\\nabla\\cdot\\vec E = \\rho/\\varepsilon$、$\\nabla\\cdot\\vec H = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中興）",
+    "id": "106-grad-nchuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "5. (18%) (a) An infinite plane conducting slab carries uniformly distributed surface charges on both of its surfaces. If the net surface charge density, that is, the sum of the surface charge densities on the two surfaces, is 3 C/m², find the surface charge densities on the two surfaces.\n(b) Two infinite plane parallel conducting slabs 1 and 2 carry uniformly distributed surface charges on all four of their surfaces. If the net surface charge densities are 6 and 9 C/m² respectively, for the slabs 1 and 2, find the surface charge densities on all four surfaces, which are labeled as S₁₁, S₁₂, S₂₁, and S₂₂, sequentially.",
+    "blanks": [
+      "(a) 兩面各 1.5 C/m²；(b) S₁₁ = 7.5、S₁₂ = −1.5、S₂₁ = +1.5、S₂₂ = 7.5（C/m²）"
+    ],
+    "explanation": "導體內部 E = 0。每一個面電荷 ρ 在兩側產生 ρ/2ε₀ 的場。\n(a) 孤立板：由對稱兩面相同。\n(b) 在板 1 內部：$\\frac{S_{11} - S_{12} - S_{21} - S_{22}}{2\\varepsilon_0} = 0$；板 2 內部：$\\frac{S_{11} + S_{12} + S_{21} - S_{22}}{2\\varepsilon_0} = 0$ ⇒ $S_{11} = S_{22}$、$S_{12} = -S_{21}$。再用 $S_{11} + S_{12} = 6$、$S_{21} + S_{22} = 9$ ⇒ 外側兩面都等於總電荷的一半 (6 + 9)/2；相對的內側兩面等量異號。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中興）",
+    "id": "106-grad-nchuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "6. (16%) A rigid rectangular loop of area A is situated in the xz-plane and symmetrically about the z-axis, as shown in the Fig. P6, in a region of magnetic field $\\vec B = B_0(\\sin\\omega t\\,\\vec a_x + \\cos2\\omega t\\,\\vec a_y)$ Wb/m². Find the induced emf around the closed path C of the loop for each of the following cases:\n(a) the loop is stationary;\n(b) the loop revolves around the z-axis in the sense of increasing φ with uniform angular velocity of ω rad/s.\nFor part (b), assume that the loop is in the xz-plane at t = 0.",
+    "blanks": [
+      "取迴路法向在 t = 0 為 $\\vec a_y$（依圖 C 的繞向）：(a) $\\mathcal V = 2\\omega B_0A\\sin2\\omega t$；(b) $\\mathcal V = \\omega B_0A\\left(\\sin2\\omega t + \\dfrac12\\sin\\omega t + \\dfrac32\\sin3\\omega t\\right)$（若法向取 −y，兩者整體變號）"
+    ],
+    "explanation": "(a) 迴路在 xz 平面，只有 $B_y$ 穿過：$\\Phi = B_0A\\cos2\\omega t$，$\\mathcal V = -d\\Phi/dt$。\n(b) 迴路繞 z 軸以 ω 轉，法向 $\\hat n(t) = -\\sin\\omega t\\,\\vec a_x + \\cos\\omega t\\,\\vec a_y$：$\\Phi = B_0A(\\cos2\\omega t\\cos\\omega t - \\sin^2\\omega t)$。\n$-\\frac{d\\Phi}{dt} = B_0A\\omega(2\\sin2\\omega t\\cos\\omega t + \\cos2\\omega t\\sin\\omega t + \\sin2\\omega t)$，用積化和差：$2\\sin2\\omega t\\cos\\omega t = \\sin3\\omega t + \\sin\\omega t$，$\\cos2\\omega t\\sin\\omega t = \\frac12(\\sin3\\omega t - \\sin\\omega t)$。\n（等同變壓器電動勢加上運動電動勢之和。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nchuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中興）",
+    "id": "107-grad-nchuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. (20%) A transmission line of characteristic impedance 50 Ω is terminated by a load impedance $Z_R$ = 25 − j40 Ω.\n(a) Plot a marker representing the load impedance ($Z_R$) on the provided Smith chart in the page 1 of the answer sheets. (6%)\n(b) Find the reflection coefficient at the load from the Smith chart. (4%)\n(c) Find the standing wave ratio (SWR) on the line from the Smith chart. (4%)\n(d) Find the distance of the first voltage minimum of the standing wave pattern from the load, represented in terms of λ, the wave length. (6%)",
+    "blanks": [
+      "(a) $z_R = 0.5 - j0.8$；(b) $\\Gamma \\approx 0.555\\angle-93.9^\\circ$；(c) SWR ≈ 3.49；(d) $d_{min} \\approx 0.120\\lambda$"
+    ],
+    "explanation": "(b) $\\Gamma = \\frac{z - 1}{z + 1} = \\frac{-0.5 - j0.8}{1.5 - j0.8}$。\n(d) 從負載沿等 |Γ| 圓往電源方向轉到左端實軸（電壓極小，Γ 角 180°）：轉過的角度 180° − 93.9° = 86.1°，對應 86.1/720 = 0.120λ（電容性負載的第一個極小在 λ/4 內）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中興）",
+    "id": "107-grad-nchuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "2. (14%) In the system shown in Fig. P2, the switch S is closed at t = 0.（電源 100 V、內阻 40 Ω，傳輸線 $Z_0$ = 60 Ω、單程時間 T = 1 μs，負載 $R_L$）\n(a) Find the value of V⁺ and I⁺, the first voltage and current waves flow in the positive z-direction. (6%)\n(b) For $R_L$ = 2 Ω, find the value of V⁻ and I⁻, the first voltage and current waves flow in the negative z-direction. (4%)\n(c) For $R_L$ = 60 Ω, find the value of V⁻ and I⁻, the first voltage and current waves flow in the negative z-direction. (4%)",
+    "blanks": [
+      "(a) $V^+ = 100\\times\\dfrac{60}{40 + 60} = 60$ V，$I^+ = 1$ A；(b) $\\Gamma_L = \\dfrac{2 - 60}{62} = -\\dfrac{29}{31}$，$V^- \\approx -56.1$ V，$I^- = -V^-/Z_0 \\approx +0.935$ A；(c) 匹配，$V^- = 0$、$I^- = 0$"
+    ],
+    "explanation": "t = 0⁺ 時線的輸入端看到 Z₀，分壓得第一道入射波。負載端 t = 1 μs 反射：$V^- = \\Gamma_LV^+$，反射電流 $I^- = -V^-/Z_0$（往 −z 傳播）。\n(b) 檢查：負載處電壓 $60 - 56.1 = 3.9$ V，電流 $1 + 0.935 = 1.935$ A，比值 ≈ 2 Ω ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nchuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中興）",
+    "id": "107-grad-nchuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "3. (8%) Please find the radius of an isolated spherical conductor in free space for which the capacitance is 20 pF.",
+    "blanks": [
+      "$a = \\dfrac{C}{4\\pi\\varepsilon_0} \\approx 0.18$ m（18 cm）"
+    ],
+    "explanation": "孤立導體球電位 $V = \\frac{Q}{4\\pi\\varepsilon_0a}$ ⇒ $C = 4\\pi\\varepsilon_0a$；$4\\pi\\varepsilon_0 = 1.113\\times10^{-10}$ F/m。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中興）",
+    "id": "107-grad-nchuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "4. (8%) There is a transmission line structure involving two infinitely long, parallel perfect conductors embedded in a homogeneous medium with conductivity σ, permittivity ε, and permeability μ. The inner and outer conductors are perfectly conductors. The capacitance per unit length has already been found to be 4 F/m. Please determine the conductance (G), and the inductance (L) per unit length of this structure represented in terms of σ, ε, and μ.",
+    "blanks": [
+      "$G' = \\dfrac{4\\sigma}{\\varepsilon}$ S/m；$L' = \\dfrac{\\mu\\varepsilon}{4}$ H/m"
+    ],
+    "explanation": "同一組導體、均勻介質：電流場與靜電場同形 ⇒ $\\frac{G'}{C'} = \\frac{\\sigma}{\\varepsilon}$；TEM 線 $L'C' = \\mu\\varepsilon$（導體為完美導體，沒有內電感）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中興）",
+    "id": "107-grad-nchuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "5. (12%) A line charge of uniform density $\\rho_\\ell$ in free space forms a semicircle of radius b as shown in Fig. P5. Determine the magnitude and direction of the electric field intensity $\\vec E$ at the center (i.e., point-O) of the semicircle.",
+    "blanks": [
+      "$|\\vec E| = \\dfrac{\\rho_\\ell}{2\\pi\\varepsilon_0b}$，方向沿對稱軸、由半圓弧指向圓心並繼續往外（取半圓在 y > 0：$\\vec E = -\\vec a_y\\dfrac{\\rho_\\ell}{2\\pi\\varepsilon_0b}$）"
+    ],
+    "explanation": "弧上一點 $b(\\cos\\phi, \\sin\\phi)$，0 ≤ φ ≤ π，到 O 的單位向量 $-(\\cos\\phi, \\sin\\phi)$。\n$d\\vec E = \\frac{\\rho_\\ell b\\,d\\phi}{4\\pi\\varepsilon_0b^2}(-\\cos\\phi, -\\sin\\phi)$；∫cos φ = 0、∫sin φ = 2。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nchuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中興）",
+    "id": "107-grad-nchuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "6. (10%) Given a vector function $\\vec F = \\vec a_x(3x - y^2) + \\vec a_yxy$, evaluate the line integral $\\int\\vec F\\cdot d\\vec l$ from P₁(5, 6) to P₂(3, 3) in Fig. P6.\n(a) along the direct path P₁P₂, (5%)\n(b) along path P₁AP₂. (5%)（A = (5, 3)）",
+    "blanks": [
+      "(a) −37.5；(b) −73.5（兩路徑結果不同，F 不是保守場）"
+    ],
+    "explanation": "(a) 直線 y = 1.5x − 1.5（延長線過 (1, 0)），dy = 1.5dx，x 由 5 到 3：$\\int_5^3\\left[3x - (1.5x - 1.5)^2 + 1.5x(1.5x - 1.5)\\right]dx = \\int_5^3(5.25x - 2.25)dx = \\left[2.625x^2 - 2.25x\\right]_5^3 = -37.5$。\n（被積函數化簡：$3x - 2.25x^2 + 4.5x - 2.25 + 2.25x^2 - 2.25x = 5.25x - 2.25$。）\n(b) P₁→A：x = 5，$\\int_6^35y\\,dy = -67.5$；A→P₂：y = 3，$\\int_5^3(3x - 9)dx = -6$。\n∇×F 的 z 分量 $= y + 2y = 3y \\ne 0$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nchuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中興）",
+    "id": "107-grad-nchuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "7. (18%)\n(a) Please write the formula of Faraday's law in integral form. (4%)\n(b) Please write the formula of Ampère's circuital law in integral form. (4%)\n(c) Please write the formula of the Lorentz force equation. (5%)\n(d) Please write the equation for Stokes' theorem. (5%)",
+    "blanks": [
+      "(a) $\\oint_C\\vec E\\cdot d\\vec l = -\\dfrac{d}{dt}\\int_S\\vec B\\cdot d\\vec s$；(b) $\\oint_C\\vec H\\cdot d\\vec l = I + \\dfrac{d}{dt}\\int_S\\vec D\\cdot d\\vec s$（靜磁時 $\\oint\\vec H\\cdot d\\vec l = I$）；(c) $\\vec F = q(\\vec E + \\vec u\\times\\vec B)$；(d) $\\displaystyle\\int_S(\\nabla\\times\\vec A)\\cdot d\\vec s = \\oint_C\\vec A\\cdot d\\vec l$"
+    ],
+    "explanation": "(d) C 為 S 的邊界，方向依右手定則與 $d\\vec s$ 一致。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中興）",
+    "id": "107-grad-nchuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "8. A rectangular loop of wire with three sides fixed and the fourth side movable is situated in a plane perpendicular to a uniform magnetic field $\\vec B = B_0\\vec a_z$, as illustrated in Fig. P8. The movable side consists of a conducting bar moving with a velocity $v_0\\vec a_x$. Please find the emf induced around the closed path C of the loop. (10%)",
+    "blanks": [
+      "$\\mathcal V = -B_0hv_0$（沿圖中 C 的方向，即大小 $B_0hv_0$，感應電流沿順時針方向、在桿中往 −y）"
+    ],
+    "explanation": "C 的箭頭在上邊往左，迴路為逆時針（由 +z 看），法向 +z。磁通 $\\Phi = B_0hx$，x 以 v₀ 增加 ⇒ $\\mathcal V = -d\\Phi/dt = -B_0hv_0$。\n運動電動勢驗算：$\\vec u\\times\\vec B = v_0B_0(\\vec a_x\\times\\vec a_z) = -v_0B_0\\vec a_y$，沿桿往 +y（C 的方向）積分得 $-v_0B_0h$ ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nchuem-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
