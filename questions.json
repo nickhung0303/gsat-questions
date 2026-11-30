@@ -342835,5 +342835,581 @@
       4
     ],
     "explanation": "平衡點：$x_1^2 = x_2^2$、$x_1^2 + x_2^2 = 8$ ⇒ $(\\pm 2, \\pm 2)$ 共四個。\nJacobian $\\begin{bmatrix}2x_1 & -2x_2\\\\2x_1 & 2x_2\\end{bmatrix}$：\n- $(-2, -2)$：跡 −8、行列式 32 ⇒ 穩定焦點；\n- $(2, 2)$：跡 8、行列式 32 ⇒ 不穩定；\n- $(2, -2)$、$(-2, 2)$：行列式 −32 ⇒ 鞍點。\n故選 (C)(D)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-01",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分；z := x + jy，$j = \\sqrt{-1}$）Given a continuous-time periodic signal\n$$f(t) = 4 + 8\\cos\\left(\\frac{2\\pi}{3}t\\right) - \\sin\\left(\\frac{5\\pi}{3}t\\right).$$\nLet $a_k$ and $\\omega_0$ be the coefficients and fundamental frequency of the Fourier series of f(t) respectively. Then which of the following statements is correct?",
+    "options": [
+      "$a_{-1} + a_5 = -j/2$, $\\omega_0a_0 = 4\\pi/3$, $a_0a_{-1} = 0$.",
+      "$a_{-1} + a_2 = 4$, $\\omega_0a_{-5} = -j\\pi/6$, $a_0a_2 = 16$.",
+      "$a_{-2} + a_5 = 4 + j/2$, $\\omega_0a_2 = 4\\pi/3$, $a_1a_5 = j/2$.",
+      "$a_0 < 5$, $\\omega_0 < 2$, $a_5 > 0$.",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\omega_0 = \\pi/3$（$\\tfrac{2\\pi}{3} = 2\\omega_0$、$\\tfrac{5\\pi}{3} = 5\\omega_0$）。$a_0 = 4$，$a_{\\pm2} = 4$；$-\\sin(5\\omega_0t)$ ⇒ $a_5 = \\dfrac{-1}{2j} = \\dfrac j2$、$a_{-5} = -\\dfrac j2$，其餘為 0。\n(B)：$a_{-1} + a_2 = 4$、$\\omega_0a_{-5} = -\\dfrac{j\\pi}{6}$、$a_0a_2 = 16$，全對。(A) 的 $a_{-1} + a_5 = j/2$；(C) 的 $a_1a_5 = 0$；(D) 的 $a_5$ 為複數。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-02",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分；z := x + jy，$j = \\sqrt{-1}$）Consider a discrete signal $x(n) = \\cos(2n\\pi/N)$, where integer N is the fundamental period. Let $a_k$ be the coefficients of the discrete-time Fourier series of x(n). Then which of the following statements is correct?",
+    "options": [
+      "$a_1 = -1/2$, $a_2 = 1/2$.",
+      "$a_1 = a_2 = j/2$",
+      "$a_{N+1} = 1/2$, $a_{N-1} = -1/2$.",
+      "$a_{N+1} = a_{N-1} = 1/2$",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 3,
+    "explanation": "$\\cos(2\\pi n/N) = \\tfrac12e^{j2\\pi n/N} + \\tfrac12e^{-j2\\pi n/N}$ ⇒ $a_1 = a_{-1} = \\tfrac12$，其餘為 0。離散時間係數以 N 為週期：$a_{N+1} = a_1 = \\tfrac12$，$a_{N-1} = a_{-1} = \\tfrac12$。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-03",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分；z := x + jy，$j = \\sqrt{-1}$）Consider an LTI system whose impulse response is $G(j\\omega) = 1/(a + j\\omega)$, a > 0. Suppose that there is an input signal $X(j\\omega) = 1/(a + j\\omega)$. Assume that the output signal is $y(t) = \\beta e^{\\gamma t}u(t)$, where u(t) is a unit-step signal. Then which of the following statements is correct?",
+    "options": [
+      "$\\beta + \\gamma = -a$",
+      "$\\beta\\gamma = -a$",
+      "$\\beta - \\gamma = t + a$",
+      "$\\beta\\gamma = at$",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 2,
+    "explanation": "$Y = \\dfrac{1}{(a + j\\omega)^2} \\Rightarrow y = te^{-at}u(t)$，所以 $\\beta = t$、$\\gamma = -a$：$\\beta - \\gamma = t + a$，$\\beta\\gamma = -at$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-04",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分；z := x + jy，$j = \\sqrt{-1}$）Consider the following three systems, where x[n] or x(t) denotes the system input, y[n] or y(t) denotes the system output, and\nI. $y[n] = x[-n]$, $-\\infty < n < \\infty$\nII. $y(t) = [\\sin(2t)]x(t)$\nIII. $y[n] = \\begin{cases} x[n - 4], & n \\ge 1 \\\\ 0, & n = 0 \\\\ x[n - 1], & n \\le -1 \\end{cases}$\nWhich of the following statements is correct?",
+    "options": [
+      "I is time-invariant, II is linear, III is causal.",
+      "I is memoryless, II is causal, III is nonlinear.",
+      "I is stable, II is linear, III is memoryless.",
+      "I is causal, II is memoryless, III is linear.",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 4,
+    "explanation": "I：時變、非因果、有記憶、線性、穩定。II：線性、無記憶、因果、時變、穩定。III：線性、因果（只用過去值）、有記憶、時變。\n(A) I 非時不變；(B) I 有記憶、III 線性；(C) III 有記憶；(D) I 非因果。故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-05",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分；z := x + jy，$j = \\sqrt{-1}$）Let $z = 1 - j\\sqrt3$. Assume that $z^{1/5} = re^{j\\theta}$, where θ denotes the principal argument. Then which of the following statements is correct?",
+    "options": [
+      "r = 2, θ = π/5",
+      "$r = 4^{1/5}$, θ = −π/15",
+      "$r = 2^{1/5}$, θ = π/15",
+      "$r = 2^{1/5}$, θ = −π/5",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 4,
+    "explanation": "$z = 2e^{-j\\pi/3}$，主值 $z^{1/5} = 2^{1/5}e^{-j\\pi/15}$。四個選項都不符合。故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-06",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分；z := x + jy，$j = \\sqrt{-1}$）Which one of the following functions, where z = x + jy is a complex variable, is analytic?",
+    "options": [
+      "$f(z) = \\bar z^2$, where $\\bar z = x - jy$.",
+      "$f(z) = xy + jx$",
+      "$f(z) = x^2 - jy^2$",
+      "$f(z) = x^2 + y^2 + j2xy$",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 4,
+    "explanation": "(A) 含 $\\bar z$。(B) $u_x = y \\ne v_y = 0$。(C) $u_x = 2x \\ne v_y = -2y$。(D) $u_x = 2x = v_y$，但 $u_y = 2y \\ne -v_x = -2y$。皆不解析。故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-07",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分；z := x + jy，$j = \\sqrt{-1}$）Let z be a complex number. Which of the following statements is correct?",
+    "options": [
+      "$\\text{Log}(z_1z_2) = \\text{Log}(z_1) + \\text{Log}(z_2)$, where Log(z) is the principal value of the complex logarithm.",
+      "cos(j) is not a real value.",
+      "$j^{j2} = e^{-j(4n+1)\\pi}$, n = 0, ±1, ±2, …….",
+      "$\\overline{z^2 + 2z - e^z} = \\bar z^2 + 2\\bar z - \\exp(\\bar z)$, where $\\exp(z) = e^z$.",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 3,
+    "explanation": "(A) 主值相加可能超出 $(-\\pi, \\pi]$，不恆成立。(B) $\\cos j = \\cosh 1$ 是實數。(C) $j^{\\,\\cdot}$ 的值為正實數（$e^{-(\\cdots)\\pi}$ 型），右邊 $e^{-j(4n+1)\\pi} = -1$，錯。\n(D) 共軛與多項式、指數可交換（$\\overline{e^z} = e^{\\bar z}$），對。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-08",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分；z := x + jy，$j = \\sqrt{-1}$）Let $f(z) = z/(z^2 + 9)$, and C be a circle |z − j2| = 4 in counterclockwise direction. The evaluation of $\\oint_Cf(z)dz$ is α + jβ. Then which of the following statements is correct?",
+    "options": [
+      "α < 0, β > 0",
+      "α > 0, β > 0",
+      "α = 0, 1 < β < 4",
+      "α > 0, −3 < β < 4",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 2,
+    "explanation": "極點 $\\pm 3j$：$|3j - 2j| = 1 < 4$ 在內，$|-3j - 2j| = 5$ 在外。留數 $\\dfrac{3j}{6j} = \\dfrac12$，積分 $= 2\\pi j\\cdot\\tfrac12 = \\pi j$：$\\alpha = 0$、$\\beta = \\pi \\approx 3.14$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-09",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分；z := x + jy，$j = \\sqrt{-1}$）Let $f(z) = \\bar z$, and C be the right-hand half of the circle |z| = 2 form z = j2 to z = −j2. Compute the value of $\\int_Cf(z)dz = \\alpha + j\\beta$. Then which of the following statements is correct?",
+    "options": [
+      "α = 0, −15 < β < 0",
+      "α > 0, 0 < β < 15",
+      "$-12 < \\alpha + \\beta < 12$",
+      "$-2 < \\alpha\\beta < -12$",
+      "None of the above statements are correct"
+    ],
+    "answerIndex": 0,
+    "explanation": "$z = 2e^{j\\theta}$，θ 由 $\\pi/2$ 到 $-\\pi/2$：$\\bar z\\,dz = 2e^{-j\\theta}\\cdot 2je^{j\\theta}d\\theta = 4j\\,d\\theta$，積分 $= 4j(-\\pi) = -4\\pi j$：$\\alpha = 0$、$\\beta \\approx -12.57$。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-10",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分；z := x + jy，$j = \\sqrt{-1}$）The Laurent series of $e^{1/z}$ is\n$$e^{1/z} = 1 + \\frac1z + \\frac{1}{\\alpha z^2} + \\frac{1}{\\beta z^3} + \\cdots,\\quad 0 < |z| < \\infty$$\nWhich of the following statements is correct?",
+    "options": [
+      "$\\alpha\\beta = 1/6$",
+      "$\\alpha\\beta = 1/12$",
+      "$\\alpha + \\beta = 5/6$",
+      "$\\alpha + \\beta = 1/3$",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 4,
+    "explanation": "$e^{1/z} = \\sum\\dfrac{1}{n!z^n}$ ⇒ $\\alpha = 2! = 2$、$\\beta = 3! = 6$：$\\alpha\\beta = 12$、$\\alpha + \\beta = 8$，四個選項都不對。（若把係數 $\\tfrac12$、$\\tfrac16$ 當作 α、β，則 $\\alpha\\beta = \\tfrac1{12}$，但依題目的寫法 α 在分母。）故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-11",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（只需寫出答案）Let $A \\in \\mathbb R^{m\\times n}$ and $\\mathbf b \\in \\mathbb R^m$.\n(a) (5%) Suppose that m = n = 3, $A = \\begin{bmatrix}0&-1&1\\\\2&0&4\\\\-1&-4&2\\end{bmatrix}$, and $\\mathbf b = \\begin{bmatrix}1\\\\1\\\\3\\end{bmatrix}$. Find the set of all solutions to the equation $A\\mathbf x = \\mathbf b$ if it is consistent. Otherwise, find vector p to solve $\\min_{\\mathbf p\\in R(A)}\\|\\mathbf b - \\mathbf p\\|_2$ and, moreover, compute the value of $\\min_{\\mathbf p\\in R(A)}\\|\\mathbf b - \\mathbf p\\|_2$.\n(b) (5%) When the equation $A\\mathbf x = \\mathbf b$ is unsolvable, we may consider the so-called least squares problem to find a set of solutions, having the least squares error, from solving a normal equation. Suppose that rank(A) = k < min(m, n) and let A = BC be a full rank decomposition of A. Use the known matrices B, C, and b to describe the unique projection vector p of b onto R(A) with the least $\\|\\mathbf b - \\mathbf p\\|_2$.",
+    "blanks": [
+      "(a) 不相容；$\\mathbf p = \\tfrac{1}{69}(61, 70, 209)^T$，$\\min\\|\\mathbf b - \\mathbf p\\|_2 = \\tfrac{1}{\\sqrt{69}} \\approx 0.120$；(b) $\\mathbf p = B(B^TB)^{-1}B^T\\mathbf b$"
+    ],
+    "explanation": "(a) $\\det A = 0$；列關係 $\\mathbf r_3 = 4\\mathbf r_1 - \\tfrac12\\mathbf r_2$，即左零空間向量 $\\mathbf y = (8, -1, -2)^T$（$\\mathbf y^TA = 0$）。\n$\\mathbf y^T\\mathbf b = 8 - 1 - 6 = 1 \\ne 0$ ⇒ 不相容。\n$R(A) = \\mathbf y^\\perp$，投影 $\\mathbf p = \\mathbf b - \\dfrac{\\mathbf y^T\\mathbf b}{\\|\\mathbf y\\|^2}\\mathbf y = (1, 1, 3) - \\tfrac{1}{69}(8, -1, -2) = \\tfrac{1}{69}(61, 70, 209)$，距離 $\\dfrac{|\\mathbf y^T\\mathbf b|}{\\|\\mathbf y\\|} = \\dfrac{1}{\\sqrt{69}}$。\n(b) $R(A) = R(B)$ 且 B 行滿秩：投影矩陣 $B(B^TB)^{-1}B^T$，$\\mathbf p = B(B^TB)^{-1}B^T\\mathbf b$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-12",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（只需寫出答案）Let $f_1 = x + \\alpha$ and $f_2 = x - \\alpha$, α ∈ R, be two vectors in the vector space C[0, 1] with inner product $\\langle f, g\\rangle := \\int_0^1 f(x)g(x)dx$.\n(a) (4%) Denote the angle between $f_1$ and $f_2$ by θ. Find all possible values of $\\alpha^2$ such that θ = π/4.\n(b) (6%) Now set α = 1. Find functions $g_1$ and $g_2$ such that $\\{g_1, g_2\\}$ is an orthonormal set that satisfies $\\text{Span}(g_1) = \\text{Span}(f_1)$ and $\\text{Span}(g_1, g_2) = \\text{Span}(f_1, f_2)$.",
+    "blanks": [
+      "(a) $\\alpha^2 = \\dfrac{3 - \\sqrt5}{6} \\approx 0.127$；(b) $g_1 = \\sqrt{\\tfrac37}(x + 1)$，$g_2 = \\dfrac{9x - 5}{\\sqrt7}$"
+    ],
+    "explanation": "(a) $\\langle f_1, f_2\\rangle = \\tfrac13 - \\alpha^2$，$\\|f_1\\|^2\\|f_2\\|^2 = (\\tfrac13 + \\alpha^2)^2 - \\alpha^2$。\n$\\cos\\theta = \\tfrac{1}{\\sqrt2}$ ⇒ $2(\\tfrac13 - w)^2 = (\\tfrac13 + w)^2 - w$（$w = \\alpha^2$，且需 $\\tfrac13 - w > 0$）⇒ $w^2 - w + \\tfrac19 = 0$，$w = \\dfrac{3 \\pm \\sqrt5}{6}$；只有 $\\dfrac{3 - \\sqrt5}{6}$ 使內積為正（另一根對應 $3\\pi/4$）。\n(b) $\\|x + 1\\|^2 = \\tfrac73$ ⇒ $g_1 = \\sqrt{\\tfrac37}(x + 1)$。\n$f_2 - \\dfrac{\\langle f_2, f_1\\rangle}{\\|f_1\\|^2}f_1 = (x - 1) + \\tfrac27(x + 1) = \\tfrac{9x - 5}{7}$，其範數平方 $\\tfrac17$，$g_2 = \\dfrac{9x - 5}{\\sqrt7}$（驗證 $\\int_0^1(x + 1)(9x - 5)dx = 0$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-13",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（只需寫出答案）Consider a linear transformation $L: P_2 \\to \\mathbb R^2$ defined by $L(p(x)) := \\begin{bmatrix} \\int_0^1 p(x)dx \\\\ \\beta\\cdot p(0) + \\int_1^\\beta p(x)dx \\end{bmatrix}$, for every $p(x) \\in P_2$, with β > 1.\n(a) (4%) Find all possible values of β such that $L^{-1}$, the inverse of L, does not exist.\n(b) (6%) Suppose that $L^{-1}$ exists. Find the matrix representation of $L^{-1}$ corresponding to the ordered bases {x + 1, x − 1} and $\\left\\{\\begin{bmatrix}1\\\\1\\end{bmatrix}, \\begin{bmatrix}-1\\\\1\\end{bmatrix}\\right\\}$ for $P_2$ and $\\mathbb R^2$, respectively.",
+    "blanks": [
+      "(a) $\\beta = 2$；(b) $\\dfrac{1}{2\\beta(\\beta - 2)}\\begin{bmatrix} \\beta^2 - 4\\beta + 2 & 4\\beta - \\beta^2 \\\\ 6 - 4\\beta - \\beta^2 & \\beta^2 + 4\\beta \\end{bmatrix}$"
+    ],
+    "explanation": "（$P_2$ 為次數小於 2 的多項式）$L(1) = (1,\\ 2\\beta - 1)$，$L(x) = \\left(\\tfrac12,\\ \\tfrac{\\beta^2 - 1}{2}\\right)$。\n(a) 標準基底下 $\\det = \\dfrac{\\beta^2 - 1}{2} - \\dfrac{2\\beta - 1}{2} = \\dfrac{\\beta(\\beta - 2)}{2}$，$\\beta > 1$ ⇒ 只有 $\\beta = 2$ 不可逆。\n(b) $L(x + 1) = \\left(\\tfrac32, \\tfrac{\\beta^2 + 4\\beta - 3}{2}\\right)$，$L(x - 1) = \\left(-\\tfrac12, \\tfrac{\\beta^2 - 4\\beta + 1}{2}\\right)$；對 $\\{(1, 1), (-1, 1)\\}$ 的座標 $c_1 = \\tfrac{v_1 + v_2}{2}$、$c_2 = \\tfrac{v_2 - v_1}{2}$：\n$$[L] = \\frac14\\begin{bmatrix} \\beta^2 + 4\\beta & \\beta^2 - 4\\beta \\\\ \\beta^2 + 4\\beta - 6 & \\beta^2 - 4\\beta + 2 \\end{bmatrix},\\quad \\det[L] = \\frac{\\beta(\\beta - 2)}{2}.$$\n$L^{-1}$ 的矩陣（由 $\\mathbb R^2$ 的基底到 $P_2$ 的基底）為其反矩陣：\n$$[L^{-1}] = \\frac{1}{2\\beta(\\beta - 2)}\\begin{bmatrix} \\beta^2 - 4\\beta + 2 & 4\\beta - \\beta^2 \\\\ 6 - 4\\beta - \\beta^2 & \\beta^2 + 4\\beta \\end{bmatrix}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-14",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "（需寫出推導）Consider the following set of differential equations\n$$\\ddot x_1(t) = -2x_1(t) + 2x_2(t),\\qquad \\ddot x_2(t) = 2x_1(t) + 5x_2(t) + u(t)$$\n(a) (15%) Let u(t) ≡ 0 and the initial conditions be $x_1(0) = x_2(0) = 1$, $\\dot x_1(0) = \\dot x_2(0) = 0$. Find the solutions of the differential equations.\n(b) (5%) Let initial conditions be $x_1(0) = x_2(0) = \\dot x_1(0) = \\dot x_2(0) = 0$, and u(t) be the unit step function. Does the solutions of the differential equations converge to constant values as time approaches infinity? Justify your answers.",
+    "blanks": [
+      "(a) $\\lambda_{1,2} = \\frac{3 \\pm \\sqrt{65}}{2}$；$x_1 = \\frac{-\\lambda_2}{\\sqrt{65}}\\cosh(\\sqrt{\\lambda_1}t) + \\frac{\\lambda_1}{\\sqrt{65}}\\cos(\\sqrt{-\\lambda_2}t)$，$x_2 = \\frac{7 - \\lambda_2}{\\sqrt{65}}\\cosh(\\sqrt{\\lambda_1}t) + \\frac{\\lambda_1 - 7}{\\sqrt{65}}\\cos(\\sqrt{-\\lambda_2}t)$（約 $x_1 = 0.314\\cosh 2.352t + 0.686\\cos 1.591t$，$x_2 = 1.182\\cosh 2.352t - 0.182\\cos 1.591t$）；(b) 不收斂，正特徵值的模態被激發而發散"
+    ],
+    "explanation": "【模態分解】$\\ddot{\\mathbf x} = K\\mathbf x$，$K = \\begin{bmatrix}-2&2\\\\2&5\\end{bmatrix}$，$\\lambda^2 - 3\\lambda - 14 = 0$：\n$\\lambda_1 = \\frac{3 + \\sqrt{65}}{2} \\approx 5.531$（> 0，解為 cosh），$\\lambda_2 = \\frac{3 - \\sqrt{65}}{2} \\approx -2.531$（< 0，解為 cos）。\n特徵向量 $\\mathbf v_i = (2, 2 + \\lambda_i)^T$。初速為 0 ⇒ 只有 cosh、cos：$\\mathbf x = c_1\\mathbf v_1\\cosh(\\sqrt{\\lambda_1}t) + c_2\\mathbf v_2\\cos(\\sqrt{-\\lambda_2}t)$。\n$(1, 1) = c_1\\mathbf v_1 + c_2\\mathbf v_2$ ⇒ $c_1 = \\dfrac{-\\lambda_2}{2\\sqrt{65}}$、$c_2 = \\dfrac{\\lambda_1}{2\\sqrt{65}}$（用 $\\lambda_1\\lambda_2 = -14$ 化簡得答案中的係數）。\n(b) K 對稱，取模態座標 $q_1 = \\mathbf v_1^T\\mathbf x/\\|\\mathbf v_1\\|^2$：$\\ddot q_1 = \\lambda_1q_1 + \\dfrac{(2 + \\lambda_1)}{\\|\\mathbf v_1\\|^2}u$，輸入係數 $\\ne 0$。\n零初值、步階輸入時 $q_1 = \\dfrac{b_1}{\\lambda_1}(\\cosh\\sqrt{\\lambda_1}t - 1) \\to \\infty$，所以 $x_1, x_2$ 都發散，不會收斂到常數（系統有正特徵值 $\\lambda_1$，不穩定）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中山）",
+    "id": "107-grad-nsysumath-15",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（需寫出推導）Evaluate the following integral\n$$\\int_0^\\infty\\int_{x^2}^\\infty xe^{-y^2}dy\\,dx$$",
+    "blanks": [
+      "$\\dfrac14$"
+    ],
+    "explanation": "【交換積分順序】區域 $x \\ge 0$、$y \\ge x^2$ ⇔ $y \\ge 0$、$0 \\le x \\le \\sqrt y$：\n$$\\int_0^\\infty e^{-y^2}\\int_0^{\\sqrt y}x\\,dx\\,dy = \\int_0^\\infty\\frac y2e^{-y^2}dy = \\frac14.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-01",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）請問函數 $f(t) = e^{-|t|}$, $t \\in (-\\infty, \\infty)$ 的 Fourier transform 為何?",
+    "options": [
+      "$2/(1 + \\omega^2)$",
+      "$e^{-|\\omega|}$",
+      "$2\\cos(\\omega)$",
+      "$1/(1 + j\\omega)$",
+      "$1/(1 - j\\omega)$"
+    ],
+    "answerIndex": 0,
+    "explanation": "$\\int_{-\\infty}^0 e^{t}e^{-j\\omega t}dt + \\int_0^\\infty e^{-t}e^{-j\\omega t}dt = \\dfrac{1}{1 - j\\omega} + \\dfrac{1}{1 + j\\omega} = \\dfrac{2}{1 + \\omega^2}$。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-02",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）已知 $f(t) = \\begin{cases} 1 & t \\in [-1, 1] \\\\ 0 & t \\in (-\\infty, -1) \\cup (1, \\infty) \\end{cases}$ 的 Fourier transform 為 $\\dfrac{2\\sin(\\omega)}{\\omega}$。\n請問函數 $y(t) = \\displaystyle\\int_{-1}^1 e^{-|t - \\tau|}d\\tau$, $t \\in (-\\infty, \\infty)$ 的 Fourier transform 為何?",
+    "options": [
+      "$2\\sin(2\\omega)/\\omega$",
+      "$4\\sin(\\omega)/(\\omega + \\omega^3)$",
+      "0",
+      "$e^{-|\\omega|^2}$",
+      "$e^{-|\\omega|}/(1 + \\omega^2)$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$y = f * e^{-|t|}$（摺積），$Y = \\dfrac{2\\sin\\omega}{\\omega}\\cdot\\dfrac{2}{1 + \\omega^2} = \\dfrac{4\\sin\\omega}{\\omega + \\omega^3}$。（原卷指數的負號印刷不清，依可轉換的 $e^{-|t - \\tau|}$ 作答。）故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-03",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）定義 Del 操作子為 $\\nabla := \\frac{\\partial}{\\partial x}\\mathbf i + \\frac{\\partial}{\\partial y}\\mathbf j + \\frac{\\partial}{\\partial z}\\mathbf k$。請問以下敘述何者為錯誤。",
+    "options": [
+      "$\\nabla\\times(\\nabla\\varphi) = 0$，其中 φ 為具有連續一二偏階導函數的純量場。",
+      "$\\nabla\\cdot(\\nabla\\times\\mathbf F) = 0$，其中 F 為具有連續一二偏階導函數的向量場。",
+      "$\\nabla\\cdot(\\mathbf F\\times\\mathbf G) = \\mathbf G\\cdot(\\nabla\\times\\mathbf F) - \\mathbf F\\cdot(\\nabla\\times\\mathbf G)$，其中 F 與 G 為兩個連續平滑的向量場。",
+      "$\\nabla\\cdot(\\varphi\\mathbf F) = \\nabla\\varphi\\cdot\\mathbf F + \\varphi(\\nabla\\cdot\\mathbf F)$，其中 φ 為一連續平滑的純量場而 F 為一連續平滑的向量場。",
+      "以上(a)(b)(c)(d)敘述皆錯誤。"
+    ],
+    "answerIndex": 4,
+    "explanation": "(A)–(D) 都是正確的向量恆等式，所以錯誤的敘述是 (E)。故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-04",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）請問閉環積分 $\\oint_C x^2y\\,dx - xy^2dy$ 之值為何，其中 C 為一沿著以下區域邊界之逆時針路徑：$x^2 + y^2 \\le 4$，$x \\ge 0$，$y \\ge 0$。",
+    "options": [
+      "$-\\pi$",
+      "$\\sqrt2\\pi$",
+      "$-2\\pi$",
+      "$3\\pi$",
+      "$-2\\sqrt3\\pi$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Green 定理：$\\iint\\left(\\dfrac{\\partial(-xy^2)}{\\partial x} - \\dfrac{\\partial(x^2y)}{\\partial y}\\right)dA = -\\iint(x^2 + y^2)dA = -\\int_0^{\\pi/2}\\int_0^2 r^3dr\\,d\\theta = -\\dfrac\\pi2\\cdot 4 = -2\\pi$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-05",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）考慮微分方程式 $\\ddot x(t) + \\dot x(t) + (1 - x(t)^2)x(t) = 0$。請問以下敘述何者為正確。",
+    "options": [
+      "$(\\dot x, x) = (0, 0)$ 為一區域穩定平衡點。",
+      "該微分方程式有兩個平衡點。",
+      "無論 $(\\dot x, x)$ 之初值為何，方程式的解皆不發散。",
+      "若把方程式的初值乘以 2，所得之新解為初值未放大前之解乘以 2。",
+      "以上(a)(b)(c)敘述皆錯誤。"
+    ],
+    "answerIndex": 0,
+    "explanation": "平衡點 $x(1 - x^2) = 0$：$x = 0, \\pm1$ 共三個。原點線性化為 $\\ddot x + \\dot x + x = 0$，漸近穩定，(A) 對。$|x| > 1$ 時回復力反向，大初值會發散；非線性不能縮放。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-06",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）以下關於 Laplace transform（記為：$\\mathbb L(\\cdot)$）的敘述，何者為錯誤。",
+    "options": [
+      "滿足 $\\mathbb L(f) + \\mathbb L(g) = \\mathbb L(f + g)$。",
+      "其逆轉換 $\\mathbb L^{-1}(\\cdot)$ 亦滿足 $\\mathbb L^{-1}(f) + \\mathbb L^{-1}(g) = \\mathbb L^{-1}(f + g)$。",
+      "若 f, g 為連續函數，且 $\\mathbb L(f) = \\mathbb L(g)$，則 f = g。",
+      "以上(a)(b)(c)敘述皆正確。",
+      "以上(a)(b)(c)(d)敘述皆錯誤。"
+    ],
+    "answerIndex": 4,
+    "explanation": "(A)(B) 線性；(C) Lerch 定理（連續函數的轉換唯一）。所以 (D) 正確，錯誤的是 (E)。故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-07",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）以下關於 Laplace transform（記為：$\\mathbb L(\\cdot)$）的敘述，何者為正確。",
+    "options": [
+      "$\\mathbb L(t^3) = 1/s^3$。",
+      "若 a > 0 且 $\\mathbb L^{-1}(F(s)) = f(t)$，則 $\\mathbb L^{-1}(e^{-as}F(s)) = f(t - a)u(t - a)$，其中 u(t) 滿足 u(t) = 1, ∀t ≥ 0, u(t) = 0, ∀t < 0。",
+      "若 f(0) = 0，則 $\\mathbb L(\\ddot f) = s^2\\mathbb L(f)$。",
+      "$\\mathbb L^{-1}(F(s - a)) = e^a\\mathbb L^{-1}(F(s))$",
+      "以上(a)(b)(c)(d)敘述皆正確。"
+    ],
+    "answerIndex": 1,
+    "explanation": "(A) 應為 $6/s^4$。(B) 第二平移定理，對。(C) 還有 $-\\dot f(0)$。(D) 應為 $e^{at}f(t)$，不是常數 $e^a$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-08",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）下面第 8 至 12 題所考慮的微分方程式為 $\\ddot z(t) + a_1\\dot z(t) + a_0z(t) + \\alpha z(t)^3 = u(t)$。\n假設 $a_1 = a_0 = \\alpha = 1$，$u(t) \\equiv 0$, ∀t。請問以下敘述何者為正確。",
+    "options": [
+      "令 z(t) 的 Laplace transform 為 Z(s)。則 Z(s) 滿足 $s^2Z(s) + sZ(s) + Z(s) + Z(s)^3 = 0$。",
+      "該微分方程式有三個平衡點。",
+      "對於某些非零的 $(\\dot z, z)$ 初值，方程式的解會發散。",
+      "該微分方程式任何兩組初值的解都會滿足疊加原理。",
+      "以上(a)(b)(c)(d)敘述皆錯誤。"
+    ],
+    "answerIndex": 4,
+    "explanation": "$\\ddot z + \\dot z + z + z^3 = 0$。(A) $\\mathcal L(z^3) \\ne Z^3$，且漏了初值。(B) $z + z^3 = 0$ 只有實根 0。(C) 能量 $V = \\tfrac12\\dot z^2 + \\tfrac12z^2 + \\tfrac14z^4$，$\\dot V = -\\dot z^2 \\le 0$，解有界不發散。(D) 非線性，不滿足疊加。故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-09",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）下面第 8 至 12 題所考慮的微分方程式為 $\\ddot z(t) + a_1\\dot z(t) + a_0z(t) + \\alpha z(t)^3 = u(t)$。\n假設 $a_1 > 0$，$a_0 < 0$，α = 0，$u(t) \\equiv 0$, ∀t。請問以下敘述何者錯誤。",
+    "options": [
+      "該方程式為線性方程式。",
+      "對於某些非零的 $(\\dot z, z)$ 初值，方程式的解會發散。",
+      "其特徵方程式的解都是負實數。",
+      "對於某些非零的 $(\\dot z, z)$ 初值，方程式的解會收斂到零。",
+      "若初值為零，則 $z(t) \\equiv 0$, ∀t。"
+    ],
+    "answerIndex": 2,
+    "explanation": "特徵根乘積 $a_0 < 0$ ⇒ 一正一負實根（鞍點）。(C)「都是負實數」錯；落在穩定模態上的初值會收斂、其餘發散。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-10",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）下面第 8 至 12 題所考慮的微分方程式為 $\\ddot z(t) + a_1\\dot z(t) + a_0z(t) + \\alpha z(t)^3 = u(t)$。\n假設 $a_1 = 0$，$a_0 > 0$，α = 0，$u(t) \\equiv 0$, ∀t。請問以下敘述何者正確。",
+    "options": [
+      "對於任何 $(\\dot z, z)$ 初值，方程式的解都會收斂到零。",
+      "對於任何 $(\\dot z, z)$ 初值，方程式的解都會發散。",
+      "對於某些非零的 $(\\dot z, z)$ 初值，方程式的解收斂到零。",
+      "對於任何 $(\\dot z, z)$ 初值，方程式的解都不會發散。",
+      "對於某些非零的 $(\\dot z, z)$ 初值，方程式的解會發散。"
+    ],
+    "answerIndex": 3,
+    "explanation": "$\\ddot z + a_0z = 0$，無阻尼簡諧振盪，振幅固定：不發散也不收斂（非零初值）。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-11",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）下面第 8 至 12 題所考慮的微分方程式為 $\\ddot z(t) + a_1\\dot z(t) + a_0z(t) + \\alpha z(t)^3 = u(t)$。\n假設 $a_1 > 0$，$a_0 > 0$，α = 0，$u(t) \\equiv 0$, ∀t。請問以下敘述何者錯誤。",
+    "options": [
+      "對於任何 $(\\dot z, z)$ 初值，方程式的解都會收斂到零。",
+      "對於某些非零的 $(\\dot z, z)$ 初值，方程式的解會發散。",
+      "若 $a_1^2 - 4a_0 > 0$，則所有方程式的解都沒有震盪現象。",
+      "若 $a_1^2 - 4a_0 < 0$，則所有方程式的解都會有震盪現象。",
+      "若 $a_1^2 - 4a_0 = 0$，則方程式的解之收斂速度會隨 $|a_1|$ 增大而變快。"
+    ],
+    "answerIndex": 1,
+    "explanation": "係數皆正 ⇒ 漸近穩定，任何初值都收斂，(B) 錯。過阻尼無振盪（最多過零一次）；欠阻尼非零解都振盪；臨界阻尼重根 $-a_1/2$，$|a_1|$ 越大收斂越快。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-12",
+    "type": "single",
+    "points": 3,
+    "question": "（單選題，每題 3 分，答錯不倒扣）下面第 8 至 12 題所考慮的微分方程式為 $\\ddot z(t) + a_1\\dot z(t) + a_0z(t) + \\alpha z(t)^3 = u(t)$。\n假設 $a_1 > 0$，$a_0 > 0$，α = 0，$u(t) = \\sin(\\omega t)$，且 $(\\dot z, z)$ 初值為零。請問以下敘述何者正確。",
+    "options": [
+      "方程式的解會收斂到零。",
+      "方程式的解會發散。",
+      "方程式之解的振幅大小不會隨 ω 而變化。",
+      "方程式的解會趨近一頻率為 ω 的弦波。",
+      "以上(a)(b)(c)(d)敘述都錯誤。"
+    ],
+    "answerIndex": 3,
+    "explanation": "穩定系統的暫態衰減，只剩頻率 ω 的穩態弦波，振幅 $\\dfrac{1}{\\sqrt{(a_0 - \\omega^2)^2 + a_1^2\\omega^2}}$ 隨 ω 改變。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-13",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "考慮微分方程式 $\\ddot y(t) + 2\\dot y(t) + \\sin(y(t)) = u(t)$\n(a) (2 分) 令 $u(t) \\equiv 0$。找出所有讓方程式之解為零的 $(\\dot y, y)$ 值。\n(b) (4 分) 將上述方程式就 $(\\dot y(0), y(0)) = (0, 0)$ 與 $(\\dot y(0), y(0)) = (0, \\pi)$ 這兩組初值線性化，找出線性化後的方程式並討論這兩組方程式之解的收斂性。\n(c) (8 分) 考慮上題中初值為 $(\\dot y(0), y(0)) = (0, 0)$ 之線性化微分方程式。若該方程式的輸入項為 $u(t) = \\begin{cases} 1 & t \\in [1, 2] \\\\ 0 & t \\in (-\\infty, 1) \\cup (2, \\infty) \\end{cases}$ 且初值為零，請問方程式之解為何。需詳列計算過程。",
+    "blanks": [
+      "(a) $(\\dot y, y) = (0, k\\pi)$；(b) 在 (0, 0)：$\\ddot y + 2\\dot y + y = 0$，重根 −1，收斂；在 (0, π)：令 $\\delta = y - \\pi$，$\\ddot\\delta + 2\\dot\\delta - \\delta = 0$，根 $-1 \\pm \\sqrt2$，一正一負，鞍點，一般會發散；(c) $y = g(t - 1)u(t - 1) - g(t - 2)u(t - 2)$，$g(t) = 1 - e^{-t} - te^{-t}$"
+    ],
+    "explanation": "(a) 平衡：$\\dot y = 0$ 且 $\\sin y = 0$ ⇒ $y = k\\pi$（k 為整數）。\n(b) 在 $y = 0$：$\\sin y \\approx y$ ⇒ $\\ddot y + 2\\dot y + y = 0$，特徵根 $-1$（重根），解收斂到 0（臨界阻尼）。\n在 $y = \\pi$：$\\sin y \\approx -(y - \\pi)$ ⇒ $\\ddot\\delta + 2\\dot\\delta - \\delta = 0$，根 $-1 \\pm \\sqrt2$，一正一負：只有落在穩定方向上的初值會收斂，一般發散（不穩定平衡）。\n(c) $\\dfrac{Y}{U} = \\dfrac{1}{(s + 1)^2}$，單位步階響應 $g(t) = 1 - e^{-t} - te^{-t}$（$\\frac{1}{s(s + 1)^2} = \\frac1s - \\frac{1}{s + 1} - \\frac{1}{(s + 1)^2}$）。\n$u = u(t - 1) - u(t - 2)$ ⇒ $Y = \\dfrac{e^{-s} - e^{-2s}}{s(s + 1)^2}$：\n- $t < 1$：$y = 0$；\n- $1 \\le t \\le 2$：$y = 1 - e^{-(t - 1)} - (t - 1)e^{-(t - 1)}$；\n- $t > 2$：$y = -te^{-(t - 1)} + (t - 1)e^{-(t - 2)}$（由 $g(t - 1) - g(t - 2)$ 化簡），t → ∞ 時趨於 0。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-14",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "（只需寫出答案）Let matrix $A \\in \\mathbb R^{3\\times 4}$ have its $A_{ref} = \\begin{bmatrix}1&1&2&0\\\\0&1&-2&-1\\\\0&0&0&0\\end{bmatrix}$.\n(a) (4%) If $\\mathbf a_1 = [1\\ 0\\ 1]^T$ and $\\mathbf a_3 = [0\\ -4\\ 4]^T$, find $\\mathbf a_2$ and $\\mathbf a_4$.\n(b) (6%) Let $\\mathbf z = [1\\ 2\\ \\gamma]^T \\notin R(A)$. Find all possible values of γ such that the distance (in 2-norm) between z and $N(A^T)$ is $\\sqrt6$.\n(c) (5%) If $\\hat{\\mathbf x} = [3\\ 2\\ -1\\ 1]^T$ solves $A\\mathbf x = \\mathbf b$, find the solution to $A\\mathbf x = \\mathbf b$ that has the smallest 2-norm.",
+    "blanks": [
+      "(a) $\\mathbf a_2 = (2, 2, 0)^T$，$\\mathbf a_4 = (-1, -2, 1)^T$；(b) $\\gamma = 2$；(c) $\\mathbf x = (1, 2, 0, -1)^T$"
+    ],
+    "explanation": "(a) 列運算保持行之間的線性關係。在 $A_{ref}$ 中：第 3 行 $(2, -2, 0) = 4\\,\\text{col}_1 - 2\\,\\text{col}_2$，第 4 行 $(0, -1, 0) = \\text{col}_1 - \\text{col}_2$。\n所以 $\\mathbf a_3 = 4\\mathbf a_1 - 2\\mathbf a_2 \\Rightarrow \\mathbf a_2 = \\tfrac12(4\\mathbf a_1 - \\mathbf a_3) = (2, 2, 0)$；$\\mathbf a_4 = \\mathbf a_1 - \\mathbf a_2 = (-1, -2, 1)$。\n(b) $R(A) = \\text{span}\\{(1, 0, 1), (1, 1, 0)\\}$，法向量 $\\mathbf n = (-1, 1, 1)$，$N(A^T) = \\text{span}\\{\\mathbf n\\}$。\nz 到直線 $N(A^T)$ 的距離平方 $= \\|\\mathbf z\\|^2 - \\dfrac{(\\mathbf z\\cdot\\mathbf n)^2}{3} = 5 + \\gamma^2 - \\dfrac{(1 + \\gamma)^2}{3} = 6 \\Rightarrow \\gamma^2 - \\gamma - 2 = 0$，$\\gamma = 2$ 或 $-1$。\n$\\gamma = -1$ 時 $\\mathbf z\\cdot\\mathbf n = 0$，z 在 R(A) 中，不合；所以 $\\gamma = 2$。\n(c) 最小範數解在列空間：$\\mathbf x = a\\mathbf r_1 + b\\mathbf r_2$（$\\mathbf r_1 = (1, 1, 2, 0)$、$\\mathbf r_2 = (0, 1, -2, -1)$），且 $\\mathbf r_i\\cdot\\mathbf x = \\mathbf r_i\\cdot\\hat{\\mathbf x} = 3$：\n$6a - 3b = 3$、$-3a + 6b = 3$ ⇒ $a = b = 1$，$\\mathbf x = (1, 2, 0, -1)$（$\\hat{\\mathbf x} - \\mathbf x = (2, 0, -1, 2) \\in N(A)$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-15",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "（只需寫出答案）Consider the vector space $P_3$, the set of all real coefficient polynomials of degree less than 3, the inner product $\\langle f, g\\rangle := \\int_0^1 f(t)g(t)dt$ for any $f, g \\in P_3$. Denote $S := \\{p \\in P_3 \\mid p(t) = t + c, -1 \\le c \\le 1\\}$.\n(a) (5%) Describe $S^\\perp$ as the span of a set of its basis composed of some monic polynomials, i.e. polynomials with 1 as the coefficient of their highest degrees.\n(b) (5%) Describe $(S^\\perp)^\\perp$.\n(c) (5%) What is the orthogonal projection of $p(t) := t^2 - t + 1$ onto the subspace $(S^\\perp)^\\perp$?",
+    "blanks": [
+      "(a) $S^\\perp = \\text{span}\\{t^2 - t + \\tfrac16\\}$；(b) $(S^\\perp)^\\perp = \\text{span}\\{1, t\\} = P_2$（次數 ≤ 1 的多項式）；(c) $\\tfrac56$"
+    ],
+    "explanation": "(a) $t + 1$、$t - 1$ 都在 S 中，$\\text{span}(S) = \\text{span}\\{1, t\\}$。\n$p = t^2 + at + b$ 與 1、t 正交：$\\tfrac13 + \\tfrac a2 + b = 0$、$\\tfrac14 + \\tfrac a3 + \\tfrac b2 = 0$ ⇒ $a = -1$、$b = \\tfrac16$。\n(b) $(S^\\perp)^\\perp = \\text{span}(S) = \\{a + bt\\}$。\n(c) $t^2 - t + 1 = (t^2 - t + \\tfrac16) + \\tfrac56$，第一項正交於 span{1, t}，所以投影為常數 $\\tfrac56$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-16",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "（只需寫出答案）Let $f(z) = z^{(-1+i)}$ and C be the positively oriented unit circle |z| = 1, and we'd like to compute the contour integral $\\int_Cf(z)dz$.\n(a) (4%) Let's denote the complex number $(-1 + i)^i$ as exp(a + ib) with a, b ∈ R. What are a and b?\n(b) (6%) Since f(z) is a multiple-valued function, let's consider the branch |z| > 0 and 0 < arg z < 2π. When denoting $M := (-1 + i)^i$, please use M to express $\\int_Cf(z)dz$.",
+    "blanks": [
+      "(a) $a = -\\tfrac{3\\pi}{4} - 2k\\pi$（主值 $-\\tfrac{3\\pi}{4}$），$b = \\tfrac12\\ln 2$；(b) $\\int_C f\\,dz = i(1 - e^{-2\\pi})$"
+    ],
+    "explanation": "(a) $\\log(-1 + i) = \\ln\\sqrt2 + i\\left(\\tfrac{3\\pi}{4} + 2k\\pi\\right)$，\n$(-1 + i)^i = e^{i\\log(-1 + i)} = \\exp\\!\\left(-\\tfrac{3\\pi}{4} - 2k\\pi + i\\tfrac{\\ln 2}{2}\\right)$。\n(b) 在此分支 $z = e^{i\\theta}$，$0 < \\theta < 2\\pi$，$f = e^{(-1 + i)i\\theta} = e^{-\\theta}e^{-i\\theta}$，$dz = ie^{i\\theta}d\\theta$：\n$$\\int_C f\\,dz = i\\int_0^{2\\pi}e^{-\\theta}d\\theta = i(1 - e^{-2\\pi}).$$\n（也可用反導數 $\\dfrac{z^{i}}{i}$ 在分支切割兩側相減。）此結果與 M 的關係：$e^{-2\\pi}$ 是 $z^i$ 繞一圈後的乘數；若題意的 M 為 $(-1)^i$（此分支下 $= e^{-\\pi}$），則可寫成 $i(1 - M^2)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "工程數學（中山）",
+    "id": "108-grad-nsysumath-17",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Use residues to compute the following improper integrals.\n(a) (5%) Compute $\\displaystyle\\int_0^\\infty\\frac{1}{(x^2 + 1)^2}dx$.\n(b) (5%) Compute $\\displaystyle\\int_0^\\infty\\frac{\\ln x}{(x^2 + 1)^2}dx$.",
+    "blanks": [
+      "(a) $\\dfrac\\pi4$；(b) $-\\dfrac\\pi4$"
+    ],
+    "explanation": "(a) $\\displaystyle\\int_{-\\infty}^\\infty\\frac{dx}{(x^2 + 1)^2} = 2\\pi i\\,\\text{Res}_{z=i}$，二階極點：$\\dfrac{d}{dz}\\dfrac{1}{(z + i)^2}\\Big|_i = \\dfrac{-2}{(2i)^3} = \\dfrac{1}{4i}$ ⇒ 全實軸 $= \\dfrac\\pi2$，半軸 $= \\dfrac\\pi4$。\n(b) 取 $g(z) = \\dfrac{\\text{Log}\\,z}{(z^2 + 1)^2}$（$-\\tfrac\\pi2 < \\arg z < \\tfrac{3\\pi}{2}$），上半平面挖掉原點的半圓圍線：\n負實軸 $\\text{Log}(-x) = \\ln x + i\\pi$，得 $2I + i\\pi\\cdot\\tfrac\\pi4 = 2\\pi i\\,\\text{Res}_{z=i}g$。\n$\\text{Res}_{z=i} = \\dfrac{d}{dz}\\dfrac{\\text{Log}\\,z}{(z + i)^2}\\Big|_i = \\dfrac{1/i}{(2i)^2} - \\dfrac{2\\,\\text{Log}\\,i}{(2i)^3} = \\dfrac{i}{4} + \\dfrac{\\pi}{8}$（$\\text{Log}\\,i = i\\pi/2$）。\n$2\\pi i\\left(\\dfrac{i}{4} + \\dfrac\\pi8\\right) = -\\dfrac\\pi2 + \\dfrac{i\\pi^2}{4}$，比較實部：$2I = -\\dfrac\\pi2 \\Rightarrow I = -\\dfrac\\pi4$。"
   }
 ]
