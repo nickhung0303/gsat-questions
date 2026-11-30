@@ -333591,5 +333591,403 @@
     "selfGrade": true,
     "explanation": "【兩極點系統的相位裕度】\n迴路增益 $T(s) = \\dfrac{8}{(1 + s/p_1)(1 + s/p_2)}$。相位裕度 45° 需在 $|T(j\\omega_c)| = 1$ 時\n$$\\tan^{-1}\\frac{\\omega_c}{p_1} + \\tan^{-1}\\frac{\\omega_c}{10^6} = 135°.$$\n同時解兩式（數值求解）：$\\omega_c \\approx 1.67\\times 10^6$ rad/s，$p_1 \\approx 4.19\\times 10^5$ rad/s。\n（用漸近 Bode 圖估算也會得到約 $4\\times 10^5$ rad/s 的量級；原本 $p_1 = 10^6$ 時相位裕度只有約 41°。）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcuee-20.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "98-grad-tcumathc-01",
+    "points": 5,
+    "question": "(5%) EM wave propagates inside an absorptive material. The absorbed intensity amount per penetration depth is proportional to the intensity at that position. Write down a mathematic model to describe the phenomenon above and obtain the general solution.",
+    "blanks": [
+      "$\\dfrac{dI}{dx} = -\\alpha I$，$I(x) = I_0e^{-\\alpha x}$"
+    ],
+    "explanation": "【一階線性 ODE 建模】\n設 $I(x)$ 為深度 $x$ 處的強度，每單位深度被吸收的量 $-\\dfrac{dI}{dx}$ 與 $I$ 成正比（比例常數 $\\alpha > 0$）：\n$$\\frac{dI}{dx} = -\\alpha I \\Rightarrow I(x) = I_0e^{-\\alpha x}\\quad(I_0 = I(0)).$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "98-grad-tcumathc-02",
+    "points": 10,
+    "question": "(一) (5%) Solve the initial value problem, $xy' = y + \\sqrt{x^2 + y^2}$, $y(2) = 0$.\n(二) (5%) Solve the initial value problem, $\\begin{cases} y_1' - y_1 - y_2 = 3x \\\\ y_1' + y_2' - 5y_1 - 2y_2 = 5 \\end{cases}$, $y_1(0) = 3$, $y_2(0) = 4$.",
+    "blanks": [
+      "(一) $y = \\dfrac{x^2}{4} - 1$；(二) $y_1 = 3e^{3x} + 4e^{-x} + 2x - 4$，$y_2 = 6e^{3x} - 8e^{-x} + 6 - 5x$"
+    ],
+    "explanation": "【(一) 齊次型方程】\n$y = ux$（$x > 0$）：$xu' = \\sqrt{1 + u^2}$，$\\ln\\left(u + \\sqrt{1 + u^2}\\right) = \\ln x + c$，即\n$$y + \\sqrt{x^2 + y^2} = Cx^2,\\quad y(2) = 0 \\Rightarrow C = \\tfrac12.$$\n$\\sqrt{x^2 + y^2} = \\tfrac{x^2}{2} - y$，平方得 $x^2 = \\tfrac{x^4}{4} - x^2y$，所以 $y = \\dfrac{x^2}{4} - 1$。\n\n【(二) 聯立 ODE：消去 $y_2$】\n由第一式 $y_2 = y_1' - y_1 - 3x$，代入第二式：$y_1'' - 2y_1' - 3y_1 = 8 - 6x$。\n齊次根 $3, -1$；特解 $Ax + B$：$-2A - 3Ax - 3B = 8 - 6x \\Rightarrow A = 2,\\ B = -4$。\n$y_1 = c_1e^{3x} + c_2e^{-x} + 2x - 4$，$y_2 = 2c_1e^{3x} - 2c_2e^{-x} + 6 - 5x$。\n$y_1(0) = c_1 + c_2 - 4 = 3$，$y_2(0) = 2c_1 - 2c_2 + 6 = 4$ ⇒ $c_1 = 3$、$c_2 = 4$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "98-grad-tcumathc-03",
+    "points": 10,
+    "question": "(10%) The differential equation: $y''(t) + ay'(t) + by(t) = u(t)$, where $a$ and $b$ are constants and $u(t)$ is the unit step function. All initial conditions are zero.\n(一) (5%) Solve $y(t)$ when $a = 2$ and $b = 4$.\n(二) (5%) Solve $y(t)$ when $a = 4$ and $b = 4$.",
+    "blanks": [
+      "(一) $\\tfrac14\\left[1 - e^{-t}\\left(\\cos\\sqrt3t + \\tfrac{1}{\\sqrt3}\\sin\\sqrt3t\\right)\\right]$；(二) $\\tfrac14\\left[1 - e^{-2t} - 2te^{-2t}\\right]$"
+    ],
+    "explanation": "【拉氏轉換求步階響應】\n$Y(s) = \\dfrac{1}{s(s^2 + as + b)}$。\n(一) $s^2 + 2s + 4 = (s + 1)^2 + 3$：\n$$Y = \\frac14\\left[\\frac1s - \\frac{s + 2}{(s + 1)^2 + 3}\\right] \\Rightarrow y = \\frac14\\left[1 - e^{-t}\\left(\\cos\\sqrt3t + \\frac{1}{\\sqrt3}\\sin\\sqrt3t\\right)\\right].$$\n(二) $(s + 2)^2$：\n$$Y = \\frac14\\left[\\frac1s - \\frac{1}{s + 2} - \\frac{2}{(s + 2)^2}\\right] \\Rightarrow y = \\frac14\\left[1 - e^{-2t} - 2te^{-2t}\\right].$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "98-grad-tcumathc-04",
+    "points": 5,
+    "question": "(5%) Let $x(t) = \\cos(t)u(t)$ where $u(t)$ denotes the unit step (or Heaviside step) function. Find the concatenated convolution $x(t) * u(t) * u(t-1)$ using Laplace transform method, where $*$ is the convolution operator.",
+    "blanks": [
+      "$\\big[1 - \\cos(t - 1)\\big]u(t - 1)$"
+    ],
+    "explanation": "【摺積定理＋平移】\n$$\\mathcal L = \\frac{s}{s^2 + 1}\\cdot\\frac1s\\cdot\\frac{e^{-s}}{s} = \\frac{e^{-s}}{s(s^2 + 1)} = e^{-s}\\left[\\frac1s - \\frac{s}{s^2 + 1}\\right].$$\n反轉換：$\\big[1 - \\cos(t - 1)\\big]u(t - 1)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "98-grad-tcumathc-05",
+    "points": 15,
+    "question": "(15%) Let $y = y(x)$ be a real function of $x$ and consider the following second order differential equation:\n$$x^2y'' + (6x + x^2)y' + xy = x^2 + 2x$$\nFind the general Frobenius series solution of $y$.",
+    "blanks": [
+      "$y = c_1\\displaystyle\\sum_{n\\ge 0}\\frac{(-1)^n\\,120\\,x^n}{(n + 5)!} + c_2x^{-5}e^{-x} + \\frac x2 - 1$"
+    ],
+    "explanation": "【Frobenius 方法（根差為整數）】\n同除 $x$：$xy'' + (6 + x)y' + y = x + 2$。\n齊次部分代入 $\\sum a_nx^{n+r}$：指標方程 $r(r + 5) = 0$，$r = 0, -5$；遞迴\n$$(n + r)(n + r + 5)a_n + (n + r)a_{n-1} = 0 \\Rightarrow a_n = -\\frac{a_{n-1}}{n + r + 5}\\ (n + r \\neq 0).$$\n- $r = 0$：$a_n = \\dfrac{(-1)^n\\,5!}{(n + 5)!}a_0$，$y_1 = \\displaystyle\\sum\\frac{(-1)^n\\,120\\,x^n}{(n + 5)!}$。\n- $r = -5$：$(n - 5)(na_n + a_{n-1}) = 0$。$n \\ne 5$ 時 $a_n = -a_{n-1}/n$；$n = 5$ 時方程自動成立，取 $a_5 = -1/5!$ 讓規律延續，得 $y_2 = x^{-5}\\sum\\dfrac{(-x)^n}{n!} = x^{-5}e^{-x}$（可代回驗證，不含對數項）。\n特解：試多項式 $y_p = b_0 + b_1x$：$(6 + x)b_1 + b_0 + b_1x = x + 2 \\Rightarrow b_1 = \\tfrac12,\\ b_0 = -1$。\n$$y = c_1y_1 + c_2x^{-5}e^{-x} + \\frac x2 - 1.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "98-grad-tcumathc-06",
+    "points": 5,
+    "question": "(5%) Let $f(t) = \\sin(\\pi t)$ for $t \\in (-\\pi, \\pi]$ be a function of period $2\\pi$. Find the Fourier series representation of $f(t)$.",
+    "blanks": [
+      "$f(t) = \\displaystyle\\sum_{n\\ge 1}\\frac{2n(-1)^n\\sin(\\pi^2)}{\\pi(\\pi^2 - n^2)}\\sin nt$"
+    ],
+    "explanation": "【奇函數的 Fourier 正弦級數】\n$f$ 為奇函數，只有 $b_n$：\n$$b_n = \\frac{2}{\\pi}\\int_0^\\pi\\sin(\\pi t)\\sin(nt)\\,dt = \\frac1\\pi\\left[\\frac{\\sin(\\pi - n)\\pi}{\\pi - n} - \\frac{\\sin(\\pi + n)\\pi}{\\pi + n}\\right].$$\n$\\sin(\\pi^2 \\mp n\\pi) = (-1)^n\\sin\\pi^2$，所以\n$$b_n = \\frac{(-1)^n\\sin\\pi^2}{\\pi}\\left[\\frac{1}{\\pi - n} - \\frac{1}{\\pi + n}\\right] = \\frac{2n(-1)^n\\sin\\pi^2}{\\pi(\\pi^2 - n^2)}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "98-grad-tcumathc-07",
+    "points": 15,
+    "question": "(15%) Mark each statement \"True\" or \"False\". Just write down your answers. There is no need to specify reasons.\n(一) If the columns of $\\mathbf{A}$ are linearly independent, then $\\mathbf{Ax} = \\mathbf{b}$ has exactly one solution for every $\\mathbf{b}$.\n(二) If $U$ and $W$ are two subspaces of a vector space $V$, the intersection of $U$ and $W$ is also a subspace of $V$.\n(三) A square matrix with distinct eigenvalues is diagonalizable.\n(四) If two square matrices have the same determinant, then they are similar.\n(五) If T is a linear transformation and $\\{\\mathbf{u}_1 \\cdots \\mathbf{u}_k\\}$ is a linearly independent set in the domain of T, then $\\{T(\\mathbf{u}_1) \\cdots T(\\mathbf{u}_k)\\}$ is also linearly independent.",
+    "blanks": [
+      "(一) F　(二) T　(三) T　(四) F　(五) F"
+    ],
+    "explanation": "【是非題】\n(一) False：行獨立只保證「至多一解」；$\\mathbf b$ 不在行空間時無解（例如 $3\\times 2$ 矩陣）。\n(二) True：交集仍含零向量且對加法、純量乘法封閉。\n(三) True：相異特徵值的特徵向量線性獨立，有 $n$ 個。\n(四) False：例如 $\\mathbf I$ 與 $\\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}$ 行列式都是 1 但不相似。\n(五) False：例如 $T = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "98-grad-tcumathc-08",
+    "points": 10,
+    "question": "(10%) Consider the two sets of linear equations\n$$\\begin{bmatrix} 2 & 1 & 1 \\\\ 0 & 1 & -1 \\end{bmatrix}\\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix} \\quad (E1)$$\nand\n$$\\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\\\ 1 & -1 \\end{bmatrix}\\begin{bmatrix} y_1 \\\\ y_2 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix} \\quad (E2)$$\n(一) (4%) For the inconsistent set, find the least squares solution.\n(二) (6%) For the consistent set, find the real-valued solution with the minimal two-norm (the two-norm of a vector $\\mathbf{w} = [w_1 \\cdots w_n]^T \\in \\mathbf{R}^n$ is defined to be $\\|\\mathbf{w}\\|_2 = \\sqrt{w_1^2 + \\cdots + w_n^2}$).",
+    "blanks": [
+      "(一) E2 不相容，$\\mathbf y = \\left(\\tfrac16, \\tfrac12\\right)^T$；(二) E1：$\\mathbf x = \\left(\\tfrac13, \\tfrac16, \\tfrac16\\right)^T$"
+    ],
+    "explanation": "【最小平方解與最小範數解】\nE2：由後兩式 $y_1 + y_2 = 0$、$y_1 - y_2 = -1$ 得 $y_1 = -\\tfrac12$，但第一式要 $2y_1 = 1$，矛盾 ⇒ E2 不相容；E1 有兩個獨立列、三個未知數，相容。\n(一) $\\mathbf A^T\\mathbf A = \\begin{bmatrix} 6 & 0 \\\\ 0 & 2 \\end{bmatrix}$，$\\mathbf A^T\\mathbf b = \\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix}$ ⇒ $\\mathbf y = \\left(\\tfrac16, \\tfrac12\\right)^T$。\n(二) 最小範數解 $\\mathbf x = \\mathbf A^T(\\mathbf{AA}^T)^{-1}\\mathbf b$，$\\mathbf{AA}^T = \\begin{bmatrix} 6 & 0 \\\\ 0 & 2 \\end{bmatrix}$，$(\\mathbf{AA}^T)^{-1}\\mathbf b = \\left(\\tfrac16, 0\\right)^T$，\n$$\\mathbf x = \\tfrac16(2, 1, 1)^T = \\left(\\tfrac13, \\tfrac16, \\tfrac16\\right)^T.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "98-grad-tcumathc-09",
+    "points": 10,
+    "question": "(10%) This problem set discusses how to solve one-dimensional wave equation by Fourier transform. Wave equation: $\\dfrac{\\partial^2u(x,t)}{\\partial t^2} - c^2\\dfrac{\\partial^2u(x,t)}{\\partial x^2} = 0$, where $c$ is a constant, $-\\infty < x < \\infty$, and $0 < t < \\infty$. No physical boundary. Initial displacement: $u(x,0) = f(x)$, initial velocity: $\\left.\\dfrac{\\partial u(x,t)}{\\partial t}\\right|_{t=0} = 0$.\n(一) (2%) Which independent variable ($x$ or $t$) should be selected for Fourier transform? Why?\n(二) (2%) Perform Fourier transform for the wave equation to derive an ordinary differential equation. Use the notation of either $F_x\\{u(x,t)\\} = U(\\xi, t)$ or $F_t\\{u(x,t)\\} = U(x, \\omega)$ when variable $x$ or $t$ is selected.\n(三) (3%) Solve the ordinary differential equation derived in (二) with suitable boundary or initial conditions.\n(四) (3%) Perform inverse Fourier transform for the solution in (三) to derive the final solution $u(x,t)$. Represent your result by parameters $f$, $x$, $t$, $c$ only.",
+    "blanks": [
+      "對 $x$ 轉換；$U_{tt} + c^2\\xi^2U = 0$；$U = F(\\xi)\\cos(c\\xi t)$；$u = \\tfrac12[f(x + ct) + f(x - ct)]$"
+    ],
+    "explanation": "【Fourier 轉換解無限域波動方程】\n(一) 對 $x$ 做轉換：$x \\in (-\\infty, \\infty)$ 是無限區間，正適合 Fourier 轉換；$t$ 只在 $(0, \\infty)$ 且給的是初始條件（適合拉氏轉換）。\n(二) $F_x\\{u_{xx}\\} = -\\xi^2U$：$\\dfrac{\\partial^2U}{\\partial t^2} + c^2\\xi^2U = 0$。\n(三) 初始條件 $U(\\xi, 0) = F(\\xi)$、$U_t(\\xi, 0) = 0$：$U(\\xi, t) = F(\\xi)\\cos(c\\xi t)$。\n(四) $\\cos(c\\xi t) = \\tfrac12\\left(e^{ic\\xi t} + e^{-ic\\xi t}\\right)$，由平移性質：\n$$u(x, t) = \\frac12\\big[f(x + ct) + f(x - ct)\\big]\\quad\\text{（d'Alembert 解）}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "98-grad-tcumathc-10",
+    "points": 15,
+    "question": "(15%) Consider a two-dimensional wave equation\n$$\\frac{\\partial^2u}{\\partial t^2} = \\frac{\\partial^2u}{\\partial x^2} + \\frac{\\partial^2u}{\\partial y^2},\\qquad 0 \\le x \\le 2,\\ 0 \\le y \\le 1$$\nwith the following boundary and initial conditions\n$$u(0, y, t) = u(2, y, t) = 0,\\quad \\frac{\\partial u}{\\partial y}(x, 0, t) = \\frac{\\partial u}{\\partial y}(x, 1, t) = 0,\\quad u(x, y, 0) = 0,\\quad \\frac{\\partial u}{\\partial t}(x, y, 0) = 1$$\n(一) (5%) Derive the eigenvalues and the corresponding eigenfunctions.\n(二) (5%) What is lowest frequency in the motion of the solution (the fundamental frequency)?\n(三) (5%) Solve $u(x, y, t)$.",
+    "blanks": [
+      "$\\lambda_{mn} = \\left(\\tfrac{m\\pi}{2}\\right)^2 + (n\\pi)^2$，$\\sin\\tfrac{m\\pi x}{2}\\cos n\\pi y$；最低 $\\omega = \\tfrac{\\pi}{2}$；$u = \\displaystyle\\sum_{m\\ \\text{odd}}\\frac{8}{m^2\\pi^2}\\sin\\frac{m\\pi x}{2}\\sin\\frac{m\\pi t}{2}$"
+    ],
+    "explanation": "【二維波動方程的分離變數】\n(一) $x$ 方向兩端固定：$\\sin\\dfrac{m\\pi x}{2}$（$m = 1, 2, \\dots$）；$y$ 方向兩端 Neumann：$\\cos n\\pi y$（$n = 0, 1, \\dots$）。\n特徵值 $\\lambda_{mn} = \\left(\\dfrac{m\\pi}{2}\\right)^2 + (n\\pi)^2$，角頻率 $\\omega_{mn} = \\sqrt{\\lambda_{mn}}$。\n(二) 最低為 $m = 1, n = 0$：$\\omega_{10} = \\dfrac{\\pi}{2}$ rad/s（頻率 $\\tfrac14$ Hz）。\n(三) $u(x,y,0) = 0$ ⇒ 只有 $\\sin\\omega t$ 項；初速 1 與 $y$ 無關 ⇒ 只有 $n = 0$。\n$$1 = \\sum_m B_m\\frac{m\\pi}{2}\\sin\\frac{m\\pi x}{2},\\quad B_m\\frac{m\\pi}{2} = \\int_0^2\\sin\\frac{m\\pi x}{2}dx = \\frac{2(1 - (-1)^m)}{m\\pi}.$$\n$$u = \\sum_{m\\ \\text{odd}}\\frac{8}{m^2\\pi^2}\\sin\\frac{m\\pi x}{2}\\sin\\frac{m\\pi t}{2}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-01",
+    "points": 5,
+    "question": "(5%)\n(一) (2%) Solve $y' = y^2$, $y(0) = 2$. Call the solution $y_c$.\n(二) (2%) Solve $y' = y^2 - 1$, $y(0) = 1$. Call the solution $y_p$.\n(三) (1%) Does $y_c + y_p$ solve $y' = y^2 - 1$, $y(0) = 3$? Explain.",
+    "blanks": [
+      "$y_c = \\dfrac{2}{1 - 2t}$；$y_p \\equiv 1$；不是（方程非線性，不能疊加）"
+    ],
+    "explanation": "【非線性 ODE 不能疊加】\n(一) $-\\dfrac1y = t + c$，$y(0) = 2 \\Rightarrow c = -\\tfrac12$：$y_c = \\dfrac{2}{1 - 2t}$。\n(二) $y = 1$ 是平衡解且滿足初值，由唯一性 $y_p \\equiv 1$。\n(三) 不是。$(y_c + 1)' = y_c' = y_c^2$，而右邊 $(y_c + 1)^2 - 1 = y_c^2 + 2y_c \\ne y_c^2$。方程非線性，疊加原理不成立。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-02",
+    "points": 8,
+    "question": "(8%) One solution of the equation $y'' + p(t)y' + q(t)y = 0$ is $(1 + t)^2$, and the Wronskian of any two solutions is constant. Find the general solution of $y'' + p(t)y' + q(t)y = 1 + t$.",
+    "blanks": [
+      "$y = c_1(1 + t)^2 + \\dfrac{c_2}{1 + t} + \\dfrac{(1 + t)^3}{4}$"
+    ],
+    "explanation": "【Abel 公式與降階】\nWronskian 為常數 ⇒ 由 Abel 公式 $p(t) = 0$。代入 $y_1 = (1 + t)^2$：$2 + q(1 + t)^2 = 0 \\Rightarrow q = -\\dfrac{2}{(1 + t)^2}$。\n令 $s = 1 + t$：$y'' - \\dfrac{2}{s^2}y = s$（Euler 型）。齊次根 $m(m - 1) - 2 = 0$，$m = 2, -1$，第二解 $1/s$。\n特解試 $As^3$：$6As - 2As = s \\Rightarrow A = \\tfrac14$。\n$$y = c_1(1 + t)^2 + \\frac{c_2}{1 + t} + \\frac{(1 + t)^3}{4}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-03",
+    "points": 5,
+    "question": "(5%) Three solutions of a 2nd-order linear equation $L(y) = g(t)$ are\n$$\\psi_1 = 2e^{t^2} + e^t,\\quad \\psi_2 = te^{t^2} + e^t\\quad\\text{and}\\quad \\psi_3 = (1 + t)e^{t^2} + e^t.$$\nFind the solution of the initial problem $L(y) = g(t)$; $y(0) = 3$, $y'(0) = 0$.",
+    "blanks": [
+      "$y = e^t + (2 - t)e^{t^2}$"
+    ],
+    "explanation": "【非齊次解的差是齊次解】\n$\\psi_1 - \\psi_3 = (1 - t)e^{t^2}$、$\\psi_3 - \\psi_2 = e^{t^2}$ 都是齊次解，所以齊次解空間由 $e^{t^2}$、$te^{t^2}$ 張成，$e^t$ 是一個特解。\n$y = e^t + c_1e^{t^2} + c_2te^{t^2}$：$y(0) = 1 + c_1 = 3 \\Rightarrow c_1 = 2$；$y'(0) = 1 + c_2 = 0 \\Rightarrow c_2 = -1$。\n$$y = e^t + (2 - t)e^{t^2}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-04",
+    "points": 8,
+    "question": "(8%) Let $y$ be a real function of $x$. Find two linearly independent Frobenius solutions of the following differential equation at $x = 0$:\n$$2x^2y'' + x(x - 3)y' + 3y = 0$$",
+    "blanks": [
+      "$y_1 = x\\displaystyle\\sum_{n\\ge0}\\frac{(-1)^nx^n}{1\\cdot 3\\cdot 5\\cdots(2n - 1)}$，$y_2 = x^{3/2}e^{-x/2}$"
+    ],
+    "explanation": "【Frobenius 方法】\n指標方程 $2r(r - 1) - 3r + 3 = 2r^2 - 5r + 3 = 0$，$r = 1, \\tfrac32$（差不是整數）。\n遞迴：$\\big(2(n + r) - 3\\big)\\big((n + r) - 1\\big)a_n + (n + r - 1)a_{n-1} = 0 \\Rightarrow a_n = -\\dfrac{a_{n-1}}{2n + 2r - 3}$。\n- $r = 1$：$a_n = -\\dfrac{a_{n-1}}{2n - 1}$，$y_1 = x\\left(1 - x + \\dfrac{x^2}{3} - \\dfrac{x^3}{15} + \\cdots\\right)$。\n- $r = \\tfrac32$：$a_n = -\\dfrac{a_{n-1}}{2n}$，$a_n = \\dfrac{(-1/2)^n}{n!}$，$y_2 = x^{3/2}e^{-x/2}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-05",
+    "points": 8,
+    "question": "(8%) Let $x_1$ and $x_2$ be two real functions of $t$. Solve $x_1$ and $x_2$ for the following system of differential equations\n$$\\begin{cases} x_1' = 4x_1 - x_2 \\\\ x_2' = x_1 + 2x_2 \\end{cases},\\quad x_1(1) = 5,\\ x_2(1) = 3$$",
+    "blanks": [
+      "$x_1 = (2t + 3)e^{3(t-1)}$，$x_2 = (2t + 1)e^{3(t-1)}$"
+    ],
+    "explanation": "【重根系統】\n$\\mathbf A = \\begin{bmatrix} 4 & -1 \\\\ 1 & 2 \\end{bmatrix}$，$\\lambda^2 - 6\\lambda + 9 = 0$，$\\lambda = 3$（二重），$(\\mathbf A - 3\\mathbf I)^2 = \\mathbf 0$：\n$$\\mathbf x(t) = e^{3(t-1)}\\big[\\mathbf I + (t - 1)(\\mathbf A - 3\\mathbf I)\\big]\\mathbf x(1),\\quad (\\mathbf A - 3\\mathbf I)\\begin{bmatrix} 5 \\\\ 3 \\end{bmatrix} = \\begin{bmatrix} 2 \\\\ 2 \\end{bmatrix}.$$\n$x_1 = e^{3(t-1)}\\big(5 + 2(t - 1)\\big)$，$x_2 = e^{3(t-1)}\\big(3 + 2(t - 1)\\big)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-06",
+    "points": 7,
+    "question": "(7%) Given the initial value problem, $x'' + 4x' + 13x = f(t)$; $x(0) = x'(0) = 0$\n(一) (3%) Express $x(t)$ in terms of $f(t)$ and convolution.\n(二) (4%) Solve $x(t)$ for $f(t) = u(t) - u(t - 1)$, where $u(t)$ denotes the unit step (or Heaviside Step) function.",
+    "blanks": [
+      "$x = f * \\tfrac13e^{-2t}\\sin 3t$；$x = g(t) - g(t - 1)u(t - 1)$，$g(t) = \\tfrac{1}{13}\\left[1 - e^{-2t}\\left(\\cos 3t + \\tfrac23\\sin 3t\\right)\\right]$"
+    ],
+    "explanation": "【脈衝響應與摺積】\n(一) $X = \\dfrac{F(s)}{(s + 2)^2 + 9}$，$h(t) = \\tfrac13e^{-2t}\\sin 3t$，$x(t) = \\displaystyle\\int_0^t f(\\tau)\\tfrac13e^{-2(t-\\tau)}\\sin 3(t - \\tau)\\,d\\tau$。\n(二) 先求步階響應 $g$：$\\dfrac{1}{s[(s+2)^2 + 9]} = \\dfrac{1}{13}\\left[\\dfrac1s - \\dfrac{s + 4}{(s + 2)^2 + 9}\\right]$，\n$$g(t) = \\frac{1}{13}\\left[1 - e^{-2t}\\left(\\cos 3t + \\frac23\\sin 3t\\right)\\right],\\qquad x(t) = g(t) - g(t - 1)u(t - 1).$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-07",
+    "points": 9,
+    "question": "(9%) $f(t) = \\begin{cases} 1, & 0 < t < 5 \\\\ 0, & 5 < t < 10 \\end{cases}$ with $f(t + 10) = f(t)$ is a piecewise continuous and periodic function that satisfies $f(t) = \\dfrac{[f(t^+) + f(t^-)]}{2}$, where $f(t^+)$ and $f(t^-)$ are the right-hand and left-hand limits of $f(t)$ at each discontinuity.\n(一) (3%) Find the Fourier series of $f(t)$.\n(二) (3%) Let $f(t)$ be defined for $t \\ge 0$; find its Laplace transform $F(s)$ for $s > 0$.\n(三) (3%) Find a particular solution for $x'' + 16x = f(t)$.",
+    "blanks": [
+      "$f = \\tfrac12 + \\displaystyle\\sum_{n\\ \\text{odd}}\\frac{2}{n\\pi}\\sin\\frac{n\\pi t}{5}$；$F(s) = \\dfrac{1}{s(1 + e^{-5s})}$；$x_p = \\dfrac{1}{32} + \\displaystyle\\sum_{n\\ \\text{odd}}\\frac{2}{n\\pi\\left(16 - \\frac{n^2\\pi^2}{25}\\right)}\\sin\\frac{n\\pi t}{5}$"
+    ],
+    "explanation": "【方波的 Fourier 級數、週期函數的拉氏轉換】\n(一) 週期 10，平均 $\\tfrac12$；$a_n = 0$，$b_n = \\dfrac15\\displaystyle\\int_0^5\\sin\\frac{n\\pi t}{5}dt = \\dfrac{1 - (-1)^n}{n\\pi}$。\n(二) $F(s) = \\dfrac{1}{1 - e^{-10s}}\\displaystyle\\int_0^5e^{-st}dt = \\dfrac{1 - e^{-5s}}{s(1 - e^{-10s})} = \\dfrac{1}{s(1 + e^{-5s})}$。\n(三) 逐項求特解：常數項 $\\dfrac{1/2}{16} = \\dfrac{1}{32}$；$\\sin\\omega_nt$ 項係數除以 $16 - \\omega_n^2$（$\\omega_n = n\\pi/5$ 都不等於 4，不共振）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-08",
+    "points": 9,
+    "question": "(9%) Consider the following partial differential equation: $\\dfrac{\\partial^2u}{\\partial t^2} = 4\\dfrac{\\partial^2u}{\\partial x^2}$\nFor the moment let's assume that $u$ is in the form of $u = A\\sin\\lambda x\\cos\\omega t$, where $A$, $\\lambda$, and $\\omega$ are non-zero constants.\n(一) (3%) What is the relationship between $\\lambda$ and $\\omega$?\n(二) (3%) Assuming that $u$ must satisfy the condition $u(x = 0, t) = u(x = 8, t) = 0$, what is $\\lambda$? Notice that $\\lambda$ might not be single valued.\n(三) (3%) What is the lowest possible frequency of $u$?",
+    "blanks": [
+      "$\\omega = 2\\lambda$；$\\lambda = \\dfrac{n\\pi}{8}$；最低角頻率 $\\dfrac{\\pi}{4}$ rad/s（$\\tfrac18$ Hz）"
+    ],
+    "explanation": "【駐波解】\n(一) 代入：$-\\omega^2u = -4\\lambda^2u \\Rightarrow \\omega = 2\\lambda$（取正）。\n(二) $\\sin 8\\lambda = 0 \\Rightarrow \\lambda = \\dfrac{n\\pi}{8}$，$n = 1, 2, \\dots$\n(三) $n = 1$：$\\omega = \\dfrac{\\pi}{4}$ rad/s，即 $f = \\dfrac18$ Hz。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-09",
+    "points": 4,
+    "question": "(4%) Given the equation for the circular membrane vibration: $\\dfrac{\\partial^2u}{\\partial t^2} = c^2\\left(\\dfrac{\\partial^2u}{\\partial r^2} + \\dfrac1r\\dfrac{\\partial u}{\\partial r}\\right)$\nwith the boundary condition: $u(r = 20, t) = 0$ and $c$ is a constant, the solution is in the form of\n$$u = \\sum_{n=1}^{\\infty}u_n = \\sum_{n=1}^{\\infty}W_nT_n = \\sum_{n=1}^{\\infty}(A_n\\cos ck_nt + B_n\\sin ck_nt)J_0(k_nr)$$\nwhere $J_0$ is the Bessel function of the first kind. Find the nodal line (curves on the membrane that do not move) for $n = 2$. Note that $J_0$ has infinitely many positive zeros $\\alpha_1$, $\\alpha_2$, $\\alpha_3$ ... as shown in the following figure.",
+    "blanks": [
+      "圓 $r = \\dfrac{20\\alpha_1}{\\alpha_2}$（及邊界 $r = 20$）"
+    ],
+    "explanation": "【圓膜的節線】\n邊界條件 $J_0(20k_n) = 0 \\Rightarrow k_n = \\dfrac{\\alpha_n}{20}$。\n$n = 2$ 的模態 $J_0\\left(\\dfrac{\\alpha_2r}{20}\\right)$ 在 $0 < r < 20$ 內為零的地方：$\\dfrac{\\alpha_2r}{20} = \\alpha_1 \\Rightarrow r = \\dfrac{20\\alpha_1}{\\alpha_2}$（約 $20\\times\\frac{2.405}{5.520} \\approx 8.71$），是一個同心圓；外緣 $r = 20$ 本來就固定。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcumathc-09.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-10",
+    "points": 12,
+    "question": "(12%) Consider a bulk of silicon with dimension $l\\times w\\times d$, where the thickness $d$ (along the z-axis) is much smaller than the length $l$ and width $w$. The diffusion and annealing of dopant ions is governed by the diffusion equation:\n$$\\frac{\\partial u}{\\partial t} = \\alpha^2\\frac{\\partial^2u}{\\partial z^2},\\quad (t > 0,\\ 0 < z < d)$$\nwhere $u(z, t)$ means the dopant ion density and $\\alpha^2$ represents the diffusivity.\n(一) (6%) Let the dopant ion density profile somewhere inside the silicon at a certain instant $t_0$, i.e. $u(z, t_0)$, look like as shown in the figure. Without detailed calculation, please roughly draw the new dopant ion density profile corresponding to a very short time $\\Delta t$ later, i.e. $u(z, t_0 + \\Delta t)$.\n(二) (3%) Write down the boundary conditions if all the dopant ions cannot escape from the bulk of silicon.\n(三) (3%) Without detailed calculation, can you draw the steady-state dopant ion density profile $u(z, t\\to\\infty)$ by using $u(z, t_0)$ as shown and the boundary conditions specified in part (二)?",
+    "blanks": [
+      "(一) 峰變低、谷變高，曲線變平緩；(二) $\\dfrac{\\partial u}{\\partial z}(0, t) = \\dfrac{\\partial u}{\\partial z}(d, t) = 0$；(三) 水平直線 $u = \\dfrac1d\\displaystyle\\int_0^du(z, t_0)\\,dz$"
+    ],
+    "explanation": "【擴散方程的定性行為】\n(一) $u_t = \\alpha^2u_{zz}$：曲線向下凹（峰）處 $u_{zz} < 0$，濃度下降；向上凹（谷）處上升。新曲線形狀相同但起伏變小、整體變平滑。\n(二) 離子不能跨越邊界 ⇒ 通量為零：$\\dfrac{\\partial u}{\\partial z} = 0$ 於 $z = 0$ 與 $z = d$。\n(三) 無通量邊界下總量守恆 $\\displaystyle\\int_0^du\\,dz$ 不變；穩態 $u_{zz} = 0$ 且邊界斜率為 0 ⇒ 常數，等於初始分布的平均值。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-tcumathc-10.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-11",
+    "points": 13,
+    "question": "(13%) For a 3x3 matrix $A$, where\n$$A = \\begin{bmatrix} 3 & -1 & -2 \\\\ 2 & 0 & -2 \\\\ 2 & -1 & -1 \\end{bmatrix}$$\n(一) (6%) Please find its eigenvalues and corresponding eigenvectors.\n(二) (7%) Assume the 3 eigenvalues are in the order of $\\lambda_1 \\le \\lambda_2 \\le \\lambda_3$. Starting from the eigenvector corresponding to $\\lambda_1$, please find the corresponding orthonormal basis.",
+    "blanks": [
+      "$\\lambda = 0$：$(1,1,1)$；$\\lambda = 1$（二重）：$(1,2,0)$、$(1,0,1)$；正交基底 $\\tfrac{1}{\\sqrt3}(1,1,1)$、$\\tfrac{1}{\\sqrt2}(0,1,-1)$、$\\tfrac{1}{\\sqrt6}(2,-1,-1)$"
+    ],
+    "explanation": "【特徵值與 Gram–Schmidt】\n(一) 試 $\\lambda = 0, 1$ 得 $\\det = 0$；跡 $= 2$，所以第三個特徵值也是 1：$\\lambda = 0, 1, 1$。\n$\\lambda = 0$：$x = z$、$3x - y - 2z = 0 \\Rightarrow (1, 1, 1)$。\n$\\lambda = 1$：$\\mathbf A - \\mathbf I$ 三列皆為 $(2, -1, -2)$，秩 1，特徵空間 $2x - y - 2z = 0$，基底 $(1, 2, 0)$、$(1, 0, 1)$。\n(二) $\\lambda_1 = 0$。以 $\\mathbf v_1 = (1,1,1)$、$(1,2,0)$、$(1,0,1)$ 做 Gram–Schmidt：\n$\\mathbf q_1 = \\tfrac{1}{\\sqrt3}(1,1,1)$；$(1,2,0) - (1,1,1) = (0,1,-1)$，$\\mathbf q_2 = \\tfrac{1}{\\sqrt2}(0,1,-1)$；\n$(1,0,1) - \\tfrac23(1,1,1) + \\tfrac12(0,1,-1) = \\tfrac16(2,-1,-1)$，$\\mathbf q_3 = \\tfrac{1}{\\sqrt6}(2,-1,-1)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學C（台聯大）",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "id": "99-grad-tcumathc-12",
+    "points": 12,
+    "question": "(12%) Define the space $P_n$ as the set of all polynomials of degree less than $n$. Let $L$ be the operator on $P_3$ and\n$$L(p(x)) = \\alpha + x\\frac{d}{dx}p(x) + \\frac{d^2}{dx^2}p(x)$$\n(一) (3%) Find the matrix $\\mathbf{A}$ representing $L$ with respect to $[1, x, x^2]$.\n(二) (3%) Find the matrix $\\mathbf{B}$ representing $L$ with respect to $[1, x, 1+x^2]$.\n(三) (3%) Find the condition of $\\alpha$ such that $\\mathbf{A}$ and $\\mathbf{B}$ are similar matrices.\n(四) (3%) If $p(x) = a_0 + a_1x + a_2x^2$, calculate $L^n(p(x))$ given the condition of $\\alpha$ in (三).",
+    "blanks": [
+      "$\\mathbf A = \\begin{bmatrix} \\alpha & 0 & 2 \\\\ 0 & \\alpha+1 & 0 \\\\ 0 & 0 & \\alpha+2 \\end{bmatrix}$，$\\mathbf B = \\operatorname{diag}(\\alpha, \\alpha+1, \\alpha+2)$；任何 $\\alpha$ 皆相似；$L^n p = (a_0 - a_2)\\alpha^n + a_1(\\alpha+1)^nx + a_2(\\alpha+2)^n(1 + x^2)$"
+    ],
+    "explanation": "【同一算子在不同基底下的矩陣】\n（題意應為 $L(p) = \\alpha p + xp' + p''$，$\\alpha$ 乘在 $p$ 上才是線性算子。）\n(一) $L(1) = \\alpha$，$L(x) = (\\alpha + 1)x$，$L(x^2) = 2 + (\\alpha + 2)x^2$，各取座標為行。\n(二) $L(1 + x^2) = (\\alpha + 2)(1 + x^2)$，所以 $\\mathbf B$ 是對角矩陣。\n(三) $\\mathbf A$、$\\mathbf B$ 表示同一個算子，恆有 $\\mathbf B = \\mathbf P^{-1}\\mathbf{AP}$，任何 $\\alpha$ 都相似。\n(四) $p = (a_0 - a_2)\\cdot 1 + a_1x + a_2(1 + x^2)$，三者都是特徵向量：\n$$L^np = (a_0 - a_2)\\alpha^n + a_1(\\alpha + 1)^nx + a_2(\\alpha + 2)^n(1 + x^2).$$"
   }
 ]
