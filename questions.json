@@ -346786,5 +346786,138 @@
     ],
     "explanation": "【切換點】$(W/L)_{Q1} = 10(W/L)_{Q2}$：$\\dfrac{k_n}{k_p} = \\dfrac{150\\times 10}{75} = 20$。\n兩管飽和、電流相等：$\\sqrt{k_n}(V_M - 0.5) = \\sqrt{k_p}(1.8 - V_M - 0.5)$\n$$V_M = \\frac{1.3 + 0.5\\sqrt{20}}{1 + \\sqrt{20}} = \\frac{1.3 + 2.236}{5.472} \\approx 0.646\\ \\text{V}.$$\nNMOS 強得多，切換點遠低於 $V_{DD}/2$。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-ccuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中正）",
+    "id": "110-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Considering the differential amplifier shown in Fig. P1, let it be required to achieve a common-mode rejection ratio (CMRR) of 100 dB and assume that the only source of mismatch between $Q_1$ and $Q_2$ is a 3% mismatch in their W/L ratios. Let $I_{Bias}$ = 200 µA and assume that all transistors are to be operated at $V_{OV}$ = 0.25 V. For the 0.18 µm CMOS process, $V_A'$ = 5 V/µm.\n(a) Calculate the required length $L_3$ of $Q_3$. (8%)\n(b) If a cascode current source is utilized to replace $Q_3$, what channel length is needed for the two transistors in the cascode? (7%)",
+    "blanks": [
+      "(a) $R_{SS} \\approx 938\\,\\text{k}\\Omega$，$L_3 \\approx 37.5\\,\\mu$m；(b) $L \\approx 0.97\\,\\mu$m（約 1 µm）"
+    ],
+    "explanation": "【$g_m$ 失配造成的 CMRR】$W/L$ 差 3% ⇒ 同電流下 $\\dfrac{\\Delta g_m}{g_m} = 1.5\\%$。差動輸出：$\\text{CMRR} = \\dfrac{2g_mR_{SS}}{\\Delta g_m/g_m}$。\n每管 100 µA：$g_m = \\dfrac{2(0.1)}{0.25} = 0.8$ mA/V。\n(a) $10^5 = \\dfrac{2(0.8\\,\\text{m})R_{SS}}{0.015} \\Rightarrow R_{SS} \\approx 938\\,\\text{k}\\Omega$。\n$r_{o3} = \\dfrac{V_A'L_3}{I_{Bias}} \\Rightarrow L_3 = \\dfrac{938\\,\\text{k}\\times 200\\,\\mu}{5} \\approx 37.5\\,\\mu$m（很長，面積大）。\n(b) 疊接電流源 $R_{SS} \\approx g_mr_o^2$，兩管都流 200 µA：$g_m = \\dfrac{2(0.2)}{0.25} = 1.6$ mA/V。\n$r_o^2 = \\dfrac{938\\,\\text{k}}{1.6\\,\\text{m}} \\Rightarrow r_o \\approx 24.2\\,\\text{k}\\Omega = \\dfrac{5L}{0.2\\,\\text{m}} \\Rightarrow L \\approx 0.97\\,\\mu$m。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中正）",
+    "id": "110-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Given the circuit shown in Fig. P2, calculate the voltage gain $V_o/V_s$, input resistance $R_{in}$, and output resistance $R_{out}$, assuming $g_{m1} = g_{m2}$ = 5 mA/V, $R_{D1} = R_{D2}$ = 12 kΩ, $R_1$ = 1 kΩ, and $R_2$ = 9 kΩ. Neglect body effects and $r_o$ of each of $Q_1$ and $Q_2$.",
+    "blanks": [
+      "$V_o/V_s \\approx 9.67$，$R_{in} = \\infty$，$R_{out} \\approx 177\\,\\Omega$"
+    ],
+    "explanation": "【串-並回授】$\\beta = \\dfrac{R_1}{R_1 + R_2} = 0.1$。\n開迴路（負載效應：$Q_1$ 源極看到 $R_1\\|R_2 = 0.9\\,\\text{k}$；輸出端並聯 $R_1 + R_2 = 10\\,\\text{k}$）：\n$A_1 = -\\dfrac{g_{m1}R_{D1}}{1 + g_{m1}(0.9)} = -\\dfrac{60}{5.5} \\approx -10.9$；$A_2 = -g_{m2}(12\\|10) = -5\\times 5.45 \\approx -27.3$；$A \\approx 297$。\n$1 + A\\beta \\approx 30.7$：$\\dfrac{V_o}{V_s} = \\dfrac{297}{30.7} \\approx 9.67$（理想 10）。\n$R_{in}$：由閘極看入，無窮大（串聯混合再乘 $1 + A\\beta$ 仍為無窮大）。\n$R_{out} = \\dfrac{12\\|10\\,\\text{k}}{30.7} \\approx \\dfrac{5.45\\,\\text{k}}{30.7} \\approx 177\\,\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中正）",
+    "id": "110-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "The circuit shown in Fig. P3 is designed to be a class-B output stage. Both the transistors have the same process parameters $\\mu_nC_{ox}(W/L)_n = \\mu_pC_{ox}(W/L)_p$ and absolute values of the threshold voltage.\n(a) Derive the expression of the output voltage $v_O$ (12%)\n(b) Assuming the resistive load $R_L$ is large (the current through $R_L$ can be ignored), draw the large-signal $v_I$-$v_O$ transfer characteristics. (8%)",
+    "blanks": [
+      "(a) $v_I > V_t$：$v_O = v_I - V_t - \\sqrt{\\dfrac{2v_O}{kR_L}}$；$|v_I| < V_t$：$v_O = 0$；$v_I < -V_t$：$v_O = v_I + V_t + \\sqrt{\\dfrac{2|v_O|}{kR_L}}$；(b) $v_O = v_I - V_t$（$v_I > V_t$）、0（死區）、$v_I + V_t$（$v_I < -V_t$）"
+    ],
+    "explanation": "【互補源極隨耦器（B 類）】NMOS 由 $V_{DD}$ 推、PMOS 由 $-V_{DD}$ 拉，兩閘極接 $v_I$，源極接 $v_O$，$k = \\mu C_{ox}W/L$。\n(a) $v_I > V_t$：NMOS 導通（PMOS 截止），$\\tfrac12k(v_I - v_O - V_t)^2 = \\dfrac{v_O}{R_L}$ ⇒\n$v_O = v_I - V_t - \\sqrt{\\dfrac{2v_O}{kR_L}}$（亦可解成 $v_O$ 的閉式：令 $u = \\sqrt{v_O}$，$u^2 + \\sqrt{2/(kR_L)}\\,u - (v_I - V_t) = 0$）。\n$|v_I| < V_t$：兩管都截止，$v_O = 0$（交越失真死區）。\n$v_I < -V_t$：PMOS 導通，對稱：$v_O = v_I + V_t + \\sqrt{\\dfrac{2|v_O|}{kR_L}}$。\n(b) $R_L$ 很大時根號項趨近 0：$v_O = v_I - V_t$（$v_I > V_t$）、$v_O = 0$（$|v_I| < V_t$）、$v_O = v_I + V_t$（$v_I < -V_t$）；斜率 1 的兩條直線中間夾一段寬 $2V_t$ 的水平死區。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中正）",
+    "id": "110-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Fig. P4 shows a common-gate amplifier having the following parameters: $g_m$ = 1.25 mA/V, $r_o$ = 20 KΩ, $C_{GD}$ = 5 fF, $C_{GS}$ = 20 fF. Please determine the value of $C_L$ to have an upper 3-dB frequency $f_H$ of 200 MHz.",
+    "blanks": [
+      "$C_L \\approx 36$ fF"
+    ],
+    "explanation": "【共閘極的開路時間常數】$R_{sig} = 10\\,\\text{k}$、$R_L = 20\\,\\text{k}$，$g_mr_o = 25$。\n輸入電阻 $R_{in} = \\dfrac{r_o + R_L}{1 + g_mr_o} = \\dfrac{40\\,\\text{k}}{26} \\approx 1.54\\,\\text{k}\\Omega$；$C_{GS}$ 看到 $R_{sig}\\|R_{in} \\approx 1.33\\,\\text{k}$：$\\tau_1 \\approx 26.7$ ps。\n輸出端 $R_{out} = r_o + R_{sig}(1 + g_mr_o) = 20 + 260 = 280\\,\\text{k}$，並聯 $R_L$：$\\approx 18.7\\,\\text{k}\\Omega$；$\\tau_2 = (C_{GD} + C_L)(18.7\\,\\text{k})$。\n$f_H = 200$ MHz ⇒ $\\tau_1 + \\tau_2 = \\dfrac{1}{2\\pi(2\\times 10^8)} \\approx 796$ ps ⇒ $C_{GD} + C_L \\approx \\dfrac{769}{18.7\\,\\text{k}} \\approx 41.2$ fF，$C_L \\approx 36$ fF。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中正）",
+    "id": "110-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "The diode circuit shown in Fig. P5(a) is composed of a DC restorer formed by $C_1$ and $D_1$, and a peak rectifier formed by $D_2$ and $C_2$. If Fig. P5(a) is excited by a sinusoid waveform as illustrated in Fig. P5(b), please sketch the output waveform ($V_o$). Assume that ideal diodes are used in Fig. P5(a).",
+    "blanks": [
+      "$V_o$ 在第一個負半週內逐步下降，穩態為直流 $-2V_p$（負向倍壓）"
+    ],
+    "explanation": "【負向倍壓器】\n- 直流恢復器：$D_1$ 陽極接中間節點、陰極接地，節點被箝在 ≤ 0；$C_1$ 充到 $V_p$（左正右負），節點電壓 $v_A = V_i - V_p$，在 0 與 $-2V_p$ 之間擺動。\n- 峰值整流：$D_2$ 陰極接節點 A、陽極接輸出，$v_A$ 低於 $V_o$ 時導通，把 $C_2$ 拉到 $v_A$ 的最低值。\n所以 $V_o$ 起始為 0，第一個週期在 $v_A$ 下降時跟著往下（理想二極體、無負載時一週期內就到位），之後維持在 $-2V_p$ 的直流；畫圖時為一條由 0 降到 $-2V_p$ 後持平的線。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中正）",
+    "id": "110-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "The current mirror shown in Fig. P6 has two matched devices $Q_1$ and $Q_2$ while using the following parameters: $\\mu_nC_{ox}$ = 200 µA/V², $V_{tn}$ = 0.7 V, $V_A'$ = 20 V/µm, L = 0.9 µm, and W = 9 µm.\n(a) Please find $V_O$ to have $I_O$ equal to 100 µA. (5%)\n(b) Following (a), find the change in $I_O$ resulting from a 0.9 V change in $V_O$. (5%)\n(c) Following (b), how to change the dimensions of $Q_1$ and $Q_2$ to achieve a 1% change in $I_O$ resulting from a 0.9 V change in $V_O$? Assume that $Q_1$ and $Q_2$ are kept identical. (5%)",
+    "blanks": [
+      "(a) $V_O = V_{GS} \\approx 1.02$ V；(b) $\\Delta I_O = 5\\,\\mu$A（5%）；(c) $L = 4.5\\,\\mu$m、$W = 45\\,\\mu$m（保持 W/L = 10）"
+    ],
+    "explanation": "(a) $W/L = 10$：$100 = \\tfrac12(200)(10)V_{OV}^2 \\Rightarrow V_{OV} \\approx 0.316$ V，$V_{GS} \\approx 1.016$ V。兩管 $V_{DS}$ 相同時電流精確相等：$V_O = V_{GS} \\approx 1.02$ V。\n(b) $V_A = 20\\times 0.9 = 18$ V，$r_o = \\dfrac{18}{0.1\\,\\text{m}} = 180\\,\\text{k}\\Omega$：$\\Delta I_O = \\dfrac{0.9}{180\\,\\text{k}} = 5\\,\\mu$A（5%）。\n(c) 要只變 1 µA：$r_o = 900\\,\\text{k}\\Omega$ ⇒ $V_A = 90$ V ⇒ $L = 4.5\\,\\mu$m；為維持相同 $V_{GS}$ 與電流，W/L 保持 10，$W = 45\\,\\mu$m。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電子學（中正）",
+    "id": "110-grad-ccuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Please derive the transfer function of the integrator circuit shown in Fig. P7, where we assume $A_0 \\gg 1$ and $\\omega_0 \\gg 1/(R_iC_i)$.",
+    "blanks": [
+      "$\\dfrac{V_o}{V_i} = -\\dfrac{1}{sR_iC_i + \\frac{(1 + sR_iC_i)(1 + s/\\omega_0)}{A_0}} \\approx -\\dfrac{A_0}{(1 + sA_0R_iC_i)\\left(1 + \\frac{s}{A_0\\omega_0}\\right)}$"
+    ],
+    "explanation": "【有限增益頻寬的反相積分器】反相端電壓 $v_- = -V_o/A(s)$；反相端節點：\n$$\\frac{V_i - v_-}{R_i} = sC_i(v_- - V_o).$$\n代入整理：$\\dfrac{V_o}{V_i} = -\\dfrac{1}{sR_iC_i + \\dfrac{1 + sR_iC_i}{A(s)}}$，$A(s) = \\dfrac{A_0}{1 + s/\\omega_0}$。\n分母 $= \\dfrac{1}{A_0}\\left[1 + s\\left(A_0R_iC_i + R_iC_i + \\tfrac{1}{\\omega_0}\\right) + \\dfrac{s^2R_iC_i}{\\omega_0}\\right]$。\n$A_0 \\gg 1$、$\\omega_0 \\gg 1/(R_iC_i)$ 時，二次式近似分解為 $(1 + sA_0R_iC_i)\\left(1 + \\dfrac{s}{A_0\\omega_0}\\right)$：\n$$\\frac{V_o}{V_i} \\approx -\\frac{A_0}{(1 + sA_0R_iC_i)\\left(1 + \\frac{s}{\\omega_t}\\right)},\\quad \\omega_t = A_0\\omega_0.$$\n低頻極點 $\\dfrac{1}{A_0R_iC_i}$（直流增益有限 $-A_0$，不是理想積分器的無限大），在兩極點之間才近似理想 $-\\dfrac{1}{sR_iC_i}$，高頻再受運放單位增益頻寬限制。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
