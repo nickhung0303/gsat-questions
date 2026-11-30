@@ -347588,5 +347588,1412 @@
       "$u(x, t) = \\dfrac{8L^3}{a\\pi^4}\\displaystyle\\sum_{n\\ \\text{odd}}\\frac{1}{n^4}\\sin\\frac{n\\pi at}{L}\\sin\\frac{n\\pi x}{L}$"
     ],
     "explanation": "初位移為 0 ⇒ $u = \\sum B_n\\sin\\frac{n\\pi at}{L}\\sin\\frac{n\\pi x}{L}$。\n$u_t(x, 0) = \\sum B_n\\dfrac{n\\pi a}{L}\\sin\\dfrac{n\\pi x}{L} = x(L - x)$，$\\dfrac2L\\int_0^Lx(L - x)\\sin\\dfrac{n\\pi x}{L}dx = \\dfrac{4L^2(1 - (-1)^n)}{n^3\\pi^3}$：\n$B_n = \\dfrac{4L^3(1 - (-1)^n)}{an^4\\pi^4}$，奇數 n 為 $\\dfrac{8L^3}{an^4\\pi^4}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-01",
+    "type": "single",
+    "points": 3,
+    "question": "（線性代數單選題，每題 3 分）Which equation is linear?",
+    "options": [
+      "$\\sin(x) - \\log(y) = 4$",
+      "$y = \\sqrt3x + 1$",
+      "$x - y^3 = 4$",
+      "$5^y = x + 1$",
+      "$xy = 1$"
+    ],
+    "answerIndex": 1,
+    "explanation": "線性方程中每個變數只能以一次方出現，且不可相乘或放進函數裡。\n(b) 的 $\\sqrt3$ 只是係數，$y - \\sqrt3x = 1$ 是線性；其餘含 sin、log、$y^3$、$5^y$、$xy$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-02",
+    "type": "single",
+    "points": 3,
+    "question": "（線性代數單選題，每題 3 分）Gaussian-Jordan elimination can be applied to a matrix to produce a matrix in row-echelon form. Which of the following matrices is in row-echelon form?",
+    "options": [
+      "$\\begin{bmatrix}1&2&0\\\\0&0&1\\\\0&0&0\\end{bmatrix}$",
+      "$\\begin{bmatrix}2&1&-1\\\\1&2&1\\\\-1&1&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}1&1&-1\\\\0&2&1\\\\0&0&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}1&0&-1\\\\0&1&0\\\\0&0&1\\end{bmatrix}$",
+      "$\\begin{bmatrix}1&3&0\\\\0&2&0\\\\0&0&0\\end{bmatrix}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "列梯形（依 Anton 的定義）：非零列的第一個非零元（領導元）為 1、零列在最下面、下一列的領導 1 在上一列的右邊。\n(a) 領導 1 在第 1、3 行，零列在底：是（甚至是簡化列梯形）。\n(b) 下三角有非零元：不是。(c)、(e) 第二列領導元是 2，不是 1：不是。\n(d) 領導 1 依序在第 1、2、3 行，也符合列梯形定義（只是不是簡化列梯形），所以本題 (A)、(D) 都算對。故選 (A)",
+    "acceptedAnswerIndices": [
+      [
+        0
+      ],
+      [
+        3
+      ]
+    ]
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-03",
+    "type": "single",
+    "points": 3,
+    "question": "（線性代數單選題，每題 3 分）Which of the following matrices is a linear combination of $\\begin{bmatrix}3&-1\\\\5&2\\end{bmatrix}$, $\\begin{bmatrix}-1&0\\\\2&1\\end{bmatrix}$ and $\\begin{bmatrix}2&1\\\\0&3\\end{bmatrix}$?",
+    "options": [
+      "$\\begin{bmatrix}2&3\\\\-4&4\\end{bmatrix}$",
+      "$\\begin{bmatrix}1&1\\\\-1&1\\end{bmatrix}$",
+      "$\\begin{bmatrix}1&1\\\\1&-1\\end{bmatrix}$",
+      "$\\begin{bmatrix}-4&6\\\\-13&4\\end{bmatrix}$",
+      "$\\begin{bmatrix}3&-1\\\\8&2\\end{bmatrix}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "設 $aA + bB + cC = \\begin{bmatrix}p&q\\\\r&s\\end{bmatrix}$，逐元比較：\n$3a - b + 2c = p$、$-a + c = q$、$5a + 2b = r$、$2a + b + 3c = s$。\n四個方程三個未知數，用前三式解出 a、b、c，再檢查第四式。\n(d)：$c = a + 6$、$b = 5a + 16$、$5a + 2(5a + 16) = -13 \\Rightarrow a = -3,\\ b = 1,\\ c = 3$；第四式 $-6 + 1 + 9 = 4$ ✓。\n其餘選項代入後第四式都不成立（例如 (a) 得 $a = -0.8, b = 0, c = 2.2$，第四式為 5 ≠ 4）。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-04",
+    "type": "single",
+    "points": 3,
+    "question": "（線性代數單選題，每題 3 分）Assume that $\\mathbf A$, an $n \\times n$ matrix, is not invertible. Which of the following statements is true?",
+    "options": [
+      "$\\mathbf{Ax} = \\mathbf b$ is consistent for every $n \\times 1$ matrix $\\mathbf b$.",
+      "$\\det(\\mathbf A) \\ne 0$",
+      "The solution of $\\mathbf{Ax} = \\mathbf 0$ is not trivial.",
+      "$\\mathbf A$ can be expressed as a product of elementary matrices.",
+      "$\\mathbf{Ax} = \\mathbf b$ has exactly one solution for every $n \\times 1$ matrix $\\mathbf b$."
+    ],
+    "answerIndex": 2,
+    "explanation": "由可逆矩陣定理，A 不可逆等價於 $\\det A = 0$、$A\\mathbf x = \\mathbf 0$ 有非零解、A 不是基本矩陣的乘積、$A\\mathbf x = \\mathbf b$ 不是對所有 $\\mathbf b$ 都有（唯一）解。\n所以 (a)(b)(d)(e) 都是「可逆」的性質，只有 (c) 成立。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-05",
+    "type": "single",
+    "points": 3,
+    "question": "（線性代數單選題，每題 3 分）Which of the following linear operators is not one-to-one?",
+    "options": [
+      "A reflection about the line $y = -3x$ in $\\mathbf R^2$.",
+      "A rotation about the z-axis in $\\mathbf R^3$.",
+      "A dilation with factor $k > 0$ in $\\mathbf R^3$.",
+      "A contraction with factor $k > 0$ in $\\mathbf R^3$.",
+      "An orthogonal projection on the xz-plane in $\\mathbf R^3$."
+    ],
+    "answerIndex": 4,
+    "explanation": "反射、旋轉、伸縮（k > 0）都可以逆回去，是一對一。\n投影到 xz 平面會把 $(0, 1, 0)$ 映到 $\\mathbf 0$，核不只零向量，不是一對一。故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-06",
+    "type": "single",
+    "points": 3,
+    "question": "（線性代數單選題，每題 3 分）Suppose that u, v, and w are vectors such that inner products $\\langle\\mathbf u, \\mathbf v\\rangle = 2$, $\\langle\\mathbf v, \\mathbf w\\rangle = -3$, and $\\langle\\mathbf u, \\mathbf w\\rangle = 5$, and the norms $\\|\\mathbf u\\| = 1$, $\\|\\mathbf v\\| = 2$, and $\\|\\mathbf w\\| = 7$. The expression $\\langle 2\\mathbf v - \\mathbf w, 3\\mathbf u + 2\\mathbf w\\rangle$ equals",
+    "options": [
+      "−113",
+      "8",
+      "−40",
+      "24",
+      "90"
+    ],
+    "answerIndex": 0,
+    "explanation": "展開：$6\\langle\\mathbf v, \\mathbf u\\rangle + 4\\langle\\mathbf v, \\mathbf w\\rangle - 3\\langle\\mathbf w, \\mathbf u\\rangle - 2\\|\\mathbf w\\|^2 = 12 - 12 - 15 - 98 = -113$。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-07",
+    "type": "single",
+    "points": 3,
+    "question": "（線性代數單選題，每題 3 分）Let inner product of two matrices A and B be equal to the sum of the diagonal entries of $\\mathbf A^T\\mathbf B$, i.e., $\\langle\\mathbf A, \\mathbf B\\rangle = \\mathrm{trace}(\\mathbf A^T\\mathbf B)$. Suppose that matrix $\\mathbf A = \\begin{bmatrix}2&1\\\\-1&3\\end{bmatrix}$. Which of the following matrices is NOT orthogonal to matrix A?",
+    "options": [
+      "$\\begin{bmatrix}-3&0\\\\0&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}1&1\\\\0&-1\\end{bmatrix}$",
+      "$\\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}$",
+      "$\\begin{bmatrix}2&1\\\\5&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}3&4\\\\4&-2\\end{bmatrix}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$\\mathrm{trace}(A^TB) = \\sum_{i,j}a_{ij}b_{ij}$，即對應元素相乘再相加。\n(a) $-6 + 0 + 0 + 6 = 0$；(b) $2 + 1 + 0 - 3 = 0$；(c) 0；(d) $4 + 1 - 5 + 6 = 6 \\ne 0$；(e) $6 + 4 - 4 - 6 = 0$。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-08",
+    "type": "single",
+    "points": 3,
+    "question": "（線性代數單選題，每題 3 分）Which of the following statements about the matrix $\\mathbf A = \\begin{bmatrix}3&0&0\\\\-2&7&0\\\\4&8&1\\end{bmatrix}$ is false?",
+    "options": [
+      "Matrix A is diagonalizable.",
+      "Matrix A is expressible as a product of elementary matrices.",
+      "Matrix $\\mathbf A^T\\mathbf A$ is invertible.",
+      "The linear system $\\mathbf{Ax} = \\mathbf b$ has exactly one solution for every vector b.",
+      "Matrix A has nullity 1."
+    ],
+    "answerIndex": 4,
+    "explanation": "A 為下三角，特徵值是對角元 3、7、1，三個相異 ⇒ 可對角化；$\\det A = 21 \\ne 0$ ⇒ 可逆，故 (b)(c)(d) 都對。\n可逆矩陣的零度為 0，不是 1。故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-09",
+    "type": "single",
+    "points": 3,
+    "question": "（線性代數單選題，每題 3 分）Let $T: \\mathbf R^2 \\to \\mathbf R^2$ be the linear operator given by the formula $T(x, y) = (2x - y, -8x + 4y)$. Which of the following statements is true?",
+    "options": [
+      "The vector (5, 0) is in the range of T.",
+      "The vector (1, −3) is in the range of T.",
+      "The vector (5, 10) is in the kernel of T.",
+      "The vector (3, 2) is in the kernel of T.",
+      "The vector (1, 1) is in the kernel of T."
+    ],
+    "answerIndex": 2,
+    "explanation": "$T(x, y) = (2x - y)(1, -4)$，所以值域是 $(1, -4)$ 的倍數，核是 $y = 2x$ 的直線。\n(5, 0)、(1, −3) 都不是 (1, −4) 的倍數；(5, 10) 滿足 $y = 2x$，$T(5, 10) = (0, 0)$；(3, 2)、(1, 1) 不在核中。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-10",
+    "type": "single",
+    "points": 3,
+    "question": "（線性代數單選題，每題 3 分）Let the linear transformation $T_A: \\mathbf R^3 \\to \\mathbf R^3$ be multiplication by the matrix $\\mathbf A = \\begin{bmatrix}3&0&0\\\\-2&7&0\\\\4&8&1\\end{bmatrix}$. Which of the following statements about $T_A$ is false?",
+    "options": [
+      "$T_A$ is one-to-one.",
+      "The inverse transformation of $T_A$ exists.",
+      "The range of $T_A$ is $\\mathbf R^3$.",
+      "The kernel of $T_A$ is the empty set.",
+      "The nullity of $T_A$ is 0."
+    ],
+    "answerIndex": 3,
+    "explanation": "$\\det A = 21 \\ne 0$，$T_A$ 可逆：一對一、映成、零度 0。\n但核是 $\\{\\mathbf 0\\}$，裡面有零向量，不是空集合（任何線性變換的核都含 $\\mathbf 0$）。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-11",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Find the standard matrix for the composition of linear operators in $\\mathbf R^3$: A dilation with factor 3, followed by a rotation of $\\frac{\\pi}{6}$ about the y-axis, followed by a reflection about the yz-plane.",
+    "blanks": [
+      "$\\begin{bmatrix}-\\frac{3\\sqrt3}{2}&0&-\\frac32\\\\0&3&0\\\\-\\frac32&0&\\frac{3\\sqrt3}{2}\\end{bmatrix}$"
+    ],
+    "explanation": "依序作用，標準矩陣為「後做的乘在左邊」：$[T] = F\\,R_y\\,(3I)$。\n繞 y 軸轉 θ：$R_y = \\begin{bmatrix}\\cos\\theta&0&\\sin\\theta\\\\0&1&0\\\\-\\sin\\theta&0&\\cos\\theta\\end{bmatrix}$，θ = π/6 時 $\\cos\\theta = \\frac{\\sqrt3}{2}$、$\\sin\\theta = \\frac12$。\n對 yz 平面反射：$F = \\mathrm{diag}(-1, 1, 1)$（x 變號），即把 $R_y$ 第一列變號。\n$[T] = 3\\begin{bmatrix}-\\frac{\\sqrt3}{2}&0&-\\frac12\\\\0&1&0\\\\-\\frac12&0&\\frac{\\sqrt3}{2}\\end{bmatrix}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-12",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Find the nullity and the general solution of the system\n$$\\begin{cases}2x_1 - 5x_2 + 2x_3 + 4x_4 + 6x_5 = 0\\\\3x_1 - 7x_2 + 2x_3 + x_5 = 0\\\\-x_1 + 2x_2 + 4x_4 + 5x_5 = 0\\end{cases}$$",
+    "blanks": [
+      "nullity = 3；$\\mathbf x = r(4, 2, 1, 0, 0) + s(28, 12, 0, 1, 0) + t(37, 16, 0, 0, 1)$"
+    ],
+    "explanation": "由第三式 $x_1 = 2x_2 + 4x_4 + 5x_5$，代入第一、二式都化為同一式 $-x_2 + 2x_3 + 12x_4 + 16x_5 = 0$，所以係數矩陣秩為 2，零度 $5 - 2 = 3$。\n令 $x_3 = r$、$x_4 = s$、$x_5 = t$：$x_2 = 2r + 12s + 16t$，$x_1 = 2x_2 + 4s + 5t = 4r + 28s + 37t$。\n三個基底向量代回原方程皆成立（例如 $(37, 16, 0, 0, 1)$：$74 - 80 + 6 = 0$、$111 - 112 + 1 = 0$、$-37 + 32 + 5 = 0$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-13",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Find a 3×3 matrix A that has eigenvalues λ = 0, 1, and −1 with corresponding eigenvectors $\\begin{bmatrix}0\\\\1\\\\-1\\end{bmatrix}$, $\\begin{bmatrix}1\\\\-1\\\\1\\end{bmatrix}$, and $\\begin{bmatrix}0\\\\1\\\\1\\end{bmatrix}$, respectively.",
+    "blanks": [
+      "$A = \\begin{bmatrix}1&0&0\\\\-1&-\\frac12&-\\frac12\\\\1&-\\frac12&-\\frac12\\end{bmatrix}$"
+    ],
+    "explanation": "$A = PDP^{-1}$，$P = \\begin{bmatrix}0&1&0\\\\1&-1&1\\\\-1&1&1\\end{bmatrix}$、$D = \\mathrm{diag}(0, 1, -1)$。\n$\\det P = -2$，伴隨矩陣求得 $P^{-1} = \\begin{bmatrix}1&\\frac12&-\\frac12\\\\1&0&0\\\\0&\\frac12&\\frac12\\end{bmatrix}$。\n$A = \\sum\\lambda_i\\mathbf p_i\\mathbf r_i$（$\\mathbf r_i$ 為 $P^{-1}$ 第 i 列）$= (1, -1, 1)^T(1, 0, 0) - (0, 1, 1)^T(0, \\frac12, \\frac12)$。\n驗算：$A(0, 1, -1)^T = \\mathbf 0$、$A(1, -1, 1)^T = (1, -1, 1)^T$、$A(0, 1, 1)^T = (0, -1, -1)^T$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-14",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Find an orthogonal matrix Q and a lower triangular matrix L such that\n$$\\mathbf{QL} = \\begin{bmatrix}1&-1\\\\2&3\\end{bmatrix}.$$",
+    "blanks": [
+      "$Q = \\frac{1}{\\sqrt{10}}\\begin{bmatrix}3&-1\\\\1&3\\end{bmatrix}$，$L = \\begin{bmatrix}\\frac{\\sqrt{10}}{2}&0\\\\\\frac{\\sqrt{10}}{2}&\\sqrt{10}\\end{bmatrix}$"
+    ],
+    "explanation": "【QL 分解：從最後一行做 Gram–Schmidt】L 為下三角，所以 $\\mathbf m_2 = l_{22}\\mathbf q_2$、$\\mathbf m_1 = l_{11}\\mathbf q_1 + l_{21}\\mathbf q_2$。\n$\\mathbf m_2 = (-1, 3)$：$l_{22} = \\sqrt{10}$、$\\mathbf q_2 = \\frac{1}{\\sqrt{10}}(-1, 3)$。\n$l_{21} = \\mathbf q_2\\cdot\\mathbf m_1 = \\frac{5}{\\sqrt{10}} = \\frac{\\sqrt{10}}{2}$，$\\mathbf m_1 - l_{21}\\mathbf q_2 = (1, 2) - \\frac12(-1, 3) = (\\frac32, \\frac12)$，長度 $\\frac{\\sqrt{10}}{2} = l_{11}$，$\\mathbf q_1 = \\frac{1}{\\sqrt{10}}(3, 1)$。\n驗算 QL 的兩行分別為 (1, 2)、(−1, 3) ✓（答案不唯一，可對 Q 的某行與 L 的對應列同時變號）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-15",
+    "type": "single",
+    "points": 5,
+    "question": "（微分方程單選題，每題 5 分，答錯一題倒扣 2 分）The solution of the following initial-value problem is\n$$4x^2y'' + 17y = 0,\\quad y(1) = -1,\\quad y'(1) = 0$$\n（註：依原卷 $y'(1) = 0$ 的正確解為 $y = -\\sqrt x\\cos(2\\ln x) + \\frac14\\sqrt x\\sin(2\\ln x)$，不在選項中；本題原出處的條件是 $y'(1) = -\\frac12$，依此作答。）",
+    "options": [
+      "$y = -\\sqrt x\\sin(2\\ln x)$",
+      "$y = -\\sqrt x\\cos(2\\ln x)$",
+      "$y = -\\sqrt x\\cos(2\\ln x) + \\sqrt x\\sin(2\\ln x)$",
+      "$y = \\sqrt x\\cos(2\\ln x) - \\sqrt x\\sin(2\\ln x)$"
+    ],
+    "answerIndex": 1,
+    "explanation": "【Cauchy–Euler】令 $y = x^m$：$4m(m - 1) + 17 = 0 \\Rightarrow m = \\frac12 \\pm 2i$，\n$y = \\sqrt x\\,[c_1\\cos(2\\ln x) + c_2\\sin(2\\ln x)]$。\n$y(1) = c_1 = -1$；$y'(1) = \\frac12c_1 + 2c_2$。\n若 $y'(1) = -\\frac12$ 則 $c_2 = 0$，$y = -\\sqrt x\\cos(2\\ln x)$；若照原卷 $y'(1) = 0$ 則 $c_2 = \\frac14$，沒有對應選項（題目印刷有誤）。\n選項中只有 (b) 滿足 $y(1) = -1$ 又是本題的 Euler 解型式且符合原出題意。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-16",
+    "type": "single",
+    "points": 5,
+    "question": "（微分方程單選題，每題 5 分，答錯一題倒扣 2 分）The solution of the following initial-value problem is\n$$y'' + xy' + 2y = 0,\\quad y(0) = 3,\\quad y'(0) = -2$$",
+    "options": [
+      "$y = 3\\left[1 + x^2 - \\frac13x^4 + \\frac1{15}x^6 - \\cdots\\right] - 2\\left[x - \\frac12x^3 + \\frac18x^5 - \\frac1{48}x^7 + \\cdots\\right]$",
+      "$y = 3\\left[1 - x^2 + \\frac13x^4 - \\frac1{15}x^6 + \\cdots\\right] + 2\\left[x - \\frac12x^3 + \\frac18x^5 - \\frac1{48}x^7 + \\cdots\\right]$",
+      "$y = 3\\left[1 - x^2 + \\frac13x^4 - \\frac1{15}x^6 + \\cdots\\right] - 2\\left[x - \\frac12x^3 + \\frac18x^5 - \\frac1{48}x^7 + \\cdots\\right]$",
+      "$y = -3\\left[1 - x^2 + \\frac13x^4 - \\frac1{15}x^6 + \\cdots\\right] + 2\\left[x - \\frac12x^3 + \\frac18x^5 - \\frac1{48}x^7 + \\cdots\\right]$"
+    ],
+    "answerIndex": 2,
+    "explanation": "【冪級數解】$y = \\sum a_nx^n$ 代入：$(n + 2)(n + 1)a_{n+2} + na_n + 2a_n = 0 \\Rightarrow a_{n+2} = -\\dfrac{a_n}{n + 1}$。\n偶次（$a_0 = 1$）：$a_2 = -1$、$a_4 = \\frac13$、$a_6 = -\\frac1{15}$。\n奇次（$a_1 = 1$）：$a_3 = -\\frac12$、$a_5 = \\frac18$、$a_7 = -\\frac1{48}$。\n$y = a_0y_1 + a_1y_2$，$a_0 = y(0) = 3$、$a_1 = y'(0) = -2$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-17",
+    "type": "single",
+    "points": 5,
+    "question": "（微分方程單選題，每題 5 分，答錯一題倒扣 2 分）The solution of the following initial-value problem is\n$$y'' + 4y' + 5y = \\delta(t - 2\\pi),\\quad y(0) = 0,\\quad y'(0) = 0$$",
+    "options": [
+      "$y = e^{2(t-2\\pi)}\\cos t\\,u(t - 2\\pi)$",
+      "$y = e^{2(t-2\\pi)}\\sin t\\,u(t - 2\\pi)$",
+      "$y = e^{-2(t-2\\pi)}\\cos t\\,u(t - 2\\pi)$",
+      "$y = e^{-2(t-2\\pi)}\\sin t\\,u(t - 2\\pi)$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Laplace 轉換：$(s^2 + 4s + 5)Y = e^{-2\\pi s} \\Rightarrow Y = \\dfrac{e^{-2\\pi s}}{(s + 2)^2 + 1}$。\n$\\mathcal L^{-1}\\left\\{\\frac{1}{(s + 2)^2 + 1}\\right\\} = e^{-2t}\\sin t$，再用第二平移定理：\n$y = e^{-2(t - 2\\pi)}\\sin(t - 2\\pi)\\,u(t - 2\\pi) = e^{-2(t - 2\\pi)}\\sin t\\,u(t - 2\\pi)$。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-18",
+    "type": "single",
+    "points": 5,
+    "question": "（微分方程單選題，每題 5 分，答錯一題倒扣 2 分）The solution, $x_1$, of the following problem is\n$$\\begin{aligned}x_1'' + 10x_1 - 4x_2 &= 0\\\\-4x_1 + x_2'' + 4x_2 &= 0\\end{aligned}$$\nwhere $x_1(0) = 0$, $x_1'(0) = 1$, $x_2(0) = 0$, $x_2'(0) = -1$.",
+    "options": [
+      "$x_1(t) = -\\frac{\\sqrt2}{10}\\sin\\sqrt2t + \\frac{\\sqrt3}{5}\\sin2\\sqrt3t$",
+      "$x_1(t) = \\frac{\\sqrt2}{10}\\sin\\sqrt2t - \\frac{\\sqrt3}{5}\\sin2\\sqrt3t$",
+      "$x_1(t) = -\\frac{\\sqrt2}{10}\\sin\\sqrt2t - \\frac{\\sqrt3}{5}\\sin2\\sqrt3t$",
+      "$x_1(t) = \\frac{\\sqrt2}{10}\\sin\\sqrt2t + \\frac{\\sqrt3}{5}\\sin2\\sqrt3t$"
+    ],
+    "answerIndex": 0,
+    "explanation": "寫成 $\\mathbf x'' = K\\mathbf x$，$K = \\begin{bmatrix}-10&4\\\\4&-4\\end{bmatrix}$，特徵值 $\\lambda^2 + 14\\lambda + 24 = 0 \\Rightarrow \\lambda = -2, -12$，\n對應特徵向量 $(1, 2)$、$(2, -1)$，頻率 $\\sqrt2$、$2\\sqrt3$。初位移為 0，只留 sin 項：\n$\\mathbf x = A(1, 2)\\sin\\sqrt2t + B(2, -1)\\sin2\\sqrt3t$。\n初速度：$\\sqrt2A + 4\\sqrt3B = 1$、$2\\sqrt2A - 2\\sqrt3B = -1$ ⇒ $A = -\\frac{\\sqrt2}{10}$、$B = \\frac{\\sqrt3}{10}$。\n$x_1 = A\\sin\\sqrt2t + 2B\\sin2\\sqrt3t$。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-19",
+    "type": "single",
+    "points": 5,
+    "question": "（微分方程單選題，每題 5 分，答錯一題倒扣 2 分）Find the general solution, $x_2(t)$, of the given system below.\n$$\\begin{bmatrix}x_1'\\\\x_2'\\end{bmatrix} = \\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}\\begin{bmatrix}x_1\\\\x_2\\end{bmatrix} + \\begin{bmatrix}1\\\\1\\end{bmatrix}$$\nwhere $c_1$ and $c_2$ are constants.",
+    "options": [
+      "$x_2(t) = c_1\\tan t + c_2\\cot t - 1$",
+      "$x_2(t) = c_1\\sin t + c_2\\cos t - 1$",
+      "$x_2(t) = c_1\\tanh t + c_2\\coth t - 1$",
+      "$x_2(t) = c_1\\sinh t + c_2\\cosh t - 1$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$x_1' = x_2 + 1$、$x_2' = x_1 + 1$ ⇒ $x_2'' = x_1' = x_2 + 1$。\n齊次解 $c_1\\sinh t + c_2\\cosh t$，特解 $x_2 = -1$。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-20",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Solve the initial value problem $y' + y = xy^3$, $y(0) = 2$.",
+    "blanks": [
+      "$y = \\dfrac{2}{\\sqrt{4x + 2 - e^{2x}}}$（即 $y^{-2} = x + \\frac12 - \\frac14e^{2x}$）"
+    ],
+    "explanation": "【Bernoulli 方程】令 $w = y^{-2}$，$w' = -2y^{-3}y'$，原式乘 $-2y^{-3}$：$w' - 2w = -2x$。\n積分因子 $e^{-2x}$：$(we^{-2x})' = -2xe^{-2x} \\Rightarrow we^{-2x} = xe^{-2x} + \\frac12e^{-2x} + C$，$w = x + \\frac12 + Ce^{2x}$。\n$w(0) = \\frac14 \\Rightarrow C = -\\frac14$。y(0) = 2 > 0，取正根。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-21",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Solve the initial-value problem $x^2y'' - 5xy' + 10y = 0$, $y(1) = 1$, $y'(1) = 0$.",
+    "blanks": [
+      "$y = x^3[\\cos(\\ln x) - 3\\sin(\\ln x)]$"
+    ],
+    "explanation": "【Cauchy–Euler】$m(m - 1) - 5m + 10 = 0 \\Rightarrow m^2 - 6m + 10 = 0 \\Rightarrow m = 3 \\pm i$。\n$y = x^3[c_1\\cos(\\ln x) + c_2\\sin(\\ln x)]$，$y(1) = c_1 = 1$，$y'(1) = 3c_1 + c_2 = 0 \\Rightarrow c_2 = -3$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-22",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Find a particular solution of the equation $y'' + y = \\tan x$ using variation of parameters.",
+    "blanks": [
+      "$y_p = -\\cos x\\ln|\\sec x + \\tan x|$"
+    ],
+    "explanation": "$y_1 = \\cos x$、$y_2 = \\sin x$，$W = 1$。\n$u_1' = -y_2\\tan x = -\\dfrac{\\sin^2x}{\\cos x} = \\cos x - \\sec x \\Rightarrow u_1 = \\sin x - \\ln|\\sec x + \\tan x|$。\n$u_2' = y_1\\tan x = \\sin x \\Rightarrow u_2 = -\\cos x$。\n$y_p = u_1\\cos x + u_2\\sin x = \\sin x\\cos x - \\cos x\\ln|\\sec x + \\tan x| - \\sin x\\cos x = -\\cos x\\ln|\\sec x + \\tan x|$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-23",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Find the Fourier integral representation of the function\n$$f(x) = \\begin{cases}0, & \\text{if } x < 0\\\\\\sin x, & \\text{if } 0 \\le x \\le \\pi\\\\0, & \\text{if } x > \\pi\\end{cases}$$",
+    "blanks": [
+      "$f(x) = \\dfrac1\\pi\\displaystyle\\int_0^\\infty\\frac{(1 + \\cos\\omega\\pi)\\cos\\omega x + \\sin\\omega\\pi\\sin\\omega x}{1 - \\omega^2}d\\omega = \\frac1\\pi\\int_0^\\infty\\frac{\\cos\\omega x + \\cos\\omega(x - \\pi)}{1 - \\omega^2}d\\omega$"
+    ],
+    "explanation": "$f(x) = \\int_0^\\infty[A(\\omega)\\cos\\omega x + B(\\omega)\\sin\\omega x]d\\omega$，$A = \\frac1\\pi\\int_0^\\pi\\sin x\\cos\\omega x\\,dx$、$B = \\frac1\\pi\\int_0^\\pi\\sin x\\sin\\omega x\\,dx$。\n積化和差：$\\int_0^\\pi\\sin x\\cos\\omega x\\,dx = \\frac12\\left[\\frac{1 - \\cos(1 + \\omega)\\pi}{1 + \\omega} + \\frac{1 - \\cos(1 - \\omega)\\pi}{1 - \\omega}\\right] = \\frac{1 + \\cos\\omega\\pi}{1 - \\omega^2}$；\n$\\int_0^\\pi\\sin x\\sin\\omega x\\,dx = \\frac12\\left[\\frac{\\sin(1 - \\omega)\\pi}{1 - \\omega} - \\frac{\\sin(1 + \\omega)\\pi}{1 + \\omega}\\right] = \\frac{\\sin\\omega\\pi}{1 - \\omega^2}$。\n（ω = 1 處分子也為 0，極限有限。）在 $x = 0, \\pi$ 等連續點積分都收斂到 f(x)。"
+  },
+  {
+    "examType": "研究所",
+    "year": 99,
+    "subject": "工程數學（中正）",
+    "id": "99-grad-ccumath-24",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Solve the boundary-value problem $y'' + \\lambda y = 0$, $y(0) = 0$, $y(L) = 0$.",
+    "blanks": [
+      "$\\lambda_n = \\left(\\dfrac{n\\pi}{L}\\right)^2$，$y_n = c_n\\sin\\dfrac{n\\pi x}{L}$（n = 1, 2, 3, …）；其他 λ 只有零解"
+    ],
+    "explanation": "λ < 0：$y = c_1\\cosh kx + c_2\\sinh kx$，$y(0) = 0 \\Rightarrow c_1 = 0$，$\\sinh kL \\ne 0 \\Rightarrow c_2 = 0$。\nλ = 0：$y = c_1 + c_2x$，兩端為 0 ⇒ 零解。\nλ = k² > 0：$y = c_1\\cos kx + c_2\\sin kx$，$c_1 = 0$，要非零解需 $\\sin kL = 0 \\Rightarrow k = \\frac{n\\pi}{L}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中正）",
+    "id": "100-grad-ccumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(微分方程) (10%) Solve the differential equation\n$$(6xy - y^3)dx + (4y + 3x^2 - 3xy^2)dy = 0.$$",
+    "blanks": [
+      "$3x^2y - xy^3 + 2y^2 = C$"
+    ],
+    "explanation": "【正合方程】$M_y = 6x - 3y^2 = N_x$，為正合。\n$F = \\int M\\,dx = 3x^2y - xy^3 + g(y)$，$F_y = 3x^2 - 3xy^2 + g'(y) = N \\Rightarrow g'(y) = 4y$，$g = 2y^2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中正）",
+    "id": "100-grad-ccumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the initial value problem $4y'' + 4y' + y = 0$, $y(2) = 1$, $y'(2) = 0$.",
+    "blanks": [
+      "$y = \\dfrac{x}{2}e^{1 - x/2}$（自變數記為 x）"
+    ],
+    "explanation": "$4r^2 + 4r + 1 = 0 \\Rightarrow r = -\\frac12$（重根）。在 x = 2 處展開較好算：$y = [c_1 + c_2(x - 2)]e^{-(x - 2)/2}$。\n$y(2) = c_1 = 1$；$y'(2) = c_2 - \\frac12c_1 = 0 \\Rightarrow c_2 = \\frac12$。\n$y = \\left[1 + \\frac{x - 2}{2}\\right]e^{-(x - 2)/2} = \\frac x2e^{1 - x/2}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中正）",
+    "id": "100-grad-ccumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve\n$$\\frac{dy}{dt} + y + \\int_0^ty(u)du = 1$$\nsubject to y(0) = 0.",
+    "blanks": [
+      "$y = \\dfrac{2}{\\sqrt3}e^{-t/2}\\sin\\dfrac{\\sqrt3}{2}t$"
+    ],
+    "explanation": "Laplace 轉換：$sY + Y + \\dfrac Ys = \\dfrac1s \\Rightarrow Y(s^2 + s + 1) = 1$，\n$Y = \\dfrac{1}{(s + \\frac12)^2 + \\frac34}$，反轉換得 $y = \\frac{2}{\\sqrt3}e^{-t/2}\\sin\\frac{\\sqrt3}{2}t$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中正）",
+    "id": "100-grad-ccumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Find the general solution of the system\n$$\\mathbf X' = \\begin{pmatrix}3&1\\\\-1&1\\end{pmatrix}\\mathbf X + \\begin{pmatrix}-2\\\\1\\end{pmatrix}e^{2t}$$",
+    "blanks": [
+      "$x_1 = e^{2t}\\left(c_1 + c_2t - \\frac{t^2}{2}\\right)$，$x_2 = e^{2t}\\left(\\frac{t^2}{2} - (c_2 + 1)t + c_2 + 2 - c_1\\right)$"
+    ],
+    "explanation": "特徵值：$(3 - \\lambda)(1 - \\lambda) + 1 = (\\lambda - 2)^2$，λ = 2 重根，只有一個特徵向量 $(1, -1)$，因此強迫項 $e^{2t}$ 共振。\n令 $\\mathbf X = e^{2t}\\mathbf u$：$u_1' = u_1 + u_2 - 2$、$u_2' = -u_1 - u_2 + 1$。\n兩式相加：$(u_1 + u_2)' = -1 \\Rightarrow u_1 + u_2 = -t + a$。\n代回 $u_1' = -t + a - 2 \\Rightarrow u_1 = -\\frac{t^2}{2} + (a - 2)t + b$，$u_2 = -t + a - u_1$。\n令 $c_1 = b$、$c_2 = a - 2$ 即得答案；也可寫成 $\\mathbf X = c_1\\begin{pmatrix}1\\\\-1\\end{pmatrix}e^{2t} + c_2\\left[\\begin{pmatrix}1\\\\-1\\end{pmatrix}t + \\begin{pmatrix}0\\\\1\\end{pmatrix}\\right]e^{2t} + \\begin{pmatrix}-t^2/2\\\\t^2/2 - t + 2\\end{pmatrix}e^{2t}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中正）",
+    "id": "100-grad-ccumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the boundary-value problem\n$$\\begin{cases}y'' - y = 0, & 0 < x < 1\\\\y'(0) + 3y(0) = 0, & y'(1) + y(1) = 1\\end{cases}$$",
+    "blanks": [
+      "$y = \\frac12e^{x - 1} - e^{-x - 1}$"
+    ],
+    "explanation": "$y = Ae^x + Be^{-x}$。\n$y'(0) + 3y(0) = (A - B) + 3(A + B) = 4A + 2B = 0 \\Rightarrow B = -2A$。\n$y'(1) + y(1) = (Ae - Be^{-1}) + (Ae + Be^{-1}) = 2Ae = 1 \\Rightarrow A = \\frac{1}{2e}$，$B = -\\frac1e$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中正）",
+    "id": "100-grad-ccumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(線性代數) (10%) Find a matrix S such that $S^2 = A$, if $A = \\begin{bmatrix}1&3&1\\\\0&4&5\\\\0&0&9\\end{bmatrix}$.",
+    "blanks": [
+      "$S = \\begin{bmatrix}1&1&0\\\\0&2&1\\\\0&0&3\\end{bmatrix}$（答案不唯一）"
+    ],
+    "explanation": "A 為上三角，特徵值 1、4、9。猜 S 也是上三角且對角為 1、2、3：$S = \\begin{bmatrix}1&a&b\\\\0&2&c\\\\0&0&3\\end{bmatrix}$。\n$S^2$ 的 (1,2) 元：$a + 2a = 3a = 3 \\Rightarrow a = 1$；(2,3) 元：$2c + 3c = 5 \\Rightarrow c = 1$；(1,3) 元：$b + ac + 3b = 1 \\Rightarrow b = 0$。\n（也可用對角化 $A = PDP^{-1}$，$S = PD^{1/2}P^{-1}$，結果相同。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中正）",
+    "id": "100-grad-ccumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Find the least squares solution of the linear system given by\n$$\\begin{aligned}x_1 \\quad\\quad - x_3 &= 6\\\\2x_1 + x_2 - 2x_3 &= 0\\\\x_1 + x_2 \\quad\\quad &= 9\\\\x_1 + x_2 - x_3 &= 3\\end{aligned}$$",
+    "blanks": [
+      "$\\hat{\\mathbf x} = (12, -3, 9)$"
+    ],
+    "explanation": "正規方程 $A^TA\\hat{\\mathbf x} = A^T\\mathbf b$：\n$A^TA = \\begin{bmatrix}7&4&-6\\\\4&3&-3\\\\-6&-3&6\\end{bmatrix}$，$A^T\\mathbf b = (18, 12, -9)^T$。\n第一式 + 第三式：$x_1 + x_2 = 9$；代入第二式得 $x_1 - 3x_3 = -15$；再代入第一式得 $x_1 + 6 = 18$。\n$x_1 = 12$、$x_2 = -3$、$x_3 = 9$，代回第三式 $-72 + 9 + 54 = -9$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中正）",
+    "id": "100-grad-ccumath-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) What conditions must $b_1$, $b_2$, and $b_3$ satisfy in order for the following system of equations to be consistent?\n$$\\begin{aligned}x_1 + 2x_2 + 3x_3 &= b_1\\\\2x_1 + 5x_2 + 3x_3 &= b_2\\\\x_1 \\quad\\quad + 8x_3 &= b_3\\end{aligned}$$",
+    "blanks": [
+      "不需任何條件：對所有 $b_1, b_2, b_3$ 都有（唯一）解"
+    ],
+    "explanation": "係數行列式 $= 1(40 - 0) - 2(16 - 3) + 3(0 - 5) = -1 \\ne 0$，係數矩陣可逆。\n所以對任何 $\\mathbf b$ 都有唯一解 $\\mathbf x = A^{-1}\\mathbf b$，$b_1, b_2, b_3$ 可為任意實數。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中正）",
+    "id": "100-grad-ccumath-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Let u and v be nonzero vectors in 2- or 3-space, and let $k = \\|\\mathbf u\\|$ and $l = \\|\\mathbf v\\|$. Show that the vector $\\mathbf w = l\\mathbf u + k\\mathbf v$ bisects the angle between u and v (i.e., the angles between u and w and between v and w are equal).",
+    "blanks": [
+      "證明：$\\cos\\angle(\\mathbf u, \\mathbf w) = \\cos\\angle(\\mathbf v, \\mathbf w) = \\dfrac{kl + \\mathbf u\\cdot\\mathbf v}{\\|\\mathbf w\\|}$"
+    ],
+    "explanation": "$\\cos\\angle(\\mathbf u, \\mathbf w) = \\dfrac{\\mathbf u\\cdot\\mathbf w}{k\\|\\mathbf w\\|} = \\dfrac{lk^2 + k\\,\\mathbf u\\cdot\\mathbf v}{k\\|\\mathbf w\\|} = \\dfrac{kl + \\mathbf u\\cdot\\mathbf v}{\\|\\mathbf w\\|}$。\n$\\cos\\angle(\\mathbf v, \\mathbf w) = \\dfrac{\\mathbf v\\cdot\\mathbf w}{l\\|\\mathbf w\\|} = \\dfrac{l\\,\\mathbf u\\cdot\\mathbf v + kl^2}{l\\|\\mathbf w\\|} = \\dfrac{kl + \\mathbf u\\cdot\\mathbf v}{\\|\\mathbf w\\|}$。\n兩個餘弦相等，夾角都在 [0, π]，所以角相等。（直觀上 $\\mathbf w = kl(\\hat{\\mathbf u} + \\hat{\\mathbf v})$，兩單位向量之和是菱形的對角線。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中正）",
+    "id": "100-grad-ccumath-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Find the coordinate vector of v relative to the basis $S = \\{\\mathbf v_1, \\mathbf v_2, \\mathbf v_3\\}$, where\n$\\mathbf v = (2, -1, 3)$, $\\mathbf v_1 = (1, 0, 0)$, $\\mathbf v_2 = (2, 2, 0)$, $\\mathbf v_3 = (3, 3, 3)$.",
+    "blanks": [
+      "$(\\mathbf v)_S = (3, -2, 1)$"
+    ],
+    "explanation": "$a\\mathbf v_1 + b\\mathbf v_2 + c\\mathbf v_3 = (a + 2b + 3c,\\ 2b + 3c,\\ 3c) = (2, -1, 3)$。\n由下往上：$c = 1$，$2b = -4 \\Rightarrow b = -2$，$a = 2 + 4 - 3 = 3$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中正）",
+    "id": "101-grad-ccumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "(線性代數) There are three recursive functions\n$$x_n = x_{n-1} + 0.5y_{n-1},\\quad y_n = z_{n-1} + 0.5y_{n-1},\\quad z_n = 0$$\nwhere n is a positive integer. These relationships can be hold in the condition $x_n + y_n + z_n = 1$ (n is a non-negative integer). Let $A^{(n)} = [x_n\\ y_n\\ z_n]^T$ be the n-th power of the matrix A.\n(a) (5%) Write these recursive equations in power form of matrix A with a coefficient matrix C.\n(b) (5%) Find the rank of C.\n(c) (15%) Find the eigenvalues and corresponding eigenvectors of C.\n(d) (5%) Calculate the values of $x_n$, $y_n$, and $z_n$ with the skill of \"Diagonalization\" as n approaches infinity.",
+    "blanks": [
+      "(a) $A^{(n)} = CA^{(n-1)} = C^nA^{(0)}$，$C = \\begin{bmatrix}1&0.5&0\\\\0&0.5&1\\\\0&0&0\\end{bmatrix}$；(b) 2；(c) λ = 1：$(1, 0, 0)$；λ = 0.5：$(1, -1, 0)$；λ = 0：$(1, -2, 1)$；(d) $x_n \\to 1$、$y_n \\to 0$、$z_n \\to 0$"
+    ],
+    "explanation": "(a) 把三式寫成矩陣：$\\begin{bmatrix}x_n\\\\y_n\\\\z_n\\end{bmatrix} = \\begin{bmatrix}1&0.5&0\\\\0&0.5&1\\\\0&0&0\\end{bmatrix}\\begin{bmatrix}x_{n-1}\\\\y_{n-1}\\\\z_{n-1}\\end{bmatrix}$。\n(b) 第三列全為 0，前兩列獨立，秩 = 2。\n(c) C 為上三角，特徵值即對角元 1、0.5、0。\nλ = 1：$(C - I)\\mathbf v = 0 \\Rightarrow y = z = 0$，$\\mathbf v = (1, 0, 0)$；\nλ = 0.5：$z = 0$、$x + y = 0$，$\\mathbf v = (1, -1, 0)$；\nλ = 0：$y = -2z$、$x = -0.5y = z$，$\\mathbf v = (1, -2, 1)$。\n(d) $C = PDP^{-1}$，$C^n = P\\,\\mathrm{diag}(1, 0.5^n, 0)P^{-1} \\to P\\,\\mathrm{diag}(1, 0, 0)P^{-1}$。\n$P^{-1}$ 的第一列 $\\mathbf r$ 滿足 $\\mathbf r\\cdot(1, 0, 0) = 1$、$\\mathbf r\\cdot(1, -1, 0) = 0$、$\\mathbf r\\cdot(1, -2, 1) = 0$ ⇒ $\\mathbf r = (1, 1, 1)$。\n所以 $A^{(n)} \\to (1, 0, 0)^T(x_0 + y_0 + z_0) = (1, 0, 0)^T$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中正）",
+    "id": "101-grad-ccumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "If $p = \\sum_{i=0}^4a_ix^i$ and $q = \\sum_{i=0}^4b_ix^i$ are any vectors in $P_4$, then $\\langle p, q\\rangle = \\sum_{i=0}^4a_ib_i$ is an inner product in $P_4$. Let V be the subspace of $P_4$ spanned by the vectors\n$p_1 = 2 + 2x - x^2 + x^4$, $p_2 = -1 - x + 2x^2 - 3x^3 + x^4$, $p_3 = 1 + x - 2x^2 - x^4$, $p_4 = x^2 + x^3 + x^4$.\n(a) (5%) Find the orthogonal complement of V.\n(b) (5%) Find a subset of $\\{p_i \\mid i = 1, 2, 3, 4\\}$ to be a basis of V.",
+    "blanks": [
+      "(a) $V^\\perp = \\mathrm{span}\\{-1 + x,\\ -1 - x^2 + x^4\\}$；(b) $\\{p_1, p_2, p_3\\}$（$p_4 = \\frac13(p_1 - p_2 - 3p_3)$）"
+    ],
+    "explanation": "以係數向量 $(a_0, \\ldots, a_4)$ 表示：$p_1 = (2, 2, -1, 0, 1)$、$p_2 = (-1, -1, 2, -3, 1)$、$p_3 = (1, 1, -2, 0, -1)$、$p_4 = (0, 0, 1, 1, 1)$。\n列運算：$p_1 - 2p_3 = (0, 0, 3, 0, 3)$、$p_2 + p_3 = (0, 0, 0, -3, 0)$，$p_4 = \\frac{p_1 - 2p_3}{3} - \\frac{p_2 + p_3}{3}$，故 dim V = 3，$\\{p_1, p_2, p_3\\}$ 為基底。\n(a) $V^\\perp$：與 $(1, 1, -2, 0, -1)$、$(0, 0, 1, 0, 1)$、$(0, 0, 0, 1, 0)$ 都正交 ⇒ $a_3 = 0$、$a_2 = -a_4$、$a_0 + a_1 + a_4 = 0$。\n自由變數 $a_1, a_4$：$(-1, 1, 0, 0, 0)$、$(-1, 0, -1, 0, 1)$，即 $-1 + x$ 與 $-1 - x^2 + x^4$，維度 5 − 3 = 2 ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中正）",
+    "id": "101-grad-ccumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Let $M = \\begin{bmatrix}1&2&3&4\\\\1&1&1&1\\\\-1&-1&4&4\\\\1&2&-2&-3\\end{bmatrix}$.\n(a) (5%) Show the determinant of M.\n(b) (5%) Calculate\n$$\\det\\begin{bmatrix}1&2&3&4\\\\-1&-1&4&4\\\\1&2&-2&-3\\\\4&4&4&4\\end{bmatrix} + \\det\\begin{bmatrix}1&2&3&4\\\\4&4&4&4\\\\-2&-2&3&3\\\\2&3&-1&-2\\end{bmatrix}.$$",
+    "blanks": [
+      "(a) det M = 10；(b) 40 + 40 = 80"
+    ],
+    "explanation": "(a) 以第 2 列為軸消去：$R_1 - R_2 = (0, 1, 2, 3)$、$R_3 + R_2 = (0, 0, 5, 5)$、$R_4 - R_2 = (0, 1, -3, -4)$。\n沿第一行展開（第 2 列第 1 行，符號 −）：$\\det M = -\\det\\begin{bmatrix}1&2&3\\\\0&5&5\\\\1&-3&-4\\end{bmatrix} = -(-5 + 10 - 15) = 10$。\n(b) 第一個矩陣的列為 $R_1, R_3, R_4, 4R_2$：列的順序 $(R_1, R_3, R_4, R_2)$ 是 3-循環（偶置換），再乘 4，得 40。\n第二個矩陣的列為 $R_1,\\ 4R_2,\\ R_3 - R_2,\\ R_4 + R_2$：加上其他列的倍數不改變行列式，得 $4\\det M = 40$。合計 80。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中正）",
+    "id": "101-grad-ccumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(微分方程) (10%) Solve the initial value problem $y' = -y + e^ty^2$, $y(-1) = -1$.",
+    "blanks": [
+      "$y = -\\dfrac{e^{-t}}{t + 1 + e}$"
+    ],
+    "explanation": "【Bernoulli】令 $w = y^{-1}$：$w' = -y^{-2}y' = w - e^t$，即 $w' - w = -e^t$。\n積分因子 $e^{-t}$：$(we^{-t})' = -1 \\Rightarrow w = (C - t)e^t$。\n$w(-1) = -1$：$(C + 1)e^{-1} = -1 \\Rightarrow C = -1 - e$。$w = -(t + 1 + e)e^t$，取倒數。驗算 $y(-1) = -e/e = -1$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中正）",
+    "id": "101-grad-ccumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the initial value problem $y'' + y' + y = 0$, $y(0) = -2$, $y'(0) = -2$.",
+    "blanks": [
+      "$y = -2e^{-t/2}\\left(\\cos\\frac{\\sqrt3}{2}t + \\sqrt3\\sin\\frac{\\sqrt3}{2}t\\right)$"
+    ],
+    "explanation": "$r^2 + r + 1 = 0 \\Rightarrow r = -\\frac12 \\pm \\frac{\\sqrt3}{2}i$，$y = e^{-t/2}(c_1\\cos\\frac{\\sqrt3}{2}t + c_2\\sin\\frac{\\sqrt3}{2}t)$。\n$c_1 = -2$；$y'(0) = -\\frac12c_1 + \\frac{\\sqrt3}{2}c_2 = 1 + \\frac{\\sqrt3}{2}c_2 = -2 \\Rightarrow c_2 = -2\\sqrt3$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中正）",
+    "id": "101-grad-ccumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the initial value problem\n$$\\mathbf X' = \\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}\\mathbf X + \\begin{pmatrix}e^{2t}\\\\-2t\\end{pmatrix},\\quad \\mathbf X(0) = \\mathbf 0.$$",
+    "blanks": [
+      "$x_1 = \\frac7{18}e^{3t} + \\frac56e^{-t} - \\frac13e^{2t} + \\frac43t - \\frac89$，$x_2 = \\frac7{18}e^{3t} - \\frac56e^{-t} - \\frac23e^{2t} - \\frac23t + \\frac{10}9$"
+    ],
+    "explanation": "矩陣特徵值 3（向量 (1, 1)）、−1（向量 (1, −1)），用 $s = x_1 + x_2$、$d = x_1 - x_2$ 解耦：\n$s' = 3s + e^{2t} - 2t$、$d' = -d + e^{2t} + 2t$，$s(0) = d(0) = 0$。\n未定係數：$s = \\frac79e^{3t} - e^{2t} + \\frac23t + \\frac29$；$d = \\frac53e^{-t} + \\frac13e^{2t} + 2t - 2$。\n$x_1 = \\frac{s + d}{2}$、$x_2 = \\frac{s - d}{2}$，代 t = 0 皆為 0 ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中正）",
+    "id": "101-grad-ccumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Find the Frobenius series solutions of $xy'' + 2y' + xy = 0$.",
+    "blanks": [
+      "$y_1 = \\sum_{n=0}^\\infty\\frac{(-1)^nx^{2n}}{(2n + 1)!} = \\frac{\\sin x}{x}$，$y_2 = \\sum_{n=0}^\\infty\\frac{(-1)^nx^{2n-1}}{(2n)!} = \\frac{\\cos x}{x}$；$y = c_1y_1 + c_2y_2$"
+    ],
+    "explanation": "x = 0 為規則奇點，令 $y = \\sum a_nx^{n+r}$：\n最低次項 $r(r - 1) + 2r = r(r + 1) = 0 \\Rightarrow r = 0, -1$（相差整數）。\n遞迴：$(n + r)(n + r + 1)a_n + a_{n-2} = 0$，且 $x^{r}$ 次項給 $(r + 1)(r + 2)a_1 = 0$。\nr = 0：$a_n = -\\frac{a_{n-2}}{n(n + 1)}$，$a_0 = 1$ 得 $1 - \\frac{x^2}{3!} + \\frac{x^4}{5!} - \\cdots = \\frac{\\sin x}{x}$。\nr = −1：$a_n = -\\frac{a_{n-2}}{n(n - 1)}$，此時 $a_1$ 也可任意（不產生 log 項），$a_0 = 1$ 得 $x^{-1}(1 - \\frac{x^2}{2!} + \\frac{x^4}{4!} - \\cdots) = \\frac{\\cos x}{x}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中正）",
+    "id": "101-grad-ccumath-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the partial differential equation\n$$\\frac{\\partial^2u}{\\partial x^2} + \\frac{\\partial^2u}{\\partial y^2} = 0$$\n（原卷未給邊界條件。）",
+    "blanks": [
+      "分離變數：$u = (c_1\\cos\\alpha x + c_2\\sin\\alpha x)(c_3\\cosh\\alpha y + c_4\\sinh\\alpha y)$、$u = (c_1 + c_2x)(c_3 + c_4y)$、$u = (c_1\\cosh\\alpha x + c_2\\sinh\\alpha x)(c_3\\cos\\alpha y + c_4\\sin\\alpha y)$ 及其疊加；一般解 $u = f(x + iy) + g(x - iy)$"
+    ],
+    "explanation": "令 $u = X(x)Y(y)$：$\\dfrac{X''}{X} = -\\dfrac{Y''}{Y} = -\\lambda$。\nλ = α² > 0：$X'' + \\alpha^2X = 0$（三角）、$Y'' - \\alpha^2Y = 0$（雙曲）；\nλ = 0：兩者皆為一次式；\nλ = −α² < 0：X 為雙曲、Y 為三角。\n沒有邊界條件無法決定 α 與係數，答案為這些乘積解的線性組合。\n另外特徵線法：$u_{xx} + u_{yy} = 0$ 的特徵方程 $m^2 + 1 = 0$，$m = \\pm i$，一般解 $u = f(x + iy) + g(x - iy)$（實值時為某個解析函數的實部，即調和函數）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中正）",
+    "id": "102-grad-ccumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the initial-value problem\n$$y'' + y = 8\\cos 2x - 4\\sin x,\\quad y(\\pi/2) = -1,\\ y'(\\pi/2) = 0.$$",
+    "blanks": [
+      "$y = -\\pi\\cos x - \\frac{11}{3}\\sin x + 2x\\cos x - \\frac83\\cos 2x$"
+    ],
+    "explanation": "特解：$8\\cos 2x$ 部分設 $A\\cos 2x$，$-3A = 8 \\Rightarrow A = -\\frac83$；\n$-4\\sin x$ 與齊次解共振，設 $x(B\\cos x + C\\sin x)$，代入得 $-2B\\sin x + 2C\\cos x = -4\\sin x \\Rightarrow B = 2, C = 0$。\n$y = c_1\\cos x + c_2\\sin x + 2x\\cos x - \\frac83\\cos 2x$。\n$y(\\pi/2) = c_2 + \\frac83 = -1 \\Rightarrow c_2 = -\\frac{11}{3}$；\n$y' = -c_1\\sin x + c_2\\cos x + 2\\cos x - 2x\\sin x + \\frac{16}{3}\\sin 2x$，$y'(\\pi/2) = -c_1 - \\pi = 0 \\Rightarrow c_1 = -\\pi$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中正）",
+    "id": "102-grad-ccumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Find two independent power series solutions of $y'' - xy = 0$.",
+    "blanks": [
+      "$y_1 = 1 + \\frac{x^3}{6} + \\frac{x^6}{180} + \\cdots$，$y_2 = x + \\frac{x^4}{12} + \\frac{x^7}{504} + \\cdots$"
+    ],
+    "explanation": "【Airy 方程】$y = \\sum a_nx^n$：$\\sum(n + 2)(n + 1)a_{n+2}x^n = \\sum a_{n-1}x^n$。\nn = 0 給 $a_2 = 0$；其餘 $a_{n+2} = \\dfrac{a_{n-1}}{(n + 2)(n + 1)}$，係數每 3 次跳一次。\n$a_0 = 1, a_1 = 0$：$a_3 = \\frac16$、$a_6 = \\frac{a_3}{30} = \\frac1{180}$ ⇒ $y_1 = 1 + \\sum_{k\\ge1}\\frac{x^{3k}}{(2\\cdot3)(5\\cdot6)\\cdots((3k - 1)3k)}$。\n$a_0 = 0, a_1 = 1$：$a_4 = \\frac1{12}$、$a_7 = \\frac{a_4}{42} = \\frac1{504}$ ⇒ $y_2 = x + \\sum_{k\\ge1}\\frac{x^{3k+1}}{(3\\cdot4)(6\\cdot7)\\cdots(3k(3k + 1))}$。\nWronskian 在 0 為 1，兩解獨立。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中正）",
+    "id": "102-grad-ccumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Use the Laplace transform to solve the initial-value problem\n$$y'' + 16y = \\delta(t - 2\\pi),\\quad y(0) = 0,\\ y'(0) = 1.$$",
+    "blanks": [
+      "$y = \\frac14\\sin 4t + \\frac14\\sin 4t\\,u(t - 2\\pi)$"
+    ],
+    "explanation": "$(s^2 + 16)Y - 1 = e^{-2\\pi s} \\Rightarrow Y = \\dfrac{1}{s^2 + 16} + \\dfrac{e^{-2\\pi s}}{s^2 + 16}$。\n$y = \\frac14\\sin 4t + \\frac14\\sin 4(t - 2\\pi)u(t - 2\\pi)$，而 $\\sin 4(t - 2\\pi) = \\sin 4t$。\n即 $t < 2\\pi$ 時 $\\frac14\\sin 4t$，$t \\ge 2\\pi$ 時 $\\frac12\\sin 4t$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中正）",
+    "id": "102-grad-ccumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the initial-value problem\n$$\\mathbf X' = \\begin{pmatrix}1&-1\\\\1&-1\\end{pmatrix}\\mathbf X + \\begin{pmatrix}1/t\\\\1/t\\end{pmatrix},\\quad \\mathbf X(1) = \\begin{pmatrix}2\\\\-1\\end{pmatrix}.$$",
+    "blanks": [
+      "$x_1 = 3t - 1 + \\ln t$，$x_2 = 3t - 4 + \\ln t$"
+    ],
+    "explanation": "$A^2 = 0$（冪零），所以 $e^{At} = I + At$。\n參數變異：$\\mathbf X = e^{A(t-1)}\\mathbf X(1) + \\int_1^te^{A(t-s)}\\mathbf F(s)ds$。\n$A\\mathbf F = \\frac1s(1 - 1, 1 - 1) = \\mathbf 0$，故 $e^{A(t-s)}\\mathbf F = \\mathbf F$，積分得 $(\\ln t, \\ln t)$。\n$A\\mathbf X(1) = (3, 3)$，$e^{A(t-1)}\\mathbf X(1) = (2, -1) + 3(t - 1)(1, 1)$。\n驗算：$x_1' = 3 + \\frac1t = x_1 - x_2 + \\frac1t$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中正）",
+    "id": "102-grad-ccumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the boundary-value problem $y'' + \\lambda y = 0$, $y(0) = 0$, $y(1) + y'(1) = 0$.",
+    "blanks": [
+      "$\\lambda_n = \\alpha_n^2$，$y_n = \\sin\\alpha_nx$，其中 $\\alpha_n$ 為 $\\tan\\alpha = -\\alpha$ 的正根（$\\alpha_1 \\approx 2.029$、$\\alpha_2 \\approx 4.913$、…）；λ ≤ 0 只有零解"
+    ],
+    "explanation": "λ = 0：$y = cx$，$y(1) + y'(1) = 2c = 0$ ⇒ 零解。\nλ = −α² < 0：$y = c\\sinh\\alpha x$，條件 $\\sinh\\alpha + \\alpha\\cosh\\alpha = 0$，左邊恆正 ⇒ 零解。\nλ = α² > 0：$y = c\\sin\\alpha x$，條件 $\\sin\\alpha + \\alpha\\cos\\alpha = 0 \\Rightarrow \\tan\\alpha = -\\alpha$。\n畫 $y = \\tan\\alpha$ 與 $y = -\\alpha$ 可知每個區間 $((n - \\frac12)\\pi, n\\pi)$ 有一個根，n 大時 $\\alpha_n \\approx (n - \\frac12)\\pi$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中正）",
+    "id": "102-grad-ccumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "The 3×3 symmetry matrix A has 3 eigenvalues {0, 1, 2} and corresponding eigenvectors\n$$\\begin{bmatrix}1\\\\0\\\\-1\\end{bmatrix}, \\begin{bmatrix}0\\\\1\\\\0\\end{bmatrix}, \\begin{bmatrix}1\\\\0\\\\1\\end{bmatrix}.$$\n(a) (5%) Find A where each entry is integer.\n(b) (10%) Find the LU factorization of A.",
+    "blanks": [
+      "(a) $A = \\begin{bmatrix}1&0&1\\\\0&1&0\\\\1&0&1\\end{bmatrix}$；(b) $L = \\begin{bmatrix}1&0&0\\\\0&1&0\\\\1&0&1\\end{bmatrix}$，$U = \\begin{bmatrix}1&0&1\\\\0&1&0\\\\0&0&0\\end{bmatrix}$"
+    ],
+    "explanation": "(a) 對稱矩陣的特徵向量互相正交，用譜分解 $A = \\sum\\lambda_i\\dfrac{\\mathbf v_i\\mathbf v_i^T}{\\mathbf v_i^T\\mathbf v_i}$：\n$A = 0 + 1\\cdot\\mathbf e_2\\mathbf e_2^T + 2\\cdot\\frac12\\begin{bmatrix}1&0&1\\\\0&0&0\\\\1&0&1\\end{bmatrix}$。驗算 $A(1, 0, -1)^T = \\mathbf 0$、$A(1, 0, 1)^T = (2, 0, 2)^T$ ✓。\n(b) 高斯消去：$R_3 - R_1$ 得 $U$，乘數 $l_{31} = 1$，其餘為 0。（A 奇異，所以 U 的最後一個樞軸為 0。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中正）",
+    "id": "102-grad-ccumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Let $B = \\{[1\\ 0\\ 0]^T, [0\\ 1\\ 0]^T, [0\\ 0\\ 1]^T\\}$ and $B' = \\{[1\\ 1\\ 0]^T, [1\\ 0\\ 1]^T, [0\\ 1\\ 1]^T\\}$ be bases for $\\mathbf R^3$, and let\n$$M = \\begin{bmatrix}1&0&0\\\\0&2&0\\\\0&0&3\\end{bmatrix}$$\nbe the matrix for $T: \\mathbf R^3 \\to \\mathbf R^3$ relative to B.\n(a) (5%) Find the transition matrix P from B' to B.\n(b) (5%) Use the matrices M and P to find $[T(\\mathbf v)]_B$, where $[\\mathbf v]_{B'} = [1\\ 0\\ -1]^T$.\n(c) (5%) Find $P^{-1}$.\n(d) (5%) Find the matrix M' for T relative to B'.\n(e) (5%) Find $[T(\\mathbf v)]_{B'}$.",
+    "blanks": [
+      "(a) $P = \\begin{bmatrix}1&1&0\\\\1&0&1\\\\0&1&1\\end{bmatrix}$；(b) $(1, 0, -3)^T$；(c) $P^{-1} = \\frac12\\begin{bmatrix}1&1&-1\\\\1&-1&1\\\\-1&1&1\\end{bmatrix}$；(d) $M' = \\frac12\\begin{bmatrix}3&-2&-1\\\\-1&4&1\\\\1&2&5\\end{bmatrix}$；(e) $(2, -1, -2)^T$"
+    ],
+    "explanation": "(a) B 是標準基底，從 B' 到 B 的轉移矩陣就是以 B' 的向量為行。\n(b) $[\\mathbf v]_B = P[\\mathbf v]_{B'} = (1, 0, -1)^T$，$[T(\\mathbf v)]_B = M(1, 0, -1)^T = (1, 0, -3)^T$。\n(c) $\\det P = -2$，用伴隨矩陣求逆，驗算 $PP^{-1} = I$。\n(d) $M' = P^{-1}MP$：$MP = \\begin{bmatrix}1&1&0\\\\2&0&2\\\\0&3&3\\end{bmatrix}$，左乘 $P^{-1}$ 得答案。\n(e) $M'[\\mathbf v]_{B'} = \\frac12(3 + 1, -1 - 1, 1 - 5) = (2, -1, -2)$；也可用 $P^{-1}(1, 0, -3)^T$ 驗算，結果相同。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中正）",
+    "id": "102-grad-ccumath-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "An augmented matrix for a linear system can be expressed as\n$$\\left[\\begin{array}{ccc|c}0&1&1&1\\\\2&3&7&5\\\\1&3&a&b\\end{array}\\right]$$\n(a) (5%) Find a and b for the inconsistent system.\n(b) (5%) Find a and b for the system with infinitely many solutions.",
+    "blanks": [
+      "(a) a = 5 且 b ≠ 4；(b) a = 5 且 b = 4"
+    ],
+    "explanation": "把第三列移到最上面：$(1, 3, a \\mid b)$；$R_2 - 2R_1 = (0, -3, 7 - 2a \\mid 5 - 2b)$；再加 $3\\times(0, 1, 1 \\mid 1)$：$(0, 0, 10 - 2a \\mid 8 - 2b)$。\na ≠ 5：唯一解；a = 5 且 b ≠ 4：最後一列為 $0 = 8 - 2b \\ne 0$，無解；a = 5 且 b = 4：一個自由變數，無限多解。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中正）",
+    "id": "103-grad-ccumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 35,
+    "question": "(線性代數) EFG = H given that\n$$E = \\begin{bmatrix}2&0\\\\0&1\\\\0&-1\\end{bmatrix},\\ G = \\begin{bmatrix}1&-2&1\\\\4&3&-2\\end{bmatrix},\\ H = \\begin{bmatrix}8&6&-4\\\\6&-1&0\\\\-6&1&0\\end{bmatrix}.$$\na. (10%) Find a matrix F to satisfy this equation.\nb. (10%) Find the eigenvalues and eigenvectors of F.\nc. (10%) Find a matrix P that diagonalizes F.\nd. (5%) Compute $F^{100}$.",
+    "blanks": [
+      "a. $F = \\begin{bmatrix}0&1\\\\2&1\\end{bmatrix}$；b. λ = 2：$(1, 2)$；λ = −1：$(1, -1)$；c. $P = \\begin{bmatrix}1&1\\\\2&-1\\end{bmatrix}$；d. $F^{100} = \\frac13\\begin{bmatrix}2^{100} + 2&2^{100} - 1\\\\2^{101} - 2&2^{101} + 1\\end{bmatrix}$"
+    ],
+    "explanation": "a. E 為 3×2、G 為 2×3，F 為 2×2。EFG 的第 1 列是 FG 第 1 列的 2 倍，第 2、3 列是 FG 第 2 列的 ±1 倍，所以\n$FG = \\begin{bmatrix}4&3&-2\\\\6&-1&0\\end{bmatrix}$（H 的第 3 列 = −第 2 列，相容）。\n設 F 第 1 列 (a, b)：$(a + 4b, -2a + 3b, a - 2b) = (4, 3, -2) \\Rightarrow a = 0, b = 1$；第 2 列 (c, d)：$= (6, -1, 0) \\Rightarrow c = 2, d = 1$。\nb. $\\lambda^2 - \\lambda - 2 = 0 \\Rightarrow \\lambda = 2, -1$；λ = 2：$-2x + y = 0$；λ = −1：$x + y = 0$。\nc. $P^{-1}FP = \\mathrm{diag}(2, -1)$。\nd. $F^{100} = P\\,\\mathrm{diag}(2^{100}, 1)P^{-1}$，$P^{-1} = \\frac13\\begin{bmatrix}1&1\\\\2&-1\\end{bmatrix}$。\n一般式 $F^n = \\frac13\\begin{bmatrix}2^n + 2(-1)^n&2^n - (-1)^n\\\\2^{n+1} - 2(-1)^n&2^{n+1} + (-1)^n\\end{bmatrix}$，n = 1 時還原成 F ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中正）",
+    "id": "103-grad-ccumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "$$\\begin{cases}x - 3y + z = 0\\\\2x - 6y + 2z = 0\\\\3x - 9y + 3z = 0\\end{cases}$$\na. (10%) Find a basis for the solution space of this homogeneous linear system.\nb. (5%) Find the dimension of the solution space.",
+    "blanks": [
+      "a. $\\{(3, 1, 0), (-1, 0, 1)\\}$；b. 2"
+    ],
+    "explanation": "三個方程都是 $x - 3y + z = 0$ 的倍數，係數矩陣秩 1。\n令 $y = s$、$z = t$：$x = 3s - t$，$(x, y, z) = s(3, 1, 0) + t(-1, 0, 1)$。\n維度 = 3 − 1 = 2。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中正）",
+    "id": "103-grad-ccumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(微分方程) (10%) Solve the initial value problem $y'' - 4y' = 0$, $y(0) = 3$, $y'(0) = 8$.",
+    "blanks": [
+      "$y = 1 + 2e^{4x}$"
+    ],
+    "explanation": "$r^2 - 4r = 0 \\Rightarrow r = 0, 4$，$y = c_1 + c_2e^{4x}$。$y'(0) = 4c_2 = 8 \\Rightarrow c_2 = 2$，$c_1 = 3 - 2 = 1$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中正）",
+    "id": "103-grad-ccumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the initial-value problem\n$$\\mathbf X' = \\begin{pmatrix}1&1\\\\1&1\\end{pmatrix}\\mathbf X + \\begin{pmatrix}e^{2t}\\\\0\\end{pmatrix},\\quad \\mathbf X(0) = \\begin{pmatrix}0\\\\0\\end{pmatrix}.$$",
+    "blanks": [
+      "$x_1 = \\frac12te^{2t} + \\frac14(e^{2t} - 1)$，$x_2 = \\frac12te^{2t} - \\frac14(e^{2t} - 1)$"
+    ],
+    "explanation": "令 $s = x_1 + x_2$、$d = x_1 - x_2$（矩陣的特徵向量方向）：\n$s' = 2s + e^{2t}$，$s(0) = 0$，共振 ⇒ $s = te^{2t}$；\n$d' = e^{2t}$，$d(0) = 0$ ⇒ $d = \\frac12(e^{2t} - 1)$。\n$x_1 = \\frac{s + d}{2}$、$x_2 = \\frac{s - d}{2}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中正）",
+    "id": "103-grad-ccumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Consider the initial value problem\n$$1 + y^2 + 2(x + 1)y\\frac{dy}{dx} = 0,\\quad y(0) = 1.$$\nVerify that the differential equation is exact and solve the initial value problem.",
+    "blanks": [
+      "$(x + 1)(1 + y^2) = 2$，即 $y = \\sqrt{\\dfrac{1 - x}{1 + x}}$"
+    ],
+    "explanation": "$M = 1 + y^2$、$N = 2(x + 1)y$：$M_y = 2y = N_x$，正合。\n$F = \\int M\\,dx = x + xy^2 + g(y)$，$F_y = 2xy + g' = 2xy + 2y \\Rightarrow g = y^2$。\n$F = x + xy^2 + y^2 = (x + 1)(1 + y^2) - 1$，故 $(x + 1)(1 + y^2) = C$，代 y(0) = 1 得 C = 2。\ny(0) = 1 > 0 取正根，定義於 $-1 < x \\le 1$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中正）",
+    "id": "103-grad-ccumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Consider the initial-value problem $y' = 0.1\\sqrt y + 0.4x^2$, $y(2) = 4$. Use Euler's method to obtain a four-decimal approximation of y(2.3) using h = 0.1 (each interval).",
+    "blanks": [
+      "$y(2.3) \\approx 4.5914$"
+    ],
+    "explanation": "Euler 法 $y_{n+1} = y_n + h\\,f(x_n, y_n)$：\n$f(2, 4) = 0.2 + 1.6 = 1.8$ ⇒ $y(2.1) \\approx 4.18$；\n$f(2.1, 4.18) = 0.1\\sqrt{4.18} + 0.4(4.41) \\approx 0.20445 + 1.764 = 1.96845$ ⇒ $y(2.2) \\approx 4.37685$；\n$f(2.2, 4.37685) \\approx 0.20921 + 1.936 = 2.14521$ ⇒ $y(2.3) \\approx 4.59137 \\approx 4.5914$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中正）",
+    "id": "103-grad-ccumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Find two linearly independent power series solutions of the differential equation $y'' - xy' - x^2y = 0$.",
+    "blanks": [
+      "$y_1 = 1 + \\frac{x^4}{12} + \\frac{x^6}{90} + \\cdots$，$y_2 = x + \\frac{x^3}{6} + \\frac{3x^5}{40} + \\frac{13x^7}{1008} + \\cdots$"
+    ],
+    "explanation": "$y = \\sum a_nx^n$：$\\sum(n + 2)(n + 1)a_{n+2}x^n - \\sum na_nx^n - \\sum a_{n-2}x^n = 0$。\nn = 0：$a_2 = 0$；n = 1：$a_3 = \\frac{a_1}{6}$；n ≥ 2：$a_{n+2} = \\dfrac{na_n + a_{n-2}}{(n + 2)(n + 1)}$。\n$a_0 = 1, a_1 = 0$：$a_4 = \\frac{a_0}{12} = \\frac1{12}$、$a_6 = \\frac{4a_4 + a_2}{30} = \\frac1{90}$，奇次全為 0。\n$a_0 = 0, a_1 = 1$：$a_3 = \\frac16$、$a_5 = \\frac{3a_3 + a_1}{20} = \\frac3{40}$、$a_7 = \\frac{5a_5 + a_3}{42} = \\frac{13}{1008}$，偶次全為 0。\n一偶一奇，Wronskian 在 0 為 1，線性獨立。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中正）",
+    "id": "104-grad-ccumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(線性代數) (10%) Let $\\mathbf R^4$ have the Euclidean inner product. Find two unit vectors that are orthogonal to all three of the vectors $\\mathbf u = (1, 1, -4, 0)$, $\\mathbf v = (-1, 1, 2, -2)$, $\\mathbf w = (3, -2, 5, 4)$.",
+    "blanks": [
+      "$\\pm\\dfrac{1}{\\sqrt{395}}(-9, 13, 1, 12)$"
+    ],
+    "explanation": "解 $\\mathbf x\\cdot\\mathbf u = \\mathbf x\\cdot\\mathbf v = \\mathbf x\\cdot\\mathbf w = 0$：\n前兩式相加：$2x_2 - 2x_3 - 2x_4 = 0 \\Rightarrow x_2 = x_3 + x_4$；第一式 $x_1 = 4x_3 - x_2 = 3x_3 - x_4$；\n代入第三式：$3(3x_3 - x_4) - 2(x_3 + x_4) + 5x_3 + 4x_4 = 12x_3 - x_4 = 0 \\Rightarrow x_4 = 12x_3$。\n$\\mathbf x = x_3(-9, 13, 1, 12)$，長度 $\\sqrt{81 + 169 + 1 + 144} = \\sqrt{395}$，正規化後取正負兩個。\n驗算：$\\mathbf u$：$-9 + 13 - 4 = 0$；$\\mathbf v$：$9 + 13 + 2 - 24 = 0$；$\\mathbf w$：$-27 - 26 + 5 + 48 = 0$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中正）",
+    "id": "104-grad-ccumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Let $A = \\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}$, show that A is diagonalizable if $(a - d)^2 + 4bc > 0$.",
+    "blanks": [
+      "特徵多項式判別式 $= (a - d)^2 + 4bc > 0$ ⇒ 兩個相異實特徵值 ⇒ 可對角化"
+    ],
+    "explanation": "$\\det(A - \\lambda I) = \\lambda^2 - (a + d)\\lambda + (ad - bc)$。\n判別式 $(a + d)^2 - 4(ad - bc) = a^2 - 2ad + d^2 + 4bc = (a - d)^2 + 4bc$。\n判別式 > 0 時有兩個相異實特徵值，對應的特徵向量線性獨立，構成 $\\mathbf R^2$ 的基底，所以 A 可對角化。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中正）",
+    "id": "104-grad-ccumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Let $B\\mathbf x = \\mathbf b$ be a linear system whose augmented matrix $(B|\\mathbf b)$ has reduced row echelon form\n$$\\left(\\begin{array}{ccccc|c}1&2&0&3&1&-2\\\\0&0&1&2&4&5\\\\0&0&0&0&0&0\\\\0&0&0&0&0&0\\end{array}\\right).$$\nFind all solutions to the system.",
+    "blanks": [
+      "$\\mathbf x = (-2, 0, 5, 0, 0) + r(-2, 1, 0, 0, 0) + s(-3, 0, -2, 1, 0) + t(-1, 0, -4, 0, 1)$"
+    ],
+    "explanation": "樞軸變數 $x_1, x_3$，自由變數 $x_2 = r$、$x_4 = s$、$x_5 = t$：\n$x_1 = -2 - 2r - 3s - t$，$x_3 = 5 - 2s - 4t$。\n寫成特解 + 齊次解的線性組合即得。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中正）",
+    "id": "104-grad-ccumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "$\\mathbf d_1 = (1, 1, 1, 1)$, $\\mathbf d_2 = (1, 2, 3, 4)$, $\\mathbf d_3 = (0, 1, 0, 1)$, $\\mathbf d_4 = (1, 0, 1, 0)$, $\\mathbf d_5 = (4, 3, 2, 1)$.\na. (5%) Find the dimension of the space V spanned by the vectors $\\mathbf d_1, \\mathbf d_2, \\mathbf d_3, \\mathbf d_4$, and $\\mathbf d_5$.\nb. (5%) Find a subset of these five vectors that forms a basis for the space V.\nc. (5%) Express each vector $\\mathbf d_i$ not in the basis (found in 4(b)) as a linear combination of the basis vectors.",
+    "blanks": [
+      "a. 3；b. $\\{\\mathbf d_1, \\mathbf d_2, \\mathbf d_3\\}$；c. $\\mathbf d_4 = \\mathbf d_1 - \\mathbf d_3$，$\\mathbf d_5 = 5\\mathbf d_1 - \\mathbf d_2$"
+    ],
+    "explanation": "觀察：$\\mathbf d_3 + \\mathbf d_4 = (1, 1, 1, 1) = \\mathbf d_1$；$\\mathbf d_2 + \\mathbf d_5 = (5, 5, 5, 5) = 5\\mathbf d_1$。\n$\\mathbf d_1, \\mathbf d_2, \\mathbf d_3$ 獨立：設 $a\\mathbf d_1 + b\\mathbf d_2 + c\\mathbf d_3 = \\mathbf 0$，第 1、3 分量 $a + b = 0$、$a + 3b = 0 \\Rightarrow a = b = 0$，第 2 分量再得 $c = 0$。\n所以 dim V = 3。（基底選法不唯一，此處依序挑出樞軸行。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中正）",
+    "id": "104-grad-ccumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Two matrices $M_1$ (3 by 3) and $M_2$ (4 by 4) have the same determinant value.\n$$M_1 = \\begin{bmatrix}4&0&0\\\\3&1&0\\\\2&3&4\\end{bmatrix},\\ M_2 = \\begin{bmatrix}0&m&0&0\\\\m&0&m&0\\\\0&m&0&m\\\\0&0&m&0\\end{bmatrix},\\ M_3 = \\begin{bmatrix}0&m&0&0\\\\2m&0&2m&0\\\\0&3m&0&3m\\\\0&0&4m&0\\end{bmatrix}$$\na. (5%) Find the value of m.\nb. (5%) Find the determinant of the matrix $M_3$ (4 by 4).",
+    "blanks": [
+      "a. $m = \\pm2$（$m^4 = 16$）；b. $\\det M_3 = 24m^4 = 384$"
+    ],
+    "explanation": "$M_1$ 為下三角：$\\det M_1 = 4\\cdot1\\cdot4 = 16$。\n$M_2$ 沿第一列展開（只有 (1,2) 元 m，符號 −）：$-m\\det\\begin{bmatrix}m&m&0\\\\0&0&m\\\\0&m&0\\end{bmatrix} = -m\\cdot m(0 - m^2) = m^4$。\n$m^4 = 16 \\Rightarrow m = \\pm2$（實數）。\n$M_3$ 同法：$-m\\det\\begin{bmatrix}2m&2m&0\\\\0&0&3m\\\\0&4m&0\\end{bmatrix} = -m\\cdot2m(-12m^2) = 24m^4 = 384$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中正）",
+    "id": "104-grad-ccumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(微分方程) (10%) Solve the initial-value problem\n$$(2e^{2x}\\sin y + 2xy)dx + (e^{2x}\\cos y + x^2)dy = 0$$\n（原卷未給初始條件。）",
+    "blanks": [
+      "$e^{2x}\\sin y + x^2y = C$"
+    ],
+    "explanation": "$M_y = 2e^{2x}\\cos y + 2x = N_x$，正合。\n$F = \\int M\\,dx = e^{2x}\\sin y + x^2y + g(y)$，$F_y = e^{2x}\\cos y + x^2 + g' = N \\Rightarrow g' = 0$。\n解為 $F = C$；若給初始條件 $y(x_0) = y_0$，代入決定 C。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中正）",
+    "id": "104-grad-ccumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Given that $y_1 = x$ is a solution of the differential equation $x^2y'' - 4xy' + 4y = 0$, find a second linearly independent solution by the method of reduction of order in the interval x > 0.",
+    "blanks": [
+      "$y_2 = x^4$"
+    ],
+    "explanation": "標準式 $y'' - \\frac4xy' + \\frac4{x^2}y = 0$，$P(x) = -\\frac4x$。\n降階公式：$y_2 = y_1\\displaystyle\\int\\frac{e^{-\\int P\\,dx}}{y_1^2}dx = x\\int\\frac{x^4}{x^2}dx = x\\cdot\\frac{x^3}{3}$，去掉常數倍得 $y_2 = x^4$。\n（Euler 方程驗算：$m^2 - 5m + 4 = 0 \\Rightarrow m = 1, 4$ ✓。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中正）",
+    "id": "104-grad-ccumath-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Find a general solution of the system\n$$\\mathbf x' = \\begin{pmatrix}9&4&0\\\\-6&-1&0\\\\6&4&3\\end{pmatrix}\\mathbf x$$",
+    "blanks": [
+      "$\\mathbf x = c_1\\begin{pmatrix}2\\\\-3\\\\0\\end{pmatrix}e^{3t} + c_2\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}e^{3t} + c_3\\begin{pmatrix}1\\\\-1\\\\1\\end{pmatrix}e^{5t}$"
+    ],
+    "explanation": "第三行只有 (3,3) 元 3，沿第三行展開：$\\det(A - \\lambda I) = (3 - \\lambda)[(9 - \\lambda)(-1 - \\lambda) + 24] = (3 - \\lambda)(\\lambda^2 - 8\\lambda + 15)$，特徵值 3、3、5。\nλ = 5：$A - 5I$ 給 $x + y = 0$、$6x + 4y - 2z = 0$ ⇒ $(1, -1, 1)$。\nλ = 3：$A - 3I$ 三列都是 $6x + 4y = 0$ 的倍數，秩 1，特徵空間 2 維：$(2, -3, 0)$、$(0, 0, 1)$。\n重根有兩個獨立特徵向量，矩陣可對角化，不需廣義特徵向量。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中正）",
+    "id": "104-grad-ccumath-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the initial-value problem\n$$y^{(4)} + 2y'' + y = 4te^t,\\quad y(0) = y'(0) = y''(0) = y'''(0) = 0$$",
+    "blanks": [
+      "$y = 2\\cos t + (1 + t)\\sin t + (t - 2)e^t$"
+    ],
+    "explanation": "特徵方程 $(r^2 + 1)^2 = 0$，齊次解 $(c_1 + c_2t)\\cos t + (c_3 + c_4t)\\sin t$。\n特解設 $(At + B)e^t$：用 $L(D)[e^tp] = e^tL(D + 1)p$，$L(D + 1) = (D^2 + 2D + 2)^2$，作用在 $At + B$ 得 $4At + 8A + 4B = 4t \\Rightarrow A = 1, B = -2$。\n$y_p = (t - 2)e^t$，在 0 的各階導數為 $-2, -1, 0, 1$。\n齊次解在 0 的各階導數：$c_1$、$c_2 + c_3$、$-c_1 + 2c_4$、$-3c_2 - c_3$。\n條件：$c_1 = 2$、$c_2 + c_3 = 1$、$-2 + 2c_4 = 0$、$-3c_2 - c_3 + 1 = 0$ ⇒ $c_2 = 0$、$c_3 = 1$、$c_4 = 1$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中正）",
+    "id": "104-grad-ccumath-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Find the eigenvalues and associated eigenfunctions of the Sturm-Liouville problem\n$$y'' + \\lambda y = 0\\ (0 < x < L);\\quad y(0) = 0,\\quad hy(L) + y'(L) = 0\\ (h > 0).$$",
+    "blanks": [
+      "$\\lambda_n = \\alpha_n^2$，$y_n = \\sin\\alpha_nx$，其中 $\\alpha_n$ 為 $\\tan\\alpha L = -\\dfrac{\\alpha}{h}$ 的正根（n = 1, 2, …）"
+    ],
+    "explanation": "λ = 0：$y = cx$，$hcL + c = 0$，h > 0 ⇒ c = 0。\nλ = −α² < 0：$y = c\\sinh\\alpha x$，$c(h\\sinh\\alpha L + \\alpha\\cosh\\alpha L) = 0$，括號恆正 ⇒ c = 0。\nλ = α² > 0：$y(0) = 0$ ⇒ $y = c\\sin\\alpha x$，$h\\sin\\alpha L + \\alpha\\cos\\alpha L = 0 \\Rightarrow \\tan\\alpha L = -\\alpha/h$。\n直線 $-\\alpha/h$ 與 $\\tan\\alpha L$ 的每一支在 $((n - \\frac12)\\frac\\pi L, \\frac{n\\pi}{L})$ 各交一次，得無窮多個特徵值 $\\lambda_1 < \\lambda_2 < \\cdots \\to \\infty$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中正）",
+    "id": "105-grad-ccumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(Linear Algebra) (10%) What conditions must be satisfied by $b_1, b_2, b_3, b_4$, and $b_5$ for the over-determined linear system\n$$\\begin{aligned}x_1 - 3x_2 &= b_1\\\\x_1 - 2x_2 &= b_2\\\\x_1 + x_2 &= b_3\\\\x_1 - 4x_2 &= b_4\\\\x_1 + 5x_2 &= b_5\\end{aligned}$$\nto be consistent. If the values of $b_1, b_2, b_3, b_4$, and $b_5$ do not satisfy the conditions, what will happen and how to solve the solution of $(x_1, x_2)$?",
+    "blanks": [
+      "條件：$b_3 = 4b_2 - 3b_1$、$b_4 = 2b_1 - b_2$、$b_5 = 8b_2 - 7b_1$；不滿足時無解，改求最小平方解 $A^TA\\hat{\\mathbf x} = A^T\\mathbf b$，$\\begin{bmatrix}5&-3\\\\-3&55\\end{bmatrix}\\hat{\\mathbf x} = \\begin{bmatrix}\\sum b_i\\\\-3b_1 - 2b_2 + b_3 - 4b_4 + 5b_5\\end{bmatrix}$"
+    ],
+    "explanation": "由前兩式：$x_2 = b_2 - b_1$、$x_1 = b_1 + 3x_2 = 3b_2 - 2b_1$（這組解唯一）。\n代入其餘三式得相容條件：\n$b_3 = x_1 + x_2 = 4b_2 - 3b_1$；$b_4 = x_1 - 4x_2 = 2b_1 - b_2$；$b_5 = x_1 + 5x_2 = 8b_2 - 7b_1$。\n不滿足時 $\\mathbf b$ 不在 A 的行空間，方程組無解（不相容）。\n此時求使 $\\|A\\mathbf x - \\mathbf b\\|$ 最小的最小平方解：解正規方程 $A^TA\\hat{\\mathbf x} = A^T\\mathbf b$（A 的兩行獨立，$A^TA$ 可逆），即把 $\\mathbf b$ 正交投影到行空間後再解。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中正）",
+    "id": "105-grad-ccumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Let A be a 4x5 matrix, $A = \\{\\mathbf a_1, \\mathbf a_2, \\mathbf a_3, \\mathbf a_4, \\mathbf a_5\\}$, and let U be the reduced row echelon form of A. If\n$$\\mathbf a_1 = \\begin{bmatrix}2\\\\1\\\\-3\\\\-2\\end{bmatrix},\\ \\mathbf a_2 = \\begin{bmatrix}-1\\\\2\\\\3\\\\1\\end{bmatrix},\\ U = \\begin{pmatrix}1&0&2&0&-1\\\\0&1&3&0&-2\\\\0&0&0&1&5\\\\0&0&0&0&0\\end{pmatrix},$$\n(1) (5%) find a basis for N(A).\n(2) (5%) given that $\\mathbf x_0$ is a solution of $A\\mathbf x = \\mathbf b$, where $\\mathbf b = (0, 5, 3, 4)^T$ and $\\mathbf x_0 = (3, 2, 0, 2, 0)^T$, determine the remaining column vectors of A.",
+    "blanks": [
+      "(1) $\\{(-2, -3, 1, 0, 0), (1, 2, 0, -5, 1)\\}$；(2) $\\mathbf a_3 = (1, 8, 3, -1)^T$、$\\mathbf a_4 = (-2, -1, 3, 4)^T$、$\\mathbf a_5 = (-10, -10, 12, 20)^T$"
+    ],
+    "explanation": "列運算保持行之間的線性關係，所以從 U 可讀出：$\\mathbf a_3 = 2\\mathbf a_1 + 3\\mathbf a_2$、$\\mathbf a_5 = -\\mathbf a_1 - 2\\mathbf a_2 + 5\\mathbf a_4$。\n(1) 自由變數 $x_3, x_5$：$x_1 = -2x_3 + x_5$、$x_2 = -3x_3 + 2x_5$、$x_4 = -5x_5$。\n(2) $A\\mathbf x_0 = 3\\mathbf a_1 + 2\\mathbf a_2 + 2\\mathbf a_4 = \\mathbf b$，$3\\mathbf a_1 + 2\\mathbf a_2 = (4, 7, -3, -4)$，\n$\\mathbf a_4 = \\frac12[(0, 5, 3, 4) - (4, 7, -3, -4)] = (-2, -1, 3, 4)$。\n再由上面的關係算 $\\mathbf a_3$、$\\mathbf a_5$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中正）",
+    "id": "105-grad-ccumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Let $A = \\begin{pmatrix}0&1&2&3\\\\1&1&1&1\\\\-2&-2&3&3\\\\1&2&-2&-3\\end{pmatrix}$, compute\n$$\\begin{vmatrix}0&1&2&3\\\\-2&-2&3&3\\\\1&2&-2&-3\\\\1&1&1&1\\end{vmatrix} + \\begin{vmatrix}0&1&2&3\\\\1&1&1&1\\\\-1&-1&4&4\\\\2&3&-1&-2\\end{vmatrix}.$$",
+    "blanks": [
+      "10 + 10 = 20（det A = 10）"
+    ],
+    "explanation": "先算 det A：$R_3 + 2R_2 = (0, 0, 5, 5)$、$R_4 - R_2 = (0, 1, -3, -4)$，沿第一行展開（(2,1) 元，符號 −）：\n$\\det A = -\\det\\begin{bmatrix}1&2&3\\\\0&5&5\\\\1&-3&-4\\end{bmatrix} = -(-10) = 10$。\n第一個行列式的列為 $R_1, R_3, R_4, R_2$：順序 $(R_1, R_3, R_4, R_2)$ 是 3-循環（偶置換），值 = 10。\n第二個的列為 $R_1, R_2, R_3 + R_2, R_4 + R_2$：加上別列不改變行列式，值 = 10。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中正）",
+    "id": "105-grad-ccumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "In C[0, 2], let $m(x) = x$, $n(x) = 2^x$, and $\\langle m, n\\rangle = \\int_0^2m(x)n(x)dx$.\n(1) (5%) Find $\\|m\\|$, and $\\|n\\|$.\n(2) (5%) Verify Cauchy's inequality.",
+    "blanks": [
+      "(1) $\\|m\\| = \\sqrt{8/3} \\approx 1.633$，$\\|n\\| = \\sqrt{\\dfrac{15}{2\\ln2}} \\approx 3.289$；(2) $\\langle m, n\\rangle = \\dfrac{8}{\\ln2} - \\dfrac{3}{(\\ln2)^2} \\approx 5.298 \\le \\|m\\|\\|n\\| \\approx 5.372$"
+    ],
+    "explanation": "$\\|m\\|^2 = \\int_0^2x^2dx = \\frac83$；$\\|n\\|^2 = \\int_0^24^xdx = \\frac{16 - 1}{\\ln4} = \\frac{15}{2\\ln2}$。\n分部積分：$\\int_0^2x2^xdx = \\left[\\frac{x2^x}{\\ln2} - \\frac{2^x}{(\\ln2)^2}\\right]_0^2 = \\frac8{\\ln2} - \\frac{3}{(\\ln2)^2}$。\n數值：$5.2975 \\le 1.6330 \\times 3.2894 = 5.3716$，Cauchy–Schwarz 不等式 $|\\langle m, n\\rangle| \\le \\|m\\|\\|n\\|$ 成立（m、n 不成比例，所以嚴格小於）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中正）",
+    "id": "105-grad-ccumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Prove or disprove the following statement.\n(1) (5%) Every orthogonal set is linearly independent.\n(2) (5%) Every orthonormal set is linearly independent.",
+    "blanks": [
+      "(1) 錯（可能含零向量，如 $\\{\\mathbf 0, \\mathbf e_1\\}$）；(2) 對"
+    ],
+    "explanation": "(1) 反例：$\\{\\mathbf 0, (1, 0)\\}$ 兩兩內積為 0，是正交集，但含零向量，線性相依。（若規定都是非零向量則成立。）\n(2) 設 $\\sum c_i\\mathbf v_i = \\mathbf 0$，與 $\\mathbf v_j$ 作內積：$\\sum c_i\\langle\\mathbf v_i, \\mathbf v_j\\rangle = c_j\\|\\mathbf v_j\\|^2 = c_j = 0$，對每個 j 成立，故線性獨立。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中正）",
+    "id": "105-grad-ccumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Let $G = \\begin{pmatrix}1&0&0&0\\\\0&0&1&0\\\\0&1&0&0\\\\0&0&0&1\\end{pmatrix}$. Compute $G^{10}$.",
+    "blanks": [
+      "$G^{10} = I_4$"
+    ],
+    "explanation": "G 是交換第 2、3 列的置換矩陣，做兩次回到原狀：$G^2 = I$，所以 $G^{10} = (G^2)^5 = I$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中正）",
+    "id": "105-grad-ccumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(Differential Equations) (10%) Solve the initial-value problem\n$$y'' - 3y' + 2y = 3e^{-x} - 10\\cos 3x,\\quad y(0) = 1,\\ y'(0) = 2.$$",
+    "blanks": [
+      "$y = -\\frac12e^x + \\frac6{13}e^{2x} + \\frac12e^{-x} + \\frac7{13}\\cos 3x + \\frac9{13}\\sin 3x$"
+    ],
+    "explanation": "齊次解 $c_1e^x + c_2e^{2x}$。\n$Ae^{-x}$：$(1 + 3 + 2)A = 3 \\Rightarrow A = \\frac12$。\n$B\\cos 3x + C\\sin 3x$：$\\cos$ 係數 $-7B - 9C = -10$，$\\sin$ 係數 $9B - 7C = 0$ ⇒ $B = \\frac7{13}$、$C = \\frac9{13}$。\n初始條件：$c_1 + c_2 = 1 - \\frac12 - \\frac7{13} = -\\frac1{26}$；$c_1 + 2c_2 = 2 + \\frac12 - \\frac{27}{13} = \\frac{11}{26}$ ⇒ $c_2 = \\frac6{13}$、$c_1 = -\\frac12$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中正）",
+    "id": "105-grad-ccumath-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Find the exponents in the possible Frobenius series solutions of the equation\n$$2x^2(1 + x)y'' + 3x(1 + x)^3y' - (1 - x^2)y = 0.$$",
+    "blanks": [
+      "$r = \\frac12$、$r = -1$"
+    ],
+    "explanation": "除以 $2(1 + x)$：$x^2y'' + \\frac32x(1 + x)^2y' - \\frac{1 - x}{2}y = 0$。\nx = 0 為規則奇點，$p_0 = \\lim xp(x) = \\frac32$、$q_0 = \\lim x^2q(x) = -\\frac12$。\n指標方程：$r(r - 1) + \\frac32r - \\frac12 = 0 \\Rightarrow 2r^2 + r - 1 = 0 \\Rightarrow r = \\frac12, -1$。\n兩根相差 3/2 不是整數，兩個 Frobenius 級數解 $x^{1/2}\\sum a_nx^n$、$x^{-1}\\sum b_nx^n$ 都存在。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中正）",
+    "id": "105-grad-ccumath-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the initial-value problem $\\mathbf y' = A\\mathbf y + \\mathbf f(t)$, $0 \\le t < \\infty$, $\\mathbf y(0) = \\mathbf y_0$ where\n$$A = \\begin{pmatrix}1&2\\\\2&1\\end{pmatrix},\\ \\mathbf f(t) = \\begin{pmatrix}e^{2t}\\\\-2t\\end{pmatrix},\\ \\mathbf y_0 = \\begin{pmatrix}1\\\\-2\\end{pmatrix}.$$",
+    "blanks": [
+      "$y_1 = -\\frac19e^{3t} + \\frac73e^{-t} - \\frac13e^{2t} + \\frac43t - \\frac89$，$y_2 = -\\frac19e^{3t} - \\frac73e^{-t} - \\frac23e^{2t} - \\frac23t + \\frac{10}9$"
+    ],
+    "explanation": "A 的特徵值 3（向量 (1, 1)）、−1（向量 (1, −1)），令 $s = y_1 + y_2$、$d = y_1 - y_2$：\n$s' = 3s + e^{2t} - 2t$，$s(0) = -1$；$d' = -d + e^{2t} + 2t$，$d(0) = 3$。\n未定係數：$s_p = -e^{2t} + \\frac23t + \\frac29$，$s = -\\frac29e^{3t} + s_p$；$d_p = \\frac13e^{2t} + 2t - 2$，$d = \\frac{14}3e^{-t} + d_p$。\n$y_1 = \\frac{s + d}2$、$y_2 = \\frac{s - d}2$；驗算 $y_1(0) = 1$、$y_2(0) = -2$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中正）",
+    "id": "105-grad-ccumath-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Solve the initial-value problem\n$$x^2y'' - xy' + y = x,\\quad y(1) = 1,\\quad y'(1) = 4$$\nusing variation of parameters. (Hint: $y_1(x) = x$ is a solution of the associated homogeneous equation.)",
+    "blanks": [
+      "$y = x + 3x\\ln x + \\frac12x(\\ln x)^2$"
+    ],
+    "explanation": "Euler 方程 $m^2 - 2m + 1 = 0$，重根 m = 1：$y_1 = x$、$y_2 = x\\ln x$，$W = x$。\n標準式右邊 $f = \\frac1x$。\n$u_1' = -\\frac{y_2f}{W} = -\\frac{\\ln x}{x} \\Rightarrow u_1 = -\\frac12(\\ln x)^2$；$u_2' = \\frac{y_1f}{W} = \\frac1x \\Rightarrow u_2 = \\ln x$。\n$y_p = -\\frac12x(\\ln x)^2 + x(\\ln x)^2 = \\frac12x(\\ln x)^2$。\n$y(1) = c_1 = 1$；$y'(1) = c_1 + c_2 = 4 \\Rightarrow c_2 = 3$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中正）",
+    "id": "105-grad-ccumath-11",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10%) Find the Fourier series of the function defined by\n$$f(t) = \\begin{cases}-1 & \\text{if } -\\pi < t < 0,\\\\1 & \\text{if } 0 < t < \\pi,\\\\0 & \\text{if } t = -\\pi, 0, \\pi\\end{cases}$$",
+    "blanks": [
+      "$f(t) = \\dfrac4\\pi\\displaystyle\\sum_{k=1}^\\infty\\frac{\\sin(2k - 1)t}{2k - 1} = \\frac4\\pi\\left(\\sin t + \\frac{\\sin 3t}{3} + \\frac{\\sin 5t}{5} + \\cdots\\right)$"
+    ],
+    "explanation": "f 為奇函數，$a_n = 0$。\n$b_n = \\frac2\\pi\\int_0^\\pi\\sin nt\\,dt = \\frac{2(1 - \\cos n\\pi)}{n\\pi}$：n 偶為 0，n 奇為 $\\frac4{n\\pi}$。\n在跳躍點 $0, \\pm\\pi$ 級數收斂到左右極限平均 0，恰與題目定義的 f 值一致，所以等號處處成立。"
   }
 ]
