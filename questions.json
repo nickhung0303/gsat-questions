@@ -341400,5 +341400,525 @@
     ],
     "explanation": "【兩顆都是 PNP：先判斷 $Q_2$ 的狀態】（$|V_{EB}| = 0.7$ V）\n$Q_1$：射極 $V_2$ 經 4.7 kΩ 接 +10 V，基極 $V_1$ 經 47 kΩ 接地，集極接 $V_3$。\n$Q_2$：射極接 $V_3$，集極 $V_4$ 經 4.7 kΩ 接 +10 V，基極 $V_5$ 經 100 kΩ 接地。\nPNP 主動時電流由射極流向集極，$Q_2$ 的集極電流必須流入 +10 V 電源，需 $V_4 > 10$ V，不可能；且 $V_3$ 遠低於基極，EB 接面逆偏 ⇒ $Q_2$ 截止：$I_{C2} = 0$，$V_4 = 10$ V，$V_5 = 0$。\n$V_3$ 節點只接 $Q_1$ 集極與兩個並聯的 4.7 kΩ（2.35 kΩ）到 −10 V：$V_3 = -10 + 2.35I_{C1}$。\n(a) β = ∞：$V_1 = 0$，$V_2 = 0.7$ V，$I_{E1} = I_{C1} = \\dfrac{9.3}{4.7} \\approx 1.98$ mA，$V_3 = -10 + 4.65 \\approx -5.35$ V。\n(b) β = 100：$V_1 = 47\\,\\text{k}\\cdot\\dfrac{I_{E1}}{101}$，$10 - (V_1 + 0.7) = 4.7I_{E1}$ ⇒ $I_{E1} = \\dfrac{9.3}{4.7 + 0.465} \\approx 1.80$ mA；\n$V_1 \\approx 0.84$ V，$V_2 \\approx 1.54$ V，$I_{C1} \\approx 1.78$ mA，$V_3 = -10 + 2.35\\times 1.78 \\approx -5.81$ V。\n檢查：$Q_1$ 集極 −5.81 V 低於基極，主動區 ✓；$Q_2$ 的 $V_{EB} = V_3 - V_5 < 0$，截止 ✓。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-nsysuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-01",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.1) What is the solution of the ODE $\\dfrac{dy}{dx} = 2xy^2$ for which y(0)=1?",
+    "options": [
+      "$y(x) = (1 + x)^{-1}$",
+      "$y(x) = (1 - x^2)^{-1}$",
+      "$y(x) = e^{-x}$",
+      "$y(x) = 1 + \\sqrt[3]{x^4}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "分離變數：$\\dfrac{dy}{y^2} = 2x\\,dx \\Rightarrow -\\dfrac1y = x^2 + C$；$y(0) = 1 \\Rightarrow C = -1$，$y = \\dfrac{1}{1 - x^2}$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-02",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.2) What is the amplitude of the sinusoidal solution of $\\dfrac{dx}{dt} + 2x = 5\\sin(3t)$?",
+    "options": [
+      "$\\frac25$",
+      "1",
+      "$\\sqrt7$",
+      "$\\frac{5}{\\sqrt{13}}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "穩態弦波解的振幅 $= \\dfrac{5}{|j3 + 2|} = \\dfrac{5}{\\sqrt{4 + 9}} = \\dfrac{5}{\\sqrt{13}}$。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-03",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.3) Let $\\mathcal L[\\cdot]$ denotes the Laplace transform.",
+    "options": [
+      "The Laplace transform is a linear operation.",
+      "If $\\mathcal L[f(t)] = F(s)$, then $\\mathcal L[f(t - 1)] = F(s - 1)$.",
+      "$\\mathcal L[(t - 2)] = e^{-s}/s$.",
+      "None of the above statements is FALSE."
+    ],
+    "answerIndex": 0,
+    "explanation": "(A) 正確。(B) 時間平移對應 $e^{-s}F(s)$（且需乘 $u(t - 1)$），$F(s - 1)$ 是 $e^tf(t)$ 的轉換，錯。(C) $\\mathcal L[t - 2] = \\dfrac{1}{s^2} - \\dfrac2s$，錯。(D) 既然 (B)(C) 錯，(D) 也錯。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-04",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.4) What is the general solution to the ODE $t\\dfrac{dx}{dt} = 4t - 3x$?",
+    "options": [
+      "x(t) = constant.",
+      "$x(t) = -ct^3$.",
+      "$x(t) = ct^{-3} + t$.",
+      "$x(t) = -ce^{3t} + 4t$."
+    ],
+    "answerIndex": 2,
+    "explanation": "$x' + \\dfrac3tx = 4$，積分因子 $t^3$：$(t^3x)' = 4t^3 \\Rightarrow t^3x = t^4 + c$，$x = t + ct^{-3}$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-05",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.5) Let $\\mathcal L[\\cdot]$ denotes the Laplace transform.",
+    "options": [
+      "$\\mathcal L[t^{-0.5}] = \\sqrt{\\frac\\pi s}$.",
+      "If $\\mathcal L[f(t)] = F(s)$, then $\\mathcal L\\left[f\\left(\\frac ta\\right)\\right] = F(as)$.",
+      "If $\\mathcal L[f(t)] = F(s)$, then $\\mathcal L\\left[\\frac{df}{dt}(t)\\right] = sF(s)$.",
+      "All of the above statements are TRUE."
+    ],
+    "answerIndex": 0,
+    "explanation": "(A) $\\mathcal L[t^{-1/2}] = \\dfrac{\\Gamma(1/2)}{s^{1/2}} = \\sqrt{\\dfrac\\pi s}$，正確。(B) 應為 $aF(as)$，錯。(C) 應為 $sF(s) - f(0)$，錯。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-06",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.6) Define the del operator $\\nabla = \\dfrac{\\partial}{\\partial x}\\mathbf i + \\dfrac{\\partial}{\\partial y}\\mathbf j + \\dfrac{\\partial}{\\partial z}\\mathbf k$, and consider $\\varphi(x, y, z) = (\\cos z^3)e^{\\sqrt{x + y}}$.",
+    "options": [
+      "$\\nabla\\cdot\\nabla\\varphi = \\varphi$.",
+      "$\\nabla\\times\\nabla\\varphi = 0$.",
+      "$\\mathbf R\\cdot\\nabla\\varphi = 0$, where $\\mathbf R = x\\mathbf i + y\\mathbf j + z\\mathbf k$.",
+      "None of the above statements is TRUE."
+    ],
+    "answerIndex": 1,
+    "explanation": "梯度場的旋度恆為零（$\\varphi$ 在定義域內二次連續可微）：$\\nabla\\times\\nabla\\varphi = 0$。$\\nabla^2\\varphi \\ne \\varphi$，$\\mathbf R\\cdot\\nabla\\varphi$ 一般也不為 0。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-07",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.7) Consider the del operator defined in (1.6).",
+    "options": [
+      "$\\nabla\\cdot(\\nabla\\times\\mathbf F) = 0$, where $\\mathbf F$ is a vector field with continuous first and second derivatives.",
+      "$\\nabla\\cdot(\\mathbf F\\times\\mathbf G) = \\mathbf G\\cdot(\\nabla\\times\\mathbf F) - \\mathbf F\\cdot(\\nabla\\times\\mathbf G)$, where $\\mathbf F$ and $\\mathbf G$ are two smooth vector fields.",
+      "$\\nabla\\cdot(\\varphi\\mathbf F) = \\nabla\\varphi\\cdot\\mathbf F + \\varphi(\\nabla\\cdot\\mathbf F)$, where $\\varphi$ and $\\mathbf F$ are smooth scalar and vector fields, respectively.",
+      "All of the above statements are TRUE."
+    ],
+    "answerIndex": 3,
+    "explanation": "三個都是標準向量恆等式：旋度的散度為零；$\\nabla\\cdot(\\mathbf F\\times\\mathbf G) = \\mathbf G\\cdot(\\nabla\\times\\mathbf F) - \\mathbf F\\cdot(\\nabla\\times\\mathbf G)$；乘積法則 $\\nabla\\cdot(\\varphi\\mathbf F) = \\nabla\\varphi\\cdot\\mathbf F + \\varphi\\nabla\\cdot\\mathbf F$。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-08",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.8) Consider the ODE $\\ddot x + x^2\\dot x + x(x^2 - 1) = 0$.",
+    "options": [
+      "This is a linear ODE.",
+      "This is a time-varying ODE.",
+      "This ODE has three equilibria.",
+      "The equilibria of this ODE are $\\pm 1$ and $\\pm 2$."
+    ],
+    "answerIndex": 2,
+    "explanation": "含 $x^2\\dot x$、$x^3$，非線性；係數不含 $t$，非時變。平衡點：$\\dot x = \\ddot x = 0 \\Rightarrow x(x^2 - 1) = 0$，$x = 0, \\pm 1$，共三個。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-09",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.9) Consider the heat equation\n$$\\frac{\\partial u}{\\partial t}(x, t) = 4\\frac{\\partial^2u}{\\partial x^2}(x, t)\\quad \\forall 0 < x < 1, t > 0\\quad(1.9.1)$$\n$$u(0, t) = u(1, t) = 0\\quad \\forall t > 0\\quad(1.9.2)$$\n$$u(x, 0) = f(x)\\quad \\forall 0 < x < 1\\quad(1.9.3)$$",
+    "options": [
+      "Without considering the boundary condition (1.9.3), a general solution to the heat equation is $u(x, t) = \\sum_{n=1}^\\infty C_n\\sin(n\\pi x)e^{-4n^2\\pi^2t}$.",
+      "Suppose $f(x) = 7\\sin(3\\pi x)$. Then $u(x, t) = 7\\sin(3\\pi x)e^{-4n^2\\pi^2t}$.",
+      "Both of the above statements are TRUE.",
+      "None of the above statement is TRUE."
+    ],
+    "answerIndex": 0,
+    "explanation": "分離變數：$\\sin(n\\pi x)e^{-4n^2\\pi^2t}$ 滿足 (1.9.1)(1.9.2)，(A) 正確。\n(B)：$f = 7\\sin 3\\pi x$ 只含 $n = 3$，解為 $7\\sin(3\\pi x)e^{-36\\pi^2t}$；選項寫成 $e^{-4n^2\\pi^2t}$ 留下未定的 n，嚴格來說不正確。若把 n 理解為 3，(B) 也成立而選 (C)，因此兩者都算對。故選 (A)",
+    "acceptedAnswerIndices": [
+      0,
+      2
+    ]
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-10",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.10) Consider the wave equation\n$$\\frac{\\partial^2w}{\\partial t^2}(x, t) = 3\\frac{\\partial^2w}{\\partial x^2}(x, t)\\quad \\forall 0 < x < 1, t > 0$$\n$$w(0, t) = w(1, t) = 0\\ \\ \\forall t > 0;\\quad w(x, 0) = f(x);\\quad \\frac{\\partial w}{\\partial t}(x, 0) = 0\\ \\ \\forall 0 < x < 1$$",
+    "options": [
+      "Without considering the boundary condition (1.10.3), a general solution to the wave equation is $w(x, t) = \\sum_{n=1}^\\infty C_n\\sin(n\\pi x)\\cos(n\\pi t)$.",
+      "Suppose $f(x) = 17\\sin(9\\pi x)$. Then $w(x, t) = 17\\sin(9\\pi x)(\\sin(27\\pi t) + 1)$.",
+      "Both of the above statements are TRUE.",
+      "None of the above statement is TRUE."
+    ],
+    "answerIndex": 3,
+    "explanation": "波速 $c = \\sqrt3$，模態為 $\\sin(n\\pi x)\\cos(\\sqrt3n\\pi t)$（初速為 0 只留餘弦），(A) 的 $\\cos(n\\pi t)$ 錯。\n(B) 正確解為 $17\\sin(9\\pi x)\\cos(9\\sqrt3\\pi t)$，錯。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-11",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Problem 2: Consider the vector function $\\mathbf F(x, y) = (y^3 - 12y)\\mathbf i + (15x - x^3)\\mathbf j$.\n(2.1) (10%) Find the simple closed curve C for which the integral $\\oint_C\\mathbf F\\cdot d\\mathbf r$ (with positive orientation) will have the largest positive value. (Hint: Use Green's Theorem)\n(2.2) (5%) Compute this largest positive value.",
+    "blanks": [
+      "(2.1) 圓 $x^2 + y^2 = 9$（逆時針）；(2.2) $\\dfrac{243\\pi}{2} \\approx 381.7$"
+    ],
+    "explanation": "【Green 定理：只圍住被積函數為正的區域】\n$\\oint_C\\mathbf F\\cdot d\\mathbf r = \\iint_D\\left(\\dfrac{\\partial Q}{\\partial x} - \\dfrac{\\partial P}{\\partial y}\\right)dA = \\iint_D[(15 - 3x^2) - (3y^2 - 12)]dA = \\iint_D 27 - 3(x^2 + y^2)\\,dA$。\n被積函數在 $x^2 + y^2 < 9$ 內為正、外為負，所以 D 取半徑 3 的圓盤最大：C 為 $x^2 + y^2 = 9$（正向）。\n$$\\int_0^{2\\pi}\\int_0^3(27 - 3r^2)r\\,dr\\,d\\theta = 2\\pi\\left[\\frac{27r^2}{2} - \\frac{3r^4}{4}\\right]_0^3 = 2\\pi(121.5 - 60.75) = \\frac{243\\pi}{2} \\approx 381.7.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-12",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 13,
+    "question": "Problem 3: (a) Let $A = \\begin{bmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\end{bmatrix} \\in \\mathbb R^{2\\times 2}$ and define a scalar-valued function $f_A(\\mathbf x, \\mathbf y) := \\mathbf x^TA\\mathbf y$ for any $\\mathbf x, \\mathbf y \\in \\mathbb R^2$. If $f_A(\\mathbf x, \\mathbf y)$ is an inner product on $\\mathbb R^2$, then what conclusions can be made on all the entries $a_{ij}$? (6%)\n(b) Consider the inner product space $(\\mathbb R^{2\\times 2}, \\langle\\cdot,\\cdot\\rangle)$ with $\\langle A, B\\rangle := \\text{trace}(AB^T)$ defined for matrices A and B in $\\mathbb R^{2\\times 2}$. Let S be the subspace of $(\\mathbb R^{2\\times 2}, \\langle\\cdot,\\cdot\\rangle)$ defined as $S := \\{A \\in \\mathbb R^{2\\times 2} \\mid A = A^T\\}$. Let E denote the standard basis for S and F denote an orthonormal basis for S that is derived from basis E. What are bases E and F? (7%)",
+    "blanks": [
+      "(a) $a_{12} = a_{21}$，$a_{11} > 0$，$a_{11}a_{22} - a_{12}^2 > 0$（A 對稱正定）；(b) $E = \\left\\{\\begin{bmatrix}1&0\\\\0&0\\end{bmatrix}, \\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}, \\begin{bmatrix}0&0\\\\0&1\\end{bmatrix}\\right\\}$，$F = \\left\\{\\begin{bmatrix}1&0\\\\0&0\\end{bmatrix}, \\frac{1}{\\sqrt2}\\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}, \\begin{bmatrix}0&0\\\\0&1\\end{bmatrix}\\right\\}$"
+    ],
+    "explanation": "(a) 內積需對稱：$\\mathbf x^TA\\mathbf y = \\mathbf y^TA\\mathbf x$ 對所有向量成立 ⇒ $A = A^T$，$a_{12} = a_{21}$；正定：$\\mathbf x^TA\\mathbf x > 0$（$\\mathbf x \\ne 0$）⇒ 主子行列式全正：$a_{11} > 0$、$a_{11}a_{22} - a_{12}^2 > 0$（因此 $a_{22} > 0$）。雙線性自動成立。\n(b) 對稱矩陣 $\\begin{bmatrix}a&b\\\\b&c\\end{bmatrix} = aE_1 + bE_2 + cE_3$，標準基底 $E_1 = \\begin{bmatrix}1&0\\\\0&0\\end{bmatrix}$、$E_2 = \\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}$、$E_3 = \\begin{bmatrix}0&0\\\\0&1\\end{bmatrix}$。\n$\\langle E_i, E_j\\rangle = \\text{tr}(E_iE_j^T)$：三者兩兩正交，$\\|E_1\\| = \\|E_3\\| = 1$，$\\|E_2\\|^2 = \\text{tr}(E_2E_2^T) = 2$。\nGram–Schmidt 只需正規化：$F = \\{E_1, E_2/\\sqrt2, E_3\\}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-13",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "Problem 4: Given real numbers $a_i, b_i, c_i$ for i = 1, 2, let L be a transformation from V to W, with $V = \\mathbb R^2 = W$, defined by\n$$L(\\mathbf r) := \\begin{bmatrix} a_1r_1 + b_1r_2 + c_1 \\\\ a_2r_1 + b_2r_2 + c_2 \\end{bmatrix},\\quad \\forall\\mathbf r := \\begin{bmatrix} r_1 \\\\ r_2 \\end{bmatrix} \\in \\mathbb R^2.$$\nSuppose that $c_1$ and $c_2$ are of the values so that $L: V \\to W$ is linear. 以下小題僅需依序寫下答案即可，不需做任何推導。\n(a) Let E be the standard basis for $\\mathbb R^2$. Find the matrix A representing L with respect to basis E for both V and W. (5%)\n(b) Let $F := \\{\\mathbf f_1, \\mathbf f_2\\}$ be another basis for $\\mathbb R^2$ and let Q denote the matrix representation of L with respect to basis F for V and basis E for W, respectively. Denote $P := \\begin{bmatrix} a_1 & b_1 \\\\ a_2 & b_2 \\end{bmatrix}$. Please write the algebraic relationship between Q, P, $\\mathbf f_1$, and $\\mathbf f_2$. (7%)",
+    "blanks": [
+      "（線性 ⇒ $c_1 = c_2 = 0$）(a) $A = \\begin{bmatrix} a_1 & b_1 \\\\ a_2 & b_2 \\end{bmatrix}$；(b) $Q = P\\,[\\mathbf f_1\\ \\mathbf f_2]$"
+    ],
+    "explanation": "線性要求 $L(\\mathbf 0) = \\mathbf 0$ ⇒ $c_1 = c_2 = 0$。\n(a) 標準基底下矩陣的各行為 $L(\\mathbf e_1)$、$L(\\mathbf e_2)$：$A = \\begin{bmatrix} a_1 & b_1 \\\\ a_2 & b_2 \\end{bmatrix} = P$。\n(b) Q 的第 j 行是 $L(\\mathbf f_j)$ 在標準基底的座標 $= P\\mathbf f_j$，所以 $Q = [P\\mathbf f_1\\ \\ P\\mathbf f_2] = P\\,[\\mathbf f_1\\ \\mathbf f_2]$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-14",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Problem 5: Compute the least upper bound of the integral\n$$\\left|\\int_C(e^z - \\bar z)\\,dz\\right|$$\nwhere z is a complex variable, $\\bar z$ is its complex conjugate, and C denotes the boundary of a triangle with vertices at the points i3, −4 and 0, oriented in counterclockwise direction.",
+    "blanks": [
+      "12（積分值恰為 $-12i$，大小 12）"
+    ],
+    "explanation": "【直接算出積分，就是它的上界】\n$e^z$ 為整函數，沿封閉曲線積分為 0。\n$\\oint_C\\bar z\\,dz$：令 $z = x + iy$，$\\bar z\\,dz = (x - iy)(dx + i\\,dy)$，由 Green 定理 $\\oint_C\\bar z\\,dz = 2i\\iint_D dA = 2i\\cdot\\text{面積}$。\n三角形頂點 $0$、$-4$、$3i$ 為直角三角形，面積 $\\tfrac12(4)(3) = 6$ ⇒ $\\oint\\bar z\\,dz = 12i$。\n$$\\int_C(e^z - \\bar z)dz = -12i,\\quad \\left|\\int_C(e^z - \\bar z)dz\\right| = 12.$$\n（若用 ML 不等式只能得到較鬆的上界；此題積分可以精確求出，最小上界就是 12。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "工程數學（中山）",
+    "id": "100-grad-nsysumath-15",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Problem 6: Let $F(\\omega)$ be the Fourier transform of f(t). Compute $\\mathcal F(i\\cdot t\\cdot f(t))$, where $\\mathcal F$ stands for the Fourier transform and $i = \\sqrt{-1}$. Write down you answer in terms of $F(\\omega)$, and each calculation step is also required.",
+    "blanks": [
+      "$\\mathcal F\\{i\\,t f(t)\\} = -\\dfrac{dF(\\omega)}{d\\omega}$（以 $F(\\omega) = \\int f(t)e^{-i\\omega t}dt$ 定義）"
+    ],
+    "explanation": "【頻域微分性質】$F(\\omega) = \\displaystyle\\int_{-\\infty}^\\infty f(t)e^{-i\\omega t}dt$。\n對 ω 微分（積分與微分可交換）：\n$$\\frac{dF}{d\\omega} = \\int_{-\\infty}^\\infty(-it)f(t)e^{-i\\omega t}dt = -\\mathcal F\\{i\\,t f(t)\\}.$$\n所以 $\\mathcal F\\{i\\,t f(t)\\} = -F'(\\omega)$。\n（若課本定義為 $F(\\omega) = \\int f(t)e^{i\\omega t}dt$，結果變號為 $+F'(\\omega)$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-01",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.1) Consider the ODE $\\ddot x + \\dot x^2 + (x^3 - 1) = 0$, where x is a real function.",
+    "options": [
+      "This is a time-varying ODE.",
+      "This ODE is nonlinear.",
+      "This ODE has two equilibria.",
+      "The equilibria of this ODE are 0 and 1.",
+      "None of the above is TRUE."
+    ],
+    "answerIndex": 1,
+    "explanation": "係數不含 t（非時變）；含 $\\dot x^2$、$x^3$，是非線性。平衡點 $x^3 = 1$，實數解只有 $x = 1$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-02",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.2) What is the amplitude of the sinusoidal solution of $\\ddot x + \\dot x + 2x = 2\\sin(t)$?",
+    "options": [
+      "2",
+      "1",
+      "$\\sqrt2$",
+      "$1/\\sqrt2$",
+      "None of the above."
+    ],
+    "answerIndex": 2,
+    "explanation": "$|H(j1)| = \\dfrac{1}{|2 - 1 + j|} = \\dfrac{1}{\\sqrt2}$，振幅 $= 2\\cdot\\dfrac{1}{\\sqrt2} = \\sqrt2$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-03",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.3) Let $\\mathcal L[\\cdot]$ denotes the Laplace transform.",
+    "options": [
+      "The Laplace transform is a linear operation.",
+      "If $\\mathcal L[f(t)] = F(s)$, then $\\mathcal L[t^2f(t)] = \\frac{d^2}{ds^2}F(s)$.",
+      "If $\\mathcal L[f(t)] = F(s)$, then $\\mathcal L\\left[\\frac{d}{dt}f(t)\\right] = sF(s) - f(0)$.",
+      "If $\\mathcal L[f(t)] = F(s)$ and $\\mathcal L[g(t)] = G(s)$, then $\\mathcal L[f * g(t)] = F(s)G(s)$, where * denotes the convolution integral.",
+      "All of the above statements are TRUE."
+    ],
+    "answerIndex": 4,
+    "explanation": "(A) 線性；(B) $\\mathcal L[t^nf] = (-1)^nF^{(n)}(s)$，n = 2 正號；(C) 微分性質；(D) 摺積定理。四個都對。故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-04",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.4) Define the del operator $\\nabla = \\frac{\\partial}{\\partial x}\\mathbf i + \\frac{\\partial}{\\partial y}\\mathbf j + \\frac{\\partial}{\\partial z}\\mathbf k$.",
+    "options": [
+      "$\\nabla\\cdot(\\nabla\\times\\mathbf F) = 0$, where $\\mathbf F$ is a vector field with continuous first and second derivatives.",
+      "$\\nabla\\times\\nabla F = 0$, where F is a scalar function with continuous first and second derivatives.",
+      "$\\nabla\\cdot(\\nabla F\\times\\nabla G) = 0$, where F and G are scalar functions with continuous first and second derivatives.",
+      "All of the above statements are TRUE.",
+      "None of the above statements is TRUE."
+    ],
+    "answerIndex": 3,
+    "explanation": "(A)(B) 為基本恆等式。(C) $\\nabla\\cdot(\\nabla F\\times\\nabla G) = \\nabla G\\cdot(\\nabla\\times\\nabla F) - \\nabla F\\cdot(\\nabla\\times\\nabla G) = 0$。全部成立。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-05",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.5) The point on the plane $2x + y - z = 6$ which is closest to the origin is",
+    "options": [
+      "(2,1,−1)",
+      "(2,2,0)",
+      "(3,0,0)",
+      "(1,1,−2)",
+      "None of the above"
+    ],
+    "answerIndex": 0,
+    "explanation": "最近點沿法向量 $(2, 1, -1)$：$t(2, 1, -1)$ 代入 $4t + t + t = 6 \\Rightarrow t = 1$，得 $(2, 1, -1)$。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-06",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.6) For what value of b will the solutions to $\\ddot y + b\\dot y + y = 0$ exhibit oscillatory behavior?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "−2",
+      "All of the above"
+    ],
+    "answerIndex": 0,
+    "explanation": "特徵根 $r = \\dfrac{-b \\pm \\sqrt{b^2 - 4}}{2}$，振盪需複數根：$b^2 < 4$，$|b| < 2$。只有 $b = 1$ 符合（$b = \\pm 2$ 為重根，不振盪）。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-07",
+    "type": "single",
+    "points": 3,
+    "question": "（選擇題：答對 3 分，答錯倒扣 3 分）(1.7) What is the work done by the vector field $\\mathbf F = -y^3\\mathbf i + x^3\\mathbf j$ around the circle of radius 1, centered at the origin, oriented counter-clockwise?",
+    "options": [
+      "$\\pi$",
+      "$-\\pi$",
+      "$\\frac32\\pi$",
+      "$2\\pi$",
+      "None of the above"
+    ],
+    "answerIndex": 2,
+    "explanation": "Green 定理：$\\oint = \\iint(3x^2 + 3y^2)dA = 3\\int_0^{2\\pi}\\int_0^1 r^3dr\\,d\\theta = 3\\cdot 2\\pi\\cdot\\tfrac14 = \\tfrac32\\pi$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 9,
+    "question": "Problem 2: Evaluate the following integral\n$$\\int_0^1\\int_{x^2}^1 xe^{-y^2}dy\\,dx$$",
+    "blanks": [
+      "$\\dfrac14\\left(1 - e^{-1}\\right) \\approx 0.158$"
+    ],
+    "explanation": "【交換積分順序】區域：$0 \\le x \\le 1$、$x^2 \\le y \\le 1$ ⇔ $0 \\le y \\le 1$、$0 \\le x \\le \\sqrt y$。\n$$\\int_0^1 e^{-y^2}\\int_0^{\\sqrt y}x\\,dx\\,dy = \\int_0^1\\frac y2e^{-y^2}dy = \\left[-\\frac14e^{-y^2}\\right]_0^1 = \\frac14(1 - e^{-1}).$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Problem 3: Find the solution to the following heat equation:\n$$\\frac{\\partial u}{\\partial t}(x, t) = \\frac{\\partial^2u}{\\partial x^2}(x, t)\\quad \\forall 0 < x < 1, t > 0$$\n$$u(0, t) = 0,\\quad u(1, t) = 1\\quad \\forall t > 0;\\qquad u(x, 0) = x + \\sin(\\pi x)\\quad \\forall 0 < x < 1$$",
+    "blanks": [
+      "$u(x, t) = x + e^{-\\pi^2t}\\sin(\\pi x)$"
+    ],
+    "explanation": "【穩態解＋暫態解】穩態 $v(x) = x$ 滿足 $v'' = 0$ 與邊界條件。\n令 $w = u - x$：$w_t = w_{xx}$，$w(0, t) = w(1, t) = 0$，$w(x, 0) = \\sin\\pi x$ ⇒ $w = e^{-\\pi^2t}\\sin\\pi x$。\n$u(x, t) = x + e^{-\\pi^2t}\\sin(\\pi x)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-10",
+    "type": "multiple",
+    "points": 6,
+    "question": "Problem 4: Let $\\{\\mathbf x, \\mathbf y, \\mathbf z\\}$ be a set of linearly independent vectors in $\\mathbb R^n$ and let $S := \\text{Span}(\\mathbf x, \\mathbf y)$. Define matrix $A := \\mathbf x\\mathbf y^T + \\mathbf y\\mathbf z^T$. Obviously, the sets S, its orthogonal complement $S^\\perp$, and the four sets associated with matrix A, i.e. the two ranges $R(A)$ and $R(A^T)$ and the two null spaces $N(A)$ and $N(A^T)$, are all subspaces of $\\mathbb R^n$.\n(4.1) What are the possible relationships associated with S and $S^\\perp$? (6%)（複選）",
+    "options": [
+      "$S^\\perp \\subset N(A^T)$",
+      "$N(A^T) \\subset S^\\perp$",
+      "$S^\\perp \\subset N(A)$",
+      "$S \\subset R(A)$",
+      "$R(A^T) \\subset S$"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "$A\\mathbf w = \\mathbf x(\\mathbf y^T\\mathbf w) + \\mathbf y(\\mathbf z^T\\mathbf w)$；$\\mathbf y, \\mathbf z$ 獨立，$\\mathbf y^T\\mathbf w$、$\\mathbf z^T\\mathbf w$ 可任意取 ⇒ $R(A) = \\text{Span}(\\mathbf x, \\mathbf y) = S$。\n同理 $A^T = \\mathbf y\\mathbf x^T + \\mathbf z\\mathbf y^T$，$R(A^T) = \\text{Span}(\\mathbf y, \\mathbf z)$。\n$N(A^T) = R(A)^\\perp = S^\\perp$ ⇒ (A)(B) 都對；(D) $S = R(A)$ 對。\n(C) $N(A) = R(A^T)^\\perp = \\text{Span}(\\mathbf y, \\mathbf z)^\\perp$，一般不包含 $S^\\perp$；(E) $\\text{Span}(\\mathbf y, \\mathbf z) \\not\\subset \\text{Span}(\\mathbf x, \\mathbf y)$（z 與 x、y 獨立）。故選 (A)(B)(D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-11",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "Problem 4: Let $\\{\\mathbf x, \\mathbf y, \\mathbf z\\}$ be a set of linearly independent vectors in $\\mathbb R^n$ and let $S := \\text{Span}(\\mathbf x, \\mathbf y)$. Define matrix $A := \\mathbf x\\mathbf y^T + \\mathbf y\\mathbf z^T$. Obviously, the sets S, its orthogonal complement $S^\\perp$, and the four sets associated with matrix A, i.e. the two ranges $R(A)$ and $R(A^T)$ and the two null spaces $N(A)$ and $N(A^T)$, are all subspaces of $\\mathbb R^n$.\n(4.2) Now let $(\\lambda, \\mathbf v)$ be an eigenpair of matrix $A^T$ with $\\lambda \\ne 0$. Then from the definition of A, it can be shown that $\\mathbf v$ lies in certain subspace of $\\mathbb R^n$ and λ is an eigenvalue of another matrix, denoted by $B \\in \\mathbb R^{m\\times m}$ with $m = \\text{rank}(A)$. Please (i) (2%) indicate the subspace of $\\mathbb R^n$ where the eigenvector $\\mathbf v$ lies, and (ii) (4%) use vectors x, y, and z to describe the matrix B.",
+    "blanks": [
+      "(i) $\\mathbf v \\in R(A^T) = \\text{Span}(\\mathbf y, \\mathbf z)$；(ii) $B = \\begin{bmatrix} \\mathbf x^T\\mathbf y & \\mathbf x^T\\mathbf z \\\\ \\mathbf y^T\\mathbf y & \\mathbf y^T\\mathbf z \\end{bmatrix}$（m = 2）"
+    ],
+    "explanation": "(i) $\\lambda\\mathbf v = A^T\\mathbf v = \\mathbf y(\\mathbf x^T\\mathbf v) + \\mathbf z(\\mathbf y^T\\mathbf v)$，$\\lambda \\ne 0$ ⇒ $\\mathbf v \\in \\text{Span}(\\mathbf y, \\mathbf z) = R(A^T)$。\n(ii) 令 $\\mathbf v = a\\mathbf y + b\\mathbf z$：\n$\\mathbf x^T\\mathbf v = a\\,\\mathbf x^T\\mathbf y + b\\,\\mathbf x^T\\mathbf z$，$\\mathbf y^T\\mathbf v = a\\,\\mathbf y^T\\mathbf y + b\\,\\mathbf y^T\\mathbf z$。\n比較 $\\mathbf y$、$\\mathbf z$ 的係數（兩者獨立）：\n$$\\lambda\\begin{bmatrix} a \\\\ b \\end{bmatrix} = \\underbrace{\\begin{bmatrix} \\mathbf x^T\\mathbf y & \\mathbf x^T\\mathbf z \\\\ \\mathbf y^T\\mathbf y & \\mathbf y^T\\mathbf z \\end{bmatrix}}_{B}\\begin{bmatrix} a \\\\ b \\end{bmatrix},$$\nB 為 2×2，$m = \\text{rank}(A) = 2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-12",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 13,
+    "question": "Problem 5: Let $P_2$ denote the vector space of all polynomials of degree less than 2. Consider the transformation $L: P_2 \\to \\mathbb R^2$ defined by $L(p(x)) := \\begin{bmatrix} \\int_0^\\alpha p(x)dx \\\\ p(\\beta) \\end{bmatrix}$ with undecided parameters $\\alpha > 0$ and $\\beta \\in \\mathbb R$. Let A be the matrix representation of transformation L with respect to the ordered bases $E = [1, x]$ and $E' = \\left[\\begin{pmatrix}1\\\\0\\end{pmatrix}, \\begin{pmatrix}0\\\\1\\end{pmatrix}\\right]$ for $P_2$ and $\\mathbb R^2$, respectively. 以下小題僅需依序寫下答案即可，不需做任何推導。\n(5.1) Find the set of $\\begin{bmatrix}\\alpha\\\\\\beta\\end{bmatrix} \\in \\mathbb R^2$ such that matrix A becomes singular. (4%)\n(5.2) Let's define an inner product for $P_2$ by $\\langle p(x), q(x)\\rangle := \\sum_{i=1}^2 p(x_i)q(x_i)$, for arbitrary $p(x), q(x) \\in P_2$, with $\\begin{bmatrix}x_1\\\\x_2\\end{bmatrix} = \\begin{bmatrix}\\gamma\\\\1\\end{bmatrix}$ and $\\gamma \\ne 1$ an undecided parameter. Find the orthonormal basis, denoted by $F := [\\mathbf f_1, \\mathbf f_2]$, of $P_2$ generated from basis E given above to satisfy the subspace equality constraints $\\text{Span}(\\mathbf f_1) = \\text{Span}(1)$ and $\\text{Span}(\\mathbf f_1, \\mathbf f_2) = \\text{Span}(1, x)$. (5%)\n(5.3) Let B denote the matrix representation of transformation L with respect to the ordered bases F computed in (5.2) and $F' = \\left[\\begin{pmatrix}0\\\\1\\end{pmatrix}, \\begin{pmatrix}1\\\\0\\end{pmatrix}\\right]$ for $P_2$ and $\\mathbb R^2$, respectively. Find the matrix B. (4%)",
+    "blanks": [
+      "(5.1) $\\{(\\alpha, \\beta) : \\alpha > 0,\\ \\beta = \\alpha/2\\}$；(5.2) $\\mathbf f_1 = \\dfrac{1}{\\sqrt2}$，$\\mathbf f_2 = \\dfrac{\\sqrt2}{|\\gamma - 1|}\\left(x - \\dfrac{\\gamma + 1}{2}\\right)$（可差正負號）；(5.3) $B = \\begin{bmatrix} \\frac{1}{\\sqrt2} & c(\\beta - m) \\\\ \\frac{\\alpha}{\\sqrt2} & c\\left(\\frac{\\alpha^2}{2} - m\\alpha\\right) \\end{bmatrix}$，$c = \\frac{\\sqrt2}{|\\gamma - 1|}$，$m = \\frac{\\gamma + 1}{2}$"
+    ],
+    "explanation": "(5.1) $L(1) = (\\alpha, 1)^T$，$L(x) = (\\alpha^2/2, \\beta)^T$ ⇒ $A = \\begin{bmatrix} \\alpha & \\alpha^2/2 \\\\ 1 & \\beta \\end{bmatrix}$，$\\det A = \\alpha\\beta - \\dfrac{\\alpha^2}{2} = \\alpha\\left(\\beta - \\dfrac\\alpha2\\right)$；$\\alpha > 0$ ⇒ 奇異 ⇔ $\\beta = \\alpha/2$。\n(5.2) $\\|1\\|^2 = 1 + 1 = 2$ ⇒ $\\mathbf f_1 = \\tfrac{1}{\\sqrt2}$。\n$x - \\langle x, \\mathbf f_1\\rangle\\mathbf f_1 = x - \\dfrac{\\gamma + 1}{2}$，其範數平方 $= \\left(\\dfrac{\\gamma - 1}{2}\\right)^2 + \\left(\\dfrac{1 - \\gamma}{2}\\right)^2 = \\dfrac{(\\gamma - 1)^2}{2}$，\n$\\mathbf f_2 = \\dfrac{\\sqrt2}{|\\gamma - 1|}\\left(x - \\dfrac{\\gamma + 1}{2}\\right)$。\n(5.3) 對 $F'$ 的座標：第一個基底向量 $(0, 1)^T$ 取第二分量、第二個 $(1, 0)^T$ 取第一分量。\n$L(\\mathbf f_1) = \\left(\\tfrac{\\alpha}{\\sqrt2}, \\tfrac{1}{\\sqrt2}\\right)^T$ ⇒ 第一行 $\\left(\\tfrac{1}{\\sqrt2}, \\tfrac{\\alpha}{\\sqrt2}\\right)^T$；\n$L(\\mathbf f_2) = c\\left(\\tfrac{\\alpha^2}{2} - m\\alpha,\\ \\beta - m\\right)^T$ ⇒ 第二行 $c\\left(\\beta - m,\\ \\tfrac{\\alpha^2}{2} - m\\alpha\\right)^T$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-13",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Problem 6: (a)(7%) Let f(z) be a complex function defined by\n$$f(z) = \\begin{cases} \\bar z^2/z, & \\text{if } z \\ne 0 \\\\ 0, & \\text{if } z = 0 \\end{cases}$$\nwhere $\\bar z$ denotes the complex conjugate of the complex variable z. Does the function f(z) satisfy the Cauchy-Riemann equations? Give your reason (no credit will be given if there is no explanation).\n(b)(8%) Does the derivative of f(z) at z = 0, i.e., f'(0), exist? Give your reason (no credit will be given if there is no explanation).",
+    "blanks": [
+      "(a) 在 $z = 0$ 滿足 C-R 方程（$u_x = v_y = 1$，$u_y = -v_x = 0$），在 $z \\ne 0$ 處不滿足；(b) $f'(0)$ 不存在（$\\frac{f(z)}{z} = e^{-4i\\theta}$ 隨方向改變）"
+    ],
+    "explanation": "【滿足 C-R 不代表可微】\n(a) 在 $z = 0$ 用定義求偏導：\n- 實軸 $z = x$：$f = x^2/x = x$ ⇒ $u(x, 0) = x$、$v(x, 0) = 0$：$u_x = 1$，$v_x = 0$；\n- 虛軸 $z = iy$：$\\bar z^2 = -y^2$，$f = \\dfrac{-y^2}{iy} = iy$ ⇒ $u(0, y) = 0$、$v(0, y) = y$：$u_y = 0$，$v_y = 1$。\n$u_x = v_y = 1$、$u_y = -v_x = 0$，在原點滿足 C-R 方程。\n在 $z \\ne 0$：$f = \\bar z^2/z$ 含 $\\bar z$，$\\partial f/\\partial\\bar z = 2\\bar z/z \\ne 0$，不滿足 C-R。\n(b) $\\dfrac{f(z) - f(0)}{z} = \\dfrac{\\bar z^2}{z^2}$。令 $z = re^{i\\theta}$：$= e^{-4i\\theta}$，沿 $\\theta = 0$ 得 1、沿 $\\theta = \\pi/4$ 得 $-1$，極限與方向有關 ⇒ $f'(0)$ 不存在。\n（C-R 只是可微的必要條件；這裡偏導數雖存在，但 u、v 在原點不可微。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "工程數學（中山）",
+    "id": "101-grad-nsysumath-14",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Problem 7: Using the theory of Residues, compute the inverse f(t), $-\\infty < t < \\infty$, of the Fourier transform\n$$F(\\omega) = \\frac{2a}{a^2 + \\omega^2},\\quad a > 0.$$",
+    "blanks": [
+      "$f(t) = e^{-a|t|}$"
+    ],
+    "explanation": "【留數求反傅立葉】$f(t) = \\dfrac{1}{2\\pi}\\displaystyle\\int_{-\\infty}^\\infty\\frac{2a\\,e^{i\\omega t}}{a^2 + \\omega^2}d\\omega$。\n$t > 0$：上半平面閉合（Jordan 引理），極點 $\\omega = ia$：$\\text{Res} = \\dfrac{2a\\,e^{-at}}{2ia} = \\dfrac{e^{-at}}{i}$，\n$f = \\dfrac{1}{2\\pi}\\cdot 2\\pi i\\cdot\\dfrac{e^{-at}}{i} = e^{-at}$。\n$t < 0$：下半平面（順時針），極點 $-ia$，得 $e^{at}$。$t = 0$：$\\dfrac{1}{2\\pi}\\int\\dfrac{2a}{a^2 + \\omega^2}d\\omega = 1$。\n合併：$f(t) = e^{-a|t|}$。"
   }
 ]
