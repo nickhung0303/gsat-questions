@@ -341920,5 +341920,277 @@
       "$f(t) = e^{-a|t|}$"
     ],
     "explanation": "【留數求反傅立葉】$f(t) = \\dfrac{1}{2\\pi}\\displaystyle\\int_{-\\infty}^\\infty\\frac{2a\\,e^{i\\omega t}}{a^2 + \\omega^2}d\\omega$。\n$t > 0$：上半平面閉合（Jordan 引理），極點 $\\omega = ia$：$\\text{Res} = \\dfrac{2a\\,e^{-at}}{2ia} = \\dfrac{e^{-at}}{i}$，\n$f = \\dfrac{1}{2\\pi}\\cdot 2\\pi i\\cdot\\dfrac{e^{-at}}{i} = e^{-at}$。\n$t < 0$：下半平面（順時針），極點 $-ia$，得 $e^{at}$。$t = 0$：$\\dfrac{1}{2\\pi}\\int\\dfrac{2a}{a^2 + \\omega^2}d\\omega = 1$。\n合併：$f(t) = e^{-a|t|}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中山）",
+    "id": "102-grad-nsysumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 7,
+    "question": "Find the Laurent series representation of a function\n$$f(z) = \\frac{5z + j2}{z^2 + jz}$$\nwith center at z = j in the domain $1 < |z - j| < 2$, $j = \\sqrt{-1}$.",
+    "blanks": [
+      "$f(z) = \\displaystyle\\sum_{n=0}^\\infty\\frac{2(-j)^n}{(z - j)^{n+1}} + \\sum_{n=0}^\\infty\\frac{3(-1)^n}{(2j)^{n+1}}(z - j)^n$"
+    ],
+    "explanation": "【部分分式＋分區展開】\n$f(z) = \\dfrac{5z + 2j}{z(z + j)} = \\dfrac{2}{z} + \\dfrac{3}{z + j}$（$A = \\dfrac{2j}{j} = 2$，$B = \\dfrac{-5j + 2j}{-j} = 3$）。\n令 $w = z - j$：$z = w + j$，$z + j = w + 2j$。奇點 $z = 0$ 距中心 1、$z = -j$ 距中心 2。\n- $1 < |w|$：$\\dfrac{2}{w + j} = \\dfrac2w\\cdot\\dfrac{1}{1 + j/w} = \\displaystyle\\sum_{n\\ge0}\\frac{2(-j)^n}{w^{n+1}}$；\n- $|w| < 2$：$\\dfrac{3}{w + 2j} = \\dfrac{3}{2j}\\cdot\\dfrac{1}{1 + w/(2j)} = \\displaystyle\\sum_{n\\ge0}\\frac{3(-1)^nw^n}{(2j)^{n+1}}$。\n兩者相加即為 $1 < |z - j| < 2$ 的 Laurent 級數。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中山）",
+    "id": "102-grad-nsysumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "Evaluate the following integral:\n$$\\oint_C\\frac{z^3e^{1/z}}{1 + z^3}dz,$$\nwhere C denotes a counterclockwise simple closed contour |z| = 3.",
+    "blanks": [
+      "$2\\pi i$"
+    ],
+    "explanation": "【所有奇點都在圓內：用無窮遠處的留數】\n奇點：$z = 0$（本質奇點）與 $z^3 = -1$ 的三個根，都在 $|z| < 3$ 內。\n$\\oint_C f\\,dz = 2\\pi i\\,\\text{Res}_{w=0}\\left[\\frac{1}{w^2}f\\!\\left(\\frac1w\\right)\\right]$。\n$f(1/w) = \\dfrac{w^{-3}e^w}{1 + w^{-3}} = \\dfrac{e^w}{1 + w^3}$，$\\dfrac{1}{w^2}f(1/w) = \\dfrac{e^w}{w^2(1 + w^3)}$。\n其 $w^{-1}$ 係數 = $\\dfrac{e^w}{1 + w^3} = (1 + w + \\cdots)(1 - w^3 + \\cdots)$ 的 $w^1$ 係數 = 1。\n所以積分 $= 2\\pi i$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中山）",
+    "id": "102-grad-nsysumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Compute the Fourier transform $F(\\omega) = \\displaystyle\\int_{-\\infty}^\\infty f(t)e^{-j\\omega t}dt$ of a signum function f(t) defined as\n$$f(t) = \\begin{cases} -1, & t < 0 \\\\ 0, & t = 0 \\\\ 1, & t > 0 \\end{cases}$$\nEach calculation step is required for obtaining the credit.",
+    "blanks": [
+      "$F(\\omega) = \\dfrac{2}{j\\omega}$（$\\omega \\ne 0$），$F(0) = 0$"
+    ],
+    "explanation": "【sgn 不絕對可積：用 $e^{-a|t|}\\text{sgn}(t)$ 取極限】\n$f_a(t) = e^{-a|t|}\\text{sgn}(t)$（$a > 0$）：\n$$F_a(\\omega) = \\int_0^\\infty e^{-(a + j\\omega)t}dt - \\int_{-\\infty}^0 e^{(a - j\\omega)t}dt = \\frac{1}{a + j\\omega} - \\frac{1}{a - j\\omega} = \\frac{-2j\\omega}{a^2 + \\omega^2}.$$\n令 $a \\to 0^+$：$F(\\omega) = \\dfrac{-2j\\omega}{\\omega^2} = \\dfrac{2}{j\\omega}$（$\\omega \\ne 0$）；$F_a(0) = 0$，所以 $F(0) = 0$（sgn 是奇函數，轉換為純虛數的奇函數）。\n驗證：$\\dfrac{d}{dt}\\text{sgn}(t) = 2\\delta(t)$ ⇒ $j\\omega F = 2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中山）",
+    "id": "102-grad-nsysumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "下面的問題共有三個子題，只要寫出每個子題的答案即可(不需寫出計算過程)。\nLet $\\mathbf a_1 = [1\\ 0\\ 1\\ \\alpha]^T$, $\\mathbf a_2 = [1\\ \\beta\\ 2\\ 2]^T$, and $\\mathbf a_3 = [-2\\ 3\\ \\gamma\\ -4]^T$ be three vectors in $\\mathbb R^4$, where α, β, and γ are three real parameters, and denote $A := [\\mathbf a_1\\ \\mathbf a_2\\ \\mathbf a_3] \\in \\mathbb R^{4\\times 3}$.\n(a) (4%) Suppose α is not a positive integer. Find real β and γ such that $\\{\\mathbf a_1, \\mathbf a_2, \\mathbf a_3\\}$ is a linearly dependent set.\n(b) (5%) Now let α = 2, β = −1, γ = −5, and let x be a nonzero vector in the null space N(A) of A. Find the value of k to satisfy $\\|\\mathbf x\\|_1 + 2\\|\\mathbf x\\|_\\infty + k\\|\\mathbf x\\|_2 = 0$.\n(c) (6%) Now let α = 2, β = −1, γ = −5, and let d denote the distance between vector $[1\\ 4\\ 0]^T$ and $R(A^T)$, the range space of $A^T$. Compute the value of d.",
+    "blanks": [
+      "(a) $\\beta = -\\dfrac32$，$\\gamma = -4$；(b) $k = -\\sqrt{11} \\approx -3.32$；(c) $d = \\sqrt{11} \\approx 3.32$"
+    ],
+    "explanation": "(a) 設 $\\mathbf a_3 = p\\mathbf a_1 + q\\mathbf a_2$（$\\mathbf a_1, \\mathbf a_2$ 本身獨立）：\n$p + q = -2$、$q\\beta = 3$、$p + 2q = \\gamma$、$p\\alpha + 2q = -4$。\n由第 1、4 式：$(-2 - q)\\alpha + 2q = -4 \\Rightarrow q(2 - \\alpha) = -2(2 - \\alpha)$，$\\alpha \\ne 2$ ⇒ $q = -2$、$p = 0$。\n⇒ $\\beta = -\\tfrac32$，$\\gamma = -4$。（α 為正整數 2 時另有解，所以題目排除。）\n(b) $A\\mathbf x = 0$：$-x_2 + 3x_3 = 0$、$x_1 + x_2 - 2x_3 = 0$ ⇒ $\\mathbf x = t(-1, 3, 1)^T$。\n$\\|\\mathbf x\\|_1 = 5|t|$，$\\|\\mathbf x\\|_\\infty = 3|t|$，$\\|\\mathbf x\\|_2 = \\sqrt{11}|t|$：$5 + 6 + k\\sqrt{11} = 0 \\Rightarrow k = -\\dfrac{11}{\\sqrt{11}} = -\\sqrt{11} \\approx -3.32$。\n(c) $R(A^T)$ 是 A 的列空間，其正交補為 $N(A) = \\text{span}(-1, 3, 1)$。距離 = 投影到 $N(A)$ 的長度：\n$$d = \\frac{|(1, 4, 0)\\cdot(-1, 3, 1)|}{\\sqrt{11}} = \\frac{11}{\\sqrt{11}} = \\sqrt{11}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中山）",
+    "id": "102-grad-nsysumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "下面的問題共有二個子題，只要寫出每個子題的答案即可(不需寫出計算過程)。\nConsider the inner product space C[0, 1] with $\\langle f, g\\rangle := \\int_0^1 f(x)g(x)dx$ and the norm $\\|f\\| := \\sqrt{\\langle f, f\\rangle}$. Denote $S := \\text{span}\\{1, x\\}$ as a subspace of C[0, 1].\n(a) (4%) Compute the angle θ, taken value in [0, π/2], between 1 and x.\n(b) (6%) Find a vector u(x) in C[0, 1], so that {1, u(x)} forms an orthonormal basis for S.",
+    "blanks": [
+      "(a) $\\theta = \\pi/6$（30°）；(b) $u(x) = \\sqrt3(2x - 1)$"
+    ],
+    "explanation": "(a) $\\langle 1, x\\rangle = \\tfrac12$，$\\|1\\| = 1$，$\\|x\\| = \\tfrac{1}{\\sqrt3}$：$\\cos\\theta = \\dfrac{1/2}{1/\\sqrt3} = \\dfrac{\\sqrt3}{2}$，$\\theta = \\dfrac\\pi6$。\n(b) Gram–Schmidt：$x - \\langle x, 1\\rangle\\cdot 1 = x - \\tfrac12$，$\\|x - \\tfrac12\\|^2 = \\int_0^1(x - \\tfrac12)^2dx = \\tfrac{1}{12}$，\n$u(x) = \\sqrt{12}\\left(x - \\tfrac12\\right) = \\sqrt3(2x - 1)$（或其負值）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中山）",
+    "id": "102-grad-nsysumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Consider the following system of differential equations:\n$$\\dot x_1(t) = a_{11}x_1(t) + a_{12}x_2(t),\\qquad \\dot x_2(t) = a_{21}x_1(t) + a_{22}x_2(t) + u(t)$$\nwhere $a_{11}, a_{12}, a_{21}, a_{22}$ are constant coefficients.\n(a) (5%) Suppose u ≡ 0 and the equations are driven by non-zero initial conditions. Determine the conditions on the coefficients such that $\\lim_{t\\to\\infty}x_1(t) = 0$ and $\\lim_{t\\to\\infty}x_2(t) = 0$.\n(b) (10%) Let the initial conditions be equal to zero. For the values $a_{11} = -1$, $a_{12} = 1$, $a_{21} = 0$, $a_{22} = -1$, and $u(t) = 1$ for $t \\ge 0$ (0 for t < 0), calculate the response $y(t) = 2x_1(t) - x_2(t)$. Determine at what time the peak value of y occurs.\n(c) (5%) For the values $a_{11} = 0$, $a_{12} = 1$, $a_{21} = -1$, $a_{22} = -2$, and $u(t) = \\sin(t)$, calculate the steady-state response of $y(t) = x_1(t) - x_2(t)$.",
+    "blanks": [
+      "(a) $a_{11} + a_{22} < 0$ 且 $a_{11}a_{22} - a_{12}a_{21} > 0$；(b) $y(t) = 1 - e^{-t} - 2te^{-t}$，極值（負向峰值）發生在 $t = 0.5$ s，$y = 1 - 2e^{-0.5} \\approx -0.21$；(c) $y_{ss} = -\\tfrac12(\\sin t + \\cos t) = \\tfrac{\\sqrt2}{2}\\sin\\!\\left(t - \\tfrac{3\\pi}{4}\\right)$"
+    ],
+    "explanation": "(a) 對任意初值都趨於 0 ⇔ 係數矩陣兩特徵值實部皆負；2×2 時等價於跡 $< 0$ 且行列式 $> 0$：$a_{11} + a_{22} < 0$，$a_{11}a_{22} - a_{12}a_{21} > 0$。\n(b) $\\dot x_2 = -x_2 + 1 \\Rightarrow x_2 = 1 - e^{-t}$；$\\dot x_1 = -x_1 + x_2 \\Rightarrow x_1 = 1 - e^{-t} - te^{-t}$。\n$y = 2x_1 - x_2 = 1 - e^{-t} - 2te^{-t}$；$\\dot y = e^{-t}(2t - 1) = 0 \\Rightarrow t = 0.5$ s。\n$t < 0.5$ 時 $\\dot y < 0$、之後 $\\dot y > 0$：y 先往負方向擺到 $y(0.5) = 1 - 2e^{-0.5} \\approx -0.213$（反向峰值，非最小相位系統的下衝），之後單調上升到 1。\n(c) $\\ddot x_1 + 2\\dot x_1 + x_1 = u$，$x_2 = \\dot x_1$ ⇒ $\\dfrac{Y}{U} = \\dfrac{1 - s}{(s + 1)^2}$。\n$s = j$：$\\dfrac{1 - j}{(1 + j)^2} = \\dfrac{1 - j}{2j} = \\dfrac{-1 - j}{2}$，大小 $\\tfrac{\\sqrt2}{2}$、相位 $-135°$：\n$$y_{ss} = \\frac{\\sqrt2}{2}\\sin\\left(t - \\frac{3\\pi}{4}\\right) = -\\frac12(\\sin t + \\cos t).$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中山）",
+    "id": "102-grad-nsysumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Consider the region R enclosed by the x-axis, x = 1 and $y = x^3$, as illustrated below (Fig. 1).\n(a) (3% + 2%) Find the flux of $\\vec F = (1 + y^2)\\mathbf j$ out of R through the two sides $C_1$ (the horizontal segment) and $C_2$ (the vertical segment).\n(b) (10%) Find the flux of $\\vec F = (1 + y^2)\\mathbf j$ out of the third side $C_3$.",
+    "blanks": [
+      "(a) $C_1$：$-1$；$C_2$：0；(b) $C_3$：$\\dfrac87$"
+    ],
+    "explanation": "【二維散度定理】外向通量 $\\oint\\vec F\\cdot\\mathbf n\\,ds = \\iint_R\\nabla\\cdot\\vec F\\,dA$。\n(a) $C_1$（$y = 0$，$\\mathbf n = -\\mathbf j$）：$\\vec F\\cdot\\mathbf n = -1$，長度 1 ⇒ 通量 $-1$。\n$C_2$（$x = 1$，$\\mathbf n = \\mathbf i$）：$\\vec F\\cdot\\mathbf i = 0$ ⇒ 通量 0。\n(b) $\\nabla\\cdot\\vec F = 2y$：$\\iint_R 2y\\,dA = \\int_0^1\\int_0^{x^3}2y\\,dy\\,dx = \\int_0^1 x^6dx = \\dfrac17$。\n$C_3$ 的通量 $= \\dfrac17 - (-1) - 0 = \\dfrac87$。\n（直接驗證：$C_3$ 由 $(1, 1)$ 到 $(0, 0)$，外法向分量 $n_y\\,ds = -dx$ 沿此方向，$\\int(1 + x^6)(-dx)$ 從 1 到 0 $= 1 + \\tfrac17$。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-nsysumath-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "工程數學（中山）",
+    "id": "102-grad-nsysumath-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Consider the following Lyapunov equation\n$$XA + A^TX + Q = 0$$\nwhere A is a (n-dimensional) real square matrix, and X, Q are real symmetric matrices.\n(a) (5%) Suppose all eigenvalues of A have negative real parts. Show that $X = \\displaystyle\\int_0^\\infty e^{A^T\\tau}Qe^{A\\tau}d\\tau$ is a solution to the Lyapunov equation.\n(b) (5%) Suppose Q is positive definite and the Lyapunov equation has a positive definite solution X. Show that all eigenvalues of A have negative real parts.",
+    "blanks": [
+      "(a) 代入：$XA + A^TX = \\int_0^\\infty\\frac{d}{d\\tau}\\left(e^{A^T\\tau}Qe^{A\\tau}\\right)d\\tau = [e^{A^T\\tau}Qe^{A\\tau}]_0^\\infty = -Q$；(b) 取特徵向量 v：$\\bar v^T(XA + A^TX)v = 2\\text{Re}(\\lambda)\\,\\bar v^TXv = -\\bar v^TQv < 0$ ⇒ $\\text{Re}\\lambda < 0$"
+    ],
+    "explanation": "(a) A 穩定 ⇒ $\\|e^{A\\tau}\\| \\le Me^{-\\sigma\\tau}$，積分收斂。\n$$XA + A^TX = \\int_0^\\infty\\left(e^{A^T\\tau}Qe^{A\\tau}A + A^Te^{A^T\\tau}Qe^{A\\tau}\\right)d\\tau = \\int_0^\\infty\\frac{d}{d\\tau}\\left(e^{A^T\\tau}Qe^{A\\tau}\\right)d\\tau = 0 - Q.$$\n（上限因 $e^{A\\tau} \\to 0$ 而為 0。）所以 $XA + A^TX + Q = 0$，且 X 對稱。\n(b) 設 $A\\mathbf v = \\lambda\\mathbf v$，$\\mathbf v \\ne 0$（可為複數），左乘 $\\mathbf v^*$、右乘 $\\mathbf v$：\n$$\\mathbf v^*XA\\mathbf v + \\mathbf v^*A^TX\\mathbf v = \\lambda\\,\\mathbf v^*X\\mathbf v + \\bar\\lambda\\,\\mathbf v^*X\\mathbf v = 2\\,\\text{Re}(\\lambda)\\,\\mathbf v^*X\\mathbf v = -\\mathbf v^*Q\\mathbf v.$$\n（用到 A 為實矩陣：$\\mathbf v^*A^T = (A\\mathbf v)^* = \\bar\\lambda\\mathbf v^*$。）\nX、Q 正定 ⇒ $\\mathbf v^*X\\mathbf v > 0$、$\\mathbf v^*Q\\mathbf v > 0$，所以 $\\text{Re}(\\lambda) = -\\dfrac{\\mathbf v^*Q\\mathbf v}{2\\mathbf v^*X\\mathbf v} < 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中山）",
+    "id": "103-grad-nsysumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Evaluate the following integral\n$$\\int_0^\\infty\\frac{\\cos(ax) - \\cos(bx)}{x^2}dx,\\quad a \\ge 0,\\ b \\ge 0$$",
+    "blanks": [
+      "$\\dfrac{\\pi}{2}(b - a)$"
+    ],
+    "explanation": "【分部積分化成 Dirichlet 積分】\n$$\\int_0^\\infty\\frac{\\cos ax - \\cos bx}{x^2}dx = \\left[-\\frac{\\cos ax - \\cos bx}{x}\\right]_0^\\infty + \\int_0^\\infty\\frac{-a\\sin ax + b\\sin bx}{x}dx.$$\n邊界項：$x \\to 0$ 時分子 $\\approx \\tfrac{(b^2 - a^2)x^2}{2}$，除以 x 趨於 0；$x \\to \\infty$ 為 0。\n$\\displaystyle\\int_0^\\infty\\frac{\\sin kx}{x}dx = \\frac\\pi2$（$k > 0$），$k = 0$ 時為 0，所以結果 $= -a\\cdot\\frac\\pi2 + b\\cdot\\frac\\pi2 = \\frac\\pi2(b - a)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中山）",
+    "id": "103-grad-nsysumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Define the Fourier transform of a signal f(t) as $F(\\omega) = \\int_{-\\infty}^\\infty f(t)e^{-j\\omega t}dt$.\n(a) (7%) Compute the quantity A given below\n$$A = \\int_{-\\infty}^\\infty|f_1(t)|^2dt,$$\nwhere the Fourier transform of $f_1(t)$ is given in the following figure (a).\n(b) (8%) Compute the quantity B given below\n$$B = \\frac{d}{dt}f_2(t)\\Big|_{t=0},$$\nwhere the Fourier transform of $f_2(t)$ is given in the following figure (b).",
+    "blanks": [
+      "(a) $A = \\dfrac58$；(b) $B = \\dfrac{1}{2\\sqrt\\pi} \\approx 0.282$"
+    ],
+    "explanation": "(a)【Parseval】$\\displaystyle\\int|f_1|^2dt = \\frac{1}{2\\pi}\\int|F_1|^2d\\omega$。\n依圖：$|\\omega| < 0.5$ 時 $F_1 = \\sqrt\\pi$，$0.5 < |\\omega| < 1$ 時 $F_1 = \\sqrt\\pi/2$，其餘為 0：\n$\\int|F_1|^2 = \\pi(1) + \\dfrac\\pi4(1) = \\dfrac{5\\pi}{4}$，$A = \\dfrac{1}{2\\pi}\\cdot\\dfrac{5\\pi}{4} = \\dfrac58$。\n(b)【反轉換後微分】$f_2(t) = \\dfrac{1}{2\\pi}\\int F_2e^{j\\omega t}d\\omega$ ⇒ $f_2'(0) = \\dfrac{1}{2\\pi}\\int j\\omega F_2(\\omega)d\\omega$。\n$F_2 = j\\sqrt\\pi$（$-1 < \\omega < 0$）、$-j\\sqrt\\pi$（$0 < \\omega < 1$）：\n$$B = \\frac{1}{2\\pi}\\left[\\int_{-1}^0 j\\omega(j\\sqrt\\pi)d\\omega + \\int_0^1 j\\omega(-j\\sqrt\\pi)d\\omega\\right] = \\frac{\\sqrt\\pi}{2\\pi}\\left[\\tfrac12 + \\tfrac12\\right] = \\frac{1}{2\\sqrt\\pi}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nsysumath-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中山）",
+    "id": "103-grad-nsysumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 11,
+    "question": "下面的問題共有二個子題，(a)子題要清楚地寫出證明，(b)子題只要簡短扼要地回答提問即可。\nLet A be any matrix in $\\mathbb R^{m\\times n}$. Then, since rank(A) = dim(R(A)), the dimension of range of A, and $R(A) = R(AA^T)$, we have the result $\\text{rank}(A) = \\text{rank}(AA^T)$. Therefore, when replacing A by its QR factorization, we get $\\text{rank}(A) = \\text{rank}(QRR^TQ^T)$.\n(a) (6%) Please continue the argument to derive the result rank(A) = rank(R).\n（接下來前段是背景知識介紹，之後才是提問）In solving the linear equation $A\\mathbf x = \\mathbf b$ for a given $\\mathbf b \\in \\mathbb R^m$, instead of using the elementary row operations (i.e. the Gauss eliminations) to manipulate the equation, we may also apply the QR factorization to the equation to get $QR\\mathbf x = \\mathbf b$, which implies further $Q^TQR\\mathbf x = Q^T\\mathbf b$. Since $Q^TQ = I_n$, it gives $R\\mathbf x = Q^T\\mathbf b$. Thus, according to the result of (a), when all columns of A are linearly independent, the square matrix R is nonsingular and so the solution $\\mathbf x = R^{-1}Q^T\\mathbf b$ is obtained.\nIt seems that we may summarize the above argument as the following statement: Given $A \\in \\mathbb R^{m\\times n}$ and $\\mathbf b \\in \\mathbb R^m$, where all columns of A are assumed linearly independent, then solution to the equation $A\\mathbf x = \\mathbf b$ can always be computed from $\\mathbf x = R^{-1}Q^T\\mathbf b$, where Q and R are matrices obtained from the QR factorization of A.\nHowever, the simple example $\\begin{bmatrix}1\\\\0\\end{bmatrix}\\mathbf x = \\begin{bmatrix}0\\\\1\\end{bmatrix}$ shows that the summary is incorrect because, according to the summary, the solution is $\\mathbf x = R^{-1}Q^T\\mathbf b = (1)^{-1}[1\\ 0]\\begin{bmatrix}0\\\\1\\end{bmatrix} = 0$ and obviously it does not satisfy the original equation.\n(b) (5%) What is the error (or are the errors) in the argument right before the summary to make it incorrect?",
+    "blanks": [
+      "(a) $Q$ 行正交（$Q^TQ = I$）⇒ $\\text{rank}(QMQ^T) = \\text{rank}(M)$，故 $\\text{rank}(A) = \\text{rank}(RR^T) = \\text{rank}(R)$；(b) 由 $QR\\mathbf x = \\mathbf b$ 左乘 $Q^T$ 不是等價變換（m > n 時 $QQ^T \\ne I$），$R\\mathbf x = Q^T\\mathbf b$ 只是必要條件；當 $\\mathbf b \\notin R(A)$ 原方程無解，$R^{-1}Q^T\\mathbf b$ 只是最小平方解"
+    ],
+    "explanation": "(a) 令 $M = RR^T$。\n- $\\text{rank}(QMQ^T) \\le \\text{rank}(M)$（乘積的秩不超過任一因子）；\n- $M = Q^T(QMQ^T)Q$（因 $Q^TQ = I_n$）⇒ $\\text{rank}(M) \\le \\text{rank}(QMQ^T)$。\n所以 $\\text{rank}(A) = \\text{rank}(RR^T)$；再用題目同樣的事實 $\\text{rank}(R) = \\text{rank}(RR^T)$，得 $\\text{rank}(A) = \\text{rank}(R)$。\n(b) 錯在「$QR\\mathbf x = \\mathbf b \\Rightarrow Q^TQR\\mathbf x = Q^T\\mathbf b$」只有單向蘊含：左乘 $Q^T$（m×n、m > n）會丟掉 $\\mathbf b$ 在 $R(A)^\\perp$ 的成分，$R\\mathbf x = Q^T\\mathbf b$ 的解不一定滿足原方程。\n正確說法：只有在 $\\mathbf b \\in R(A)$（方程有解）時，$\\mathbf x = R^{-1}Q^T\\mathbf b$ 才是解；一般情況下它是最小平方解 $\\min\\|A\\mathbf x - \\mathbf b\\|$。例子中 $\\mathbf b = (0, 1)^T \\notin R(A)$，原方程根本無解。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中山）",
+    "id": "103-grad-nsysumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "下面的問題共有二個子題，只要簡短扼要地回答提問即可，不須寫出答案背後的推導。\nLet V be a vector space with dim(V) = n and an ordered basis $E := [\\mathbf x_1, \\cdots, \\mathbf x_n]$. Let $F := [\\mathbf y_1, \\cdots, \\mathbf y_n]$ be the ordered orthonormal basis generated from basis E by applying the Gram-Schmidt Orthogonalization Process. For any $\\mathbf v \\in V$, let $[\\mathbf v]_E$ and $[\\mathbf v]_F$ denote the coordinate vectors of v with respect to bases E and F, respectively. Let T denote the transition matrix from basis E to basis F. Let $L: V \\mapsto V$, i.e. L is a linear operator mapping V into itself, and suppose that\n$$L(\\mathbf x_i) = \\alpha_{i1}\\mathbf x_1 + \\alpha_{i2}\\mathbf x_2 + \\cdots + \\alpha_{in}\\mathbf x_n,\\quad \\text{for } i = 1, \\cdots, n$$\nLet's denote the matrix representation of L with respect to basis E by A.\n(a) (6%) Write an equation to indicate the relationship between the two coordinate vectors $[L(\\mathbf v)]_E$ and $[\\mathbf v]_F$.\n(b) (8%) Obviously, matrix T relates to the two bases E and F. What conclusions about vectors in basis E and/or in basis F can be drawn if the matrix T is known to be diagonal?",
+    "blanks": [
+      "(a) $[L(\\mathbf v)]_E = A\\,T^{-1}[\\mathbf v]_F$，其中 $A = [\\alpha_{ij}]^T$；(b) T 為對角 ⇔ 原基底 E 的向量兩兩正交，且 $\\mathbf y_i = \\mathbf x_i/\\|\\mathbf x_i\\|$、$T = \\text{diag}(\\|\\mathbf x_1\\|, \\ldots, \\|\\mathbf x_n\\|)$"
+    ],
+    "explanation": "(a) A 的第 i 行是 $[L(\\mathbf x_i)]_E = (\\alpha_{i1}, \\ldots, \\alpha_{in})^T$，所以 $A = [\\alpha_{ij}]^T$，$[L(\\mathbf v)]_E = A[\\mathbf v]_E$。\n轉換矩陣 $[\\mathbf v]_F = T[\\mathbf v]_E$ ⇒ $[\\mathbf v]_E = T^{-1}[\\mathbf v]_F$，合起來 $[L(\\mathbf v)]_E = AT^{-1}[\\mathbf v]_F$。\n(b) Gram–Schmidt 使 $\\mathbf x_j = \\sum_{i\\le j} r_{ij}\\mathbf y_i$，所以 T 一般是上三角（正是 QR 分解的 R）。\nT 為對角代表每個 $\\mathbf x_j$ 只是 $\\mathbf y_j$ 的倍數：E 原本就是正交基底（各向量兩兩正交），F 只是把它們正規化，$T = \\text{diag}(\\|\\mathbf x_i\\|)$；若 T = I，則 E 本身就是正交規範基底。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中山）",
+    "id": "103-grad-nsysumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Consider the following system of differential equations:\n$$\\dot x_1(t) = a_{11}x_1(t) + a_{12}x_2(t),\\qquad \\dot x_2(t) = a_{21}x_1(t) + a_{22}x_2(t) + u(t)$$\nwhere $a_{11}, a_{12}, a_{21}, a_{22}$ are constant coefficients.\n(a) (10%) Let $a_{21} = -a_{11}$, and $a_{12} = -a_{22}$. Suppose $a_{11} + a_{22} \\ne 0$ and u ≡ 0. Find the solution of $x_1$ and $x_2$ for the initial conditions $x_1(0) = a_{22} + 1$, $x_2(0) = a_{11} - 1$.\n(b) (4%) Suppose $a_{11} = 0$, $a_{12} = 1$, $a_{21} = 0$, $a_{22} = -2$, and $u(t) = k(2x_1(t) - x_2(t))$. Find the range of k such that the solution of $x_1$ and $x_2$ converges to zero for any initial condition.\n(c) (5%) Suppose $a_{11} = 0$, $a_{12} = 1$, $a_{21} = 0$, $a_{22} = -2$, and $u(t) = k(2x_1(t) - x_2(t))$. Find the range of k such that the solution of $x_1$ and $x_2$ exhibits oscillatory behavior for any nonzero initial condition.\n(d) (6%) For the values $a_{11} = -1$, $a_{12} = 1$, $a_{21} = -3$, $a_{22} = -1$, and $u(t) = 1 + \\cos(2t)$, calculate the steady-state response of $y(t) = 2x_1(t) - x_2(t)$.",
+    "blanks": [
+      "(a) $x_1 = a_{22} + e^{(a_{11} + a_{22})t}$，$x_2 = a_{11} - e^{(a_{11} + a_{22})t}$；(b) $-2 < k < 0$；(c) $-6 - 4\\sqrt2 < k < -6 + 4\\sqrt2$；(d) $y_{ss} = \\dfrac14 + \\dfrac14(\\sin 2t - 2\\cos 2t) = \\dfrac14 + \\dfrac{\\sqrt5}{4}\\cos(2t - 153.4°)$"
+    ],
+    "explanation": "(a) 矩陣 $\\begin{bmatrix} a_{11} & -a_{22} \\\\ -a_{11} & a_{22} \\end{bmatrix}$：行列式 0、跡 $s = a_{11} + a_{22}$，特徵值 $0$、$s$。\n$\\lambda = 0$：特徵向量 $(a_{22}, a_{11})$；$\\lambda = s$：$(1, -1)$。\n初值 $(a_{22} + 1, a_{11} - 1) = (a_{22}, a_{11}) + (1, -1)$ ⇒ $x_1 = a_{22} + e^{st}$，$x_2 = a_{11} - e^{st}$（代回驗證成立）。\n(b) $\\dot x_1 = x_2$，$\\dot x_2 = 2kx_1 - (2 + k)x_2$，特徵方程 $\\lambda^2 + (2 + k)\\lambda - 2k = 0$。\n二次式根皆在左半平面 ⇔ 係數同正：$2 + k > 0$、$-2k > 0$ ⇒ $-2 < k < 0$。\n(c) 振盪 ⇔ 複數根：$(2 + k)^2 + 8k < 0 \\Rightarrow k^2 + 12k + 4 < 0 \\Rightarrow -6 - 4\\sqrt2 < k < -6 + 4\\sqrt2$（約 $-11.66 < k < -0.34$）。\n(d) $\\dfrac{Y}{U} = \\dfrac{1 - s}{s^2 + 2s + 4}$（由 $(sI - A)^{-1}$ 求得 $X_1 = U/\\Delta$、$X_2 = (s + 1)U/\\Delta$）。\n直流：$\\tfrac14$；$s = 2j$：$\\dfrac{1 - 2j}{4j} = \\dfrac{-2 - j}{4}$ ⇒ $\\text{Re}\\left[\\dfrac{-2 - j}{4}e^{j2t}\\right] = \\dfrac{-2\\cos 2t + \\sin 2t}{4}$。\n$y_{ss} = \\dfrac14 + \\dfrac14(\\sin 2t - 2\\cos 2t)$（振幅 $\\sqrt5/4$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中山）",
+    "id": "103-grad-nsysumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Let $\\mathbf F(x, y, z) = (y + y^2z)\\mathbf i + (x - z + 2xyz)\\mathbf j + (-y + xy^2)\\mathbf k$\n(a) (3%) Verify that F is conservative.\n(b) (10%) Find a potential function f(x, y, z) for F(x, y, z).\n(c) (2%) Find $\\int_C\\mathbf F\\cdot d\\mathbf r$, where C is the straight line going from the points (2,2,1) to the point (1, -1, 2).",
+    "blanks": [
+      "(a) $\\nabla\\times\\mathbf F = \\mathbf 0$；(b) $f = xy + xy^2z - yz + C$；(c) $-7$"
+    ],
+    "explanation": "(a) $\\partial_yR - \\partial_zQ = (-1 + 2xy) - (-1 + 2xy) = 0$；$\\partial_zP - \\partial_xR = y^2 - y^2 = 0$；$\\partial_xQ - \\partial_yP = (1 + 2yz) - (1 + 2yz) = 0$。旋度為零且定義域為整個 $\\mathbb R^3$（單連通），所以 F 保守。\n(b) $f_x = y + y^2z \\Rightarrow f = xy + xy^2z + g(y, z)$；$f_y = x + 2xyz + g_y = x - z + 2xyz \\Rightarrow g = -yz + h(z)$；$f_z = xy^2 - y + h' = -y + xy^2 \\Rightarrow h$ 為常數。\n$f = xy + xy^2z - yz$。\n(c) $f(1, -1, 2) - f(2, 2, 1) = (-1 + 2 + 2) - (4 + 8 - 2) = 3 - 10 = -7$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "工程數學（中山）",
+    "id": "103-grad-nsysumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "Evaluate the following integral\n$$\\int_0^{\\pi/2}\\left(\\int_y^{2y}\\frac{\\sin(x)}{x}dx\\right)dy + \\int_{\\pi/2}^\\pi\\left(\\int_y^\\pi\\frac{\\sin(x)}{x}dx\\right)dy$$",
+    "blanks": [
+      "1"
+    ],
+    "explanation": "【交換積分順序】區域為 $0 \\le x \\le \\pi$、$\\dfrac x2 \\le y \\le x$（兩塊合起來正好是這個三角形）：\n$$\\int_0^\\pi\\frac{\\sin x}{x}\\left(x - \\frac x2\\right)dx = \\frac12\\int_0^\\pi\\sin x\\,dx = 1.$$"
   }
 ]
