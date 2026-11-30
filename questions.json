@@ -337850,5 +337850,374 @@
     ],
     "explanation": "【非反相放大器＋二極體橋限幅】\n回授元件（輸出到反相端）為 $R_2$ 並聯「二極體橋＋（稽納 ∥ $R_3$）」。令回授元件兩端電壓 $v_f = v_O - v_I$，回授電流 $= v_I/R_1$。\n- $|v_f| < 2V_D = 1.4$ V：橋不導通，只有 $R_2$：$v_O = (1 + R_2/R_1)v_I = 101v_I$，到 $|v_I| = 14$ mV、$|v_O| = 1.414$ V 為止。\n- $1.4\\ \\text{V} < |v_f| < V_Z + 2V_D = 8.2$ V：電流經兩顆二極體與 $R_3$：$\\dfrac{v_I}{1\\,\\text{k}} = \\dfrac{v_f}{100\\,\\text{k}} + \\dfrac{v_f - 1.4}{100\\,\\text{k}}$ ⇒ $v_f = \\dfrac{100v_I + 1.4}{2}$，$v_O = 51v_I + 0.7$（正側），到 $v_I = 0.15$ V、$v_O = 8.35$ V 為止。\n- $|v_f| > 8.2$ V：稽納崩潰把 $v_f$ 箝在 8.2 V：$v_O = v_I + 8.2$（斜率 1）。\n負側對稱（$v_O = 51v_I - 0.7$、$v_O = v_I - 8.2$）。不論極性，橋讓電流以同方向流過稽納。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/94-grad-ncuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電子學（中央）",
+    "id": "95-grad-ncuee-01",
+    "type": "single",
+    "points": 3,
+    "question": "1-1 Which of the following statements is wrong for an ideal voltage amplifier?",
+    "options": [
+      "an infinitely high input resistance",
+      "an infinitely high output resistance",
+      "an infinitely high open-circuit voltage gain"
+    ],
+    "answerIndex": 1,
+    "explanation": "理想電壓放大器：輸入電阻無限大（不從信號源取電流）、輸出電阻為 0（負載變化不影響輸出電壓）、開路電壓增益無限大。輸出電阻無限大是錯的（那是理想電流放大器的輸出端）。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電子學（中央）",
+    "id": "95-grad-ncuee-02",
+    "type": "single",
+    "points": 3,
+    "question": "1-2 Which of the following statements is wrong?",
+    "options": [
+      "the forward-biased current of a pn diode increases as operating temperature increases",
+      "the emitter-base capacitance ($C_\\pi$) is usually larger than the collector-base capacitance ($C_\\mu$) in a BJT amplifier",
+      "an emitter follower has an infinitely high output resistance"
+    ],
+    "answerIndex": 2,
+    "explanation": "(A) 固定順偏電壓時，$I_S$ 隨溫度急增，電流增加（等效為固定電流時 $V_D$ 約 $-2$ mV/°C），正確；(B) $C_\\pi$ 含順偏 EBJ 的擴散電容，比逆偏 CBJ 的 $C_\\mu$ 大，正確；(C) 射極隨耦器輸出電阻約 $r_e + R_s/(\\beta + 1)$，很小，錯誤。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電子學（中央）",
+    "id": "95-grad-ncuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 19,
+    "question": "2-1 The NMOS transistor in the source-follower circuit of Fig. 1(a) has $g_m = 5$ mA/V and a very large $r_o$. Find the open-circuit voltage gain ($v_{o1}/v_i$) and the output resistance ($R_{o1}$). (6分)\n2-2 The NMOS transistor in the common-gate amplifier of Fig. 1(b) has $g_m = 5$ mA/V and a very large $r_o$. Find the input resistance ($R_{i2}$) and the voltage gain ($v_o/v_{i2}$). (6分)\n2-3 If the output of the source follower in Fig. 1(a) is connected to the input of the common-gate amplifier in Fig. 1(b), find the overall voltage gain $v_o/v_i$. (7分)",
+    "blanks": [
+      "2-1 $v_{o1}/v_i \\approx 0.98$，$R_{o1} \\approx 196\\,\\Omega$；2-2 $R_{i2} \\approx 196\\,\\Omega$，$v_o/v_{i2} \\approx 7.14$；2-3 $v_o/v_i \\approx 3.5$"
+    ],
+    "explanation": "【源極隨耦器串接共閘極】$1/g_m = 0.2\\,\\text{k}\\Omega$。\n2-1 $\\dfrac{v_{o1}}{v_i} = \\dfrac{g_mR_S}{1 + g_mR_S} = \\dfrac{50}{51} \\approx 0.98$；$R_{o1} = \\dfrac{1}{g_m}\\Big\\|10\\,\\text{k} = 0.2\\|10 \\approx 196\\,\\Omega$。\n2-2 由源極看入：$R_{i2} = 10\\,\\text{k}\\Big\\|\\dfrac{1}{g_m} \\approx 196\\,\\Omega$；$\\dfrac{v_o}{v_{i2}} = g_m(5\\,\\text{k}\\|2\\,\\text{k}) = 5\\times 1.429 \\approx 7.14$。\n2-3 用戴維寧等效：$\\dfrac{v_{i2}}{v_i} = 0.98\\times\\dfrac{R_{i2}}{R_{o1} + R_{i2}} = 0.98\\times 0.5 = 0.49$，總增益 $0.49\\times 7.14 \\approx 3.5$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/95-grad-ncuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電子學（中央）",
+    "id": "95-grad-ncuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "3-1 The circuit of Fig. 2(a) is a source follower with positive feedback. The transconductances of $Q_1$ and $Q_2$ are $g_{m1}$ and $g_{m2}$, respectively. The capacitances $C_{gs}$ and $C_{gd}$ can be neglected. Also neglect output resistance $r_o$ and body effect. Calculate the input resistance $R_{in}$. (6分)",
+    "blanks": [
+      "$R_{in} = -\\left(\\dfrac{1}{g_{m1}} + \\dfrac{1}{g_{m2}}\\right)$（負電阻）"
+    ],
+    "explanation": "【正回授產生負電阻】\n輸入節點接 $Q_1$ 閘極與 $Q_2$ 汲極（$I_b$ 為理想電流源）；$Q_2$ 閘極接 $V_{BIAS}$（交流接地），源極與 $Q_1$ 源極相接，該節點只接理想電流源 $I$。\n源極節點 $v_s$：$g_{m1}(v_{in} - v_s) + g_{m2}(0 - v_s) = 0 \\Rightarrow v_s = \\dfrac{g_{m1}}{g_{m1} + g_{m2}}v_{in}$。\n輸入電流全部流入 $Q_2$ 汲極：$i_{in} = g_{m2}(0 - v_s) = -\\dfrac{g_{m1}g_{m2}}{g_{m1} + g_{m2}}v_{in}$，\n$$R_{in} = \\frac{v_{in}}{i_{in}} = -\\frac{g_{m1} + g_{m2}}{g_{m1}g_{m2}} = -\\left(\\frac{1}{g_{m1}} + \\frac{1}{g_{m2}}\\right).$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/95-grad-ncuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:640px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電子學（中央）",
+    "id": "95-grad-ncuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "3-2 The circuit of Fig. 2(b) is a common-source configuration with a resistive feedback, which can be used as an active inductor. Calculate the s-domain output resistance $Z_{out}(s)$ in terms of $R_F$, $g_m$, $C_{gs}$, and $C_{gd}$. (6分)",
+    "blanks": [
+      "$Z_{out}(s) = \\dfrac{1 + sR_F(C_{gs} + C_{gd})}{(1 + sR_FC_{gd})(g_m + sC_{gs})}$"
+    ],
+    "explanation": "【主動電感】\n令 $Y_f = \\dfrac{1}{R_F} + sC_{gd}$（閘汲之間）、$Y_g = sC_{gs}$（閘源之間）。汲極加測試電壓 $v$：\n閘極電壓 $v_g = v\\dfrac{Y_f}{Y_f + Y_g}$；流入電流 $i = g_mv_g + Y_f(v - v_g) = v\\dfrac{Y_f(g_m + Y_g)}{Y_f + Y_g}$。\n$$Z_{out} = \\frac{Y_f + Y_g}{Y_f(g_m + Y_g)} = \\frac{1 + sR_F(C_{gs} + C_{gd})}{(1 + sR_FC_{gd})(g_m + sC_{gs})}.$$\n低頻為 $1/g_m$，頻率升高時阻抗上升（零點 $\\dfrac{1}{R_F(C_{gs} + C_{gd})}$ 在極點之前），呈電感性；忽略 $C_{gd}$ 時 $Z \\approx \\dfrac{1 + sR_FC_{gs}}{g_m}$，等效 $\\dfrac{1}{g_m}$ 串聯 $L = \\dfrac{R_FC_{gs}}{g_m}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/95-grad-ncuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:640px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電子學（中央）",
+    "id": "95-grad-ncuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3-3 The circuit of Fig. 2(c) is a gyrator which can be used as an active inductor. Assume that ideal op amps are applied in the circuit. Calculate the s-domain input impedance $Z_{in}(s)$. (10分)",
+    "blanks": [
+      "$Z_{in}(s) = \\dfrac{sC_5R_1R_2R_3}{R_4}$，即電感 $L = \\dfrac{C_5R_1R_2R_3}{R_4}$"
+    ],
+    "explanation": "【雙運放迴轉器】理想運放兩輸入端等電位、不吃電流。\n- $A_1$：反相端接在 $R_4$、$R_3$ 之間，電位 $= v_{in}$ ⇒ $A_1$ 輸出 $v_X = v_{in}\\left(1 + \\dfrac{R_4}{R_3}\\right)$。\n- $A_2$：同相端接輸入節點，反相端電位也是 $v_{in}$；流過 $R_1$ 的電流 $i = \\dfrac{v_X - v_{in}}{R_1} = \\dfrac{R_4}{R_1R_3}v_{in}$ 全部流過 $C_5$，$A_2$ 輸出 $v_W = v_{in} - \\dfrac{i}{sC_5}$。\n- 輸入電流只流經 $R_2$：$i_{in} = \\dfrac{v_{in} - v_W}{R_2} = \\dfrac{R_4}{sC_5R_1R_2R_3}v_{in}$。\n$$Z_{in} = \\frac{sC_5R_1R_2R_3}{R_4}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/95-grad-ncuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:640px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電子學（中央）",
+    "id": "95-grad-ncuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "A feedback circuit is shown in Fig. 3, which consists of a common-gate amplifier formed by $Q_1$ and $R_D$. The capacitive divider $C_1$, $C_2$ senses the output voltage, applying the result to the gate of common-source transistor $Q_f$. The bias circuit for $Q_f$ is not shown. The design parameters are illustrated as follows: $g_{m1} = 5$ mA/V, $g_{mf} = 1$ mA/V, $R_D = 10\\,\\text{k}\\Omega$, $C_1 = 0.9$ pF, and $C_2 = 0.1$ pF. Assume that $C_1$ and $C_2$ are sufficiently small that their loading effect on the basic amplifier can be neglected. Also neglect output resistance $r_o$ and body effect.\n4-1 Derive the expressions of the transimpedance gain $V_o/I_s$. (12分)\n4-2 Find the output resistance $R_{out}$. (6分)",
+    "blanks": [
+      "4-1 $\\dfrac{V_o}{I_s} = \\dfrac{R_D}{1 + g_{mf}R_D\\frac{C_1}{C_1 + C_2}} = 1\\,\\text{k}\\Omega$；4-2 $R_{out} = \\dfrac{R_D}{1 + 9} = 1\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【並-並回授的轉阻放大器】\n回授係數：$v_{gf} = V_o\\dfrac{C_1}{C_1 + C_2} = 0.9V_o$，$Q_f$ 從輸入節點抽走 $g_{mf}v_{gf}$，$\\beta = 0.9g_{mf} = 0.9$ mA/V。\n開迴路（共閘極，忽略 $r_o$）：輸入電流全部經 $Q_1$ 流到汲極，$A = R_D = 10\\,\\text{k}\\Omega$。\n直接列式：$Q_1$ 的信號電流 $= I_s - g_{mf}(0.9V_o)$，$V_o = R_D[I_s - 0.9g_{mf}V_o]$ ⇒\n$$\\frac{V_o}{I_s} = \\frac{R_D}{1 + 0.9g_{mf}R_D} = \\frac{10\\,\\text{k}}{1 + 9} = 1\\,\\text{k}\\Omega.$$\n4-2 開迴路輸出電阻（往 $Q_1$ 汲極看入無限大）$= R_D$，$R_{out} = \\dfrac{R_D}{1 + A\\beta} = \\dfrac{10\\,\\text{k}}{10} = 1\\,\\text{k}\\Omega$。\n（輸入電阻也降為 $\\dfrac{1/g_{m1}}{10} = 20\\,\\Omega$。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/95-grad-ncuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電子學（中央）",
+    "id": "95-grad-ncuee-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "A sinusoidal oscillator is formed of an amplifier with a constant gain of 10 and a second-order bandpass filter. If this oscillator circuit produces sustained oscillations at 2 kHz, find\n5-1 the pole frequency, (3分)\n5-2 the center-frequency gain of the filter. (3分)",
+    "blanks": [
+      "5-1 $f_0 = 2$ kHz；5-2 $0.1$"
+    ],
+    "explanation": "【Barkhausen 條件】\n迴路增益 $A\\cdot T(j\\omega)$ 須為 1（相位 0）。帶通濾波器只在中心頻率（極點頻率）相位為 0，所以振盪在 $f_0$：5-1 極點頻率 2 kHz。\n5-2 $10\\times K = 1 \\Rightarrow$ 中心頻率增益 $K = 0.1$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電子學（中央）",
+    "id": "95-grad-ncuee-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 9,
+    "question": "For the circuit in Fig. 4, the diodes are assumed to have a constant 0.6 V drop when conducting, and the op amplifier saturates at ±10 V.\n6-1 Sketch and label the transfer characteristic. (3分)\n6-2 What is the maximum diode current? (3分)\n6-3 If $R_1$ is eliminated and $R_2$ is short-circuited, sketch and label the transfer characteristic. (3分)",
+    "blanks": [
+      "6-1 $|v_I| \\le 0.1$ V：$v_O = 6v_I$；$|v_I| > 0.1$ V：$v_O = \\pm 0.6$ V；6-2 約 0.46 mA；6-3 $|v_I| \\le 0.6$ V：$v_O = v_I$，之外 $v_O = \\pm 0.6$ V"
+    ],
+    "explanation": "【回授取自限幅點的非反相放大器】\n$R_2$ 接在 20 kΩ 之後的 $v_O$ 節點，所以 $v_O$ 在迴路內：\n6-1 二極體不導通時 $v_O = \\left(1 + \\dfrac{50}{10}\\right)v_I = 6v_I$，直到 $|v_O| = 0.6$ V，即 $|v_I| = 0.1$ V。之後 $v_O$ 被箝在 ±0.6 V，反相端最多 0.1 V，迴路失去作用，運放輸出飽和到 ±10 V，$v_O$ 維持 ±0.6 V。\n6-2 運放飽和 10 V 時，流過 20 kΩ 的電流 $\\dfrac{10 - 0.6}{20\\,\\text{k}} = 0.47$ mA，扣掉流入 $R_2 + R_1$ 的 $\\dfrac{0.6}{60\\,\\text{k}} = 0.01$ mA，二極體最大電流約 0.46 mA。\n6-3 變成單位增益隨耦器（回授仍取自 $v_O$）：$|v_I| \\le 0.6$ V 時 $v_O = v_I$；超過後 $v_O$ 箝在 ±0.6 V（運放飽和，二極體電流 $\\dfrac{9.4}{20\\,\\text{k}} = 0.47$ mA）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/95-grad-ncuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 95,
+    "subject": "電子學（中央）",
+    "id": "95-grad-ncuee-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "For the high-voltage Wien-bridge oscillator with a nonlinear control network for amplitude, as shown in Fig. 5, find\n7-1 the frequency of oscillation, (8分)\n7-2 the peak-to-peak amplitude of the $v_O$, by modeling each diode as a 0.7 V battery in series with a 100 Ω resistance when conducting. (12分)",
+    "blanks": [
+      "7-1 $f_0 = \\dfrac{1}{2\\pi RC} \\approx 995$ Hz；7-2 依卷面數值（10 kΩ 接地、21 kΩ 串聯），迴路增益最小仍為 3.1 > 3，二極體網路無法把增益壓到 3，振幅會一直成長到運放飽和"
+    ],
+    "explanation": "【Wien 電橋振盪器】\n7-1 $R_s = R_p = 10\\,\\text{k}\\Omega$、$C_s = C_p = 16$ nF：\n$$f_0 = \\frac{1}{2\\pi RC} = \\frac{1}{2\\pi(10^4)(16\\times 10^{-9})} \\approx 995\\ \\text{Hz},$$\n此時 RC 網路由輸出到同相端的增益為 $1/3$，運放閉迴路增益至少要 3。\n7-2 反相端接 10 kΩ 到地，往輸出依序是 21 kΩ 與「10 kΩ ∥ 兩個反向二極體」：\n- 小振幅（二極體不導通）：增益 $1 + \\dfrac{21 + 10}{10} = 4.1 > 3$，起振；\n- 二極體導通後 10 kΩ 那段的等效電阻下降，但最低也是 0，增益最低 $1 + \\dfrac{21}{10} = 3.1$，仍大於 3。\n所以依卷面的手寫數值，非線性網路無法把迴路增益拉回 1，振幅會成長到運放飽和為止（需知道電源電壓才能決定）。\n一般作法：若串聯電阻為 $R_x < 20\\,\\text{k}\\Omega$，令二極體網路在振幅峰值附近的平均等效電阻 $= 20\\,\\text{k} - R_x$，再由「0.7 V 電池 ＋ 100 Ω」模型求出 a、b 間電壓 $v_{ab}$ 的峰值，進而得到 $v_O$ 峰值（$v_O = 3v_+$ 的比例）。考生作答時可先指出數值問題，再說明此方法。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/95-grad-ncuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中央）",
+    "id": "96-grad-ncuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "1-1 Figure 1 shows a typical $i_D$-$v_D$ characteristic of a p-n diode. As you can see, under forward-bias, we can use a small voltage swing to create a large current swing and obtain a transconductance ($g_m$) gain. This is the same as the case of $i_C$-$V_{BE}$ characteristic (as shown in Figure 2) of a BJT, which can serve as an amplifier. Can you tell me why in nowadays we never use the diode to serve as an amplifier? (6分)",
+    "blanks": [
+      "二極體只有兩個端點，輸入與輸出是同一個埠：電流的變化直接流回信號源，信號源必須自己提供這些功率，沒有輸入輸出隔離、也沒有功率增益；BJT 有第三端，用小功率的 B-E 埠控制 C-E 埠的大電流，且集極端輸出阻抗高、與輸入隔離"
+    ],
+    "explanation": "【為什麼需要三端元件】\n二極體的 $g_m = 1/r_d$ 只是「同一個埠」的電壓-電流關係：信號電壓加在二極體上，產生的大電流仍然流經信號源本身，等於二極體只是一個小電阻負載，輸出功率完全由信號源提供，功率增益 ≤ 1。\nBJT 的 $v_{BE}$ 在輸入埠（基極電流很小，輸入功率小），而產生的 $i_C$ 流在另一個埠（集極–射極），可以接大的負載電阻、從電源取得能量，得到電壓與功率增益；集極逆偏使輸出端高阻抗、與輸入隔離（單向性）。\n所以一般放大器使用電晶體這類三端主動元件，而不用二極體。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ncuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中央）",
+    "id": "96-grad-ncuee-02",
+    "type": "single",
+    "points": 4,
+    "question": "1-2 In the early year (before the invention of transistor), the engineer still can use a diode to serve as an amplifier. However, a circuit element is necessary to be integrated with the diode. Can you choose a suitable one from the following answers?",
+    "options": [
+      "Resistor",
+      "Capacitor",
+      "Circulator",
+      "Transformer"
+    ],
+    "answerIndex": 2,
+    "explanation": "早期（及現在的微波領域）用具有負電阻區的二極體（穿隧二極體、Gunn、IMPATT 等）做「反射式放大器」：入射波打到負電阻上，反射係數大於 1，反射波被放大。要把輸入波與放大後的反射波分開，必須接一個環行器（circulator），讓輸入、二極體、輸出三個埠單向傳遞。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中央）",
+    "id": "96-grad-ncuee-03",
+    "type": "single",
+    "points": 4,
+    "question": "Figure 3 shows a typical high-frequency small-signal model of a BJT.\n2-1 Can you tell me, in order to achieve an unilateral amplifier, the value of which circuit element in this figure should be minimized?",
+    "options": [
+      "$r_x$",
+      "$C_\\pi$",
+      "$g_m$",
+      "$C_\\mu$"
+    ],
+    "answerIndex": 3,
+    "explanation": "單向（unilateral）代表輸出不影響輸入。模型中唯一跨接在輸入（B′）與輸出（C）之間的元件是 $C_\\mu$，它造成反向傳輸與米勒效應，要盡量小。故選 (D)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ncuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中央）",
+    "id": "96-grad-ncuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "2-2 The unit-gain cut-off frequency of a BJT, which can be obtained by the shown equivalent circuit model, and the corresponding one of a MOSFET are given by: $f_T(\\text{MOSFET}) = \\dfrac{g_m}{2\\pi(C_{gs} + C_{gd})}$, $f_T(\\text{BJT}) = \\dfrac{g_m}{2\\pi(C_\\pi + C_\\mu)}$. Does the Miller effect play an important role in the derivations of these two equations? (Please explain your answer based on Figure 3) (8分)",
+    "blanks": [
+      "不會。$f_T$ 是短路電流增益 $|h_{fe}| = 1$ 的頻率，推導時集極對射極交流短路，$C_\\mu$ 兩端電壓就是 $V_\\pi$，沒有被放大，直接與 $C_\\pi$ 並聯；所以分母是 $C_\\pi + C_\\mu$，沒有米勒倍增"
+    ],
+    "explanation": "【$f_T$ 的定義是輸出短路】\n求 $f_T$ 時把 C 對 E 短路，輸入加電流 $I_b$，量輸出短路電流 $I_c$：\n$$V_\\pi = \\frac{I_b}{1/r_\\pi + s(C_\\pi + C_\\mu)},\\quad I_c = (g_m - sC_\\mu)V_\\pi \\approx g_mV_\\pi.$$\n$C_\\mu$ 的另一端接到交流地（短路的集極），它兩端的電壓只有 $V_\\pi$，跟 $C_\\pi$ 完全並聯，不像有負載時那樣被乘上 $(1 + g_mR_L')$。所以 $\\beta(s) \\approx \\dfrac{\\beta_0}{1 + s(C_\\pi + C_\\mu)r_\\pi}$，$\\omega_T = \\dfrac{g_m}{C_\\pi + C_\\mu}$，米勒效應在這裡不扮演角色（它只出現在有負載電阻的放大器頻寬分析）。MOSFET 同理。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ncuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中央）",
+    "id": "96-grad-ncuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "Figure 4 (a) and (b) shows the typical $i_D$-$v_{DS}$ and $i_C$-$v_{CE}$ curves of a MOSFET and an npn BJT.\n3-1 Explain why the BJT amplifier usually has a better linearity than that of the MOSFET amplifier, based on these two typical I-V curves? (8分)",
+    "blanks": [
+      "BJT 的 $i_C$ 曲線在等間距 $i_B$ 下也是等間距（$i_C = \\beta i_B$，線性控制）；MOSFET 在等間距 $v_{GS}$ 下 $i_D$ 曲線間距越來越大（平方律），轉移特性非線性"
+    ],
+    "explanation": "【由輸出特性曲線的間距判斷】\nFig. 4(b)：$i_B$ 每增加 5 µA，$i_C$ 曲線大約等距上升（約 0.5 mA），表示 $i_C = \\beta i_B$ 為線性關係；以電流驅動時，輸出電流正比於輸入，失真小。\nFig. 4(a)：$v_{GS}$ 每增加 1 V，$i_D$ 曲線間距由 4、8、12 mA… 越來越大，因為 $i_D \\propto (v_{GS} - V_t)^2$，信號擺幅大時正負半週增益不同，產生二次諧波失真。\n所以在同樣的輸出擺幅下，BJT 放大器的線性度一般較好（另外 BJT 主動區曲線較平，$r_o$ 較穩定）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ncuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:640px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中央）",
+    "id": "96-grad-ncuee-06",
+    "type": "single",
+    "points": 4,
+    "question": "3-2 In Fig. 4(b), if the BJT enters the saturation region, can you tell me the values of which two circuit elements as shown in Fig. 3 will change significantly?",
+    "options": [
+      "$r_\\pi$ and $g_m$",
+      "$C_\\pi$ and $C_\\mu$",
+      "$C_\\pi$ and $r_o$",
+      "$C_\\mu$ and $g_m$"
+    ],
+    "answerIndex": 3,
+    "explanation": "飽和時 CBJ 也順偏：\n- $C_\\mu$ 由逆偏的小接面電容變成含擴散電容的大電容（大量少數載子儲存在基極、集極），大幅增加；\n- $i_C$ 不再受 $v_{BE}$（或 $i_B$）控制，$i_C < \\beta i_B$，小信號轉導 $g_m$ 大幅下降（電晶體失去放大能力）。\n故選 (D)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ncuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:640px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中央）",
+    "id": "96-grad-ncuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "Calculate the voltage gains ($v_o/v_i$) for the following circuits:\n4-1 Figure 5(a) shows a folded MOS amplifier formed by cascading two common source stages. Assuming $Q_1$ and $Q_2$ have the same transconductance of 1 mA/V, bias current I = 100 µA, $V_{An} = |V_{Ap}| = 2$ V, and the biasing current sources have an output resistance equal to that of $Q_1$. Find its overall voltage gain. (6分)\n4-2 The MOSFETs in the circuit of Fig. 5(b) are matched, having $\\mu_nC_{ox}(W/L)_1 = \\mu_pC_{ox}(W/L)_2 = 1.0\\ \\text{mA/V}^2$, threshold voltage $|V_t| = 0.5$ V, $r_O = \\infty$, and feedback resistor $R_F = 100\\,\\text{k}\\Omega$. Find the voltage gain of the amplifier. (6分)\n4-3 Figure 5(c) shows a circuit for a voltage to current converter employing an op-amp with an open circuit voltage gain A = 1000. The MOSFET $Q_1$ has a transconductance $g_m = 1.0$ mA/V and $r_O = \\infty$, a source resistor $R_S = 1\\,\\text{k}\\Omega$ and a drain resistor $R_D = 10\\,\\text{k}\\Omega$. Find its closed-loop voltage gain. (6分)",
+    "blanks": [
+      "4-1 $+100$ V/V；4-2 $-199$ V/V；4-3 約 $-9.98$ V/V"
+    ],
+    "explanation": "4-1 $r_o = \\dfrac{2\\ \\text{V}}{0.1\\ \\text{mA}} = 20\\,\\text{k}\\Omega$。每一級共源極負載 $r_o\\|r_o = 10\\,\\text{k}\\Omega$，增益 $-g_m(10\\,\\text{k}) = -10$；兩級 $(-10)(-10) = +100$ V/V。\n4-2 ±1.5 V 對稱，直流時輸入輸出都在 0 V（$R_F$ 無直流電流），$V_{OV} = 1.5 - 0.5 = 1$ V，$g_{m1} = g_{m2} = 1\\times 1 = 1$ mA/V。\n輸入由理想電壓源直接接閘極，$R_F$ 跨在輸入輸出之間：輸出節點 $(g_{m1} + g_{m2})v_i + \\dfrac{v_o - v_i}{R_F} = 0$，\n$$\\frac{v_o}{v_i} = 1 - (g_{m1} + g_{m2})R_F = 1 - 200 = -199\\ \\text{V/V}.$$\n4-3 運放輸出接閘極，源極回授到反相端：$v_s = v_g\\dfrac{g_mR_S}{1 + g_mR_S} = 0.5v_g$，$v_g = A(v_i - v_s)$ ⇒ $v_s = \\dfrac{500}{501}v_i$。\n$i_d = v_s/R_S$，$v_o = -i_dR_D = -\\dfrac{R_D}{R_S}\\cdot\\dfrac{500}{501}v_i \\approx -9.98v_i$（理想為 $-R_D/R_S = -10$）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ncuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中央）",
+    "id": "96-grad-ncuee-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "Figure 6 shows the topology of a two-stage CMOS operational amplifier. The design parameters are listed as follows: $(W/L)_1 = (W/L)_2 = 20\\,\\mu\\text{m}/0.8\\,\\mu\\text{m}$, $(W/L)_3 = (W/L)_4 = 5\\,\\mu\\text{m}/0.8\\,\\mu\\text{m}$, $(W/L)_6 = 10\\,\\mu\\text{m}/0.8\\,\\mu\\text{m}$, $(W/L)_5 = (W/L)_7 = (W/L)_8 = 40\\,\\mu\\text{m}/0.8\\,\\mu\\text{m}$, $I_{REF} = 90\\,\\mu$A, $V_{tn} = 0.7$ V, $V_{tp} = -0.8$ V, $\\mu_nC_{ox} = 160\\,\\mu\\text{A/V}^2$, $\\mu_pC_{ox} = 40\\,\\mu\\text{A/V}^2$, $|V_A| = 9$ V for all devices, $V_{DD} = V_{SS} = 2.5$ V. The total capacitance between node $D_2$ and ground is $C_1 = 0.1$ pF, and the total capacitance between the output and ground is $C_2 = 2$ pF.\n5-1 Find the dc open-loop voltage gain. (6分)\n5-2 Find the value of $C_C$ that results in an unit-gain frequency $f_t = 10$ MHz. And also find the corresponding frequencies of transmission zero $f_Z$ and second pole $f_{p2}$. (6分)\n5-3 If a resistor R is placed in series with $C_C$, find the value of R to obtain the transmission zero to be located at infinite frequency. (6分)",
+    "blanks": [
+      "5-1 $A = 30\\times 30 = 900$ V/V（約 59 dB）；5-2 $C_C \\approx 4.77$ pF，$f_Z \\approx 20$ MHz（右半平面），$f_{p2} \\approx g_{m6}/2\\pi C_2 \\approx 48$ MHz（含 $C_1$ 修正約 45 MHz）；5-3 $R = 1/g_{m6} \\approx 1.67\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【兩級 CMOS 運放】\n電流：$Q_5$ 與 $Q_8$ 同尺寸，$I = 90\\,\\mu$A，$Q_1, Q_2$ 各 45 µA；$Q_7$ 與 $Q_8$ 同尺寸，$Q_6$ 電流 90 µA（$Q_6$ 是 $Q_4$ 的兩倍寬，一致）。\n$g_{m1} = \\sqrt{2(40)(25)(45)} = 300\\,\\mu$A/V；$g_{m6} = \\sqrt{2(160)(12.5)(90)} = 600\\,\\mu$A/V。\n$r_{o2} = r_{o4} = \\dfrac{9}{45\\,\\mu} = 200\\,\\text{k}\\Omega$，$r_{o6} = r_{o7} = 100\\,\\text{k}\\Omega$。\n5-1 $A_1 = g_{m1}(r_{o2}\\|r_{o4}) = 0.3\\times 100 = 30$，$A_2 = g_{m6}(r_{o6}\\|r_{o7}) = 0.6\\times 50 = 30$，$A = 900$ V/V。\n5-2 $f_t = \\dfrac{g_{m1}}{2\\pi C_C} = 10$ MHz ⇒ $C_C = \\dfrac{0.3\\times 10^{-3}}{2\\pi\\times 10^7} \\approx 4.77$ pF。\n$f_Z = \\dfrac{g_{m6}}{2\\pi C_C} \\approx 20$ MHz（右半平面零點）；$f_{p2} \\approx \\dfrac{g_{m6}}{2\\pi C_2} = \\dfrac{0.6\\times 10^{-3}}{2\\pi(2\\,\\text{p})} \\approx 47.7$ MHz（較精確 $\\dfrac{g_{m6}C_C}{2\\pi[C_1C_2 + C_C(C_1 + C_2)]} \\approx 44.6$ MHz）。\n5-3 串聯 R 後零點 $s_Z = \\dfrac{1}{C_C(1/g_{m6} - R)}$，$R = \\dfrac{1}{g_{m6}} \\approx 1.67\\,\\text{k}\\Omega$ 時零點移到無窮遠。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ncuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中央）",
+    "id": "96-grad-ncuee-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "The circuit shown in Fig. 7 is a CMOS clocked SR flip-flop. The clock signal is denoted by $\\phi$. This circuit is fabricated in a process technology for which $\\mu_nC_{ox} = 2.5\\mu_pC_{ox} = 100\\,\\mu\\text{A/V}^2$, $V_{tn} = |V_{tp}| = 1$ V, and $V_{DD} = 5$ V. The inverters have $(W/L)_n = 6\\,\\mu\\text{m}/3\\,\\mu\\text{m}$, $(W/L)_p = 15\\,\\mu\\text{m}/3\\,\\mu\\text{m}$. The four NMOSFETs in the set-reset circuit have equal W/L ratios.\n6-1 Estimate the required minimum value for this ratio to ensure that the flip-flop will switch. (8分)\n6-2 Repeat to estimate the minimum required $(W/L)_5 = (W/L)_6$ so that the switching is achieved when inputs S and $\\phi$ are at $V_{DD}/2$. (8分)",
+    "blanks": [
+      "6-1 $W/L \\ge 4$；6-2 $W/L \\ge 24.4$（約 25）"
+    ],
+    "explanation": "【寫入時要把 $\\bar Q$ 拉到反相器門檻以下】\n反相器：$k_n = 100\\times 2 = 200$、$k_p = 40\\times 5 = 200\\,\\mu\\text{A/V}^2$，對稱，門檻 $V_{DD}/2 = 2.5$ V。\n起始 $\\bar Q = 5$ V、$Q = 0$。$S = \\phi = $ 高時，$Q_5$、$Q_6$ 串聯把 $\\bar Q$ 往下拉，$Q_2$（PMOS，閘極接 $Q = 0$）往上拉；$\\bar Q$ 須降到 2.5 V。\n$Q_2$：$V_{SG} = 5$、$V_{SD} = 2.5$（三極）：$I = 200\\left[4(2.5) - \\tfrac12(2.5)^2\\right] = 1375\\,\\mu$A。\n兩顆同尺寸、同閘極電壓的串聯 NMOS 等效為一顆 $W/2L$。\n6-1 閘極 5 V，$V_{DS} = 2.5 < V_{OV} = 4$（三極）：$\\dfrac{100n}{2}\\left[4(2.5) - \\tfrac12(2.5)^2\\right] = 343.75n = 1375 \\Rightarrow n = 4$。\n6-2 閘極 2.5 V，$V_{OV} = 1.5 < 2.5$（等效管飽和）：$\\tfrac12\\cdot\\dfrac{100n}{2}(1.5)^2 = 56.25n = 1375 \\Rightarrow n \\approx 24.4$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ncuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電子學（中央）",
+    "id": "96-grad-ncuee-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "The circuit shown in Fig. 8 is a phase-shifter with an ideal op-amplifier.\n7-1 Find the transfer function T(s) and the corresponding pole and zero, (6分)\n7-2 What is the phase shift at transfer-function zero? (4分)\n7-3 For an input frequency of $10^4$ Hz, and C = 1.59 nF, what value of R is required for phase-shift magnitude of 120°? (4分)",
+    "blanks": [
+      "7-1 $T(s) = \\dfrac{sCR - 1}{sCR + 1}$，極點 $s = -1/RC$，零點 $s = +1/RC$；7-2 在 $\\omega = 1/RC$ 時相移 90°；7-3 $R \\approx 5.78\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【一階全通濾波器】\n7-1 同相端 $v_+ = v_i\\dfrac{R}{R + 1/sC} = v_i\\dfrac{sCR}{1 + sCR}$；兩個 $R_1$ 相等，$v_o = 2v_+ - v_i$：\n$$T(s) = \\frac{2sCR}{1 + sCR} - 1 = \\frac{sCR - 1}{sCR + 1}.$$\n零點 $s = +\\dfrac{1}{RC}$（右半平面），極點 $s = -\\dfrac{1}{RC}$；$|T(j\\omega)| = 1$。\n7-2 $\\angle T(j\\omega) = 180° - 2\\tan^{-1}(\\omega RC)$；在 $\\omega = 1/RC$（零點頻率大小）時 $T = \\dfrac{j - 1}{j + 1} = j$，相移 90°。\n7-3 $180° - 2\\tan^{-1}(\\omega RC) = 120° \\Rightarrow \\omega RC = \\tan 30° = \\dfrac{1}{\\sqrt3}$，\n$$R = \\frac{1}{\\sqrt3(2\\pi\\times 10^4)(1.59\\times 10^{-9})} \\approx 5.78\\,\\text{k}\\Omega.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/96-grad-ncuee-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
