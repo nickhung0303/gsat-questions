@@ -340646,5 +340646,156 @@
       "(a) 四顆二極體成菱形橋，交流輸入接一組對角、負載接另一組對角；(b) 正半週 $D_1$、$D_2$ 導通，負半週 $D_3$、$D_4$ 導通，負載電流方向不變，$v_O = |v_S| - 2V_D$；(c) $\\text{PIV} = V_s - V_D$（理想二極體時為 $V_s$）"
     ],
     "explanation": "【橋式全波整流】\n(a) 四顆二極體排成菱形：變壓器二次側（$v_S$）接在一組對角，負載 $R$ 接在另一組對角；兩顆二極體陰極相接處為輸出正端，兩顆陽極相接處為輸出負端（接地）。\n(b) $v_S > 0$：上方節點較高，電流經 $D_1$ → $R$ → $D_2$ 回到下方；$v_S < 0$：電流經 $D_3$ → $R$ → $D_4$，流過 $R$ 的方向仍相同。每半週有兩顆串聯導通，$v_O = |v_S| - 2V_D$（$|v_S| > 2V_D$ 時）。不需要中心抽頭變壓器。\n(c) 以正半週峰值時截止的 $D_3$ 為例：沿迴路 $D_3$（逆偏）→ $R$ → $D_2$（導通）：\n$$\\text{PIV} = v_O + V_{D2} = (V_s - 2V_D) + V_D = V_s - V_D,$$\n約為中心抽頭式（$2V_s - V_D$）的一半，是橋式的一大優點。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中山）",
+    "id": "103-grad-nsysuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Consider an ideal Si p-n diode with abrupt junction at T = 300 K ($V_T = 25.9$ mV) for which the doping concentrations are $N_A = 10^{15}\\ \\text{cm}^{-3}$ and $N_D = 10^{17}\\ \\text{cm}^{-3}$. The cross-sectional area A = 100 µm². When this p-n diode is reverse biased with the reverse voltage $V_R = 1$ V, please calculate the depletion width of n-side $W_n$ and p-side $W_p$, the charge stored on each side of the depletion region $Q_J$, the reverse saturation current $I_S$ and the junction capacitance $C_j$. Let Si intrinsic concentration $n_i = 1.5\\times 10^{10}\\ \\text{cm}^{-3}$, and Si permittivity $\\varepsilon_{Si} = 11.7\\times 8.85\\times 10^{-14}$ F/cm. Diffusion length and diffusion coefficient of electron in p-side are $L_n = 10\\,\\mu$m and $D_n = 18\\ \\text{cm}^2/\\text{s}$, respectively. Diffusion length and diffusion coefficient of hole in n-side are $L_p = 5\\,\\mu$m and $D_p = 10\\ \\text{cm}^2/\\text{s}$, respectively. ($W_n$, $W_p$, $Q_J$, $I_S$, $C_j$: 5%*5)",
+    "blanks": [
+      "$V_{bi} \\approx 0.695$ V；$W_p \\approx 1.47\\,\\mu$m，$W_n \\approx 0.0147\\,\\mu$m；$Q_J \\approx 2.36\\times 10^{-14}$ C；$I_S \\approx 6.6\\times 10^{-16}$ A；$C_j \\approx 7.0$ fF"
+    ],
+    "explanation": "【單邊陡接面】$A = 100\\,\\mu\\text{m}^2 = 10^{-6}\\ \\text{cm}^2$，$\\varepsilon_{Si} = 1.035\\times 10^{-12}$ F/cm。\n$V_{bi} = 0.0259\\ln\\dfrac{10^{15}\\cdot 10^{17}}{(1.5\\times 10^{10})^2} = 0.0259\\times 26.82 \\approx 0.695$ V。\n$$W = \\sqrt{\\frac{2\\varepsilon_{Si}}{q}\\left(\\frac{1}{N_A} + \\frac{1}{N_D}\\right)(V_{bi} + V_R)} = \\sqrt{1.294\\times 10^7\\times 1.01\\times 10^{-15}\\times 1.695} \\approx 1.49\\,\\mu\\text{m}.$$\n$W_p = W\\dfrac{N_D}{N_A + N_D} \\approx 1.47\\,\\mu$m，$W_n = W\\dfrac{N_A}{N_A + N_D} \\approx 0.0147\\,\\mu$m（空乏區幾乎全在淡摻雜的 p 側）。\n$Q_J = qN_AW_pA = 1.6\\times 10^{-19}\\times 10^{15}\\times 1.473\\times 10^{-4}\\times 10^{-6} \\approx 2.36\\times 10^{-14}$ C（兩側等量異號）。\n$I_S = Aqn_i^2\\left(\\dfrac{D_n}{L_nN_A} + \\dfrac{D_p}{L_pN_D}\\right) = 3.6\\times 10^{-5}\\,(1.8\\times 10^{-11} + 2\\times 10^{-13}) \\approx 6.6\\times 10^{-16}$ A。\n$C_j = \\dfrac{\\varepsilon_{Si}A}{W} = \\dfrac{1.035\\times 10^{-18}}{1.488\\times 10^{-4}} \\approx 7.0$ fF。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中山）",
+    "id": "103-grad-nsysuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Figure 1 shows a four-stage bipolar op-amp circuit. If all transistors are operating in the active region with the same $\\beta = 100$, and $V_T = 25$mV. (1) Please perform an approximate dc analysis (assuming $|V_{BE}| = 0.7$ V, and neglecting the Early effect) to calculate the quiescent power dissipation in this circuit. (2) What is the input common mode voltage range of this op-amp? (3) Calculate the voltage gain of the first stage and (4) the overall voltage gain. (5%, 5%, 5%, 15%)",
+    "blanks": [
+      "(1) 約 155 mW；(2) 約 $-9.0$ V ≤ $V_{CM}$ ≤ +7.5 V；(3) $A_1 \\approx 33$（差動輸出）；(4) 約 $1.9\\times 10^4$ V/V"
+    ],
+    "explanation": "【四級 BJT 運放】（依圖：$Q_7$ 二極體接法設定參考電流，$Q_8$ 供第一級、$Q_9/Q_{10}$ 供第二級，取第二級尾電流 1 mA）\n直流：$I_{REF} = \\dfrac{0 - (-10) - 0.7}{18.6\\,\\text{k}} = 0.5$ mA；$Q_1, Q_2$ 各 0.25 mA，集極 $10 - 2.5 = 7.5$ V；\n$Q_3, Q_4$ 各 0.5 mA，$Q_4$ 集極 $10 - 1 = 9$ V；$Q_5$（PNP）射極 9.7 V，$I_{E5} = \\dfrac{0.3}{0.3\\,\\text{k}} = 1$ mA，集極 $-10 + 10.7 = 0.7$ V；$Q_6$ 射極 0 V，$I_{E6} = \\dfrac{10}{2\\,\\text{k}} = 5$ mA（輸出直流為 0）。\n(1) +10 V 供 $0.5 + 1 + 1 + 5 = 7.5$ mA；−10 V 吸 $0.5 + 0.5 + 1 + 1 + 5 = 8$ mA；$P \\approx 10(7.5 + 8) = 155$ mW。\n(2) 上限：$Q_1$ 的 CBJ 不順偏 ⇒ $V_{CM} \\le V_{C1} = 7.5$ V；下限：$Q_8$ 保持主動（$V_{CE8} \\ge 0.3$ V）⇒ $V_{CM} - 0.7 \\ge -9.7$ ⇒ $V_{CM} \\ge -9.0$ V。\n(3) $g_{m1} = 10$ mA/V；第二級差動輸入電阻 $2r_{\\pi3} = 10\\,\\text{k}\\Omega$，每邊負載 $10\\,\\text{k}\\|5\\,\\text{k} = 3.33\\,\\text{k}\\Omega$：$A_1 = g_{m1}(3.33\\,\\text{k}) \\approx 33.3$（差動輸出／差動輸入）。\n(4)\n- 第二級（單端取 $Q_4$）：$R_{in5} = 101(25 + 300)\\,\\Omega = 32.8\\,\\text{k}\\Omega$，$A_2 = \\tfrac12g_{m3}(2\\,\\text{k}\\|32.8\\,\\text{k}) = \\tfrac12(20)(1.885) \\approx 18.9$；\n- 第三級（$Q_5$ 射極電阻 0.3 kΩ）：$R_{in6} = 101(5 + 2000)\\,\\Omega = 202.5\\,\\text{k}\\Omega$，$A_3 = -\\dfrac{\\alpha(10.7\\|202.5)}{0.325} \\approx -30.9$；\n- 第四級射極隨耦器：$A_4 = \\dfrac{2}{2.005} \\approx 0.998$。\n總增益大小 $\\approx 33.3\\times 18.9\\times 30.9\\times 0.998 \\approx 1.9\\times 10^4$ V/V（約 86 dB）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nsysuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中山）",
+    "id": "103-grad-nsysuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Figure 2 shows a peak rectifier fed by a 100-Hz sinusoid having a peak value $V_p = 120$ V. The load resistance R = 20 kΩ. The output voltage shows a peak-to-peak ripple of 1.5V. Please calculate (1) the value of the capacitor C, (2) the fraction of the cycle during which the diode is conducting, (3) the average of the diode current. (5%, 5%, 5%)",
+    "blanks": [
+      "(1) $C = 40\\,\\mu$F；(2) 約 2.5%；(3) 導通期間平均約 244 mA（整週平均 = 負載電流約 6 mA）"
+    ],
+    "explanation": "【半波峰值整流】（二極體壓降忽略）\n(1) $V_r = \\dfrac{V_p}{fRC} \\Rightarrow C = \\dfrac{120}{100\\times 20\\,\\text{k}\\times 1.5} = 40\\,\\mu$F。\n(2) 導通角 $\\omega\\Delta t \\approx \\sqrt{\\dfrac{2V_r}{V_p}} = \\sqrt{0.025} = 0.158$ rad，佔週期 $\\dfrac{0.158}{2\\pi} \\approx 2.5\\%$。\n(3) $I_L \\approx \\dfrac{V_p}{R} = 6$ mA；導通期間二極體平均電流\n$$i_{D,av} = I_L\\left(1 + \\pi\\sqrt{\\frac{2V_p}{V_r}}\\right) = 6\\,(1 + \\pi\\sqrt{160}) \\approx 244\\ \\text{mA}$$\n（尖峰約 $I_L(1 + 2\\pi\\sqrt{2V_p/V_r}) \\approx 483$ mA）；整個週期平均則等於負載電流約 6 mA。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nsysuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中山）",
+    "id": "103-grad-nsysuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Figure 3 shows the common-source amplifier with an ideal current source I = 0.4 mA, $R_{sig} = 200\\,\\text{k}\\Omega$, $R_G = 2\\,\\text{M}\\Omega$, $R_D = R_L = 20\\,\\text{k}\\Omega$, $C_1 = C_2 = C_3 = 1\\,\\mu$F. The MOSFET has the device parameters: L = 0.2 µm, W = 2 µm, $C_{ox} = 10\\ \\text{fF/µm}^2$, $\\mu_n = 450\\ \\text{cm}^2/\\text{V-s}$, $r_o = 100\\,\\text{k}\\Omega$, $C_{gs} = 3.2$ fF, $C_{gd} = 0.5$ fF, $C_{db}$ can be neglected, and the source terminal of MOSFET is connected to its body terminal. Please calculate (1) the transconductance $g_m$ of the MOSFET, (2) the $A_M$, $f_1$, $f_2$, $f_3$ (let $f_1 < f_2 < f_3$) values of the overall low-frequency transfer function $\\dfrac{V_o}{V_{sig}} = A_M\\left(\\dfrac{s}{s + 2\\pi f_1}\\right)\\left(\\dfrac{s}{s + 2\\pi f_2}\\right)\\left(\\dfrac{s}{s + 2\\pi f_3}\\right)$, (3) the upper 3-dB frequency $f_H$ by using open-circuit time constants method. (5%, 5%*4, 5%)",
+    "blanks": [
+      "(1) $g_m \\approx 1.90$ mA/V；(2) $A_M \\approx -15.7$，$f_1 \\approx 0.072$ Hz（$C_1$），$f_2 \\approx 4.3$ Hz（$C_2$），$f_3 \\approx 276$ Hz（$C_3$）；(3) $f_H \\approx 71$ MHz"
+    ],
+    "explanation": "【分立 CS 放大器的低頻與高頻】\n(1) $\\mu_nC_{ox} = 450\\times 10^{-4}\\ \\text{m}^2/\\text{Vs}\\times 10^{-2}\\ \\text{F/m}^2 = 4.5\\times 10^{-4}\\ \\text{A/V}^2$，$W/L = 10$ ⇒ $k_n = 4.5\\ \\text{mA/V}^2$。\n$g_m = \\sqrt{2k_nI_D} = \\sqrt{2\\times 4.5\\times 0.4} \\approx 1.90$ mA/V。\n(2) $R_L' = r_o\\|R_D\\|R_L = 100\\|20\\|20 = 9.09\\,\\text{k}\\Omega$：\n$A_M = -\\dfrac{R_G}{R_G + R_{sig}}g_mR_L' = -\\dfrac{2}{2.2}\\times 1.90\\times 9.09 \\approx -15.7$。\n- $C_1$：$f = \\dfrac{1}{2\\pi(1\\,\\mu)(2.2\\,\\text{M})} \\approx 0.072$ Hz；\n- $C_2$：$f = \\dfrac{1}{2\\pi(1\\,\\mu)(r_o\\|R_D + R_L)} \\approx \\dfrac{1}{2\\pi(1\\,\\mu)(36.7\\,\\text{k})} \\approx 4.3$ Hz（忽略 $r_o$ 為 40 kΩ、4.0 Hz）；\n- $C_3$：源極看入 $\\dfrac{r_o + R_D\\|R_L}{1 + g_mr_o} = \\dfrac{110\\,\\text{k}}{190.7} \\approx 577\\,\\Omega$，$f = \\dfrac{1}{2\\pi(1\\,\\mu)(577)} \\approx 276$ Hz。\n（$C_3$ 的零點在 0，因為電流源理想；源極只經 $C_3$ 接地。）\n(3) $R'_{sig} = R_{sig}\\|R_G = 181.8\\,\\text{k}\\Omega$：\n$\\tau_{gs} = 3.2\\,\\text{f}\\times 181.8\\,\\text{k} = 0.58$ ns；$\\tau_{gd} = 0.5\\,\\text{f}\\times[181.8\\,\\text{k}(1 + 17.25) + 9.09\\,\\text{k}] = 1.66$ ns；\n$f_H = \\dfrac{1}{2\\pi(2.24\\,\\text{ns})} \\approx 71$ MHz。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nsysuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中山）",
+    "id": "104-grad-nsysuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Figure 1 shows the inverting configuration voltage amplifier with R = 1 kΩ. (a) Please find the close loop gain of $V_O/V_I$ if the operational amplifier (op amp) is ideal. (b) Please find the close loop gain of $V_O/V_I$ if the open loop gain of op amp is 10 V/V. (c) If the op amp is a low-pass STC with $A(f) = \\dfrac{10}{1 + \\frac{j2\\pi f}{1000}}$, please find the high frequency close loop gain of $V_O/V_I$ at f = 1 GHz. (5%, 5%, 5%)",
+    "blanks": [
+      "(a) $-1$；(b) $-0.6$；(c) 約 $+0.2$（一般式 $\\dfrac{V_O}{V_I} = \\dfrac{1 - A}{5 + A}$）"
+    ],
+    "explanation": "【回授點在輸出電阻之後】運放輸出 $v_A$ 經 R 到 $V_O$ 節點，$V_O$ 經 R 接地、經 R 回到反相端；輸入經 R 接反相端（電位 $x$）。\n反相端：$\\dfrac{V_I - x}{R} + \\dfrac{V_O - x}{R} = 0 \\Rightarrow x = \\dfrac{V_I + V_O}{2}$。\n$V_O$ 節點：$\\dfrac{v_A - V_O}{R} + \\dfrac{x - V_O}{R} - \\dfrac{V_O}{R} = 0 \\Rightarrow v_A + x = 3V_O$；$v_A = -Ax$。\n⇒ $x = \\dfrac{3V_O}{1 - A}$，代入得 $\\dfrac{V_O}{V_I} = \\dfrac{1 - A}{5 + A}$。\n(a) $A \\to \\infty$：$-1$（虛接地，$V_I/R$ 全部流過回授 R）。\n(b) $A = 10$：$\\dfrac{-9}{15} = -0.6$。\n(c) $f = 1$ GHz：$A = \\dfrac{10}{1 + j10^6} \\approx -j10^{-5} \\approx 0$，運放輸出等於 0（理想電壓源），只剩電阻網路直接傳遞：$\\dfrac{V_O}{V_I} \\approx \\dfrac15 = 0.2$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nsysuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中山）",
+    "id": "104-grad-nsysuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Consider the voltage amplifier of Figure 2 with a BJT device having $\\beta = 100$ when it is biased in the active region, the AC signal voltage $V_{sig}$, signal resistance $R_{sig} = 10\\,\\text{k}\\Omega$ and coupling capacitors $C_{C1}$ and $C_{C2}$ which can block DC component and pass AC component. The voltage supplies $V_{CC} = 10$V and the thermal voltage $V_T = 25$mV. The constant voltage drop 0.7V approximation can be used for the turn-on of a p-n junction, and the constant voltage drop $V_{CE} \\sim 0.2$V approximation can be used when the BJT is biased in the saturation region. In addition, other resistances are also included, such like $R_1 = 2\\,\\text{M}\\Omega$, $R_2 = 2\\,\\text{M}\\Omega$, $R_E = 5\\,\\text{k}\\Omega$, $R_C = 5\\,\\text{k}\\Omega$, $R_L = 5\\,\\text{k}\\Omega$. Please come out following parameters: (a) transconductance $g_m$, (b) input resistance $R_{in}$, (c) overall AC voltage gain $V_o/V_{sig}$. (d) Please describe the advantages of the existing of emitter resistance $R_E$ compared with no $R_E$. (5%, 5%, 5%, 10%)",
+    "blanks": [
+      "(a) $g_m \\approx 11.4$ mA/V（$I_C \\approx 0.286$ mA）；(b) $R_{in} \\approx 339\\,\\text{k}\\Omega$；(c) $V_o/V_{sig} \\approx -0.47$；(d) 偏壓穩定、輸入電阻變大、線性與頻寬改善（以增益為代價）"
+    ],
+    "explanation": "【未旁路射極電阻的 CE 放大器】\n直流：$V_{Th} = 5$ V，$R_{Th} = 1\\,\\text{M}\\Omega$：$5 - 1000I_B - 0.7 = 5I_E$，$I_B = I_E/101$ ⇒ $I_E = \\dfrac{4.3}{5 + 9.90} \\approx 0.289$ mA，$I_C \\approx 0.286$ mA；$V_C \\approx 8.57$ V、$V_E \\approx 1.44$ V，主動區。\n(a) $g_m = \\dfrac{0.286}{0.025} \\approx 11.4$ mA/V（$r_\\pi \\approx 8.75\\,\\text{k}\\Omega$，$r_e \\approx 86.6\\,\\Omega$）。\n(b) 基極看入 $(\\beta + 1)(r_e + R_E) = 101\\times 5.087\\,\\text{k} \\approx 514\\,\\text{k}\\Omega$；$R_{in} = 1\\,\\text{M}\\|514\\,\\text{k} \\approx 339\\,\\text{k}\\Omega$。\n(c) $\\dfrac{v_b}{v_{sig}} = \\dfrac{339}{349} = 0.971$；$\\dfrac{v_o}{v_b} = -\\dfrac{\\alpha(R_C\\|R_L)}{r_e + R_E} = -\\dfrac{0.99\\times 2.5}{5.087} \\approx -0.487$；總增益 $\\approx -0.47$。\n(d) $R_E$ 是串聯電流負回授：① 直流偏壓點對 $\\beta$、$V_{BE}$、溫度較不敏感；② 輸入電阻由約 $r_\\pi$ 增大為 $(\\beta + 1)(r_e + R_E)$；③ 增益約 $-R_C'/R_E$，與電晶體參數無關、可容納較大輸入信號（線性度佳、失真小）；④ 頻寬變大。代價是增益大幅下降（若無 $R_E$ 則約 $-g_m(R_C\\|R_L) \\approx -28.6$ 乘上輸入分壓）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nsysuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中山）",
+    "id": "104-grad-nsysuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Figure 3 is the two-stage CMOS op amp configuration. All NMOSFETs have the same W/L = 10µm/0.5µm, $V_{tn} = 0.5$V, $\\mu_nC_{ox} = 200\\,\\mu\\text{A/V}^2$. All PMOSFETs have the same W/L = 40µm/0.5µm, $V_{tp} = -0.5$V, $\\mu_pC_{ox} = 50\\,\\mu\\text{A/V}^2$. $|V_A|$ (for all devices) = 10V, $V_{DD} = V_{SS} = 3$V, $I_{REF} = 100\\,\\mu$A. Neglect the effect of $V_A$ on bias current. Please find (a) the transconductance $g_m$ and $r_o$ of $Q_2$, (b) the voltage gain of the first stage $A_1$ and the second stage $A_2$, (c) the input common-mode range, and (d) the output voltage range. (10%, 10%, 5%, 5%)",
+    "blanks": [
+      "(a) $g_{m2} \\approx 0.632$ mA/V，$r_{o2} = 200\\,\\text{k}\\Omega$；(b) $A_1 \\approx 63.2$，$A_2 \\approx 44.7$（總約 2830）；(c) $-2.84$ V ≤ $V_{CM}$ ≤ 2.12 V；(d) $-2.78$ V ≤ $v_O$ ≤ 2.78 V"
+    ],
+    "explanation": "【兩級 CMOS 運放】$\\mu_nC_{ox}\\frac WL = 200\\times 20 = 4000\\,\\mu\\text{A/V}^2$，$\\mu_pC_{ox}\\frac WL = 50\\times 80 = 4000\\,\\mu\\text{A/V}^2$（NMOS、PMOS 強度相同）。\n電流：$Q_6$、$Q_7$、$Q_8$ 同尺寸 ⇒ $I_7 = I_8 = 100\\,\\mu$A；$Q_1, Q_2$（PMOS 輸入對）各 50 µA；$Q_5$ 100 µA。\n(a) $g_{m2} = \\sqrt{2(4000)(50)}\\ \\mu\\text{A/V} \\approx 632\\,\\mu$A/V，$r_{o2} = \\dfrac{10}{50\\,\\mu} = 200\\,\\text{k}\\Omega$。\n(b) $A_1 = g_{m2}(r_{o2}\\|r_{o4}) = 0.632\\times 100 \\approx 63.2$；$g_{m5} = \\sqrt{2(4000)(100)} \\approx 894\\,\\mu$A/V，$A_2 = g_{m5}(r_{o5}\\|r_{o8}) = 0.894\\times 50 \\approx 44.7$；總增益約 2830。\n(c) $|V_{OV}|$：50 µA 時 0.158 V，100 µA 時 0.224 V。\n上限：$Q_7$ 保持飽和 ⇒ $V_{CM} \\le V_{DD} - |V_{OV7}| - |V_{tp}| - |V_{OV1}| = 3 - 0.224 - 0.5 - 0.158 \\approx 2.12$ V。\n下限：$Q_1$ 汲極 $= -V_{SS} + V_{GS3} = -3 + 0.658$，$Q_1$ 飽和需 $V_D \\le V_G + |V_{tp}|$ ⇒ $V_{CM} \\ge -2.342 - 0.5 \\approx -2.84$ V。\n(d) $Q_5$、$Q_8$ 都要飽和：$-3 + 0.224 \\le v_O \\le 3 - 0.224$，即約 ±2.78 V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nsysuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:440px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電子學（中山）",
+    "id": "104-grad-nsysuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Figure 4 shows a CC-CE amplifier with $R_{sig} = R_L = 5\\,\\text{k}\\Omega$, $I_1 = I_2 = 1$mA, and identical transistors with $\\beta = 100$, $f_T = 500$ MHz, $C_\\mu = 5$pF, and $C_C = 2\\,\\mu$F. The thermal voltage $V_T = 25$mV. For simplicity, neglect $r_o$ and $r_x$ effect. Please find (a) the input resistance $R_{in}$, (b) the midband gain $A_M$, (c) the $C_\\pi$ of the BJTs, and (d) 3-dB frequency of the upper end of the midband, $f_H$ (using open-circuit time-constants method). (5%, 5%, 5%, 15%)",
+    "blanks": [
+      "(a) $R_{in} \\approx 255\\,\\text{k}\\Omega$；(b) $A_M \\approx -194$ V/V；(c) $C_\\pi \\approx 7.7$ pF；(d) $f_H \\approx 1.3$ MHz"
+    ],
+    "explanation": "【CC-CE 串接】兩管各 1 mA：$g_m = 40$ mA/V，$r_\\pi = 2.5\\,\\text{k}\\Omega$，$r_e \\approx 25\\,\\Omega$。\n(a) $Q_1$ 射極接理想電流源與 $Q_2$ 的 $r_{\\pi2}$：$R_{in} = (\\beta + 1)(r_{e1} + r_{\\pi2}) = 101\\times 2.525\\,\\text{k} \\approx 255\\,\\text{k}\\Omega$。\n(b) $\\dfrac{v_{b1}}{v_{sig}} = \\dfrac{255}{260} = 0.981$，$\\dfrac{v_{b2}}{v_{b1}} = \\dfrac{2.5}{2.525} = 0.990$，$\\dfrac{v_o}{v_{b2}} = -g_mR_L = -200$（$I_2$ 理想）；$A_M \\approx -194$ V/V。\n(c) $C_\\pi + C_\\mu = \\dfrac{g_m}{2\\pi f_T} = \\dfrac{0.04}{2\\pi(5\\times 10^8)} = 12.7$ pF ⇒ $C_\\pi \\approx 7.7$ pF。\n(d) 開路時間常數：\n- $C_{\\mu1}$（基極到地）：$R = R_{sig}\\|R_{in} \\approx 4.90\\,\\text{k}\\Omega$，$\\tau = 24.5$ ns；\n- $C_{\\pi1}$：$R = r_\\pi\\,\\Big\\|\\,\\dfrac{R_{sig} + r_{\\pi2}}{1 + g_mr_{\\pi2}} = 2.5\\,\\text{k}\\|74\\,\\Omega \\approx 72\\,\\Omega$，$\\tau \\approx 0.56$ ns；\n- $C_{\\pi2}$（$Q_2$ 基極到地）：$R = r_{\\pi2}\\,\\|\\,\\left(r_{e1} + \\dfrac{R_{sig}}{\\beta + 1}\\right) = 2.5\\,\\text{k}\\|74.5\\,\\Omega \\approx 72\\,\\Omega$，$\\tau \\approx 0.56$ ns；\n- $C_{\\mu2}$：$R = R_{b2}(1 + g_mR_L) + R_L = 72(201) + 5000 \\approx 19.5\\,\\text{k}\\Omega$，$\\tau \\approx 97.7$ ns。\n$\\sum\\tau \\approx 123$ ns，$f_H \\approx \\dfrac{1}{2\\pi(123\\,\\text{ns})} \\approx 1.3$ MHz（主要由 $C_{\\mu2}$ 決定；CC 級把驅動 $Q_2$ 的電阻降到約 72 Ω，大幅減輕米勒效應）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nsysuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
