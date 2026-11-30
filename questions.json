@@ -346540,5 +346540,119 @@
     ],
     "explanation": "(a) 圖 (a)：NMOS 下拉＋$R_D$ 上拉，$V_i < 0.4$ V 時 $V_o = 1.8$ V，之後下降，$V_i$ 高時 $V_o$ 接近 0（但不為 0）。\n圖 (b)：PMOS 上拉＋$R_D$ 下拉，$V_i > 1.4$ V 時 PMOS 截止、$V_o = 0$；$V_i$ 低時 $V_o$ 高（但達不到 1.8 V）。兩者都是反相器，各有一個邏輯準位不是滿擺幅，且導通時有靜態電流。\n(b) 低到高轉換時 $Q_1$ 截止，$C_L$ 經 $R_D$ 充電：$\\tau = R_DC_L = 50$ ps ⇒ $C_L = 50$ fF；$t_{PLH} = \\tau\\ln 2 \\approx 34.7$ ps。\n(c) $Q_2$：$V_{SG} = 1.8$、$|V_{OV}| = 1.4$ V，$k_p = 50\\times 100 = 5\\ \\text{mA/V}^2$，設三極區、$x = V_{SD}$：\n$I = 5(1.4x - \\tfrac12x^2)$ mA，$V_o = 1.8 - x = I\\times 1\\,\\text{k}$ ⇒ $2.5x^2 - 8x + 1.8 = 0$，$x \\approx 0.244$ V（三極區成立），$V_o \\approx 1.56$ V。\n(d) $I = V_o/R_D \\approx 1.56$ mA，$P = V_{DD}I \\approx 2.8$ mW。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電子學（中正）",
+    "id": "108-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Assuming the op-amp is ideal, calculate the input impedance $R_{in}$ of the circuit shown in Fig. P1.",
+    "blanks": [
+      "$R_{in} = -\\dfrac{R}{3}$（負阻抗轉換器）"
+    ],
+    "explanation": "【負阻抗轉換器】非反相放大部分：反相端經 R 接地、經 3R 接輸出 ⇒ $V_o = 4V_+$。\n輸入接在同相端，另經 R 接到 $V_o$；運放輸入不吃電流，輸入電流全部流經這個 R：\n$$I_{in} = \\frac{V_{in} - V_o}{R} = \\frac{V_{in} - 4V_{in}}{R} = -\\frac{3V_{in}}{R} \\Rightarrow R_{in} = -\\frac R3.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電子學（中正）",
+    "id": "108-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 40,
+    "question": "Fig. P2 shows an amplifier with the midband gain $A_{vo}$ = 84dB and the three left-half-plan poles of 50kHz, 500kHz, and 10MHz. The capacitor $C_c$ is for the Miller's compensation.\n(a) Draw the Bode diagram (both magnitude and phase) of this amplifier without $C_c$. (12%)\n(b) Find the unity-gain frequency of the open-loop gain without compensation $C_c$. (10%)\n(c) If compensation capacitor $C_c$ is applied as shown in Fig. P2 so that the phase margin is 45° when the transfer ratio of the feedback network β = −18 dB, the second pole after compensation is shifted to 700kHz whereas the pole at 10MHz remains unchanged. Find the required dominant-pole location after compensation. (10%)\n(d) Given that the voltage gain of the amplifier is −600 and the node resistance at node k is 200 kΩ, determine the value of $C_c$ to achieve the Miller's compensation with the dominant pole in (c). (8%)",
+    "blanks": [
+      "(a) 84 dB 平台，50 kHz、500 kHz、10 MHz 依序轉為 −20、−40、−60 dB/dec，相位 0 到 −270°；(b) 約 14.9 MHz；(c) 交越頻率約 0.62 MHz，主極點約 414 Hz；(d) $C_c \\approx 3.2$ pF"
+    ],
+    "explanation": "$A_0 = 10^{84/20} \\approx 1.585\\times 10^4$。\n(a) 大小：84 dB 到 50 kHz，之後 −20 dB/dec，500 kHz 後 −40 dB/dec，10 MHz 後 −60 dB/dec；相位：50 kHz 處約 −45°、500 kHz 約 −135°、10 MHz 約 −225°，最終 −270°。\n(b) 數值解 $|A(jf)| = 1$：$f_t \\approx 14.9$ MHz（此時相位已超過 −180°，未補償時單位增益回授不穩定）。\n(c) $\\beta = 10^{-18/20} \\approx 0.126$，$A_0\\beta \\approx 1995$。補償後極點 $f_D$、0.7 MHz、10 MHz；45° 相位裕度 ⇒ 交越處 $90° + \\tan^{-1}\\frac{f}{0.7\\text{M}} + \\tan^{-1}\\frac{f}{10\\text{M}} = 135°$，$f_c \\approx 0.62$ MHz。\n$|L(f_c)| \\approx A_0\\beta\\dfrac{f_D}{f_c}\\cdot\\dfrac{1}{\\sqrt{(1 + (f_c/0.7\\text{M})^2)(1 + (f_c/10\\text{M})^2)}} = 1 \\Rightarrow f_D \\approx 414$ Hz。\n(d) 米勒電容倍增：$f_D = \\dfrac{1}{2\\pi R_k C_c(1 + 600)}$ ⇒ $C_c = \\dfrac{1}{2\\pi(200\\,\\text{k})(601)(414)} \\approx 3.2$ pF。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電子學（中正）",
+    "id": "108-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "The circuit shown in Fig. P3 is designated with $\\mu_nC_{OX}$ = 200 µA/V², $\\lambda_n$ = 0, $V_{tn}$ = 0.4V, and $(W/L)_{Q1}$ = 100. Please determine the values of $R_1$ and $R_2$.",
+    "blanks": [
+      "$R_1 \\approx 21.3\\,\\text{k}\\Omega$，$R_2 \\approx 12.5\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【分壓電流流入源極節點】源極節點 0.11 V，0.2 kΩ 上電流 $\\dfrac{0.11}{0.2} = 0.55$ mA，其中 0.5 mA 來自 $Q_1$，另外 0.05 mA 來自 $R_1$–$R_2$ 分壓支路。\n$0.5 = \\tfrac12(0.2)(100)V_{OV}^2 \\Rightarrow V_{OV} \\approx 0.224$ V，$V_{GS} \\approx 0.624$ V，$V_G \\approx 0.734$ V。\n$R_1 = \\dfrac{1.8 - 0.734}{0.05\\ \\text{mA}} \\approx 21.3\\,\\text{k}\\Omega$，$R_2 = \\dfrac{0.734 - 0.11}{0.05\\ \\text{mA}} \\approx 12.5\\,\\text{k}\\Omega$。\n（檢查：$V_D = 1.8 - 0.25 = 1.55$ V，飽和。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ccuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電子學（中正）",
+    "id": "108-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "Fig. P4 shows a differential amplifier, which is fabricated with the following parameters: $\\mu_nC_{OX} = 2\\mu_pC_{OX}$ = 100 µA/V², $\\lambda_n$ = 0.02V⁻¹, $\\lambda_p$ = 0.02V⁻¹, and $V_{tn} = |V_{tp}|$ = 0.4V. Assume that all transistors have the same transconductance.\n(a) If $(W/L)_{Q1,Q2}$ = 10, please determine the differential mode voltage gain ($A_d$). (14%)\n(b) Please modify the circuit of Fig. P4 to improve $A_d$. (4%)",
+    "blanks": [
+      "(a) $g_m = 0.5$ mA/V，$r_o = 400\\,\\text{k}\\Omega$，$R_{up} \\approx g_mr_o^2 = 80\\,\\text{M}\\Omega$，$A_d \\approx g_m(r_{o2}\\|R_{up}) \\approx 199$；(b) 在 $Q_1$、$Q_2$ 上方加 NMOS 疊接管（套筒式疊接），$A_d \\approx g_m\\cdot\\frac{g_mr_o^2}{2} \\approx 2\\times 10^4$"
+    ],
+    "explanation": "【疊接電流鏡負載的差動對】每管 0.125 mA。\n(a) $g_m = \\sqrt{2(100)(10)(125)}\\ \\mu\\text{A/V} = 0.5$ mA/V，$r_o = \\dfrac{1}{0.02\\times 0.125\\,\\text{m}} = 400\\,\\text{k}\\Omega$。\nPMOS 疊接電流鏡往上看 $R_{up} \\approx g_mr_o^2 = 0.5\\,\\text{m}\\times(400\\,\\text{k})^2 = 80\\,\\text{M}\\Omega$；往下只有 $Q_2$ 的 $r_{o2} = 400\\,\\text{k}$。\n電流鏡把兩邊信號電流相加：$A_d = g_m(r_{o2}\\|R_{up}) \\approx 0.5\\times 398 \\approx 199$。\n(b) 增益受 $Q_2$ 單顆的 $r_o$ 限制。在 $Q_1$、$Q_2$ 汲極各加一顆 NMOS 疊接管（閘極接偏壓），往下看也變成 $g_mr_o^2$，$A_d \\approx g_m\\left(\\dfrac{g_mr_o^2}{2}\\right) \\approx 0.5\\times 40\\,\\text{M} \\approx 2\\times 10^4$（代價是輸出擺幅變小）；或改用多級架構。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電子學（中正）",
+    "id": "108-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Use diodes, resistors, and voltage sources to design a circuit that has an input/output characteristic shown in Fig. P5. Please consider diodes with the following behaviors:\n(a) Ideal diode. (5%)\n(b) Diode with $V_{D,on}$ = 0.7 V. (5%)",
+    "blanks": [
+      "$v_I$ 經 R 到輸出；輸出對地兩條支路：D₁（陽極朝輸出）串 R 串 +1 V 電池，D₂（陰極朝輸出）串 R 串 −1 V 電池。(a) 理想二極體電池取 1 V；(b) $V_{D,on} = 0.7$ V 時電池改為 0.3 V"
+    ],
+    "explanation": "【限幅器（軟性）】圖形：$|V_I| < 1$ V 時 $V_O = V_I$（斜率 1）；$|V_I| > 1$ V 時斜率 0.5，經過 (2, 1.5)。\n設計：$V_I$ 串電阻 R 到輸出；輸出端對地接兩條支路：\n- 正向支路：D₁（陽極接輸出）串電阻 R 串直流源 $V_B$（正端朝 D₁）；\n- 負向支路：D₂（陰極接輸出）串電阻 R 串直流源 $-V_B$。\n$|V_O|$ 未達導通電壓時兩支路截止，$V_O = V_I$；超過後輸出被 R、R 分壓：$V_O = \\dfrac{V_I + (V_B + V_{D})}{2}$，斜率 ½，與圖相符。\n(a) 理想二極體：轉折點 $V_B = 1$ V（在 $V_I = 2$ 時 $V_O = \\tfrac{2 + 1}{2} = 1.5$ ✓）。\n(b) $V_{D,on} = 0.7$ V：轉折點 $V_B + 0.7 = 1$ ⇒ 電池改為 0.3 V（負向支路 −0.3 V）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電子學（中正）",
+    "id": "108-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "For the circuit shown in Fig. P6, please determine the logic functions (X, Y).",
+    "blanks": [
+      "$X = \\overline{AB + BC + CA}$（進位的反相），$Y = \\overline{ABC + (A + B + C)X} = \\overline{A\\oplus B\\oplus C}$（和的反相）"
+    ],
+    "explanation": "【鏡像式全加器】\n左級 PDN：A、B 串聯 ∥ C 串（A∥B）⇒ 導通條件 $AB + C(A + B)$，所以 $X = \\overline{AB + BC + CA} = \\overline{C_{out}}$；PUN 為鏡像結構，與 PDN 互補。\n右級 PDN：A、B、C 三顆串聯 ∥ [(A∥B∥C) 串 X]，導通條件 $ABC + (A + B + C)X$：\n$$Y = \\overline{ABC + (A + B + C)\\overline{C_{out}}} = \\overline{S} = \\overline{A\\oplus B\\oplus C}.$$\n（全為 1 或恰一個 1 時 S = 1、Y = 0；需再各接一個反相器得 $C_{out}$、S。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
