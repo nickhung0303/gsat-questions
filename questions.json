@@ -359147,5 +359147,151 @@
     ],
     "explanation": "把各層看成傳輸線，第 2 層是長 d、特性阻抗 $\\eta_2$ 的線，末端負載 $\\eta_3$。\n(b) PEC 相當於短路：$Z_{in} = j\\eta_2\\tan\\beta_2d$（純電抗），$|\\Gamma| = 1$。相位為 0 即 Γ = 1，需 $Z_{in} \\to \\infty$ ⇒ $\\tan\\beta_2d \\to \\infty$ ⇒ $\\beta_2d = \\frac\\pi2 + n\\pi$，四分之一波長的短路線看起來是開路（人工磁導體效應）。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/99-grad-ncuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（中央）",
+    "id": "97-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "1. The magnetic field of a uniform plane wave propagating in a nonmagnetic material (μ = μ₀) medium is given by $\\mathbf H = H_0e^{-z}\\cos(2\\pi\\times10^6t - \\sqrt3z)\\mathbf a_x$ A/m\n(a) Is this wave in a perfect dielectric? Explain. (5%) (b) Find the frequency and propagation constant of the wave. (5%) (c) Write down the expression of the electric field of the wave. (5%) (d) Find the time-average power flow per unit area normal to the z-direction and (5%) (e) Find the time-average power dissipated in the volume bounded by the planes x = 0, x = 1, y = 0, y = 1, z = 0, and z = 1. (5%)",
+    "blanks": [
+      "(a) 不是，振幅隨 $e^{-z}$ 衰減（α = 1 Np/m），介質有損耗；(b) f = 1 MHz，$\\gamma = 1 + j\\sqrt3 = 2\\angle60^\\circ$ m⁻¹；(c) $\\mathbf E = -\\mathbf a_y\\,0.4\\pi^2H_0e^{-z}\\cos(2\\pi\\times10^6t - \\sqrt3z + 30^\\circ) \\approx -3.95H_0e^{-z}\\cos(\\cdot + 30^\\circ)\\mathbf a_y$ V/m；(d) $S_{av} = \\frac12|\\eta|H_0^2e^{-2z}\\cos30^\\circ \\approx 1.71H_0^2e^{-2z}$ W/m²；(e) $1.71H_0^2(1 - e^{-2}) \\approx 1.48H_0^2$ W"
+    ],
+    "explanation": "(b) $\\gamma = \\alpha + j\\beta$。\n(c) $\\eta = \\frac{j\\omega\\mu_0}{\\gamma} = \\frac{\\omega\\mu_0\\angle90^\\circ}{2\\angle60^\\circ}$，$\\omega\\mu_0 = 2\\pi\\times10^6\\times4\\pi\\times10^{-7} = 0.8\\pi^2$，$|\\eta| = 0.4\\pi^2 \\approx 3.95\\,\\Omega$，相角 30°。往 +z 傳播且 H 沿 x：$\\mathbf H = \\frac1\\eta\\mathbf a_z\\times\\mathbf E$ ⇒ E 沿 −y（$\\mathbf a_z\\times(-\\mathbf a_y) = \\mathbf a_x$），E 相位超前 H 30°。\n(d) $\\frac12\\mathrm{Re}(\\mathbf E\\times\\mathbf H^*) = \\frac12|\\eta|H_0^2e^{-2z}\\cos\\theta_\\eta$。\n(e) 1 m² 截面上 z = 0 流入減去 z = 1 流出（x、y 方向無功率流）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（中央）",
+    "id": "97-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "2. Below are plots of the electric and magnetic field lines of a perfect electric conductor (PEC). Are these plots correct? Explain. (If no, plot the correct field lines.) (25%)",
+    "blanks": [
+      "兩張都不對。PEC 表面切向電場為 0，電力線必須垂直進出表面（圖中的電力線斜著彎進表面）；時變場下 PEC 表面法向磁場為 0，磁力線必須平行表面掠過（圖中的磁力線垂直插入表面）"
+    ],
+    "explanation": "邊界條件：PEC 內 E = 0、時變時 B = 0。\n$\\hat{\\mathbf n}\\times\\mathbf E = 0$ ⇒ 表面只有法向 E，$D_n = \\rho_s$；$\\hat{\\mathbf n}\\cdot\\mathbf B = 0$ ⇒ 表面只有切向 H，$\\hat{\\mathbf n}\\times\\mathbf H = \\mathbf J_s$。\n正確圖：電力線在表面處與表面垂直；磁力線沿表面輪廓平行走、不穿入導體。（若是靜磁場，磁場可穿入非磁性導體，但題目討論 PEC 的電磁場，一般指時變情況。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-ncuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（中央）",
+    "id": "97-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "3. An air-filled a×b rectangular waveguide, where a = 2b. (a) Determine the lower 8 waveguide modes and their cutoff frequencies. (8%) (b) What is meant by a cutoff frequency of a waveguide? (2%) (c) Assuming the dielectric strength of air is $E_0$ (V/m) and the operation frequency is $f_0$, find the maximum time-average power that can be transmitted through the rectangular waveguide at the dominant mode without breakdown. (10%) (d) Find the wave impedance of the dominant mode (5%).",
+    "blanks": [
+      "(a) 令 $f_1 = \\frac{c}{2a}$：TE₁₀（$f_1$）、TE₂₀ 與 TE₀₁（$2f_1$）、TE₁₁ 與 TM₁₁（$\\sqrt5f_1$）、TE₂₁ 與 TM₂₁（$2\\sqrt2f_1$）、TE₃₀（$3f_1$）；(b) 該模態能傳播的最低頻率，低於此頻率 β 為虛數、場沿導波方向指數衰減；(c) $P_{max} = \\dfrac{E_0^2ab}{4Z_{TE}} = \\dfrac{E_0^2a^2}{8\\eta_0}\\sqrt{1 - \\left(\\dfrac{c}{2af_0}\\right)^2}$；(d) $Z_{TE_{10}} = \\dfrac{\\eta_0}{\\sqrt{1 - (c/2af_0)^2}}$"
+    ],
+    "explanation": "(a) $f_{c,mn} = \\frac{c}{2}\\sqrt{\\left(\\frac ma\\right)^2 + \\left(\\frac nb\\right)^2} = f_1\\sqrt{m^2 + 4n^2}$；TM 需 m、n ≥ 1。\n(c) TE₁₀ 的 $E_y = E_m\\sin\\frac{\\pi x}{a}$，最大值在中央；平均功率 $P = \\frac{E_m^2}{2Z_{TE}}\\cdot\\frac{ab}{2}$，令 $E_m = E_0$，b = a/2。"
+  },
+  {
+    "examType": "研究所",
+    "year": 97,
+    "subject": "電磁學（中央）",
+    "id": "97-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "4. A signal generator is to feed equal power through a lossless air transmission line with a characteristic impedance 25 Ω to two separate loads, $R_L$ = 50 (Ω), and $Z_L$ = 15 + j47.5 (Ω). As shown in Fig. 1, a quarter-wave transformer is used to match the resistive load $R_L$ to the 25-Ω line, and a double-stub tuner spacer a quarter wavelength apart is used to match the load $Z_L$ to the line. (a) Determine the required characteristic impedance ($R_{01}$) of the quarter-wave transformer line. (5%) (b) Find the required lengths of the short-circuited stubs ($l_1$ and $l_2$). (12%) (c) Find the standing-wave ratios on the matching line sections. (6%) (d) Is it possible to match a short circuit to a 25-Ω system using lossless network? Why? (2%) (You can use the Smith Chart as shown in page 2, and draw all your results with Smith chart as the Fig. in your answer sheets, if necessary.)\n（原卷文字 $R_L$ = 50 Ω、圖中標 25 Ω；短截線在圖中標為 $l_A$（負載端）、$l_B$（接點端）。）",
+    "blanks": [
+      "(a) $R_{01} = \\sqrt{50\\times25} \\approx 35.4\\,\\Omega$；(b) 兩組解：$l_A \\approx 0.324\\lambda$、$l_B \\approx 0.093\\lambda$，或 $l_A \\approx 0.402\\lambda$、$l_B \\approx 0.407\\lambda$（皆可加 λ/2 的整數倍）；(c) λ/4 轉換段 SWR ≈ 1.41；$Z_L$ 分支兩短截線間的 λ/4 段 SWR ≈ 4.06；短路短截線上 SWR = ∞；主線 SWR = 1；(d) 不行，短路不吸收功率（Γ = −1），無損網路不能改變被吸收的功率，輸入端永遠 |Γ| = 1"
+    ],
+    "explanation": "等功率又匹配 25 Ω 主線：兩分支在接點各要呈現 50 Ω（並聯成 25 Ω）。\n(a) 依文字：把 50 Ω 轉成 25 Ω 系統的轉換器為 $\\sqrt{25\\times50}$；依圖：25 Ω 負載轉成分支所需 50 Ω 也是 $\\sqrt{50\\times25}$，兩種讀法答案相同。\n(b) 以 50 Ω 正規化：$z_L = 0.3 + j0.95$，$y_L = 0.302 - j0.957$。負載端短截線把電納調成 $b$，經 λ/4 線導納反轉 $y_2 = \\frac{1}{0.302 + jb}$，要求實部 = 1：$b^2 = 0.302 - 0.302^2 = 0.211$，$b = \\pm0.459$。\n此時 $y_2 = 1 \\mp j1.519$，接點短截線補 $\\pm j1.519$。短路短截線導納 $-j\\cot\\beta l$：\nb = +0.459：負載端需 +j1.416 ⇒ $\\cot\\beta l_A = -1.416$ ⇒ 0.402λ；接點需 +j1.519 ⇒ 0.407λ。\nb = −0.459：負載端需 +j0.498 ⇒ 0.324λ；接點需 −j1.519 ⇒ 0.093λ。\n(c) λ/4 段上 $y = 0.302 \\pm j0.459$，$|\\Gamma| \\approx 0.605$，$S \\approx 4.06$；轉換段 $S = 35.4/25 = 50/35.4 \\approx 1.41$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-ncuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電磁學（中央）",
+    "id": "98-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "1. The electric- and magnetic-field intensities of the radiation field from an antenna placed at the origin are given in spherical coordinates by\n$$\\mathbf E = E_0\\frac{\\cos\\theta}{r}\\sin\\omega(t - r\\sqrt{\\mu_0\\varepsilon_0})\\mathbf a_\\theta\\ \\text{V/m},\\quad \\mathbf H = \\frac{E_0}{\\sqrt{\\mu_0/\\varepsilon_0}}\\frac{\\cos\\theta}{r}\\sin\\omega(t - r\\sqrt{\\mu_0\\varepsilon_0})\\mathbf a_\\phi\\ \\text{A/m}$$\nFind: (a) the polarization of the wave radiated from the antenna (3%); (b) the phase velocity of the wave (2%); (c) the instantaneous power radiated by the antenna by evaluating the surface integral of the instantaneous Poynting vector over a spherical surface of radius r centered at the antenna and enclosing the antenna (10%); and (d) the time-average power radiated by the antenna. (10%)",
+    "blanks": [
+      "(a) 線極化（E 沿 $\\mathbf a_\\theta$）；(b) $u_p = 1/\\sqrt{\\mu_0\\varepsilon_0} = c$；(c) $P(t) = \\dfrac{4\\pi E_0^2}{3\\eta_0}\\sin^2\\omega\\left(t - \\dfrac rc\\right)$；(d) $\\langle P\\rangle = \\dfrac{2\\pi E_0^2}{3\\eta_0} = \\dfrac{E_0^2}{180}$ W"
+    ],
+    "explanation": "(c) $\\mathbf E\\times\\mathbf H = \\mathbf a_r\\frac{E_0^2\\cos^2\\theta}{\\eta_0r^2}\\sin^2(\\cdot)$；面積元 $r^2\\sin\\theta\\,d\\theta\\,d\\phi$，$\\int_0^\\pi\\cos^2\\theta\\sin\\theta\\,d\\theta = \\frac23$，再乘 2π。\n(d) $\\sin^2$ 時間平均 ½；$\\eta_0 = 120\\pi$ ⇒ $\\frac{2\\pi}{3\\times120\\pi} = \\frac1{180}$。功率與 r 無關，符合能量守恆。"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電磁學（中央）",
+    "id": "98-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "2. (a) State the boundary conditions on the surface of a perfect conductor. (5%) (b) Why are low-frequency waves more suitable than high-frequency waves for communication with underwater objects? (5%) (c) State the differences between the conduction current and polarization current. (5%) (d) Are static electric and magnetic fields interdependent? Explain. (5%) (e) State two different ways in which an emf is induced around a loop. (5%)",
+    "blanks": [
+      "(a) $\\hat{\\mathbf n}\\times\\mathbf E = 0$、$\\hat{\\mathbf n}\\cdot\\mathbf B = 0$、$\\hat{\\mathbf n}\\cdot\\mathbf D = \\rho_s$、$\\hat{\\mathbf n}\\times\\mathbf H = \\mathbf J_s$；(b) 海水為良導體，集膚深度 $\\delta = 1/\\sqrt{\\pi f\\mu\\sigma}$ 隨頻率升高而變小，低頻衰減小、可傳得較深；(c) 傳導電流是自由電荷在電場作用下移動（$\\sigma\\mathbf E$，造成焦耳損耗）；極化電流是束縛電荷隨時變電場位移（$\\partial\\mathbf P/\\partial t$），只在時變時存在；(d) 不相依：靜態時 Maxwell 方程分成靜電（∇×E = 0、∇·D = ρ）與靜磁（∇·B = 0、∇×H = J）兩組互不耦合；(e) 迴路固定、磁通隨時間變（變壓器電動勢 $-\\int\\partial_t\\mathbf B\\cdot d\\mathbf s$）；迴路在磁場中運動或變形（運動電動勢 $\\oint(\\mathbf u\\times\\mathbf B)\\cdot d\\mathbf l$）"
+    ],
+    "explanation": "(b) 例：σ = 4 S/m，1 kHz 時 δ ≈ 8 m，1 MHz 時只剩 0.25 m。\n(d) 只有時變時，法拉第定律與位移電流才把 E、B 耦合在一起形成電磁波。"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電磁學（中央）",
+    "id": "98-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 27,
+    "question": "3. A load of $\\lambda_g/8$ short stub ($Z_0$ = 50 Ω) is connected to a 50-Ω transmission line. Determine the following: (a) $\\Gamma_L$ (5%), (b) $Z_{in}$ at 0.25 $\\lambda_g$ away from the load (5%), (c) $Y_L$ (3 %), (d) the VSWR (5%), (e) $d_{max}$ and $d_{min}$ (5%), and (f) is it possible to match this load to a 50-Ω system using lossless network? Why? (2%).",
+    "blanks": [
+      "負載 $Z_L = j50\\tan\\frac\\pi4 = j50\\,\\Omega$。(a) $\\Gamma_L = \\dfrac{j - 1}{j + 1} = j = 1\\angle90^\\circ$；(b) $Z_{in} = \\dfrac{50^2}{j50} = -j50\\,\\Omega$；(c) $Y_L = -j0.02$ S；(d) VSWR = ∞；(e) $d_{max} = \\lambda_g/8$、$d_{min} = 3\\lambda_g/8$（距負載）；(f) 不行：純電抗負載不吸收功率，|Γ| = 1，無損網路無法使它吸收功率"
+    ],
+    "explanation": "(b) 四分之一波長轉換 $Z_{in} = Z_0^2/Z_L$。\n(e) 電壓最大處 $\\theta_\\Gamma - 2\\beta d = 0$：$2\\beta d = \\frac\\pi2$ ⇒ $d = \\frac{\\lambda_g}{8}$；最小再加 λ/4。（其實整條線是長 λ/8 + 0.125λ 的短路線，等於從短路點算 λ/4 處為電壓最大，一致。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 98,
+    "subject": "電磁學（中央）",
+    "id": "98-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "4. Standard air-filled waveguides have been designed for the microwave and millimeter-wave bands. One type, designated WR-05, is suitable for G-band applications. Its dimensions are a = 1300 μm and b = 648 μm. If it is desired that a WR-05 waveguide operates only in the dominant mode and that the operating frequency must be at least 25% above the cutoff frequency of the dominant mode and no higher than 95% of the next higher cutoff frequency, find the allowable operating-frequency range. (15%) Can we use the WR-05 air-filled waveguide for dc transmission? Why? (4 %) If a section of the WR-05 air-filled waveguide with a length of 1000 μm is adopted for a rectangular cavity resonator of a Gunn source, determine the resonant frequency for the dominant mode. (6 %)",
+    "blanks": [
+      "TE₁₀ 截止 ≈ 115.4 GHz，下一個 TE₂₀ ≈ 230.8 GHz（TE₀₁ ≈ 231.5 GHz）；工作範圍約 144.2～219.2 GHz；不能傳 DC：單導體波導有截止頻率，DC 低於截止頻率（也沒有 TEM 模）；共振腔主模 TE₁₀₁（以 1000 μm 為長度 d），$f = \\frac c2\\sqrt{\\frac1{a^2} + \\frac1{d^2}} \\approx 189$ GHz"
+    ],
+    "explanation": "$f_{c10} = \\frac{c}{2a} = \\frac{3\\times10^8}{2.6\\times10^{-3}} \\approx 115.4$ GHz；$f_{c20} = 2f_{c10}$；$f_{c01} = \\frac{c}{2b} \\approx 231.5$ GHz。\n下限 1.25 × 115.4，上限 0.95 × 230.8。\n共振腔三個尺寸 1.3、1.0、0.648 mm，最低模用最大的兩個：$150\\sqrt{\\frac1{1.3^2} + \\frac1{1^2}}$ GHz（尺寸以 mm 計，c/2 = 150 GHz·mm）≈ 189.2 GHz。"
   }
 ]
