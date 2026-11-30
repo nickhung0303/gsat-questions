@@ -347031,5 +347031,138 @@
     ],
     "explanation": "【電流鏡偏壓的共閘極放大器】所有電晶體 50 µA（$k = \\mu C_{ox}W/L$，$I = \\tfrac12kV_{OV}^2$）。\n(a) $r_o = \\dfrac{30}{50\\,\\mu} = 600\\,\\text{k}\\Omega$。\n(b) $V_{OV1} = \\sqrt{\\dfrac{2(50\\,\\mu)}{5\\,\\text{m}}} \\approx 0.141$ V，$g_{m1} = \\dfrac{2I}{V_{OV}} \\approx 0.707$ mA/V（$g_mr_o \\approx 424$）。\n(c) 共閘極、負載 $R_L = r_{o2} = 600\\,\\text{k}$：$R_{in} = \\dfrac{r_{o1} + R_L}{1 + g_{m1}r_{o1}} = \\dfrac{1.2\\,\\text{M}}{425} \\approx 2.8\\,\\text{k}\\Omega$（負載很大時遠大於 $1/g_m$）。\n(d) 由 $M_1$ 汲極看入：$R_{out} = r_{o1} + R_S(1 + g_{m1}r_{o1}) = 600\\,\\text{k} + 50\\times 425 \\approx 621\\,\\text{k}\\Omega$；與 $R_L = r_{o2}$ 並聯後輸出節點約 306 kΩ。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電子學（中正）",
+    "id": "112-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "In the following circuit, the transistor Tr. operates with $V_T$ = 0.5 V, $\\mu_nC_{OX}W/2L$ = 0.2 mA/V², and no channel length modulation effect should be considered. Please properly choose (a) (5%) $R_D$ and (b) (5%) $R_{G1}$ to let the mid-band voltage gain become −4 as $V_{DS,q}$ being 2 V.",
+    "blanks": [
+      "(a) $R_D \\approx 6.67\\,\\text{k}\\Omega$；(b) $R_{G1} = 150\\,\\text{k}\\Omega$（$V_{OV} = 1.5$ V、$I_D = 0.45$ mA、$V_G = 2$ V）"
+    ],
+    "explanation": "$I_D = 0.2V_{OV}^2$，$g_m = 0.4V_{OV}$（mA/V）。\n條件：$g_mR_D = 4$、$I_DR_D = 5 - 2 = 3$ V。兩式相除：$\\dfrac{0.2V_{OV}^2}{0.4V_{OV}} = \\dfrac34 \\Rightarrow V_{OV} = 1.5$ V。\n(a) $I_D = 0.45$ mA，$R_D = \\dfrac{3}{0.45} \\approx 6.67\\,\\text{k}\\Omega$（$g_m = 0.6$ mA/V，增益 $-4$ ✓）。\n(b) $V_G = V_{GS} = 2$ V（源極接地）：$5\\cdot\\dfrac{100\\,\\text{k}}{R_{G1} + 100\\,\\text{k}} = 2 \\Rightarrow R_{G1} = 150\\,\\text{k}\\Omega$。檢查 $V_{DS} = 2 > V_{OV} = 1.5$，飽和。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電子學（中正）",
+    "id": "112-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "For a common-source MOSFET amplifier, the transistor Tr. has $V_T$ = 1V, $\\mu_nC_{OX}W/L$ = 0.2 mA/V², $C_{gs}$ = 3 pF, $C_{gd}$ = 2.5 pF and $V_A$ = 20 V, and no channel length modulation effect should be considered. Both of coupling capacitors ($C_1$ and $C_2$) are large enough to be short circuits at high frequency\n(a) (5%) What is the 3dB bandwidth if $R_i$ = 0\n(b) (5%) Find the 3dB bandwidth if $R_i$ = 10 kΩ.\n(c) (5%) What kind of roles are played by $C_1$ and $C_2$?",
+    "blanks": [
+      "偏壓：$I_D \\approx 1.34$ mA，$g_m \\approx 0.73$ mA/V，$r_o \\approx 14.9\\,\\text{k}$，$A_M \\approx -1.29$；(a) 輸出極點 $\\approx 36$ MHz；(b) 約 1.8 MHz（米勒 1.84、開路時間常數 1.75 MHz）；(c) $C_1$ 為輸入耦合電容，$C_2$ 為源極旁路電容"
+    ],
+    "explanation": "【CS 放大器頻寬與信號源內阻】\n直流：$V_G = 6$ V，$V_{GS} = 6 - I_D(1\\,\\text{k})$，$I_D = 0.1(V_{GS} - 1)^2$ ⇒ $V_{GS} \\approx 4.66$ V，$I_D \\approx 1.34$ mA；$g_m = 0.2(3.66) \\approx 0.73$ mA/V；$r_o = \\dfrac{20}{1.34} \\approx 14.9\\,\\text{k}\\Omega$。\n$R_L' = r_o\\|2\\,\\text{k} \\approx 1.76\\,\\text{k}\\Omega$，$A_M \\approx -1.29$（源極被 $C_2$ 旁路）。\n(a) $R_i = 0$：閘極由理想電壓源驅動，交流接地，沒有米勒效應；只剩輸出節點 $C_{gd}$ 對地、電阻 $R_L'$：$f_H = \\dfrac{1}{2\\pi(1.76\\,\\text{k})(2.5\\,\\text{p})} \\approx 36$ MHz。\n(b) $R_i = 10\\,\\text{k}$：$R'_{sig} = 10\\,\\text{k}\\|1\\,\\text{M} \\approx 9.9\\,\\text{k}$；米勒 $C_{in} = 3 + 2.5(1 + 1.29) \\approx 8.7$ pF ⇒ $f_H \\approx 1.84$ MHz（開路時間常數法約 1.75 MHz）。信號源內阻使頻寬下降約 20 倍。\n(c) $C_1$：輸入耦合（隔直流，讓信號源不影響閘極偏壓）；$C_2$：源極旁路，交流時把 1 kΩ 短路以提高增益（直流時仍保有偏壓穩定）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電子學（中正）",
+    "id": "112-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "A MOS differential amplifier with ±1-V supplies and 1 mW maximum quiescent power dissipation to provide the differential voltage gain $A_d$ of which being 10 V/V.\n(a) (5%) What is the required $V_{ov}$ to support the input differential signal $v_{id}$ (= $v_{GS1} - v_{GS2}$) being 0.25 V.\n(b) (5%) What's the transconductance of $Q_1$ and $Q_2$?\n(c) (5%) Please explain the role of $R_D$ and the limitation to choose its value?\n(d) (5%) Assume $k_n'$ = 500 µA/V², to specify the required aspect ratio (W/L) as neglecting the Early effect.\n(e) (5%) Please summarize the effects of $R_{SS}$ happened to differential voltage gain $A_d$ and common-mode voltage gain $A_{CM}$.",
+    "blanks": [
+      "I = 0.5 mA；(a) $V_{ov} \\ge \\dfrac{0.25}{\\sqrt2} \\approx 0.177$ V；(b) $g_m \\approx 2.83$ mA/V；(c) $R_D = A_d/g_m \\approx 3.54\\,\\text{k}\\Omega$，受電源餘裕與飽和條件限制；(d) $W/L = 32$；(e) 理想對稱時 $R_{SS}$ 不影響 $A_d$；$A_{CM} \\approx -\\dfrac{R_D}{2R_{SS}}$（單端），$R_{SS}$ 越大共模抑制越好"
+    ],
+    "explanation": "總電流 $I = \\dfrac{1\\,\\text{mW}}{2\\,\\text{V}} = 0.5$ mA，每管 0.25 mA。\n(a) 差動對電流完全導向一邊的輸入為 $\\sqrt2V_{ov}$，要能處理 0.25 V：$V_{ov} \\ge \\dfrac{0.25}{\\sqrt2} \\approx 0.177$ V。\n(b) $g_m = \\dfrac{2(0.25)}{0.177} \\approx 2.83$ mA/V。\n(c) $R_D$ 把差動信號電流轉成電壓：$A_d = g_mR_D = 10 \\Rightarrow R_D \\approx 3.54\\,\\text{k}\\Omega$。限制：$R_D$ 上的直流壓降 $\\tfrac I2R_D \\approx 0.88$ V，汲極約 0.12 V；必須維持 $Q_1$、$Q_2$ 飽和（$V_D \\ge V_{CM} - V_t$）並留輸出擺幅，所以 $R_D$ 不能太大；在 ±1 V 的低電源下，增益與擺幅、共模範圍互相牽制。\n(d) $\\dfrac WL = \\dfrac{2I_D}{k_n'V_{ov}^2} = \\dfrac{0.5}{0.5\\times 0.03125} = 32$。\n(e) 差動信號時兩源極相接的節點為交流虛地，$R_{SS}$ 沒有信號電流，對 $A_d$ 無影響；共模信號時 $R_{SS}$ 等效為每邊源極接 $2R_{SS}$：$A_{CM} \\approx -\\dfrac{R_D}{2R_{SS}}$（單端），差動輸出在完全匹配時為 0。$R_{SS}$ 越大，$A_{CM}$ 越小、CMRR 越高。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電子學（中正）",
+    "id": "112-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Fig. P4 shows two applications of op amp. Assuming the op amps used in Fig. P4 are ideal, please answer the following questions:\n(1) Find the $I_O$ and $R_O$ indicated in Fig. P4(a). (5%)\n(2) If the op amp used in Fig. P4(b) has offset voltage ($V_{OS}$) of 4 mV, input bias current ($I_B$) of 1 µA, and input offset current ($I_{OS}$) of 0.1 µA, find the largest dc offset voltage at the output. (10%)",
+    "blanks": [
+      "(1) $I_O \\approx 93\\,\\mu$A，$R_O = 0$（運放輸出為理想電壓源）；(2) $101\\times 4\\,\\text{mV} + 0.1\\,\\mu\\text{A}\\times 1\\,\\text{M}\\Omega \\approx 0.504$ V"
+    ],
+    "explanation": "(1) 電流源 0.5 mA 經梯形網路流向虛地。由右往左算看入電阻：最後一節 $1\\,\\text{k}\\|500 = 333\\,\\Omega$，再前一節 $1\\,\\text{k}\\|(500 + 333) = 455\\,\\Omega$，最前一節 $1\\,\\text{k}\\|(500 + 455) = 488\\,\\Omega$。\n逐節分流：0.5 mA → $\\times\\dfrac{1}{1.955} = 0.256$ mA → $\\times\\dfrac{1}{1.833} = 0.140$ mA → $\\times\\dfrac{1}{1.5} = 0.093$ mA，所以 $I_O \\approx 93\\,\\mu$A。\n$R_O$ 為由運放輸出端看入：理想運放輸出電阻 0。\n(2) 差動放大器、輸入接地：$V_{OS}$ 被放大 $1 + \\dfrac{1\\,\\text{M}}{10\\,\\text{k}} = 101$ 倍 ⇒ 0.404 V。\n兩輸入端看到的電阻都是 $10\\,\\text{k}\\|1\\,\\text{M}$，偏壓電流 $I_B$ 的效應抵銷，只剩失調電流：$I_{OS}\\times 1\\,\\text{M} = 0.1$ V。\n最差情況兩者同號相加：約 0.504 V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電子學（中正）",
+    "id": "112-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Fig. P5 shows a feedback amplifier, where transistors $M_1$, $M_2$, and $M_3$ are biased at saturation region with a bias current of 0.2 mA and an overdrive voltage of 0.4 V. Meanwhile, each current source is implemented using single transistor so that contributes an output resistance. Assume that $|V_A|$ = 20 V for all transistors, please find the close-loop gain ($v_o/v_I$).",
+    "blanks": [
+      "$\\beta = 0.1$，$A \\approx 1.22\\times 10^3$，$v_o/v_I \\approx 9.92$"
+    ],
+    "explanation": "【串-並回授】$g_m = \\dfrac{2(0.2)}{0.4} = 1$ mA/V，$r_o = \\dfrac{20}{0.2} = 100\\,\\text{k}\\Omega$（電晶體與電流源相同）；$\\beta = \\dfrac{2}{2 + 18} = 0.1$。\n負載效應：$M_1$ 源極看到 $2\\|18 = 1.8\\,\\text{k}$；輸出端並聯 $2 + 18 = 20\\,\\text{k}$。\n- $M_1$（源極退化 1.8 k）：$G_m = \\dfrac{g_m}{1 + 1.8g_m} \\approx 0.355$ mA/V，汲極看入約 $280\\,\\text{k}$，並聯電流源 $100\\,\\text{k}$ ⇒ $73.8\\,\\text{k}$：$A_1 \\approx -26.2$。\n- $M_2$（PMOS 共源，負載 $r_o\\|r_o = 50\\,\\text{k}$）：$A_2 = -50$。\n- $M_3$（源極隨耦器，負載 $100\\,\\text{k}\\|100\\,\\text{k}\\|20\\,\\text{k} \\approx 14.3\\,\\text{k}$）：$A_3 = \\dfrac{14.3}{1 + 14.3} \\approx 0.935$。\n$A \\approx 1224$，$A\\beta \\approx 122$：\n$$\\frac{v_o}{v_I} = \\frac{1224}{123.4} \\approx 9.92\\quad(\\text{理想 } 1/\\beta = 10).$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電子學（中正）",
+    "id": "112-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "The CMOS logic gate shown in Fig. P6 drives a load capacitance of 10 fF, where the input waveforms are periodic with a cycle time of 1 ns. Please determine the dynamic power dissipation when the logic gate drives the load capacitance with ignoring the short circuit current.",
+    "blanks": [
+      "NOR 閘，輸出每週期充放電一次：$P = fC_LV_{DD}^2 = 10^9\\times 10\\,\\text{fF}\\times 6.25 = 62.5\\,\\mu$W"
+    ],
+    "explanation": "【NOR 閘的切換活動】PMOS A、B 串聯、NMOS A、B 並聯 ⇒ $Y = \\overline{A + B}$。\n依圖 A、B 為週期 1 ns 的方波、彼此錯開：每個週期中有一段 A、B 都為 0（Y = 1），其餘時間至少一個為 1（Y = 0），所以 Y 每週期 0→1 一次、1→0 一次。\n$$P = fC_LV_{DD}^2 = (10^9)(10\\times 10^{-15})(2.5)^2 = 62.5\\,\\mu\\text{W}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 112,
+    "subject": "電子學（中正）",
+    "id": "112-grad-ccuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 7,
+    "question": "The CMOS inverter shown in Fig. P7 is fabricated using the following parameters: $V_{TH,n} = |V_{TH,p}|$ = 0.5 V, $2\\mu_pC_{ox} = \\mu_nC_{ox}$ = 100 µA/V², please find the output voltage of $V_Y$.",
+    "blanks": [
+      "$V_Y \\approx 1.94$ V（PMOS 三極區，NMOS 截止）"
+    ],
+    "explanation": "輸入接地：NMOS 截止；PMOS $V_{SG} = 2.5$ V、$|V_{OV}| = 2$ V，$k_p = 50\\times 40 = 2\\ \\text{mA/V}^2$。\n輸出經 1 kΩ 接地，PMOS 供電流。設三極區，$x = V_{SD}$：\n$2\\left[2x - \\tfrac12x^2\\right] = \\dfrac{2.5 - x}{1}$（mA）⇒ $x^2 - 5x + 2.5 = 0$，$x \\approx 0.564$ V（< 2，三極區成立）。\n$V_Y = 2.5 - 0.564 \\approx 1.94$ V（電阻負載使輸出高電位低於 $V_{DD}$）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
