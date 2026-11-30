@@ -340348,5 +340348,210 @@
     ],
     "explanation": "【並-串回授電流放大器】$\\beta = \\dfrac{R_1}{R_1 + R_2} = 0.1$（$I_f$ 與 $I_s$ 方向相反，負回授）。\n負載效應：輸入節點並聯 $R_1 + R_2 = 100\\,\\text{k}\\Omega$；Q 的源極接 $R_1\\|R_2 = 9\\,\\text{k}\\Omega$。\n開迴路：$V_i = I_i(100\\,\\text{k})$，閘極 $\\mu V_i$（取大小）；Q 汲極交流接地，源極退化 9 kΩ、計入 $r_o$：\n$I_o = g_m(v_g - 9I_o) - \\dfrac{9I_o}{r_o} \\Rightarrow I_o = \\dfrac{5v_g}{1 + 45 + 0.45} \\approx 0.1076v_g$（mA，V）。\n$A = 100\\times 100\\,\\text{k}\\times 0.1076\\,\\text{mS} \\approx 1076$ A/A，$A\\beta = 107.6$。\n9-1 $A_f = \\dfrac{1076}{108.6} \\approx 9.91$ A/A（理想 $1/\\beta = 10$）。\n9-2 $R_{in} = \\dfrac{100\\,\\text{k}}{108.6} \\approx 921\\,\\Omega$。\n9-3 開迴路從汲極看入 $R_o = r_o + 9\\,\\text{k}(1 + g_mr_o) = 20 + 9\\times 101 = 929\\,\\text{k}\\Omega$，$R_{out} = R_o(1 + A\\beta) \\approx 929\\,\\text{k}\\times 108.6 \\approx 101\\,\\text{M}\\Omega$。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ncuee-09.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中山）",
+    "id": "100-grad-nsysuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Consider a source follower such as that in Fig. 1 Specifically,\n(a) Please derive $R_{in}$, $A_{vo}$, $A_v$, and $R_o$ with $r_o$ taken into account. (4*5%)\n(b) Please derive the overall small-signal voltage gain $G_v$ with $r_o$ taken into account. (1*5%)",
+    "blanks": [
+      "(a) $R_{in} = R_G$；$A_{vo} = \\dfrac{g_mr_o}{1 + g_mr_o}$；$A_v = \\dfrac{r_o\\|R_L}{(r_o\\|R_L) + 1/g_m}$；$R_o = \\dfrac{1}{g_m}\\Big\\|r_o$；(b) $G_v = \\dfrac{R_G}{R_G + R_{sig}}\\cdot\\dfrac{r_o\\|R_L}{(r_o\\|R_L) + 1/g_m}$"
+    ],
+    "explanation": "【源極隨耦器（計入 $r_o$，忽略基體效應）】電流源 I 為理想。\n(a) 閘極不吃電流：$R_{in} = R_G$。\n源極節點：$g_m(v_i - v_o) = \\dfrac{v_o}{r_o\\|R_L}$ ⇒ $A_v = \\dfrac{g_m(r_o\\|R_L)}{1 + g_m(r_o\\|R_L)} = \\dfrac{r_o\\|R_L}{(r_o\\|R_L) + 1/g_m}$。\n開路（$R_L \\to \\infty$）：$A_{vo} = \\dfrac{g_mr_o}{1 + g_mr_o}$。\n輸出電阻（$v_i = 0$）：$R_o = \\dfrac{1}{g_m}\\Big\\|r_o$。\n(b) $G_v = \\dfrac{R_G}{R_G + R_{sig}}A_v$，也可寫成 $\\dfrac{R_G}{R_G + R_{sig}}\\cdot A_{vo}\\dfrac{R_L}{R_L + R_o}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-nsysuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中山）",
+    "id": "100-grad-nsysuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Please find the three break frequencies and the low 3dB frequency of the common emitter amplifier with an emitter resistance as shown in Fig. 2. (4*5%)\n（圖中 $C_E$ 畫在 $-V_{EE}$ 節點；依題意視為接在 $R_e$ 與電流源的接點、對交流接地，否則理想電流源使射極沒有信號電流。）",
+    "blanks": [
+      "$\\omega_{P1} = \\dfrac{1}{C_{C1}[R_{sig} + R_B\\|(\\beta + 1)(r_e + R_e)]}$，$\\omega_{P2} = \\dfrac{1}{C_E\\left[R_e + r_e + \\frac{R_B\\|R_{sig}}{\\beta + 1}\\right]}$，$\\omega_{P3} = \\dfrac{1}{C_{C2}(R_C + R_L)}$；$\\omega_L \\approx \\omega_{P1} + \\omega_{P2} + \\omega_{P3}$（若某一極點遠高於其他，即以它為主）"
+    ],
+    "explanation": "【短路時間常數法】（$C_E$ 對交流把 $R_e$ 下端接地，電流源開路）\n逐一考慮每個電容、其他電容短路：\n- $C_{C1}$：看到 $R_{sig} + R_B\\,\\|\\,(\\beta + 1)(r_e + R_e)$，$\\omega_{P1} = \\dfrac{1}{C_{C1}R_{C1}}$。\n- $C_E$：從 $C_E$ 看入為 $R_e$ 串上「射極看入的電阻」$r_e + \\dfrac{R_B\\|R_{sig}}{\\beta + 1}$，$\\omega_{P2} = \\dfrac{1}{C_E\\left[R_e + r_e + \\frac{R_B\\|R_{sig}}{\\beta + 1}\\right]}$。\n- $C_{C2}$：看到 $R_C + R_L$（集極看入為無限大），$\\omega_{P3} = \\dfrac{1}{C_{C2}(R_C + R_L)}$。\n低頻 3-dB 頻率：$\\omega_L \\approx \\omega_{P1} + \\omega_{P2} + \\omega_{P3}$；通常設計成其中一個（多半是 $C_E$ 那個）遠高於另兩個，$\\omega_L$ 就近似它。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-nsysuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中山）",
+    "id": "100-grad-nsysuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Design and draw a three input CMOS NAND and CMOS NOR gates respectively. Also, please find out the $(W/L)_P/(W/L)_N$ ratios of the designed CMOS NAND and CMOS NOR gates respectively so that their PMOS part and NMOS part have same MOS transconductance parameters, where W/L is aspect ratio. (2*5%, 1*10%)",
+    "blanks": [
+      "NAND3：NMOS 三顆串聯、PMOS 三顆並聯，$\\dfrac{(W/L)_P}{(W/L)_N} = \\dfrac{\\mu_n}{3\\mu_p}$；NOR3：NMOS 三顆並聯、PMOS 三顆串聯，$\\dfrac{(W/L)_P}{(W/L)_N} = \\dfrac{3\\mu_n}{\\mu_p}$（以 $\\mu_n = 2.5\\mu_p$ 計分別約 0.83 與 7.5）"
+    ],
+    "explanation": "【以最差路徑等效轉導相等設計】\n- NAND3：$Y = \\overline{ABC}$，下拉為三顆 NMOS 串聯（等效 $k_N/3$），上拉為三顆 PMOS 並聯（最差只有一顆導通，$k_P$）。\n$k_P = \\dfrac{k_N}{3} \\Rightarrow \\mu_p\\left(\\frac WL\\right)_P = \\dfrac{\\mu_n}{3}\\left(\\frac WL\\right)_N \\Rightarrow \\dfrac{(W/L)_P}{(W/L)_N} = \\dfrac{\\mu_n}{3\\mu_p}$。\n- NOR3：$Y = \\overline{A + B + C}$，下拉三顆 NMOS 並聯（最差 $k_N$），上拉三顆 PMOS 串聯（$k_P/3$）。\n$\\dfrac{k_P}{3} = k_N \\Rightarrow \\dfrac{(W/L)_P}{(W/L)_N} = \\dfrac{3\\mu_n}{\\mu_p}$。\n（$\\mu_n \\approx 2.5\\mu_p$ 時，NAND3 約 0.83，NOR3 約 7.5，NOR 需要很大的 PMOS，所以多輸入時偏好 NAND。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中山）",
+    "id": "100-grad-nsysuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "In Fig. 4, give that the input resistance is 10 KΩ and the differential voltage gain is 100, please find out (a) $R_1 = R_3 = ?$, and (b) $R_2 = R_4 = ?$ (2*7.5%)",
+    "blanks": [
+      "(a) $R_1 = R_3 = 5\\,\\text{k}\\Omega$；(b) $R_2 = R_4 = 500\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【差動放大器】$R_1 = R_3$、$R_2 = R_4$ 時 $v_O = \\dfrac{R_2}{R_1}(v_2 - v_1)$。\n差動輸入電阻：兩輸入端之間經 $R_1$、虛短路、$R_3$：$R_{id} = R_1 + R_3 = 2R_1 = 10\\,\\text{k}\\Omega \\Rightarrow R_1 = R_3 = 5\\,\\text{k}\\Omega$。\n增益 $\\dfrac{R_2}{R_1} = 100 \\Rightarrow R_2 = R_4 = 500\\,\\text{k}\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-nsysuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 100,
+    "subject": "電子學（中山）",
+    "id": "100-grad-nsysuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Fig. 5 shows an operation amplifier and its small equivalent circuit. Please derive its output resistance $R_o$ and its dc open-loop gain $A_v$ with respect to the circuit transistor's $g_m$ and $r_o$. (2*10%)",
+    "blanks": [
+      "$R_o = R_{O4}\\|R_{O6}$，$R_{O4} \\approx g_{m4}r_{o4}(r_{o2}\\|r_{o10})$，$R_{O6} \\approx g_{m6}r_{o6}r_{o8}$；$A_v = G_mR_o = g_{m1}\\left[g_{m4}r_{o4}(r_{o2}\\|r_{o10})\\,\\|\\,g_{m6}r_{o6}r_{o8}\\right]$"
+    ],
+    "explanation": "【摺疊疊接運放（Folded cascode）】\n- 輸入對 $Q_1, Q_2$（NMOS）的信號電流在 $Q_9, Q_{10}$ 的汲極處「摺」進 PMOS 疊接管 $Q_3, Q_4$；下方 $Q_5$–$Q_8$ 為疊接電流鏡負載，把兩邊信號相加。\n- 短路轉導 $G_m = g_{m1}$（$= g_{m2}$，電流鏡使單端輸出得到全部差動電流）。\n- 往上看 $Q_4$：源極接 $Q_{10}$ 與 $Q_2$ 的汲極，源極電阻 $r_{o2}\\|r_{o10}$，$R_{O4} \\approx g_{m4}r_{o4}(r_{o2}\\|r_{o10})$。\n- 往下看 $Q_6$：疊在 $Q_8$ 上，$R_{O6} \\approx g_{m6}r_{o6}r_{o8}$。\n$$R_o = R_{O4}\\|R_{O6},\\qquad A_v = G_mR_o = g_{m1}\\left[g_{m4}r_{o4}(r_{o2}\\|r_{o10})\\,\\|\\,g_{m6}r_{o6}r_{o8}\\right].$$\n若所有電晶體 $g_m$、$r_o$ 相同：$R_o \\approx g_mr_o^2\\left(\\tfrac12\\|1\\right) = \\tfrac13g_mr_o^2$，$A_v \\approx \\tfrac13(g_mr_o)^2$。主極點 $\\omega_P = \\dfrac{1}{R_oC_L}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/100-grad-nsysuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中山）",
+    "id": "101-grad-nsysuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A Si p-n junction diode with a cross-sectional area of $3\\times 10^{-4}\\ \\text{cm}^2$. The parameters of the diode are: acceptor concentration $N_A = 6\\times 10^{16}\\ \\text{cm}^{-3}$, donor concentration $N_D = 2\\times 10^{16}\\ \\text{cm}^{-3}$, intrinsic carrier concentration $n_i = 9.65\\times 10^9\\ \\text{cm}^{-3}$, diffusion constant of electrons $D_n = 21\\ \\text{cm}^2/\\text{s}$, diffusion constant of holes $D_p = 10\\ \\text{cm}^2/\\text{s}$, carriers lifetime: $\\tau_p = \\tau_n = 5\\times 10^{-7}$ s. (i) Calculate the built-in voltage at 300 K. (5%) (ii) Calculate the ideal reverse saturation current. (10%)",
+    "blanks": [
+      "(i) $V_{bi} \\approx 0.78$ V；(ii) $I_S \\approx 1.5\\times 10^{-15}$ A"
+    ],
+    "explanation": "【內建電位與理想二極體飽和電流】$V_T = 0.0259$ V。\n(i) $V_{bi} = V_T\\ln\\dfrac{N_AN_D}{n_i^2} = 0.0259\\ln\\dfrac{1.2\\times 10^{33}}{9.31\\times 10^{19}} = 0.0259\\times 30.19 \\approx 0.78$ V。\n(ii) $L_p = \\sqrt{D_p\\tau_p} = 2.24\\times 10^{-3}$ cm，$L_n = \\sqrt{D_n\\tau_n} = 3.24\\times 10^{-3}$ cm。\n$$I_S = Aqn_i^2\\left(\\frac{D_p}{L_pN_D} + \\frac{D_n}{L_nN_A}\\right) = (3\\times 10^{-4})(1.6\\times 10^{-19})(9.31\\times 10^{19})(2.24 + 1.08)\\times 10^{-13}$$\n$$\\approx 1.5\\times 10^{-15}\\ \\text{A}.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中山）",
+    "id": "101-grad-nsysuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Consider an n-channel enhancement-mode MOSFET with the following parameters: threshold voltage $V_{TN} = 0.75$ V, channel width W = 100 µm, channel length L = 10 µm, electron mobility $\\mu_n = 650\\ \\text{cm}^2/\\text{V-s}$, oxide thickness $t_{ox} = 500$ Å, and oxide permittivity $\\varepsilon_{ox} = (3.9)(8.85\\times 10^{-14})$ F/cm. (i) Determine the drain current when $V_{GS} = V_{DS} = 2.5$ V, for the transistor biased in the saturation region. (5%) (ii) Determine the drain current when $V_{GS} = 2.5$ V and $V_{DS} = 1$ V, for the transistor biased in the triode (non-saturation) region. (5%)",
+    "blanks": [
+      "(i) $I_D \\approx 0.687$ mA；(ii) $I_D \\approx 0.561$ mA"
+    ],
+    "explanation": "【平方律模型】\n$C_{ox} = \\dfrac{\\varepsilon_{ox}}{t_{ox}} = \\dfrac{3.45\\times 10^{-13}}{5\\times 10^{-6}} = 6.90\\times 10^{-8}\\ \\text{F/cm}^2$，$\\mu_nC_{ox} = 4.49\\times 10^{-5}\\ \\text{A/V}^2$，$W/L = 10$。\n(i) $V_{OV} = 1.75$ V：$I_D = \\tfrac12(44.9\\,\\mu)(10)(1.75)^2 \\approx 0.687$ mA。\n(ii) $I_D = (44.9\\,\\mu)(10)\\left[1.75(1) - \\tfrac12(1)^2\\right] = 449\\,\\mu\\times 1.25 \\approx 0.561$ mA。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中山）",
+    "id": "101-grad-nsysuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "In the circuit shown in Figure 1, the transistor has a $\\beta$ of 250. (i) What is the dc voltage at the collector? (5%) (ii) Find the input resistances $R_{ib}$ and $R_{in}$ and the overall voltage gain ($v_o/v_{sig}$). (15%) (iii) For an output signal of ±0.5 V, what values of $v_{sig}$ and $v_b$ are required? (5%)",
+    "blanks": [
+      "(i) $V_C \\approx 1.0$ V；(ii) $R_{ib} \\approx 628\\,\\Omega$，$R_{in} \\approx 590\\,\\Omega$，$v_o/v_{sig} \\approx -14.8$；(iii) $v_b \\approx \\pm 12.6$ mV，$v_{sig} \\approx \\pm 34$ mV"
+    ],
+    "explanation": "【PNP 共射極（射極接電流源並旁路）】\n(i) $I_E = 10$ mA，$I_B = \\dfrac{10}{251} = 0.0398$ mA，$V_B = 1.5 - 10\\,\\text{k}\\times 0.0398\\,\\text{m} \\approx 1.10$ V；$I_C = 9.96$ mA，$V_C = 9.96\\times 0.1 \\approx 1.0$ V。\n(ii) $g_m = \\dfrac{9.96}{0.025} = 398$ mA/V，$r_\\pi = \\dfrac{250}{398} \\approx 628\\,\\Omega$；射極交流接地：$R_{ib} = r_\\pi \\approx 628\\,\\Omega$，$R_{in} = 10\\,\\text{k}\\|628 \\approx 590\\,\\Omega$。\n$\\dfrac{v_b}{v_{sig}} = \\dfrac{590}{1590} = 0.371$，$\\dfrac{v_o}{v_b} = -g_mR_C = -39.8$，總增益 $\\approx -14.8$。\n(iii) $v_b = \\dfrac{0.5}{39.8} \\approx 12.6$ mV，$v_{sig} = \\dfrac{12.6}{0.371} \\approx 34$ mV（峰值）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-nsysuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中山）",
+    "id": "101-grad-nsysuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "Analyze the circuit of Figure 2 to determine the small-signal voltage gain $V_o/V_s$, the input resistance $R_{in}$, and the output resistance $R_{out} = R_{of}$. The transistor has $\\beta = 100$. ($R_f = 47\\,\\text{k}\\Omega$，$R_s = 10\\,\\text{k}\\Omega$，$R_C = 4.7\\,\\text{k}\\Omega$)",
+    "blanks": [
+      "$V_o/V_s \\approx -4.18$ V/V，$R_{in} \\approx 114\\,\\Omega$，$R_{of} \\approx 476\\,\\Omega$"
+    ],
+    "explanation": "【集極–基極電阻回授（並-並）】\n直流：$12 - V_C = 4.7\\times 101I_B$、$I_B = \\dfrac{V_C - 0.7}{47}$ ⇒ $V_C \\approx 1.72$ V，$I_C \\approx 2.17$ mA，$g_m \\approx 86.6$ mA/V，$r_\\pi \\approx 1.15\\,\\text{k}\\Omega$。\n回授 $\\beta = -1/R_f$；負載效應：輸入、輸出端各並聯 $R_f$。信號源化為諾頓（$I_s = V_s/R_s$）：\n$R_i = R_s\\|R_f\\|r_\\pi \\approx 1.01\\,\\text{k}\\Omega$，$R_o = R_C\\|R_f = 4.27\\,\\text{k}\\Omega$，$A = -g_mR_iR_o \\approx -375\\,\\text{k}\\Omega$，$1 + A\\beta \\approx 8.98$。\n$A_f \\approx -41.8\\,\\text{k}\\Omega$ ⇒ $\\dfrac{V_o}{V_s} = \\dfrac{A_f}{R_s} \\approx -4.18$ V/V。\n$R_{if} = \\dfrac{1.01\\,\\text{k}}{8.98} \\approx 113\\,\\Omega$（含 $R_s$），扣掉 $R_s$：$R_{in} \\approx 114\\,\\Omega$；$R_{of} = \\dfrac{4.27\\,\\text{k}}{8.98} \\approx 476\\,\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-nsysuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中山）",
+    "id": "101-grad-nsysuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "Find the voltage gain $v_O/v_{Id}$ for the difference amplifier of Figure 3 for the case $R_1 = R_3 = 10\\,\\text{k}\\Omega$ and $R_2 = R_4 = 100\\,\\text{k}\\Omega$. What is the differential input resistance $R_{id}$? If the two key resistance ratios ($R_2/R_1$) and ($R_4/R_3$) are different from each other by 1%, what do you expect the common-mode gain $A_{cm}$ to be? Also, find the CMRR in this case.",
+    "blanks": [
+      "$v_O/v_{Id} = 10$；$R_{id} = 20\\,\\text{k}\\Omega$；$|A_{cm}| \\approx 0.009$；CMRR $\\approx 1.1\\times 10^3$（約 61 dB）"
+    ],
+    "explanation": "【差動放大器的電阻失配】\n匹配時 $v_O = \\dfrac{R_2}{R_1}(v_{I2} - v_{I1}) = 10v_{Id}$；$R_{id} = R_1 + R_3 = 20\\,\\text{k}\\Omega$。\n一般式：$v_O = \\dfrac{R_4}{R_3 + R_4}\\left(1 + \\dfrac{R_2}{R_1}\\right)v_{I2} - \\dfrac{R_2}{R_1}v_{I1}$。\n令 $R_2/R_1 = 10$、$R_4/R_3 = 10.1$：共模增益 $A_{cm} = \\dfrac{10.1}{11.1}(11) - 10 \\approx 0.009$（大約 $\\dfrac{R_2/R_1}{1 + R_2/R_1}\\times 1\\% = \\dfrac{10}{11}\\times 0.01$）。\n差動增益仍約 10，$\\text{CMRR} \\approx \\dfrac{10}{0.009} \\approx 1.1\\times 10^3$（約 61 dB）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-nsysuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電子學（中山）",
+    "id": "101-grad-nsysuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "A BJT is specified to have a maximum power dissipation $P_{D0}$ of 2 W at an ambient temperature $T_{A0}$ of 25°C, and a maximum junction temperature $T_{Jmax}$ of 150°C. Find the following: (a) The thermal resistance $\\theta_{JA}$. (5%) (b) The maximum power that can be safely dissipated at an ambient temperature of 50°C. (5%) (c) The junction temperature if the device is operating at $T_A = 25$°C and is dissipating 1 W. (4%)",
+    "blanks": [
+      "(a) $\\theta_{JA} = 62.5$ °C/W；(b) 1.6 W；(c) $T_J = 87.5$ °C"
+    ],
+    "explanation": "【熱阻】\n(a) $\\theta_{JA} = \\dfrac{150 - 25}{2} = 62.5$ °C/W。\n(b) $P_{D,\\max} = \\dfrac{150 - 50}{62.5} = 1.6$ W。\n(c) $T_J = 25 + 62.5\\times 1 = 87.5$ °C。"
   }
 ]
