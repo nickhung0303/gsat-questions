@@ -359293,5 +359293,293 @@
       "TE₁₀ 截止 ≈ 115.4 GHz，下一個 TE₂₀ ≈ 230.8 GHz（TE₀₁ ≈ 231.5 GHz）；工作範圍約 144.2～219.2 GHz；不能傳 DC：單導體波導有截止頻率，DC 低於截止頻率（也沒有 TEM 模）；共振腔主模 TE₁₀₁（以 1000 μm 為長度 d），$f = \\frac c2\\sqrt{\\frac1{a^2} + \\frac1{d^2}} \\approx 189$ GHz"
     ],
     "explanation": "$f_{c10} = \\frac{c}{2a} = \\frac{3\\times10^8}{2.6\\times10^{-3}} \\approx 115.4$ GHz；$f_{c20} = 2f_{c10}$；$f_{c01} = \\frac{c}{2b} \\approx 231.5$ GHz。\n下限 1.25 × 115.4，上限 0.95 × 230.8。\n共振腔三個尺寸 1.3、1.0、0.648 mm，最低模用最大的兩個：$150\\sqrt{\\frac1{1.3^2} + \\frac1{1^2}}$ GHz（尺寸以 mm 計，c/2 = 150 GHz·mm）≈ 189.2 GHz。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電磁學（中央）",
+    "id": "96-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 11,
+    "question": "1. (11%) Is it possible to show the existence of light if there is no displacement current in the real world? Explain. (Hint: Maxwell's equations)",
+    "blanks": [
+      "不可能。沒有位移電流時，時變電場無法產生磁場，Maxwell 方程導不出波動方程，就沒有電磁波（光）"
+    ],
+    "explanation": "若 $\\nabla\\times\\mathbf H = \\mathbf J$（無 $\\partial_t\\mathbf D$），在無源空間 $\\nabla\\times\\mathbf H = 0$；對法拉第定律取旋度：$\\nabla\\times\\nabla\\times\\mathbf E = -\\mu\\partial_t(\\nabla\\times\\mathbf H) = 0$ ⇒ $\\nabla^2\\mathbf E = 0$，只剩拉普拉斯方程，沒有 $\\mu\\varepsilon\\partial_t^2\\mathbf E$ 項，不會有以 $1/\\sqrt{\\mu\\varepsilon}$ 傳播的波。\n位移電流讓「變化的電場產生磁場、變化的磁場產生電場」互相接力，才有光。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電磁學（中央）",
+    "id": "96-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 22,
+    "question": "2. (22%) A plane wave is incident (from vacuum) upon a semi-infinite media of 99 different lossless dielectric slabs, all parallel to the surface of the media. The incident angle is $\\theta_i$ from the normal of the surface. The permittivity and permeability of the i-th slab are denoted by $\\varepsilon_i$ and $\\mu_i$. Find the transmission angle $\\theta_i$ in the 7th slab and 79th slab.（入射角記為 $\\theta_0$）",
+    "blanks": [
+      "$\\theta_7 = \\sin^{-1}\\left(\\sqrt{\\dfrac{\\mu_0\\varepsilon_0}{\\mu_7\\varepsilon_7}}\\sin\\theta_0\\right)$，$\\theta_{79} = \\sin^{-1}\\left(\\sqrt{\\dfrac{\\mu_0\\varepsilon_0}{\\mu_{79}\\varepsilon_{79}}}\\sin\\theta_0\\right)$（假設途中沒有發生全反射），與中間各層無關"
+    ],
+    "explanation": "每個界面都滿足 Snell 定律 $n_{k-1}\\sin\\theta_{k-1} = n_k\\sin\\theta_k$，$n_k = c\\sqrt{\\mu_k\\varepsilon_k}$。\n連乘下去，中間的層都互相抵消：$n_0\\sin\\theta_0 = n_1\\sin\\theta_1 = \\cdots = n_k\\sin\\theta_k$（切向波數 $k_x$ 在所有層中守恆）。\n若某層 $n_k < n_0\\sin\\theta_0$，該層變成消逝波，之後的層就沒有傳播波。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電磁學（中央）",
+    "id": "96-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. (20%) Assuming the conductor loss and dielectric loss are both zero. Determine the characteristic impedance of an off-center coaxial transmission line, where the inner wire of radius $a_1$ lies inside a conducting circular tunnel of radius $a_2$, and the distance between their axes is D.",
+    "blanks": [
+      "$Z_0 = \\dfrac{\\eta}{2\\pi}\\cosh^{-1}\\left(\\dfrac{a_1^2 + a_2^2 - D^2}{2a_1a_2}\\right) = \\dfrac{\\eta}{2\\pi}\\ln\\left[x + \\sqrt{x^2 - 1}\\right]$，$x = \\dfrac{a_1^2 + a_2^2 - D^2}{2a_1a_2}$，$\\eta = \\sqrt{\\mu/\\varepsilon}$"
+    ],
+    "explanation": "用兩條等量異號線電荷 $\\pm\\rho_l$ 取代兩導體（線電荷鏡像法）：圓柱面都要是等位面，線電荷位置 $c_1$、$c_2$ 滿足 $c_1^2 - a_1^2 = c_2^2 - a_2^2 = b^2$，且 $c_2 - c_1 = D$。\n兩圓柱電位差 $V = \\frac{\\rho_l}{2\\pi\\varepsilon}\\ln\\frac{(c_1 + b)(c_2 - b)}{(c_1 - b)(c_2 + b)}$，整理後即 $\\frac{\\rho_l}{2\\pi\\varepsilon}\\cosh^{-1}x$。\n$C' = \\frac{2\\pi\\varepsilon}{\\cosh^{-1}x}$；TEM 線 $L'C' = \\mu\\varepsilon$，$Z_0 = \\sqrt{L'/C'} = \\frac{\\sqrt{\\mu\\varepsilon}}{C'}$。D = 0 時 $x = \\frac{a_1^2 + a_2^2}{2a_1a_2}$，$\\cosh^{-1}x = \\ln\\frac{a_2}{a_1}$，回到同軸線 ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電磁學（中央）",
+    "id": "96-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 13,
+    "question": "4. Determine the cutoff frequency of dominant mode, and the wave impedance for following waveguide structures.\n(a) An air-filled a×b rectangular waveguide, where a = b (4%).\n(b) An air-filled a×b rectangular waveguide, where a = 2b (4%).\n(c) An infinite parallel-plate waveguide (4%)\n(d) Why TEM waves cannot exist in a single-conductor hollow waveguide? (1%)",
+    "blanks": [
+      "(a) TE₁₀ 與 TE₀₁ 簡併，$f_c = \\dfrac{c}{2a}$，$Z_{TE} = \\dfrac{\\eta_0}{\\sqrt{1 - (f_c/f)^2}}$；(b) TE₁₀，$f_c = \\dfrac{c}{2a}$，同上式；(c) 主模 TEM，$f_c = 0$，$Z = \\eta_0 \\approx 377\\,\\Omega$；(d) TEM 的橫向場須滿足二維拉普拉斯方程，單一導體邊界只有一個電位，唯一解為零場（也沒有軸向電流可支撐環狀磁場）"
+    ],
+    "explanation": "(a) 正方形波導主模是兩個簡併模，實務上不利單模操作。(b) a = 2b 時 TE₂₀ 與 TE₀₁ 截止頻率都是 2f_c，單模頻寬為 1 倍頻程。\nTE 波阻抗在截止頻率附近趨於無窮大、高頻時趨近 η₀。"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電磁學（中央）",
+    "id": "96-grad-ncuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. The standing-wave ratio on a lossless 100-(Ω) transmission line terminated in an unknown load impedance is found to be 2. The distance between successive voltage maxima is 10(cm), and the first maximum is located at 7.5(cm) from the load. Determine (a) the reflection coefficient(10%) and (b) the load impedance(10%).",
+    "blanks": [
+      "(a) $\\Gamma_L = \\frac13\\angle-90^\\circ = -j\\frac13$；(b) $Z_L = 80 - j60\\,\\Omega$"
+    ],
+    "explanation": "|Γ| = (S − 1)/(S + 1) = 1/3；相鄰極大相距 λ/2 ⇒ λ = 20 cm，β = 2π/20。\n電壓極大處 $\\theta_\\Gamma - 2\\beta d_{max} = 0$（或 −2π）：$\\theta_\\Gamma = 2\\cdot\\frac{2\\pi}{20}\\cdot7.5 = 1.5\\pi \\equiv -\\frac\\pi2$。\n$Z_L = 100\\frac{1 - j/3}{1 + j/3} = 100\\frac{(3 - j)^2}{10} = 100(0.8 - j0.6)$。\n（驗算：電容性負載的第一個極小在 λ/4 內、極大在 λ/4～λ/2，7.5 cm = 0.375λ 符合。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 96,
+    "subject": "電磁學（中央）",
+    "id": "96-grad-ncuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "6. (14%) There is a coaxial cable. Assume that the radius of the inner conductor is 3mm, and insulating material is air, with dielectric strength 3×10⁶ V/m. Determine the radius of the outer conductor so that the cable is to work safely at a voltage rating of 1.8kV. In order to avoid breakdown due to voltage surges caused by lightning and other abnormal external conditions, the maximum electric field intensity in the insulating material is not to exceed 20% of its dielectric strength.",
+    "blanks": [
+      "$b \\ge ae = 3e \\approx 8.15$ mm"
+    ],
+    "explanation": "最大電場在內導體表面 $E_{max} = \\frac{V}{a\\ln(b/a)} \\le 0.2\\times3\\times10^6 = 6\\times10^5$ V/m。\n$\\ln\\frac ba \\ge \\frac{1800}{3\\times10^{-3}\\times6\\times10^5} = 1$ ⇒ $b \\ge 3e$ mm。"
+  },
+  {
+    "examType": "研究所",
+    "year": 94,
+    "subject": "電磁學（中央）",
+    "id": "94-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. Consider a multi-layered structure as shown in the figure below. A plane wave is incident normally to layer #2 and #3 from layer #1.（圖：layer #1 為 $\\varepsilon_0, \\mu_0$（z < 0）；layer #2 為 $\\varepsilon_1, \\mu_0$（0 < z < d）；layer #3 為 $\\varepsilon_0, \\mu_0$（z > d））\n(A) (8%) Derive the equation for the reflection coefficient at z = 0.\n(B) (6%) Derive the equation for the reflection coefficient at z = −1 (m).\n(C) (6%) If layer #3 is replaced by perfect electric conductor (PEC), determine d such that the phase of the reflection coefficient at z = 0 is 0 degree.",
+    "blanks": [
+      "(A) $\\Gamma(0) = \\dfrac{Z_{in} - \\eta_0}{Z_{in} + \\eta_0}$，$Z_{in} = \\eta_1\\dfrac{\\eta_0 + j\\eta_1\\tan\\beta_1d}{\\eta_1 + j\\eta_0\\tan\\beta_1d}$，$\\eta_1 = \\sqrt{\\mu_0/\\varepsilon_1}$、$\\beta_1 = \\omega\\sqrt{\\mu_0\\varepsilon_1}$；(B) $\\Gamma(-1) = \\Gamma(0)e^{-j2\\beta_0}$，$\\beta_0 = \\omega\\sqrt{\\mu_0\\varepsilon_0}$（大小不變、相位落後 $2\\beta_0$）；(C) $d = \\dfrac{(2n + 1)\\lambda_1}{4} = \\dfrac{(2n + 1)\\pi}{2\\omega\\sqrt{\\mu_0\\varepsilon_1}}$（n = 0, 1, 2, …），此時 Γ(0) = +1"
+    ],
+    "explanation": "把每一層看成傳輸線：第 2 層是長 d、特性阻抗 $\\eta_1$ 的線，末端接 $\\eta_0$（第 3 層半無限）。\n(A) 用阻抗轉換公式求 z = 0 處往右看的波阻抗，再與第 1 層 $\\eta_0$ 比。整理也可寫成 $\\Gamma(0) = \\frac{j(\\eta_1^2 - \\eta_0^2)\\tan\\beta_1d}{2\\eta_0\\eta_1 + j(\\eta_1^2 + \\eta_0^2)\\tan\\beta_1d}$；$\\beta_1d = n\\pi$ 時 Γ = 0（半波長層透明）。\n(B) 第 1 層中 $E = E_0(e^{-j\\beta_0z} + \\Gamma(0)e^{j\\beta_0z})$，定義 $\\Gamma(z) = \\frac{E^-}{E^+} = \\Gamma(0)e^{j2\\beta_0z}$，代 z = −1。\n(C) PEC 相當於短路：$Z_{in} = j\\eta_1\\tan\\beta_1d$，|Γ| = 1；要 Γ = 1 需 $Z_{in} \\to \\infty$ ⇒ $\\beta_1d = \\frac\\pi2 + n\\pi$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 94,
+    "subject": "電磁學（中央）",
+    "id": "94-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "2. (14%) Describe the single-stub method for impedance matching.",
+    "blanks": [
+      "在主線上距負載 d 處並聯一段短路（或開路）短截線：選 d 使該處往負載看的正規化導納為 $y = 1 + jb$（落在 g = 1 圓上），再選短截線長度 l 使其導納為 $-jb$ 抵消電納，並聯後 y = 1，短截線接點往源端的主線就沒有反射"
+    ],
+    "explanation": "步驟（Smith 圖）：① 求 $z_L = Z_L/Z_0$，取對稱點得 $y_L$；② 沿等 |Γ| 圓往源方向轉，與 g = 1 圓交於兩點 $1 \\pm jb$，轉過的電長度即 d；③ 短路短截線輸入導納 $-j\\cot\\beta l$，令其等於 $\\mp jb$ 求 l（從短路點 y = ∞ 沿外圈轉到 $\\mp jb$）。\n解析式：$y(d) = \\frac{y_L + j\\tan\\beta d}{1 + jy_L\\tan\\beta d}$，取實部 = 1。\n優點是只要一個短截線；缺點是 d 隨負載改變，實務上不易移動接點（因此有雙短截線法），且匹配為窄頻。一般用並聯短路短截線，因為容易製作、輻射少。"
+  },
+  {
+    "examType": "研究所",
+    "year": 94,
+    "subject": "電磁學（中央）",
+    "id": "94-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "3. The standing-wave ratio on a lossless 50-(Ω) transmission line terminated in an unknown load impedance is found to be 3. The distance between successive voltage minima is 20(cm), and the first minimum is located at 5(cm) from the load. Determine (A) (8%) the reflection coefficient (B) (8%) the load impedance.",
+    "blanks": [
+      "(A) $\\Gamma_L = 0.5\\angle-90^\\circ = -j0.5$；(B) $Z_L = 30 - j40\\,\\Omega$"
+    ],
+    "explanation": "|Γ| = (S − 1)/(S + 1) = 0.5；相鄰極小相距 λ/2 ⇒ λ = 40 cm，β = 2π/40。\n電壓極小處 $\\theta_\\Gamma - 2\\beta d_{min} = -\\pi$：$\\theta_\\Gamma = 2\\cdot\\frac{2\\pi}{40}\\cdot5 - \\pi = \\frac\\pi2 - \\pi = -\\frac\\pi2$。\n$Z_L = 50\\frac{1 - j0.5}{1 + j0.5} = 50\\frac{(1 - j0.5)^2}{1.25} = 50\\cdot\\frac{0.75 - j}{1.25} = 30 - j40$。\n（驗算：$z_L = 0.6 - j0.8$，$|\\Gamma| = \\frac{|-0.4 - j0.8|}{|1.6 - j0.8|} = \\sqrt{0.8/3.2} = 0.5$ ✓；電容性負載第一個極小在 λ/4 內，5 cm = λ/8 ✓。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 94,
+    "subject": "電磁學（中央）",
+    "id": "94-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "4. Three concentric conducting spherical shells having radii $r_1, r_2, r_3$ and charges $q_1, q_2, q_3$, respectively. Assume $r_1 < r_2 < r_3$.（圖：三個同心球殼，由內而外半徑 $r_1, r_2, r_3$，帶電 $q_1, q_2, q_3$）\n(A) (18%) What are the potentials on these spheres? (Hint: Find potential inside, outside, and on a single sphere first.)\n(B) (7%) If the sphere shell of radius $r_1$ is grounded (i.e. zero potential), what will be the change of the potential on the sphere of radius $r_3$?（原卷 (B) 的下標字跡不清，此處依常見題意取「最內層接地、求最外層電位變化」）",
+    "blanks": [
+      "(A) $V_1 = \\dfrac1{4\\pi\\varepsilon_0}\\left(\\dfrac{q_1}{r_1} + \\dfrac{q_2}{r_2} + \\dfrac{q_3}{r_3}\\right)$，$V_2 = \\dfrac1{4\\pi\\varepsilon_0}\\left(\\dfrac{q_1 + q_2}{r_2} + \\dfrac{q_3}{r_3}\\right)$，$V_3 = \\dfrac{q_1 + q_2 + q_3}{4\\pi\\varepsilon_0r_3}$；(B) 內殼電荷變為 $q_1' = -r_1\\left(\\dfrac{q_2}{r_2} + \\dfrac{q_3}{r_3}\\right)$，$\\Delta V_3 = \\dfrac{q_1' - q_1}{4\\pi\\varepsilon_0r_3} = -\\dfrac{r_1}{r_3}V_1$（$V_1$ 為接地前內殼電位；同理 $\\Delta V_2 = -\\dfrac{r_1}{r_2}V_1$）"
+    ],
+    "explanation": "單一球殼（半徑 R、電荷 q）：殼外 $V = \\frac{q}{4\\pi\\varepsilon_0r}$，殼上與殼內都是常數 $\\frac{q}{4\\pi\\varepsilon_0R}$。三殼電位疊加：對第 k 殼，比它小的殼用「殼外」公式（距離 $r_k$），比它大的殼用「殼內」公式（距離取該殼半徑）。\n(B) 接地只讓電荷流入或流出最內殼，$q_2$、$q_3$ 不變；令 $V_1' = 0$ 解出 $q_1'$。\n$q_1' - q_1 = -r_1\\left(\\frac{q_1}{r_1} + \\frac{q_2}{r_2} + \\frac{q_3}{r_3}\\right) = -4\\pi\\varepsilon_0r_1V_1$，外殼電位只因總電荷改變而改變，代入即得。"
+  },
+  {
+    "examType": "研究所",
+    "year": 94,
+    "subject": "電磁學（中央）",
+    "id": "94-grad-ncuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "5. (25%) An infinitely long conductor of radius a has a hole of radius b whose axis is parallel to but offset by a distance d from the axis of the conductor. Assume that a uniform current density J flows along the conductor. What is the magnetic field on the axis of the hole? (Hint: Use superposition)（圖：斜線區為導體截面，內有偏心圓孔）",
+    "blanks": [
+      "$\\mathbf B = \\dfrac{\\mu_0}{2}\\mathbf J\\times\\mathbf d$（$\\mathbf d$ 為由導體軸指向孔軸的向量），大小 $\\dfrac{\\mu_0Jd}{2}$，方向垂直於兩軸連線；而且整個孔內都是這個均勻磁場"
+    ],
+    "explanation": "疊加：完整實心圓柱（電流密度 $\\mathbf J$）＋ 孔的位置放一根電流密度 $-\\mathbf J$ 的圓柱。\n實心圓柱內部由安培定律 $B\\cdot2\\pi r = \\mu_0J\\pi r^2$ ⇒ $\\mathbf B_1 = \\frac{\\mu_0}{2}\\mathbf J\\times\\mathbf r$（r 由導體軸量起）。\n孔柱內部 $\\mathbf B_2 = -\\frac{\\mu_0}{2}\\mathbf J\\times\\mathbf r'$（r' 由孔軸量起），$\\mathbf r - \\mathbf r' = \\mathbf d$。\n相加 $\\mathbf B = \\frac{\\mu_0}{2}\\mathbf J\\times(\\mathbf r - \\mathbf r') = \\frac{\\mu_0}{2}\\mathbf J\\times\\mathbf d$，與位置無關；在孔軸上 r' = 0，只剩實心圓柱的貢獻，結果相同。"
+  },
+  {
+    "examType": "研究所",
+    "year": 90,
+    "subject": "電磁學（中央）",
+    "id": "90-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. (20%) A high-frequency (f) electromagnetic wave is attenuated very rapidly as it propagates in a good conductor (The constitutive parameters of a conductor are ε, μ, σ). The distance through which the amplitude of a traveling plane wave decreases by a factor of $e^{-1}$ or 0.368 is called the skin depth or the depth of penetration of a conductor. Determine the skin depth.",
+    "blanks": [
+      "$\\delta = \\dfrac1\\alpha = \\dfrac1{\\sqrt{\\pi f\\mu\\sigma}}$（良導體 σ ≫ ωε）"
+    ],
+    "explanation": "傳播常數 $\\gamma = \\sqrt{j\\omega\\mu(\\sigma + j\\omega\\varepsilon)}$。良導體忽略 $j\\omega\\varepsilon$：$\\gamma \\approx \\sqrt{j\\omega\\mu\\sigma} = \\sqrt{\\omega\\mu\\sigma}\\,e^{j45^\\circ} = (1 + j)\\sqrt{\\pi f\\mu\\sigma}$。\n所以 $\\alpha = \\beta = \\sqrt{\\pi f\\mu\\sigma}$，振幅 $e^{-\\alpha z}$ 在 $z = 1/\\alpha$ 處降為 $e^{-1}$。\n（一般介質 $\\alpha = \\omega\\sqrt{\\frac{\\mu\\varepsilon}2}\\left[\\sqrt{1 + (\\sigma/\\omega\\varepsilon)^2} - 1\\right]^{1/2}$。）例：銅在 1 MHz，δ ≈ 66 μm；也可寫 $\\delta = \\frac{1}{\\beta} = \\frac{\\lambda}{2\\pi}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 90,
+    "subject": "電磁學（中央）",
+    "id": "90-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "2. (20%) By using stored magnetic energy, determine the inductance per unit length of an air coaxial transmission line that has a solid inner conductor of radius a and a very thin outer conductor of inner radius b.",
+    "blanks": [
+      "$L' = \\dfrac{\\mu_0}{8\\pi} + \\dfrac{\\mu_0}{2\\pi}\\ln\\dfrac ba$（H/m；第一項為內導體的內電感）"
+    ],
+    "explanation": "設電流 I 均勻分布在內導體。\nr < a：$H = \\frac{Ir}{2\\pi a^2}$；a < r < b：$H = \\frac{I}{2\\pi r}$；外導體很薄，其內部能量忽略。\n$W' = \\frac{\\mu_0}{2}\\int H^2\\,2\\pi r\\,dr = \\frac{\\mu_0I^2}{4\\pi a^4}\\int_0^ar^3dr + \\frac{\\mu_0I^2}{4\\pi}\\int_a^b\\frac{dr}{r} = \\frac{\\mu_0I^2}{16\\pi} + \\frac{\\mu_0I^2}{4\\pi}\\ln\\frac ba$。\n由 $W' = \\frac12L'I^2$ 得 $L' = \\frac{2W'}{I^2}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 90,
+    "subject": "電磁學（中央）",
+    "id": "90-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) An electric dipole consisting of equal and opposite point charges +q and −q separated by a small distance d. Determine the potential V at an arbitrary point P at a distance R ≫ d from the dipole.",
+    "blanks": [
+      "$V = \\dfrac{qd\\cos\\theta}{4\\pi\\varepsilon_0R^2} = \\dfrac{\\mathbf p\\cdot\\hat{\\mathbf a}_R}{4\\pi\\varepsilon_0R^2}$（θ 為 $\\mathbf p = q\\mathbf d$（由 −q 指向 +q）與 R 的夾角）"
+    ],
+    "explanation": "$V = \\frac{q}{4\\pi\\varepsilon_0}\\left(\\frac1{R_+} - \\frac1{R_-}\\right) = \\frac{q}{4\\pi\\varepsilon_0}\\frac{R_- - R_+}{R_+R_-}$。\nR ≫ d 時 $R_- - R_+ \\approx d\\cos\\theta$、$R_+R_- \\approx R^2$。\n電位隨 $1/R^2$ 衰減（點電荷是 1/R），電場則隨 $1/R^3$：$\\mathbf E = \\frac{p}{4\\pi\\varepsilon_0R^3}(2\\cos\\theta\\,\\hat{\\mathbf a}_R + \\sin\\theta\\,\\hat{\\mathbf a}_\\theta)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 90,
+    "subject": "電磁學（中央）",
+    "id": "90-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "4. (15%) A coaxial cable, having a characteristic impedance $Z_0$, is terminated in a load impedance, $Z_L = R_L + jX_L$. What must be the relationship between $R_L$ and $X_L$ in order that the standing-wave ratio on the line be 2?",
+    "blanks": [
+      "$R_L^2 + X_L^2 - \\dfrac52Z_0R_L + Z_0^2 = 0$，即 $\\left(R_L - \\dfrac54Z_0\\right)^2 + X_L^2 = \\left(\\dfrac34Z_0\\right)^2$（設 $Z_0$ 為實數）"
+    ],
+    "explanation": "S = 2 ⇒ $|\\Gamma| = \\frac{S - 1}{S + 1} = \\frac13$。\n$|Z_L - Z_0|^2 = \\frac19|Z_L + Z_0|^2$：$9[(R_L - Z_0)^2 + X_L^2] = (R_L + Z_0)^2 + X_L^2$ ⇒ $8R_L^2 - 20Z_0R_L + 8Z_0^2 + 8X_L^2 = 0$。\n在 $Z_L$ 平面上是圓心 $(1.25Z_0, 0)$、半徑 $0.75Z_0$ 的圓（Smith 圖上的 S = 2 圓）。檢查：$X_L = 0$ 時 $R_L = 2Z_0$ 或 $Z_0/2$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 90,
+    "subject": "電磁學（中央）",
+    "id": "90-grad-ncuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 35,
+    "question": "5. For a rectangular waveguide with perfect conductor walls,\n(A). (15%) Explain why cannot TEM waves exist in this waveguide.\n(B). (10%) Plot the surface currents on guide walls for $TE_{10}$ mode.\n(C). (10%) If you are asked to cut slots on the waveguide wall with least effect on the current distribution, how will you do it? State the slot positions and your reasons.",
+    "blanks": [
+      "(A) TEM 波的橫向場須滿足二維拉普拉斯方程（像靜電場），中空波導只有一個導體、邊界只有一個電位，唯一解為零場；也可說磁力線必須在橫截面上封閉，卻沒有軸向的傳導或位移電流可以包圍；(B) $\\mathbf J_s = \\hat{\\mathbf n}\\times\\mathbf H$：側壁（x = 0, a）只有 $H_z$，電流沿 y（上下流）；寬壁（y = 0, b）有 x 與 z 兩分量，z 分量在中線 x = a/2 最大，x 分量在中線為 0、在兩側最大，形成從中線往兩側（再沿側壁）流動、每半個導波長反向一次的電流圖案；上下寬壁電流方向相反；(C) 在寬壁正中央 x = a/2 開沿 z 方向的縱向窄槽（中線處 $J_x = 0$，電流只沿 z，槽與電流平行），或在窄壁上開沿 y 方向的窄槽（該處電流只沿 y）。這類槽不截斷電流、幾乎不輻射、不擾動場，用於開槽線（slotted line）量測"
+    ],
+    "explanation": "(B) $TE_{10}$：$H_x = -\\frac{\\beta}{\\omega\\mu}E_0\\sin\\frac{\\pi x}a\\,e^{-j\\beta z}$（與 $E_y$ 同相）、$H_z \\propto \\cos\\frac{\\pi x}a$（與 $E_y$ 相差 90°）。\n寬壁 $y = 0$（$\\hat{\\mathbf n} = \\hat{\\mathbf y}$）：$\\mathbf J_s = \\hat{\\mathbf y}\\times(H_x\\hat{\\mathbf x} + H_z\\hat{\\mathbf z}) = -H_x\\hat{\\mathbf z} + H_z\\hat{\\mathbf x}$；側壁 $x = 0$：$\\mathbf J_s = \\hat{\\mathbf x}\\times H_z\\hat{\\mathbf z} = -H_z\\hat{\\mathbf y}$。\n圖：寬壁上電流線從 $E_y$ 最大的中線附近發散/匯聚，沿側壁上下流到另一寬壁；它們與 $E_y$ 構成的位移電流一起形成閉合迴路。\n(C) 槽若切斷電流線，電流被迫繞過，槽兩側出現電壓而產生輻射（槽天線就是利用這點，例如偏離中線的縱向槽或寬壁上的橫向槽）。"
   }
 ]
