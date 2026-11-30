@@ -355032,5 +355032,313 @@
     ],
     "answerIndex": 3,
     "explanation": "電磁爐線圈通高頻交流電，時變磁場在鍋底（導磁金屬）感應出渦電流，渦電流在鍋底的電阻損耗直接加熱。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（台聯大）",
+    "id": "107-grad-tcuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) What is the positon vector R to an arbitrary point (x, y, z) in Cartesian coordinates? And what is the divergence of R? Here the base vectors are $\\mathbf a_x$, $\\mathbf a_y$, and $\\mathbf a_z$.",
+    "blanks": [
+      "$\\mathbf R = x\\mathbf a_x + y\\mathbf a_y + z\\mathbf a_z$，$\\nabla\\cdot\\mathbf R = 3$"
+    ],
+    "explanation": "位置向量是從原點指到 (x, y, z) 的向量。\n$\\nabla\\cdot\\mathbf R = \\frac{\\partial x}{\\partial x} + \\frac{\\partial y}{\\partial y} + \\frac{\\partial z}{\\partial z} = 3$（在球座標 $\\mathbf R = R\\mathbf a_R$，$\\frac1{R^2}\\frac{\\partial}{\\partial R}(R^3) = 3$，結果相同）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（台聯大）",
+    "id": "107-grad-tcuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5 pts) When the dielectric medium is lossy (having a small but non-zero conductivity σ), the capacitance between two conductors separated by this dielectric medium can be defined as C while the resistance between these two conductors is R. Please prove that RC = ε/σ. Here ε is the permittivity of the medium.",
+    "blanks": [
+      "$C = \\dfrac{\\varepsilon\\oint_S\\vec E\\cdot d\\vec s}{V}$、$R = \\dfrac{V}{\\sigma\\oint_S\\vec E\\cdot d\\vec s}$，相乘得 $RC = \\varepsilon/\\sigma$"
+    ],
+    "explanation": "設兩導體間電壓 V，電場分布為 $\\vec E$（均勻介質中 ε、σ 都是常數，電場形狀相同）。\n電容：導體電荷由高斯定律 $Q = \\oint_S\\varepsilon\\vec E\\cdot d\\vec s$，$C = Q/V$。\n電阻：漏電流 $I = \\oint_S\\vec J\\cdot d\\vec s = \\oint_S\\sigma\\vec E\\cdot d\\vec s$，$R = V/I$。\n兩者同一個面積分，相乘後約掉：$RC = \\frac{V}{\\sigma\\oint\\vec E\\cdot d\\vec s}\\cdot\\frac{\\varepsilon\\oint\\vec E\\cdot d\\vec s}{V} = \\frac\\varepsilon\\sigma$，與導體形狀無關。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（台聯大）",
+    "id": "107-grad-tcuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Consider oblique incidence from medium 1 to medium 2 problems:\n(a) (10 pts) Derive the reflection coefficient and transmission coefficient with perpendicular polarization incidence at a plane dielectric boundary.\n(b) (10 pts) Derive the reflection coefficient and transmission coefficient with parallel polarization incidence at a plane dielectric boundary.\n(c) (10 pts) Define the Brewster angle and the critical angle, respectively.",
+    "blanks": [
+      "(a) $\\Gamma_\\perp = \\dfrac{\\eta_2\\cos\\theta_i - \\eta_1\\cos\\theta_t}{\\eta_2\\cos\\theta_i + \\eta_1\\cos\\theta_t}$，$\\tau_\\perp = \\dfrac{2\\eta_2\\cos\\theta_i}{\\eta_2\\cos\\theta_i + \\eta_1\\cos\\theta_t}$；(b) $\\Gamma_\\parallel = \\dfrac{\\eta_2\\cos\\theta_t - \\eta_1\\cos\\theta_i}{\\eta_2\\cos\\theta_t + \\eta_1\\cos\\theta_i}$，$\\tau_\\parallel = \\dfrac{2\\eta_2\\cos\\theta_i}{\\eta_2\\cos\\theta_t + \\eta_1\\cos\\theta_i}$；(c) 布魯斯特角：反射係數為 0（全部穿透）的入射角，非磁性介質僅平行極化有，$\\tan\\theta_B = n_2/n_1$；臨界角：由光密進光疏（$n_1 > n_2$）時折射角達 90° 的入射角，$\\sin\\theta_c = n_2/n_1$，超過即全反射"
+    ],
+    "explanation": "(a) 垂直極化（E 垂直入射面、只有切向分量）：切向 E 連續 $E_i + E_r = E_t$；切向 H 連續 $\\frac{\\cos\\theta_i}{\\eta_1}(E_i - E_r) = \\frac{\\cos\\theta_t}{\\eta_2}E_t$，兩式解出比值。\n(b) 平行極化（H 垂直入射面）：切向 E 連續 $(E_i - E_r)\\cos\\theta_i = E_t\\cos\\theta_t$（反射波參考方向的取法會影響 Γ 的符號）；切向 H 連續 $\\frac{E_i + E_r}{\\eta_1} = \\frac{E_t}{\\eta_2}$。\n其中 Snell 定律 $n_1\\sin\\theta_i = n_2\\sin\\theta_t$。\n(c) 令 $\\Gamma_\\parallel = 0$，配合 Snell 定律、μ₁ = μ₂ 得 $\\tan\\theta_{B\\parallel} = \\sqrt{\\varepsilon_2/\\varepsilon_1}$；令 $\\theta_t = 90^\\circ$ 得 $\\sin\\theta_c = n_2/n_1$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（台聯大）",
+    "id": "107-grad-tcuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) A load $Z_L$ = 100 Ω is to be matched to a transmission line with characteristic impedance $Z_0$ = 25 Ω. Four quarter-wave transmission lines, each of length = λ/4, with various characteristic impedances: $Z_1$ = 45 Ω, $Z_2$ = 60 Ω, $Z_3$ = 75 Ω, and $Z_4$ = 90 Ω are available. Find a way to achieve this matching by using any combination of these four available transmission lines and draw the matching circuit. Explicit working must be shown to motivate or explain the solution. Hint: Not necessary to use all four transmission lines.",
+    "blanks": [
+      "負載先接 $Z_4 = 90\\,\\Omega$ 的 λ/4 線，再接 $Z_1 = 45\\,\\Omega$ 的 λ/4 線到 25 Ω 主線：$100 \\to \\frac{90^2}{100} = 81 \\to \\frac{45^2}{81} = 25\\,\\Omega$"
+    ],
+    "explanation": "單段四分之一波長轉換器需 $Z = \\sqrt{25\\times100} = 50\\,\\Omega$，沒有這個值。\n兩段串接：靠負載的一段 $Z_b$ 把 $Z_L$ 變成 $\\frac{Z_b^2}{Z_L}$，再經 $Z_a$ 變成 $\\frac{Z_a^2Z_L}{Z_b^2}$。要等於 25 Ω：$\\left(\\frac{Z_a}{Z_b}\\right)^2 = \\frac14 \\Rightarrow \\frac{Z_a}{Z_b} = \\frac12$。\n可用組合只有 $Z_a = 45$、$Z_b = 90$。電路：25 Ω 線 —（45 Ω, λ/4）—（90 Ω, λ/4）— 100 Ω 負載。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-tcuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（台聯大）",
+    "id": "107-grad-tcuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "The standing-wave ratio on a lossless 50Ω transmission line terminated in an unknown load impedance is found to be 3.0. The distance between successive voltage minima is 20 cm, and the first minimum is located at 5 cm from the load. Determine\n(a) (4 pts) the reflection coefficient,\n(b) (3 pts) the load impedance, and\n(c) (3 pts) the shortest possible equivalent length and the associated terminating resistance of such a transmission line inserted in place of the original load such that the input impedance seen into this replacement line towards its terminal resistance is equal to the original load impedance found in (b).",
+    "blanks": [
+      "(a) $\\Gamma = 0.5\\angle-90^\\circ = -j0.5$；(b) $Z_L = 30 - j40\\,\\Omega$；(c) 長 5 cm（λ/8）的 50 Ω 線，末端接 150 Ω 電阻"
+    ],
+    "explanation": "(a) $|\\Gamma| = \\frac{S - 1}{S + 1} = 0.5$；相鄰極小相距 λ/2 ⇒ λ = 40 cm。\n電壓極小處 $\\theta_r - 2\\beta d_{min} = -\\pi$ ⇒ $\\theta_r = 2\\cdot\\frac{2\\pi}{40}\\cdot5 - \\pi = -\\frac\\pi2$。\n(b) $z_L = \\frac{1 + \\Gamma}{1 - \\Gamma} = \\frac{1 - j0.5}{1 + j0.5} = 0.6 - j0.8$，$Z_L = 30 - j40\\,\\Omega$。\n(c) 線上阻抗為純電阻的位置只有電壓極大（$Z_0S = 150\\,\\Omega$）與極小（$Z_0/S \\approx 16.7\\,\\Omega$）處，所以替代線的末端要接其中一個電阻值。取 150 Ω：\n50 Ω 線末端接 150 Ω（Γ = 0.5∠0°），往電源方向走 l 使相角轉到 −90°：$2\\beta l = \\frac\\pi2 \\Rightarrow l = \\frac\\lambda8 = 5$ cm。\n驗算 $z_{in} = \\frac{3 + j\\tan45^\\circ}{1 + j3\\tan45^\\circ} = \\frac{3 + j}{1 + 3j} = 0.6 - j0.8$ ✓。（若接 16.7 Ω 則需 3λ/8 = 15 cm，較長。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（台聯大）",
+    "id": "107-grad-tcuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A dielectric-filled metallic waveguide of unknown permittivity has dimension a = 2 cm and b = 4 cm along x and y directions respectively. Now the magnetic field of a guided mode propagating along this metallic waveguide is known as\n$$H = \\hat y30\\cos(100\\pi x)\\sin(200\\pi y)\\sin(2\\pi\\times10^{10}t - 557\\pi z)\\ (A/m)$$\nDetermine\n(a) (5 pts) the mode number of this guided mode\n(b) (5 pts) $\\varepsilon_r$ (dielectric constant) of the filled dielectric material\n(c) (5 pts) the cutoff frequency of this guided mode",
+    "blanks": [
+      "(a) m = 2、n = 8（$TE_{28}$ 或 $TM_{28}$，$H_y \\propto \\cos\\frac{m\\pi x}{a}\\sin\\frac{n\\pi y}{b}$）；(b) $\\varepsilon_r \\approx 81$；(c) $f_c \\approx 3.73$ GHz"
+    ],
+    "explanation": "(a) $\\frac{m\\pi}{a} = 100\\pi \\Rightarrow m = 100\\times0.02 = 2$；$\\frac{n\\pi}{b} = 200\\pi \\Rightarrow n = 200\\times0.04 = 8$。\n（TE 與 TM 模態的 $H_y$ 都是 $\\cos(m\\pi x/a)\\sin(n\\pi y/b)$ 的形式，只給 $H_y$ 無法區分。）\n(b) $k^2 = k_c^2 + \\beta^2$，$k_c^2 = (100\\pi)^2 + (200\\pi)^2 = 5\\times10^4\\pi^2$，$\\beta = 557\\pi$ ⇒ $k^2 = 3.602\\times10^5\\pi^2$。\n$k = \\frac{\\omega}{c}\\sqrt{\\varepsilon_r} = \\frac{2\\pi\\times10^{10}}{3\\times10^8}\\sqrt{\\varepsilon_r} = 66.67\\pi\\sqrt{\\varepsilon_r}$ ⇒ $\\varepsilon_r = \\frac{3.602\\times10^5}{4444} \\approx 81$（像是水）。\n(c) $f_c = \\frac{k_c}{2\\pi\\sqrt{\\mu\\varepsilon}} = \\frac{c\\,k_c}{2\\pi\\sqrt{81}} = \\frac{3\\times10^8\\times702.5}{2\\pi\\times9} \\approx 3.73$ GHz。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（台聯大）",
+    "id": "107-grad-tcuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Consider a InGaAsP-InP laser diode which has an optical cavity of length 150 microns. The peak radiation is at 1550 nm and the refractive index of InGaAsP is 4. The optical gain bandwidth (as measured between half intensity points) will normally depend on the pumping current (diode current) but for this problem assume that it is 5 nm.\n(a) (5 pts) What is the mode integer m of the peak radiation?\n(b) (5 pts) What is the separation between the modes of the cavity? Please express your answer as Δλ.\n(c) (5 pts) How many modes are within the gain band of the laser?\n(d) (5 pts) What is the reflection coefficient and reflectance at the ends of the optical cavity (faces of the InGaAsP crystal)?",
+    "blanks": [
+      "(a) m ≈ 774；(b) Δλ ≈ 2.0 nm；(c) 約 2～3 個（5/2 ≈ 2.5）；(d) Γ = (n − 1)/(n + 1) = 0.6（由晶體內看出去為 0.6、由空氣看進來為 −0.6），反射率 R = 0.36"
+    ],
+    "explanation": "(a) 共振條件 $m\\frac{\\lambda}{2n} = L \\Rightarrow m = \\frac{2nL}{\\lambda} = \\frac{2\\times4\\times150\\times10^{-6}}{1550\\times10^{-9}} \\approx 774.2$，取最接近的整數 774。\n(b) 相鄰模態 $\\Delta\\lambda \\approx \\frac{\\lambda^2}{2nL} = \\frac{(1550\\times10^{-9})^2}{2\\times4\\times150\\times10^{-6}} \\approx 2.0$ nm（忽略色散）。\n(c) $\\frac{5\\text{ nm}}{2.0\\text{ nm}} \\approx 2.5$，增益頻寬內約有 2～3 個縱模（視模態相對峰值的位置，常以 3 個估計）。\n(d) 晶體–空氣正向入射：$\\Gamma = \\frac{n_1 - n_2}{n_1 + n_2} = \\frac{4 - 1}{4 + 1} = 0.6$，反射率 $|\\Gamma|^2 = 0.36$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（台聯大）",
+    "id": "106-grad-tcuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5 pts) Use the energy formulas\n$$W_e = \\frac12\\int_{V'}\\epsilon E^2dv = \\frac12CV^2,$$\nwhere V' is the volume of the region where the electric field E exists, to find the unit-length capacitance of a cylindrical capacitor having an inner conductor of radius $r_1$, an outer conductor of inner radius $r_2$, and a dielectric of permittivity $\\epsilon_0\\epsilon_r$ and permeability $\\mu_0\\mu_r$.",
+    "blanks": [
+      "$C' = \\dfrac{2\\pi\\epsilon_0\\epsilon_r}{\\ln(r_2/r_1)}$ (F/m)"
+    ],
+    "explanation": "內導體每單位長度帶電 $\\rho_l$：$E = \\frac{\\rho_l}{2\\pi\\epsilon r}$，$V = \\frac{\\rho_l}{2\\pi\\epsilon}\\ln\\frac{r_2}{r_1}$。\n單位長度儲能 $W_e' = \\frac12\\int_{r_1}^{r_2}\\epsilon\\left(\\frac{\\rho_l}{2\\pi\\epsilon r}\\right)^22\\pi r\\,dr = \\frac{\\rho_l^2}{4\\pi\\epsilon}\\ln\\frac{r_2}{r_1}$。\n令 $W_e' = \\frac12C'V^2$：$C' = \\frac{2W_e'}{V^2} = \\frac{2\\pi\\epsilon}{\\ln(r_2/r_1)}$，$\\epsilon = \\epsilon_0\\epsilon_r$（磁導率不影響電容）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（台聯大）",
+    "id": "106-grad-tcuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) What is the uniqueness theorem for electrostatic solutions? And prove it.",
+    "blanks": [
+      "唯一性定理：在區域 V 內滿足 Poisson（或 Laplace）方程、且在邊界上滿足給定邊界條件（電位或其法向導數）的解只有一個。證明：兩解之差 $V_d$ 滿足 Laplace 方程且邊界值為 0，由 $\\int_V|\\nabla V_d|^2dv = \\oint_SV_d\\nabla V_d\\cdot d\\vec s - \\int_VV_d\\nabla^2V_d\\,dv = 0$ 得 $\\nabla V_d = 0$，$V_d$ 為常數且等於邊界值 0"
+    ],
+    "explanation": "設 $V_1$、$V_2$ 都滿足 $\\nabla^2V = -\\rho/\\epsilon$ 與相同的邊界條件，令 $V_d = V_1 - V_2$，則 $\\nabla^2V_d = 0$，且在邊界上 $V_d = 0$（或 $\\partial V_d/\\partial n = 0$）。\n向量恆等式 $\\nabla\\cdot(V_d\\nabla V_d) = V_d\\nabla^2V_d + |\\nabla V_d|^2$，對 V 積分並用散度定理：\n$\\oint_SV_d\\nabla V_d\\cdot d\\vec s = \\int_V|\\nabla V_d|^2dv$。左邊因邊界條件為 0，右邊被積函數非負，所以 $\\nabla V_d = 0$，$V_d$ 為常數；\n邊界上 $V_d = 0$ ⇒ 處處為 0，$V_1 = V_2$。（只給法向導數時兩解差一個常數，電場仍唯一。）\n意義：不論用什麼方法（如鏡像法）找到滿足方程與邊界條件的解，它就是唯一正確的解。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（台聯大）",
+    "id": "106-grad-tcuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) Consider an ideal transformer:\n(a) (4 pts) Plot schematic diagram for such an ideal transformer.\n(b) (3 pts) Derive the current I and N (number of turns) equation.\n(c) (3 pts) Derive the voltage V and N equation.",
+    "blanks": [
+      "(a) 一次側 $N_1$ 匝、二次側 $N_2$ 匝繞在同一個高磁導率鐵心上；(b) $\\dfrac{I_1}{I_2} = \\dfrac{N_2}{N_1}$；(c) $\\dfrac{V_1}{V_2} = \\dfrac{N_1}{N_2}$"
+    ],
+    "explanation": "(a) 圖：封閉鐵心（μ → ∞、無損耗、無漏磁），左邊線圈 $N_1$ 接電源（$V_1$、$I_1$），右邊線圈 $N_2$ 接負載（$V_2$、$I_2$），兩線圈共用同一磁通 Φ。\n(b) 磁路的安培定律：$\\oint\\vec H\\cdot d\\vec l = N_1I_1 - N_2I_2 = \\Re\\Phi$；理想鐵心 μ → ∞ ⇒ 磁阻 ℜ → 0，所以 $N_1I_1 = N_2I_2$。\n(c) 兩線圈交鏈同一磁通，法拉第定律 $V_1 = N_1\\frac{d\\Phi}{dt}$、$V_2 = N_2\\frac{d\\Phi}{dt}$，相除得 $\\frac{V_1}{V_2} = \\frac{N_1}{N_2}$。\n合起來 $V_1I_1 = V_2I_2$（無損耗），從一次側看入阻抗為 $(N_1/N_2)^2Z_L$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（台聯大）",
+    "id": "106-grad-tcuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) Explain following terms by using B and H.\n(a) (2 pts) Diamagnetic material;\n(b) (2 pts) Ferromagnetic material;\n(c) (6 pts) Plot and explain Hysteresis loop diagram in terms of B-H for ferromagnetic material. Here, you need to indicate and explain residual flux density ($B_r$), and coercive field intensity ($H_c$) in the hysteresis loop diagram.",
+    "blanks": [
+      "(a) $\\vec B = \\mu_0(1 + \\chi_m)\\vec H$，$\\chi_m$ 為很小的負值（$\\mu_r$ 略小於 1），感應磁化與 H 反向；(b) $\\mu_r \\gg 1$，B 與 H 非線性且與歷史有關，有磁滯；(c) 磁滯迴線：H 增大時 B 沿初始曲線上升到飽和，H 減到 0 時 B 仍留下剩磁 $B_r$，需加反向 $H = -H_c$（矯頑磁場）才能使 B = 0，H 在 ±$H_{max}$ 間循環形成封閉迴線，迴線面積為每週期每單位體積的磁滯損耗"
+    ],
+    "explanation": "(a) 反磁性：電子軌道在外加磁場下產生反向感應磁矩，$\\chi_m \\approx -10^{-5}$，B 略小於 $\\mu_0H$（例如銅、鉍、超導體為完全反磁）。\n(b) 鐵磁性：磁疇自發磁化，外加 H 使磁疇轉向排列，B 遠大於 $\\mu_0H$；$\\mu$ 隨 H 改變，超過居禮溫度後變成順磁性。\n(c) 圖：橫軸 H、縱軸 B，起點原點沿初始磁化曲線到飽和點；回程不沿原路，H = 0 時截縱軸於 $B_r$（剩磁，移去外場後殘留的磁通密度）；繼續反向至 $-H_c$ 時 B = 0（矯頑力，消磁所需的反向場）；再到反向飽和後回來，得到對稱的封閉迴線。\n硬磁材料（永久磁鐵）$B_r$、$H_c$ 大、迴線寬；軟磁材料（變壓器鐵心）迴線窄、損耗小。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（台聯大）",
+    "id": "106-grad-tcuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 pts) A TE wave propagating in a dielectric-filled metallic waveguide of unknown permittivity has dimension a = 5 cm and b = 3 cm. If the x component of its electric field is given by\n$$E_x = -36\\cos(40\\pi x)\\sin(100\\pi y)\\sin(2.4\\pi\\times10^{10}t - 52.9\\pi z),\\quad (V/m)$$\nDetermine\n(a) (5 pts) the mode number,\n(b) (5 pts) $\\epsilon_r$ of the filled dielectric material, and\n(c) (5 pts) the cutoff frequency.",
+    "blanks": [
+      "(a) $TE_{23}$；(b) $\\epsilon_r \\approx 2.25$；(c) $f_c \\approx 10.8$ GHz"
+    ],
+    "explanation": "(a) TE 模態 $E_x \\propto \\cos\\frac{m\\pi x}{a}\\sin\\frac{n\\pi y}{b}$：$\\frac{m\\pi}{0.05} = 40\\pi \\Rightarrow m = 2$；$\\frac{n\\pi}{0.03} = 100\\pi \\Rightarrow n = 3$。\n(b) $k_c^2 = (40\\pi)^2 + (100\\pi)^2 = 11600\\pi^2$，$\\beta^2 = (52.9\\pi)^2 = 2798\\pi^2$，$k^2 = k_c^2 + \\beta^2 = 14398\\pi^2$。\n$k_0 = \\frac\\omega c = \\frac{2.4\\pi\\times10^{10}}{3\\times10^8} = 80\\pi$，$\\epsilon_r = \\frac{k^2}{k_0^2} = \\frac{14398}{6400} \\approx 2.25$。\n(c) $f_c = \\frac{k_c}{2\\pi\\sqrt{\\mu\\epsilon}} = \\frac{c\\sqrt{11600}\\,\\pi}{2\\pi\\times1.5} = \\frac{3\\times10^8\\times107.7}{3} \\approx 10.8$ GHz（低於 12 GHz 的工作頻率，確實能傳播）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（台聯大）",
+    "id": "106-grad-tcuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) Helmholtz equation and plane waves:\n(a) (5 pts) Please derive the homogeneous vector Helmholtz's equations from time-harmonic Maxwell's equations in a simple, nonconducting source-free medium.\n(b) (5 pts) Write the phasor expressions for the electric and magnetic field intensity vectors of an x-polarized uniform plane wave propagating in the +z direction.",
+    "blanks": [
+      "(a) $\\nabla^2\\vec E + k^2\\vec E = 0$、$\\nabla^2\\vec H + k^2\\vec H = 0$，$k = \\omega\\sqrt{\\mu\\epsilon}$；(b) $\\vec E = \\mathbf a_xE_0e^{-jkz}$，$\\vec H = \\mathbf a_y\\dfrac{E_0}{\\eta}e^{-jkz}$，$\\eta = \\sqrt{\\mu/\\epsilon}$"
+    ],
+    "explanation": "(a) 無源（ρ = 0、J = 0）時諧變 Maxwell 方程：$\\nabla\\times\\vec E = -j\\omega\\mu\\vec H$、$\\nabla\\times\\vec H = j\\omega\\epsilon\\vec E$、$\\nabla\\cdot\\vec E = 0$、$\\nabla\\cdot\\vec H = 0$。\n對第一式取旋度：$\\nabla\\times\\nabla\\times\\vec E = -j\\omega\\mu\\nabla\\times\\vec H = \\omega^2\\mu\\epsilon\\vec E$；\n又 $\\nabla\\times\\nabla\\times\\vec E = \\nabla(\\nabla\\cdot\\vec E) - \\nabla^2\\vec E = -\\nabla^2\\vec E$，得 $\\nabla^2\\vec E + k^2\\vec E = 0$。H 同理。\n(b) 只隨 z 變化的解 $E_x = E_0^+e^{-jkz}$（+z 方向行進），由 $\\vec H = \\frac{1}{-j\\omega\\mu}\\nabla\\times\\vec E$ 得 $H_y = \\frac{k}{\\omega\\mu}E_0e^{-jkz} = \\frac{E_0}{\\eta}e^{-jkz}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（台聯大）",
+    "id": "106-grad-tcuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) A dielectric layer of thickness d and intrinsic impedance $\\eta_2$ is placed between media 1 and 3 having intrinsic impedances $\\eta_1$ and $\\eta_3$, respectively.\nExplain\n(a) (5 pts) half-wave dielectric window, and\n(b) (5 pts) quarter-wave impedance transformer in this case.",
+    "blanks": [
+      "(a) $d = n\\lambda_2/2$ 時介質層對阻抗沒有影響（$Z_{in} = \\eta_3$）；若 $\\eta_1 = \\eta_3$ 則完全無反射，可當作雷達罩等透波窗；(b) $d = (2n - 1)\\lambda_2/4$ 且 $\\eta_2 = \\sqrt{\\eta_1\\eta_3}$ 時 $Z_{in} = \\eta_2^2/\\eta_3 = \\eta_1$，媒質 1 中無反射（如鏡頭抗反射鍍膜）"
+    ],
+    "explanation": "把三層介質看成傳輸線：介質 2 是長 d、特性阻抗 $\\eta_2$ 的線，末端負載 $\\eta_3$。\n$Z_{in} = \\eta_2\\frac{\\eta_3 + j\\eta_2\\tan\\beta_2d}{\\eta_2 + j\\eta_3\\tan\\beta_2d}$，媒質 1 的反射係數 $\\Gamma = \\frac{Z_{in} - \\eta_1}{Z_{in} + \\eta_1}$。\n(a) $\\beta_2d = n\\pi$（$d = n\\lambda_2/2$）⇒ $\\tan = 0$，$Z_{in} = \\eta_3$，介質層「看不見」；當 $\\eta_1 = \\eta_3$ 時 Γ = 0。只在設計頻率成立（窄頻）。\n(b) $\\beta_2d = \\pi/2$（$d = \\lambda_2/4$）⇒ $Z_{in} = \\eta_2^2/\\eta_3$，選 $\\eta_2 = \\sqrt{\\eta_1\\eta_3}$ 使 $Z_{in} = \\eta_1$，Γ = 0。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（台聯大）",
+    "id": "106-grad-tcuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 7,
+    "question": "(7 pts) The standing-wave ratio on a lossless 50 Ω transmission line terminated in an unknown load impedance is found to be 3.0. The distance between successive voltage minima is 20 cm, and the first minimum is located at 5 cm from the load. Determine\n(a) (5 pts) the reflection coefficient, and\n(b) (2 pts) the load impedance.",
+    "blanks": [
+      "(a) $\\Gamma = 0.5e^{-j\\pi/2} = -j0.5$；(b) $Z_L = 30 - j40\\,\\Omega$"
+    ],
+    "explanation": "(a) $|\\Gamma| = \\frac{S - 1}{S + 1} = 0.5$；相鄰極小相距 λ/2 ⇒ λ = 40 cm，$\\beta = \\frac{2\\pi}{0.4}$。\n第一個電壓極小滿足 $\\theta_r - 2\\beta d_{min} = -\\pi$ ⇒ $\\theta_r = 2\\beta(0.05) - \\pi = \\frac\\pi2 - \\pi = -\\frac\\pi2$。\n(b) $Z_L = 50\\frac{1 + \\Gamma}{1 - \\Gamma} = 50\\frac{1 - j0.5}{1 + j0.5} = 50(0.6 - j0.8)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（台聯大）",
+    "id": "106-grad-tcuem-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "(8 pts) The short-circuit and open-circuit impedances measured at the input terminal of a lossless transmission line of length ℓ (m), which is less than a quarter wavelength, are j150 (Ω) and −j50 (Ω), respectively.\n(a) (2 pts) Find the characteristic impedance of the line, and\n(b) (3 pts) the propagation constant of the line.\n(c) (1 pts) Without changing the operating frequency, find the input impedance of a short-circuited line that is twice the given length.\n(d) (2 pts) How long should the short-circuited line be, in order for it to appear as an open circuit at the input terminals? Give the shortest possible length.\nFor these questions, you may find possible use of the following results: $\\tan(jA) = j\\tanh A$; $\\tanh(jA) = j\\tan A$; $j\\tanh^{-1}A = \\tan^{-1}(jA)$; $\\tanh^{-1}(jA) = j\\tan^{-1}A$; $\\tan\\frac\\pi6 = \\frac1{\\sqrt3}$; $\\tan\\frac\\pi4 = 1$; $\\tan\\frac\\pi3 = \\sqrt3$; and $\\sqrt3 \\approx 1.732$.",
+    "blanks": [
+      "(a) $Z_0 = \\sqrt{Z_{sc}Z_{oc}} = 50\\sqrt3 \\approx 86.6\\,\\Omega$；(b) $\\gamma = j\\beta = j\\dfrac{\\pi}{3\\ell}$ (1/m)；(c) $-j150\\,\\Omega$；(d) $1.5\\ell$"
+    ],
+    "explanation": "$Z_{sc} = jZ_0\\tan\\beta\\ell$、$Z_{oc} = -jZ_0\\cot\\beta\\ell$。\n(a) 相乘：$Z_{sc}Z_{oc} = Z_0^2 = (j150)(-j50) = 7500$。\n(b) 相除：$\\tan^2\\beta\\ell = -\\frac{Z_{sc}}{Z_{oc}} = 3 \\Rightarrow \\tan\\beta\\ell = \\sqrt3$（ℓ < λ/4 取正）$\\Rightarrow \\beta\\ell = \\frac\\pi3$。無損線 α = 0。\n(c) $Z_{in} = jZ_0\\tan\\frac{2\\pi}{3} = j50\\sqrt3(-\\sqrt3) = -j150\\,\\Omega$（變成電容性）。\n(d) 短路線看起來開路需 $\\beta l = \\frac\\pi2$：$l = \\frac{\\pi/2}{\\pi/(3\\ell)} = 1.5\\ell$（即 λ/4）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（台聯大）",
+    "id": "106-grad-tcuem-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 pts) Consider a dielectric-slab waveguide of thickness d, shown in the following Figure. Let $\\epsilon_d$ and $\\mu_d$ be the permittivity and permeability, respectively, of the dielectric slab, which is situated in free space ($\\epsilon_0, \\mu_0$). For simplicity, there is no dependence on the x-coordinate and the dielectric is lossless.\nFor the wave propagating in the +z-direction,\n(a) (5 pts) find the corresponding dispersion relation for TM waves.\n(b) (6 pts) For even TM modes, find $E_z(y)$, and\n(c) (4 pts) the corresponding nonzero electric and magnetic field components.",
+    "blanks": [
+      "(a) $k_y^2 = \\omega^2\\mu_d\\epsilon_d - \\beta^2$、$\\alpha^2 = \\beta^2 - \\omega^2\\mu_0\\epsilon_0$，奇模 $\\frac\\alpha{k_y} = \\frac{\\epsilon_0}{\\epsilon_d}\\tan\\frac{k_yd}{2}$、偶模 $\\frac\\alpha{k_y} = -\\frac{\\epsilon_0}{\\epsilon_d}\\cot\\frac{k_yd}{2}$；(b) $|y| \\le d/2$：$E_z = E_0\\cos k_yy$；$y \\ge d/2$：$E_0\\cos\\frac{k_yd}{2}e^{-\\alpha(y - d/2)}$；$y \\le -d/2$：$E_0\\cos\\frac{k_yd}{2}e^{\\alpha(y + d/2)}$；(c) 非零分量 $E_z$、$E_y$、$H_x$（皆乘 $e^{-j\\beta z}$）"
+    ],
+    "explanation": "取板內 $|y| < d/2$，TM 波只有 $E_z, E_y, H_x$（∂/∂x = 0）。由 $E_z$ 求橫向場：$E_y = -\\frac{j\\beta}{h^2}\\frac{\\partial E_z}{\\partial y}$、$H_x = \\frac{j\\omega\\epsilon}{h^2}\\frac{\\partial E_z}{\\partial y}$，板內 $h^2 = k_y^2$、板外 $h^2 = -\\alpha^2$。\n(a) 板內 Helmholtz 給 $k_y^2 + \\beta^2 = \\omega^2\\mu_d\\epsilon_d$；板外要衰減 $-\\alpha^2 + \\beta^2 = \\omega^2\\mu_0\\epsilon_0$。在 y = d/2 令 $E_z$、$H_x$ 連續：\n偶模（$E_z \\propto \\cos$）：板內 $H_x = -\\frac{j\\omega\\epsilon_d}{k_y}E_0\\sin k_yy$、板外 $H_x = \\frac{j\\omega\\epsilon_0}{\\alpha}E_0\\cos\\frac{k_yd}{2}e^{-\\alpha(y - d/2)}$，相等得 $\\alpha = -\\frac{\\epsilon_0}{\\epsilon_d}k_y\\cot\\frac{k_yd}{2}$；奇模同法得 tan 的式子。\n與 $\\alpha^2 + k_y^2 = \\omega^2(\\mu_d\\epsilon_d - \\mu_0\\epsilon_0)$ 聯立即決定 β(ω)。\n(b) $E_z$ 在介面連續，板外指數衰減，如答案所示。\n(c) 板內：$E_y = \\frac{j\\beta}{k_y}E_0\\sin k_yy$、$H_x = -\\frac{j\\omega\\epsilon_d}{k_y}E_0\\sin k_yy$；\n$y > d/2$：$E_y = -\\frac{j\\beta}{\\alpha}E_0\\cos\\frac{k_yd}{2}e^{-\\alpha(y - d/2)}$、$H_x = \\frac{j\\omega\\epsilon_0}{\\alpha}E_0\\cos\\frac{k_yd}{2}e^{-\\alpha(y - d/2)}$（y < −d/2 依對稱性取對應的指數與正負號）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-tcuem-10.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
