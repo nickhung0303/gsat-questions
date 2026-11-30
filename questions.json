@@ -346184,5 +346184,136 @@
     ],
     "explanation": "(a) 圖中 $G_1$、$G_2$ 為 OR 形加反相圈 ⇒ 3 輸入 NOR；$G_3$ 為 AND 形加反相圈 ⇒ 2 輸入 NAND。\n$Y = \\overline{\\overline{X_1 + X_2 + X_3}\\cdot\\overline{X_4 + X_5 + X_6}} = X_1 + \\cdots + X_6$。\n電晶體層級：NOR3 = 三顆 NMOS 並聯（下拉）＋三顆 PMOS 串聯（上拉）；NAND2 = 兩顆 NMOS 串聯＋兩顆 PMOS 並聯。\n(b) 最差路徑與基本反相器（NMOS 1 µm、PMOS 3 µm）等強度，串聯 k 顆每顆寬 k 倍（L 都是 0.18 µm）：\n- NOR3：NMOS 1 µm ×3、PMOS 9 µm ×3 → 30 µm，每個約 7.5 倍；\n- NAND2：NMOS 2 µm ×2、PMOS 3 µm ×2 → 10 µm，2.5 倍。\n總閘寬 $2\\times 30 + 10 = 70\\,\\mu$m，面積約為基本反相器（4 µm）的 17.5 倍。\n(c) 以電容與相連電晶體閘寬成正比估計（基本反相器 4 µm ↔ 4 fF，即 1 fF/µm）：\n- $N_1$：$G_1$ 輸出端汲極（三顆 NMOS 3 µm＋一顆 PMOS 9 µm）≈ 12 fF，加上 $G_3$ 一個輸入（2 + 3 µm）≈ 5 fF，共 17 fF；$N_2$ 相同。\n- Y：$G_3$ 輸出（一顆 NMOS 2 µm＋兩顆 PMOS 6 µm）≈ 8 fF（題目未給外接負載）。\n$P = \\sum fCV_{DD}^2 = 2(50\\times 10^6)(17\\times 10^{-15})(3.24) + (10\\times 10^6)(8\\times 10^{-15})(3.24) \\approx 5.5 + 0.26 \\approx 5.8\\,\\mu$W。\n（若 f 定義為每秒 0→1 轉換次數，結果相同；若為每秒切換次數，再乘 ½。）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中正）",
+    "id": "105-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Consider a process technology for which $V_t = 0.6$ V, $\\mu_n = 450\\ \\text{cm}^2/\\text{Vs}$, $t_{ox}$ = 8 nm, $L_{min}$ = 0.25 µm.\n(a) Find $C_{ox}$. (4%)\n(b) For a MOSFET with W/L = 5 µm/0.5 µm, calculate the values of $V_{GS}$ and $V_{DSmin}$ needed to operate the transistor in the saturation region with a dc current $I_D$ = 80 µA. (6%)\n(c) For the device in (b), find the value of $V_{GS}$ required to cause the device to operate as a 500-Ω resistor for very small $V_{DS}$. (5%)",
+    "blanks": [
+      "(a) $C_{ox} \\approx 4.31\\ \\text{fF/µm}^2$（$\\mu_nC_{ox} \\approx 194\\,\\mu\\text{A/V}^2$）；(b) $V_{GS} \\approx 0.887$ V，$V_{DS,\\min} \\approx 0.287$ V；(c) $V_{GS} \\approx 1.63$ V"
+    ],
+    "explanation": "(a) $C_{ox} = \\dfrac{\\varepsilon_{ox}}{t_{ox}} = \\dfrac{3.9\\times 8.854\\times 10^{-12}}{8\\times 10^{-9}} \\approx 4.31\\times 10^{-3}\\ \\text{F/m}^2 = 4.31\\ \\text{fF/µm}^2$；$\\mu_nC_{ox} = 0.045\\times 4.31\\times 10^{-3} \\approx 194\\,\\mu\\text{A/V}^2$。\n(b) $W/L = 10$：$80 = \\tfrac12(194)(10)V_{OV}^2 \\Rightarrow V_{OV} \\approx 0.287$ V；$V_{GS} = 0.887$ V，飽和需 $V_{DS} \\ge V_{OV} = 0.287$ V。\n(c) 小 $V_{DS}$ 時 $r_{DS} = \\dfrac{1}{\\mu_nC_{ox}\\frac WLV_{OV}} = 500 \\Rightarrow V_{OV} = \\dfrac{1}{1.94\\times 10^{-3}\\times 500} \\approx 1.03$ V，$V_{GS} \\approx 1.63$ V。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中正）",
+    "id": "105-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Design the circuit below so that the transistor operates in saturation with $I_D$ = 0.4 mA and $V_D$ = +2 V. Let the PMOS have $V_t$ = −1 V and $k_p'(W/L)$ = 0.8 mA/V². Assume λ = 0.\n(a) Calculate $V_G$, $R_D$, $R_{G1}$, and $R_{G2}$. (12%)\n(b) What is the largest value of $R_D$ while maintaining saturation-region operation? (3%)",
+    "blanks": [
+      "(a) $V_G = 3$ V，$R_D = 5\\,\\text{k}\\Omega$，$R_{G1} : R_{G2} = 2 : 3$（例如 2 MΩ、3 MΩ）；(b) $R_{D,\\max} = 10\\,\\text{k}\\Omega$"
+    ],
+    "explanation": "【PMOS 分壓偏壓】源極接 +5 V。\n(a) $0.4 = \\tfrac12(0.8)V_{OV}^2 \\Rightarrow |V_{OV}| = 1$ V，$V_{SG} = 2$ V ⇒ $V_G = 3$ V。\n$R_D = \\dfrac{2\\ \\text{V}}{0.4\\ \\text{mA}} = 5\\,\\text{k}\\Omega$。\n$V_G = 5\\dfrac{R_{G2}}{R_{G1} + R_{G2}} = 3 \\Rightarrow R_{G1} : R_{G2} = 2 : 3$，取大電阻（如 2 MΩ、3 MΩ）以降低耗電、提高輸入電阻。\n(b) 飽和需 $V_D \\le V_G + |V_t| = 4$ V ⇒ $R_D \\le \\dfrac{4}{0.4} = 10\\,\\text{k}\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中正）",
+    "id": "105-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "For the cascode amplifier, let $Q_1$ and $Q_2$ be identical with $V_t$ = 0.6 V, $k_n'$ = 160 µA/V², λ = 0.05 V⁻¹, $\\chi = g_{mb}/g_m$ = 0.2, W/L = 100, and $V_{OV}$ = 0.2 V.\n(a) Calculate the bias current I and the values of $g_{m1}$, $g_{m2}$, $r_{o1}$, $r_{o2}$. (6%)\n(b) Find the open-circuit voltage gain. (3%)\n(c) Calculate the value of the effective short-circuit transconductance, $G_m$, and the value of output impedance $R_{out}$ of the cascode. (4%)\n(d) If the constant-current source I is implemented with a cascode circuit with an output resistance of 10 MΩ, find the voltage gain Av. (4%)\n(e) Ignoring the small signal swing at the input and at the drain of $Q_1$, find the lowest value that $V_{BIAS}$ should have to operate $Q_1$ and $Q_2$ in saturation. (3%)",
+    "blanks": [
+      "(a) I = 320 µA，$g_m = 3.2$ mA/V，$r_o = 62.5\\,\\text{k}\\Omega$；(b) $A_{vo} \\approx -48200$；(c) $G_m \\approx 3.19$ mA/V，$R_{out} \\approx 15.1\\,\\text{M}\\Omega$；(d) $A_v \\approx -1.92\\times 10^4$；(e) $V_{BIAS} = 1.0$ V"
+    ],
+    "explanation": "【NMOS 疊接放大器】\n(a) $I = \\tfrac12(160)(100)(0.2)^2 = 320\\,\\mu$A；$g_m = \\dfrac{2I}{V_{OV}} = 3.2$ mA/V（兩管相同），$g_{mb} = 0.64$ mA/V；$r_o = \\dfrac{1}{0.05\\times 0.32\\,\\text{m}} = 62.5\\,\\text{k}\\Omega$。\n(b) $A_{vo} = -g_{m1}r_{o1}[(g_{m2} + g_{mb2})r_{o2} + 1] = -200\\times 241 = -48200$。\n(c) $R_{out} = r_{o1} + r_{o2} + (g_{m2} + g_{mb2})r_{o2}r_{o1} = 125\\,\\text{k} + 15\\,\\text{M} \\approx 15.1\\,\\text{M}\\Omega$；$G_m = \\dfrac{|A_{vo}|}{R_{out}} \\approx 3.19$ mA/V（≈ $g_{m1}$）。\n(d) $A_v = -G_m(R_{out}\\|10\\,\\text{M}) = -3.19\\times 6.02\\,\\text{M} \\approx -1.92\\times 10^4$。\n(e) $Q_1$ 飽和需 $V_{DS1} \\ge 0.2$ V：$V_{BIAS} = V_{DS1} + V_{GS2} \\ge 0.2 + 0.8 = 1.0$ V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-ccuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中正）",
+    "id": "105-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Consider the voltage regulation circuit shown in Fig. P4, where four identical diodes in forward bias produce a total voltage of $V_o$ ≈ 2.8 V and a total current of I = 8 mA. Please compute $V_o$ if the supply voltage ($V_{IN}$) becomes 3.35 V. (Note: thermal voltage $V_T$ = 25 mV)",
+    "blanks": [
+      "$V_o \\approx 2.77$ V（小信號估算 2.772 V，精確解 2.768 V）"
+    ],
+    "explanation": "【二極體串的小信號電阻】每顆 $r_d = \\dfrac{25\\ \\text{mV}}{8\\ \\text{mA}} = 3.125\\,\\Omega$，四顆 12.5 Ω。\n$V_{IN}$ 由 3.6 V 降 0.25 V：$\\Delta V_o = -0.25\\times\\dfrac{12.5}{100 + 12.5} \\approx -27.8$ mV，$V_o \\approx 2.772$ V。\n（精確：$\\dfrac{3.35 - V_o}{100} = 8\\,\\text{mA}\\cdot e^{(V_o - 2.8)/0.1}$，解得 $V_o \\approx 2.768$ V；變化不小，小信號近似略有誤差。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中正）",
+    "id": "105-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "The circuits in Fig. P5 is fabricated with the following process parameters: $\\mu_nC_{ox}$ = 150 µA/V², $\\mu_pC_{ox}$ = 75 µA/V², $V_{tn} = |V_{tp}|$ = 0.5 V, and λ = 0 V⁻¹, while supply voltage ($V_{DD}$) is 1.8 V.\n(a) In the circuit shown in Fig. P5(a), assume $(W/L)_{Q1}$ = 10, $(W/L)_{Q2}$ = 20, and $V_{IN}$ = 1.8 V. In case Q1 operates in the saturation region, determine the output voltage ($V_{OUT}$). (8%)\n(b) Considering the channel length modulation with λ = 0.02 V⁻¹ for both $Q_1$ and $Q_2$ of the circuit shown in Fig. P5(b), determine a relationship between $(W/L)_{Q1}$ and $(W/L)_{Q2}$ that set the trip point to 0.9 V with a biasing current of 120 µA, thus providing a \"symmetric\" voltage transfer characteristic (VTC). In addition, determine the small-signal gain under this biasing condition. (12%)",
+    "blanks": [
+      "(a) $V_{OUT} \\approx 55$ mV（$I \\approx 634\\,\\mu$A）；(b) $(W/L)_{Q1} = 2(W/L)_{Q2}$，且 $(W/L)_{Q2} = 10$、$(W/L)_{Q1} = 20$；增益 $\\approx -250$ V/V"
+    ],
+    "explanation": "【虛擬 NMOS（PMOS 閘極接地）負載與 CMOS 反相器】\n(a) $Q_1$（PMOS，閘極接地）$V_{SG} = 1.8$、$|V_{OV}| = 1.3$ V，飽和：$I = \\tfrac12(75)(10)(1.3)^2 \\approx 634\\,\\mu$A。\n$Q_2$（NMOS，$V_{GS} = 1.8$）在三極區：$634 = 150(20)\\left[1.3V_O - \\tfrac12V_O^2\\right] \\Rightarrow 1.5V_O^2 - 3.9V_O + 0.211 = 0$，$V_O \\approx 0.055$ V（$Q_1$ 的 $V_{SD} = 1.745 > 1.3$，飽和成立）。\n(b) 對稱 VTC（切換點 $V_{DD}/2$）需 $k_n = k_p$：$150(W/L)_2 = 75(W/L)_1 \\Rightarrow (W/L)_1 = 2(W/L)_2$。\n偏壓電流 120 µA、$V_{OV} = 0.4$ V：$120 = \\tfrac12(150)(W/L)_2(0.16) \\Rightarrow (W/L)_2 = 10$，$(W/L)_1 = 20$。\n小信號：兩管 $g_m = \\dfrac{2(120)}{0.4} = 0.6$ mA/V，$r_o = \\dfrac{1}{0.02\\times 0.12\\,\\text{m}} \\approx 417\\,\\text{k}\\Omega$：\n$A_v = -(g_{mn} + g_{mp})(r_{on}\\|r_{op}) = -1.2\\times 208 \\approx -250$ V/V。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中正）",
+    "id": "105-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 9,
+    "question": "(a) The circuit in Fig. P6(a) has $V_{i1}$ = 0.4 V, $V_{i2}$ = 0.6 V, $V_{i3}$ = 0.9 V, and $V_{i4}$ = 1.1 V, R = 5 KΩ, and $R_f$ = 1 KΩ. Find $V_o$ in case the operational amplifier is ideal. (3%)\n(b) An operational amplifier with an output resistance of 100 Ω was configured as the unity-gain buffer shown in Fig. P6(b) to drive a 10 Ω Load, please find the required gain ($A_0$) to achieve a gain error of 1% for the unity-gain buffer. (6%)",
+    "blanks": [
+      "(a) $V_o = -0.6$ V；(b) $A_0 \\approx 1089$"
+    ],
+    "explanation": "(a) 反相加法器：$V_o = -\\dfrac{R_f}{R}(V_{i1} + V_{i2} + V_{i3} + V_{i4}) = -\\dfrac15(3.0) = -0.6$ V。\n(b) 運放內部電壓 $A_0(V_i - V_o)$ 經 100 Ω 推動 10 Ω：$V_o = A_0(V_i - V_o)\\dfrac{10}{110}$ ⇒ $\\dfrac{V_o}{V_i} = \\dfrac{A_0/11}{1 + A_0/11}$。\n誤差 1%：$1 + \\dfrac{A_0}{11} = 100 \\Rightarrow A_0 = 1089$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中正）",
+    "id": "105-grad-ccuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "In each of the following statements, determine whether the statement is \"True\" or \"False\".\na) We can increase the reverse bias voltage of a PN Junction to increase the charge stored in the depletion region. (2%)\nb) The definition of the small signal parameter $r_o$ of a MOSFET is $\\left[\\dfrac{\\partial i_D}{\\partial v_{GS}}\\Big|_{v_{GS} = V_{GS}}\\right]^{-1}$. (2%)\nc) The increase in temperature will result in a corresponding increase in drain current of a MOSFET. (2%)",
+    "blanks": [
+      "a) True；b) False（應為 $[\\partial i_D/\\partial v_{DS}]^{-1}$）；c) False（一般偏壓下遷移率下降使電流減少）"
+    ],
+    "explanation": "a) 對：逆偏增大，空乏區變寬，兩側未補償的離子電荷 $Q_J = A\\sqrt{2\\varepsilon qN_{eff}(V_0 + V_R)}$ 增加。\nb) 錯：$\\partial i_D/\\partial v_{GS}$ 是 $g_m$；$r_o = \\left[\\dfrac{\\partial i_D}{\\partial v_{DS}}\\Big|_{v_{GS} = V_{GS}}\\right]^{-1}$。\nc) 錯：溫度上升使遷移率下降（電流變小），$V_t$ 也下降（電流變大）；一般偏壓（較大 $V_{GS}$）下遷移率效應主導，電流隨溫度減少，所以不是「必然增加」。"
   }
 ]
