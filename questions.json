@@ -340553,5 +340553,98 @@
       "(a) $\\theta_{JA} = 62.5$ °C/W；(b) 1.6 W；(c) $T_J = 87.5$ °C"
     ],
     "explanation": "【熱阻】\n(a) $\\theta_{JA} = \\dfrac{150 - 25}{2} = 62.5$ °C/W。\n(b) $P_{D,\\max} = \\dfrac{150 - 50}{62.5} = 1.6$ W。\n(c) $T_J = 25 + 62.5\\times 1 = 87.5$ °C。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中山）",
+    "id": "102-grad-nsysuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(a) What is the amplifier configuration in Figure 1. (b) Explain why the $R_s$ can improve the thermal stability of the amplifier. (c) Please derive $R_i$, $R_{in}$, $A_{VO}$, $A_V$, $G_{VO}$, $G_V$, $R_o$ and $R_{out}$ of the amplifier in Figure 1. (2%, 2%, 2%*8)",
+    "blanks": [
+      "(a) 源極退化的共源極放大器；(b) 負回授穩定 $I_D$；(c) $R_i = \\infty$，$R_{in} = R_G$，$A_{VO} = -\\dfrac{g_mR_D}{1 + g_mR_s}$，$A_V = -\\dfrac{g_m(R_D\\|R_L)}{1 + g_mR_s}$，$G_{VO} = \\dfrac{R_G}{R_G + R_{sig}}A_{VO}$，$G_V = \\dfrac{R_G}{R_G + R_{sig}}A_V$，$R_o = R_D$，$R_{out} = R_D$（忽略 $r_o$）"
+    ],
+    "explanation": "【源極電阻退化的 CS 放大器】（$C_S$ 把電流源上端交流接地，$R_s$ 未旁路）\n(a) 信號由閘極進、汲極出，源極經 $R_s$ 接交流地：共源極（帶源極電阻）。\n(b) 溫度上升使 $I_D$ 增加（或 $V_t$ 等參數漂移）時，$R_s$ 上的電壓增加、$V_{GS}$ 減小，把 $I_D$ 拉回來——串聯電流負回授，降低偏壓點對元件參數與溫度的敏感度；小信號上也擴大線性範圍、改善頻寬，代價是增益除以 $1 + g_mR_s$。\n(c) 圖中標示的電流 $\\dfrac{v_i}{1/g_m + R_s}$ 即汲極信號電流。\n- $R_i$（閘極看入）$= \\infty$；$R_{in} = R_G$。\n- $A_{VO} = \\dfrac{v_o}{v_i}\\Big|_{R_L = \\infty} = -\\dfrac{R_D}{1/g_m + R_s} = -\\dfrac{g_mR_D}{1 + g_mR_s}$；$A_V = -\\dfrac{g_m(R_D\\|R_L)}{1 + g_mR_s}$。\n- $G_{VO} = \\dfrac{R_G}{R_G + R_{sig}}A_{VO}$；$G_V = \\dfrac{R_G}{R_G + R_{sig}}A_V$。\n- $R_o = R_D$（忽略 $r_o$，汲極看入電晶體為無限大）；$R_{out}$（由 $C_{C2}$ 之後看入、不含 $R_L$）也是 $R_D$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-nsysuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中山）",
+    "id": "102-grad-nsysuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Figure 2 shows an op amp connected in the inverting configuration. The op amp has an open-loop gain $\\mu = 10^4$, a differential input resistance $R_{id} = 100\\,\\text{k}\\Omega$, and an output resistance $r_o = 1\\,\\text{k}\\Omega$. Use the feedback method to find (a) the voltage gain $V_o/V_s$, (b) the input resistance $R_{in}$, and (c) the output resistance $R_{out}$. (7%, 7%, 6%) ($R_s = 1\\,\\text{k}\\Omega$，$R_f = 1\\,\\text{M}\\Omega$，$R_L = 2\\,\\text{k}\\Omega$)",
+    "blanks": [
+      "(a) $V_o/V_s \\approx -868$ V/V；(b) $R_{in} \\approx 150\\,\\Omega$；(c) $R_{out} \\approx 92\\,\\Omega$"
+    ],
+    "explanation": "【並-並回授】$\\beta = -\\dfrac{1}{R_f}$。\n負載效應：$R_i = R_s\\|R_{id}\\|R_f \\approx 0.989\\,\\text{k}\\Omega$；$R_L' = R_L\\|R_f \\approx 1.996\\,\\text{k}\\Omega$。\n開迴路轉阻 $A = -\\mu\\dfrac{R_L'}{r_o + R_L'}R_i \\approx -6589\\,\\text{k}\\Omega$，$1 + A\\beta \\approx 7.59$。\n(a) $A_f \\approx -868\\,\\text{k}\\Omega$，$\\dfrac{V_o}{V_s} = \\dfrac{A_f}{R_s} \\approx -868$ V/V。\n(b) $R_{if} = \\dfrac{989}{7.59} \\approx 130\\,\\Omega$（含 $R_s$），扣掉 $R_s$：$R_{in} \\approx 150\\,\\Omega$。\n(c) $R_{of} = \\dfrac{r_o\\|R_L'}{7.59} \\approx 88\\,\\Omega$，不含 $R_L$：$R_{out} \\approx 92\\,\\Omega$（與中央 100 年第 5 題相同）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-nsysuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中山）",
+    "id": "102-grad-nsysuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(a) Draw an ENH mode NMOS (enhancement nMOSFET) and a DEP mode NMOS (depletion nMOSFET) respectively. Please explain what are the differences of (b) their fabrication processes and the differences between (c) their input characteristics $I_{DS}$-$V_{GS}$ and (d) their output characteristics $I_{DS}$-$V_{DS}$, respectively. (5%, 5%, 5%, 5%)",
+    "blanks": [
+      "(a) 增強型：閘極下無通道；空乏型：閘極下已有 n 型通道（符號上通道畫實線）；(b) 空乏型多一道離子佈植在閘極下形成 n 通道；(c) 增強型 $V_t > 0$，$V_{GS} = 0$ 時不導通；空乏型 $V_t < 0$，$V_{GS} = 0$ 時就有 $I_{DSS}$；(d) 曲線族形狀相同，空乏型在 $V_{GS} = 0$ 及負值時也有曲線"
+    ],
+    "explanation": "【增強型與空乏型 NMOS】\n(a) 剖面：p 型基板、n⁺ 源汲極、閘極氧化層與閘極。增強型在閘極下沒有預先存在的通道；空乏型在閘極下的表面有一層淺的 n 型通道連接源汲極。電路符號：增強型通道畫成斷續線，空乏型畫成實線（或加粗）。\n(b) 製程：空乏型在閘極形成前，多做一次 n 型離子佈植（As 或 P）到通道區，使表面在 $V_{GS} = 0$ 時就已反轉；增強型不做（或只做調整 $V_t$ 的 p 型佈植）。\n(c) 轉移特性 $I_{DS}$-$V_{GS}$（飽和區）：兩者都是 $I_D = \\tfrac12k_n(V_{GS} - V_t)^2$。增強型 $V_t > 0$，曲線從正的 $V_t$ 開始；空乏型 $V_t < 0$，$V_{GS} = 0$ 時已有 $I_{DSS} = \\tfrac12k_nV_t^2$，需加負的 $V_{GS}$ 才能關閉，正的 $V_{GS}$ 可再增強。\n(d) 輸出特性 $I_{DS}$-$V_{DS}$：形狀相同（三極區→飽和區，邊界 $V_{DS} = V_{GS} - V_t$）；增強型的曲線族以 $V_{GS} > V_t > 0$ 標示，空乏型則包含 $V_{GS} = 0$ 與負的 $V_{GS}$ 曲線。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中山）",
+    "id": "102-grad-nsysuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(a) Using a simple ($r_\\pi$ and $g_m$) model for each of the two transistors $Q_{18}$ and $Q_{19}$ in Figure 4.a, find the small-signal resistance between A and A'. Where $I_{C18} = 165\\,\\mu$A and $I_{C19} = 16\\,\\mu$A. (b) Figure 4.b shows the circuit for determine the 741 op-amp output resistance when $v_O$ is positive and $Q_{14}$ is conducting most of the current. Using the resistance of the $Q_{18}$ and $Q_{19}$ network calculated in 4.(a) and neglecting the large output resistance of $Q_{13A}$, find $R_o$ when $Q_{14}$ is sourcing an output current of 5mA. (10%, 10%)",
+    "blanks": [
+      "(a) $R_{AA'} \\approx 163\\,\\Omega$；(b) 取 $\\beta = 200$、$I_{C23} \\approx 180\\,\\mu$A：$R_o \\approx 8.5\\,\\Omega$（$r_{e14} = 5\\,\\Omega$ 加上基極電阻 $\\approx 705\\,\\Omega$ 除以 201）"
+    ],
+    "explanation": "【741 的 AB 類偏壓網路與輸出電阻】（取 $\\beta = 200$，$V_T = 25$ mV）\n(a) $g_{m18} = \\dfrac{165\\,\\mu}{25\\,\\text{m}} = 6.6$ mA/V，$r_{\\pi18} = \\dfrac{200}{6.6} \\approx 30.3\\,\\text{k}\\Omega$；$g_{m19} = 0.64$ mA/V，二極體接法的 $Q_{19}$ 約為 $1/g_{m19} = 1.56\\,\\text{k}\\Omega$。\n$Q_{19}$ 由 A 接到 $Q_{18}$ 基極 B，B 到 A' 為 $R_{10}\\|r_{\\pi18} = 40\\|30.3 = 17.2\\,\\text{k}\\Omega$：\n$v_b = v_t\\dfrac{17.2}{17.2 + 1.56} = 0.917v_t$，\n$i = g_{m18}v_b + \\dfrac{v_t}{18.8\\,\\text{k}} = (6.05 + 0.053)\\ \\text{mA/V}\\cdot v_t$ ⇒ $R_{AA'} \\approx 163\\,\\Omega$。\n(b) $Q_{14}$ 為射極隨耦器：$r_{e14} = \\dfrac{25\\,\\text{mV}}{5\\,\\text{mA}} = 5\\,\\Omega$。\n$Q_{14}$ 基極往下看：$R_{AA'}$ 串上 $Q_{23}$ 射極隨耦器的輸出電阻 $r_{e23} + \\dfrac{R_{o2}}{\\beta + 1}$。取 741 的 $I_{C23} \\approx 180\\,\\mu$A：$r_{e23} \\approx 139\\,\\Omega$，$\\dfrac{81\\,\\text{k}}{201} \\approx 403\\,\\Omega$；總和 $\\approx 163 + 139 + 403 = 705\\,\\Omega$。\n$$R_o = r_{e14} + \\frac{705}{\\beta + 1} \\approx 5 + 3.5 \\approx 8.5\\,\\Omega.$$\n（題目未給 $I_{C23}$，若忽略 $r_{e23}$ 則約 7.8 Ω。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-nsysuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電子學（中山）",
+    "id": "102-grad-nsysuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(a) Plot a Bridge full-wave rectifier and (b) explain the operation principle of it. Also, (c) please describe how to drive the PIV (peak inverse voltage) of the diodes used. (7%, 7%, 6%)",
+    "blanks": [
+      "(a) 四顆二極體成菱形橋，交流輸入接一組對角、負載接另一組對角；(b) 正半週 $D_1$、$D_2$ 導通，負半週 $D_3$、$D_4$ 導通，負載電流方向不變，$v_O = |v_S| - 2V_D$；(c) $\\text{PIV} = V_s - V_D$（理想二極體時為 $V_s$）"
+    ],
+    "explanation": "【橋式全波整流】\n(a) 四顆二極體排成菱形：變壓器二次側（$v_S$）接在一組對角，負載 $R$ 接在另一組對角；兩顆二極體陰極相接處為輸出正端，兩顆陽極相接處為輸出負端（接地）。\n(b) $v_S > 0$：上方節點較高，電流經 $D_1$ → $R$ → $D_2$ 回到下方；$v_S < 0$：電流經 $D_3$ → $R$ → $D_4$，流過 $R$ 的方向仍相同。每半週有兩顆串聯導通，$v_O = |v_S| - 2V_D$（$|v_S| > 2V_D$ 時）。不需要中心抽頭變壓器。\n(c) 以正半週峰值時截止的 $D_3$ 為例：沿迴路 $D_3$（逆偏）→ $R$ → $D_2$（導通）：\n$$\\text{PIV} = v_O + V_{D2} = (V_s - 2V_D) + V_D = V_s - V_D,$$\n約為中心抽頭式（$2V_s - V_D$）的一半，是橋式的一大優點。"
   }
 ]
