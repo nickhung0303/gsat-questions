@@ -342408,5 +342408,432 @@
       "(a) $F_1 = \\dfrac{2h\\sin(\\omega T_1)}{\\omega}$；(b) $e^{-j\\omega t_0}F_2(\\omega)$；(c) $F(\\omega) = \\dfrac{2\\sin\\omega}{j\\omega^2}e^{-j2\\omega} + 2\\pi\\delta(\\omega)$"
     ],
     "explanation": "(a) $F_1 = h\\displaystyle\\int_{-T_1}^{T_1}e^{-j\\omega t}dt = \\frac{2h\\sin\\omega T_1}{\\omega}$。\n(b) 令 $\\tau = t - t_0$：$\\mathcal F\\{f_2(t - t_0)\\} = e^{-j\\omega t_0}F_2(\\omega)$。\n(c) $f(t) = \\displaystyle\\int_{-\\infty}^t g(\\tau)d\\tau$，$g = f'$ 為 $1 < t < 3$ 時高度 1 的矩形 = (a) 中 $h = 1$、$T_1 = 1$ 的脈波延遲 $t_0 = 2$：\n$G(\\omega) = \\dfrac{2\\sin\\omega}{\\omega}e^{-j2\\omega}$，$G(0) = 2$。\n$$F(\\omega) = \\frac{G(\\omega)}{j\\omega} + \\pi G(0)\\delta(\\omega) = \\frac{2\\sin\\omega}{j\\omega^2}e^{-j2\\omega} + 2\\pi\\delta(\\omega).$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-01",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯不倒扣）When using the Gaussian elimination to solve a linear equation $A\\mathbf x = \\mathbf b$, elementary row operations (or multiplication by elementary matrices) are applied to the augmented matrix $[A\\ \\mathbf b]$. Actually, there are many places in linear algebra where such a technique plays its role; e.g., the null space of A can be determined by setting $\\mathbf b = 0$. Which of the following cannot be determined by applying such a technique?",
+    "options": [
+      "the range of A",
+      "the inverse of A (if it is nonsingular)",
+      "the QR factorization of A",
+      "the LU factorization of A (if it is square)",
+      "the determinant of A (if it is square)."
+    ],
+    "answerIndex": 2,
+    "explanation": "列運算可以求列空間/行空間的基底（化簡後的樞紐行）、反矩陣（$[A\\,|\\,I] \\to [I\\,|\\,A^{-1}]$）、LU 分解（記錄消去乘數）、行列式（三角化後對角乘積）。QR 分解需要正交化（Gram–Schmidt 或 Householder），不是列運算能做到的。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-02",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯不倒扣）The linear combination of a set of vectors is an essential element in linear algebra. We say a set V is invariant under linear combination if the implication \"$\\forall n \\in \\mathbb N$ and any set of vectors $\\{\\mathbf v_1, \\cdots, \\mathbf v_n\\} \\subset V \\Rightarrow$ the set of all linear combinations $\\{c_1\\mathbf v_1 + \\cdots + c_n\\mathbf v_n \\mid c_i \\in \\mathbb R, \\forall i\\} \\subset V$\" holds. And we say a mapping L defined on a set X is invariant under linear combination if the form of linear combination is unchanged under L, or more precisely the statement \"$\\forall n \\in \\mathbb N$, $\\forall c_i \\in \\mathbb R$, and any set of vectors $\\{\\mathbf x_1, \\cdots, \\mathbf x_n\\} \\subset X$, the identity $L(c_1\\mathbf x_1 + \\cdots + c_n\\mathbf x_n) = c_1L(\\mathbf x_1) + \\cdots + c_nL(\\mathbf x_n)$ holds\" is true. Which one of the following statements related to linear combination is false",
+    "options": [
+      "Let S be a subset of a vector space V. Then S is a subspace of V if S is invariant under linear combination.",
+      "Let $\\{V_1, \\cdots, V_k\\}$ be a set of k subspaces of a vector space W and denote $\\text{span}\\{V_1, \\cdots, V_k\\}$ as the set of all linear combinations of the form $c_1\\mathbf v_1 + \\cdots + c_n\\mathbf v_n$, with each $\\mathbf v_i$ chosen freely from $V_i$. Then $\\text{span}\\{V_1, \\cdots, V_k\\}$ is also a subspace of W with $\\dim(\\text{span}\\{V_1, \\cdots, V_k\\}) = \\dim(V_1) + \\cdots + \\dim(V_k)$",
+      "Let A and B be two matrices and denote C := AB. Then each column of C is a linear combination of all columns of A, and so rank(C) ≤ rank(A) is implied.",
+      "A mapping L between two vector spaces is a linear transformation if and only if it is invariant under linear combination.",
+      "Let $(V, \\langle\\cdot,\\cdot\\rangle_V)$ be an inner product space. Then $\\langle\\cdot,\\cdot\\rangle_V$ is invariant under linear combination at either one of its two arguments."
+    ],
+    "answerIndex": 1,
+    "explanation": "(B) 錯：子空間的和仍是子空間，但維度相加只在直和（交集為 {0}）時成立，一般 $\\dim(V_1 + V_2) = \\dim V_1 + \\dim V_2 - \\dim(V_1 \\cap V_2)$。其他敘述皆正確（(E) 為內積對各參數的線性）。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-03",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯不倒扣）Consider the system represented by the differential equation $\\ddot x + \\dot x + kx = 0$. Which of the following is true?",
+    "options": [
+      "the system is critically damped when k = 1",
+      "the system is underdamped when k = 1/2",
+      "the system is overdamped when k = 0.3",
+      "the damping ratio of the system is increased when increasing k",
+      "none of the above"
+    ],
+    "answerIndex": 1,
+    "explanation": "$\\omega_n = \\sqrt k$，$2\\zeta\\omega_n = 1 \\Rightarrow \\zeta = \\dfrac{1}{2\\sqrt k}$。臨界阻尼在 $k = \\tfrac14$；$k > \\tfrac14$ 為欠阻尼（$k = \\tfrac12$ 時 $\\zeta \\approx 0.71$）；$k = 0.3$ 時 $\\zeta \\approx 0.91$ 仍欠阻尼；k 增加 ζ 減小。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-04",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯不倒扣）Consider the differential equation $\\ddot x + b\\dot x + kx = \\cos(\\omega t)$ and its sinusoidal solution $x_p(t)$. Which of the following is true?",
+    "options": [
+      "for a fixed b, the amplitude of $x_p(t)$ is maximized when $k = \\omega^2$",
+      "for a fixed b, the maximal amplitude of $x_p(t)$ is 1/b",
+      "for fixed b and k, the amplitude of $x_p(t)$ always grows as ω increases",
+      "the period of $x_p(t)$ is 2ω",
+      "the period of $x_p(t)$ depends on b and k."
+    ],
+    "answerIndex": 0,
+    "explanation": "振幅 $\\dfrac{1}{\\sqrt{(k - \\omega^2)^2 + b^2\\omega^2}}$。ω 固定、調 k：$k = \\omega^2$ 時分母最小，振幅最大 $\\dfrac{1}{b\\omega}$（(B) 只在 ω = 1 時成立）。週期為 $2\\pi/\\omega$，與 b、k 無關。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-05",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯不倒扣）Consider the differential equation $t\\dot x + x = \\cos(\\omega t)$. Which of the following is true?",
+    "options": [
+      "the general solution is $\\sin(\\omega t) + C$, C is a constant.",
+      "the particular (forced) solution is periodic with period ω",
+      "the solution is NOT bounded when t grows to infinity",
+      "If $x(\\pi/\\omega) = 1$, then the solution is $(\\sin(\\omega t) + \\pi)/(\\omega t)$",
+      "none of the above"
+    ],
+    "answerIndex": 3,
+    "explanation": "$(tx)' = \\cos\\omega t \\Rightarrow tx = \\dfrac{\\sin\\omega t}{\\omega} + C$，$x = \\dfrac{\\sin\\omega t}{\\omega t} + \\dfrac Ct$（t → ∞ 時趨於 0，有界；不是週期函數）。\n$x(\\pi/\\omega) = 0 + \\dfrac{C\\omega}{\\pi} = 1 \\Rightarrow C = \\dfrac\\pi\\omega$，$x = \\dfrac{\\sin\\omega t + \\pi}{\\omega t}$。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-06",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯不倒扣）Consider a system whose dynamics is governed by a linear constant-coefficient ODE. Suppose the impulse response of this system is $e^{-t} - e^{-3t}$. Which of the following is true?",
+    "options": [
+      "the system is 3rd order",
+      "the characteristic equation of the system has a pair of complex roots",
+      "the unit step response has oscillatory behavior",
+      "the unit step response does NOT converge to a constant value",
+      "the unit step response is equal to $-e^{-t} + (2 + e^{-3t})/3$"
+    ],
+    "answerIndex": 4,
+    "explanation": "$H(s) = \\dfrac{1}{s + 1} - \\dfrac{1}{s + 3} = \\dfrac{2}{(s + 1)(s + 3)}$：二階、實根、步階響應不振盪且收斂到 $H(0) = \\tfrac23$。\n步階響應 $= \\int_0^t(e^{-\\tau} - e^{-3\\tau})d\\tau = (1 - e^{-t}) - \\tfrac13(1 - e^{-3t}) = -e^{-t} + \\dfrac{2 + e^{-3t}}{3}$。故選 (E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-07",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯不倒扣）Consider the heat equation\n$$\\frac{\\partial u}{\\partial t}(x, t) = 4\\frac{\\partial^2u}{\\partial x^2}(x, t),\\ \\forall 0 < x < 1, t > 0;\\quad u(0, t) = u(1, t) = 0\\ \\forall t > 0;\\quad u(x, 0) = f(x),\\ \\forall 0 < x < 1$$",
+    "options": [
+      "the heat equation is nonlinear",
+      "without considering the boundary condition, the general solution is $\\sum_{n=1}^\\infty c_n\\sin(n\\pi x)e^{-4n^2\\pi^2t}$",
+      "suppose $f(x) = 7\\sin(3\\pi x)$. then the solution is $u(x, t) = 7\\sin(3\\pi x)e^{-4n^2\\pi^2t}$",
+      "all of the above are true",
+      "none of the above is true"
+    ],
+    "answerIndex": 1,
+    "explanation": "熱傳方程是線性的，(A) 錯。分離變數的模態 $\\sin(n\\pi x)e^{-4n^2\\pi^2t}$，(B) 正確（題目所說「不考慮的邊界條件」指初值條件）。\n(C) 正確解為 $7\\sin(3\\pi x)e^{-36\\pi^2t}$，選項留下未定的 n，不正確。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-08",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯不倒扣）Define the del operator $\\nabla := \\frac{\\partial}{\\partial x}\\mathbf i + \\frac{\\partial}{\\partial y}\\mathbf j + \\frac{\\partial}{\\partial z}\\mathbf k$.",
+    "options": [
+      "$\\nabla\\cdot(\\nabla\\times\\mathbf F) = 0$, where F is a vector field with continuous first and second derivatives.",
+      "$\\nabla\\cdot(\\mathbf F\\times\\mathbf G) = \\mathbf G\\cdot(\\nabla\\times\\mathbf F) - \\mathbf F\\cdot(\\nabla\\times\\mathbf G)$, where F and G are two smooth vector fields",
+      "$\\nabla\\cdot(\\varphi\\mathbf F) = \\nabla\\varphi\\cdot\\mathbf F + \\varphi(\\nabla\\cdot\\mathbf F)$, where φ is a smooth scalar field and F a smooth vector field.",
+      "all of the above are true",
+      "none of the above is true"
+    ],
+    "answerIndex": 3,
+    "explanation": "三個都是標準向量恆等式。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-09",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分）The Fourier transform of the function $f(t) = \\dfrac{d}{dt}u(t - 2)$ is $F(j\\omega) = e^{ja\\omega}(b + jc)$, where u(t) is an unit-step function. Then which of the following statements is correct?",
+    "options": [
+      "a = −2, b = 1, c = 0.",
+      "a = 2, b = 1, c = 0.",
+      "a > 0, b > 1, c = 0.",
+      "a < 2, b ≠ 1, c ≠ 0.",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 0,
+    "explanation": "$f = \\delta(t - 2)$，$F = e^{-j2\\omega}$ ⇒ $a = -2$、$b = 1$、$c = 0$。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-10",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分）Given that f(t) has the Fourier transform F(jω). Let $f_1(t) = f(-3t - 6)$, and let the Fourier transform of $f_1(t)$ be $F_1(j\\omega) = aF(jb\\omega)e^{jc\\omega}$. Then which of the following statements is correct?",
+    "options": [
+      "a = 3, b = 3, c = 2.",
+      "0 < a < 1, −1 < b < 0, 0 < c ≤ 2.",
+      "a = −3, b = 1/3, c = 3.",
+      "a > 0, b > 0, c < 0.",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 1,
+    "explanation": "$f_1(t) = g(t + 2)$，$g(t) = f(-3t)$：$G = \\dfrac{1}{3}F\\!\\left(-\\dfrac{j\\omega}{3}\\right)$，左移 2 乘 $e^{j2\\omega}$：\n$F_1 = \\dfrac13F\\!\\left(j\\cdot\\left(-\\tfrac13\\right)\\omega\\right)e^{j2\\omega}$ ⇒ $a = \\tfrac13$、$b = -\\tfrac13$、$c = 2$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-11",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分）A Fourier transform F(jω) of a signal f(t) is shown in Fig. 1. The evaluation of $E = \\int_{-\\infty}^\\infty|f(t)|^2dt$ is equal to α. Which of the following statements is correct?",
+    "options": [
+      "α = 0",
+      "$\\alpha = 6\\sqrt\\pi$",
+      "$\\alpha = 3\\pi$",
+      "α = 3",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 3,
+    "explanation": "由圖 $F(j\\omega) = j3\\sqrt\\pi\\,\\omega$（$|\\omega| < 1$），其餘為 0。Parseval：\n$E = \\dfrac{1}{2\\pi}\\displaystyle\\int_{-1}^1 9\\pi\\omega^2d\\omega = \\frac{1}{2\\pi}\\cdot 6\\pi = 3$。故選 (D)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nsysumath-11.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-12",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分）Which one of the following f(z), where z = x + jy is a complex variable, is entire?",
+    "options": [
+      "$f(z) = e^ye^{jx}$",
+      "$f(z) = z\\,\\text{Im}z$, Im z stands for the imaginary part of z",
+      "$f(z) = x^2 + jy^2$",
+      "$f(z) = (z^2 + j2)e^{-x}e^{-jy}$",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 3,
+    "explanation": "(D) $e^{-x}e^{-jy} = e^{-z}$，$(z^2 + 2j)e^{-z}$ 為整函數。(A) $e^{y + jx} = e^{j\\bar z}$ 不解析；(B)(C) 不滿足 C-R。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-13",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分）Let f(z) = cot z, and C be a closed path |z| = 4 in counterclockwise direction. The evaluation of $\\int_Cf(z)dz$ is c + jd. Then which of the following statements is correct?",
+    "options": [
+      "c < 0, d ≤ 0",
+      "c > 0, d > 0",
+      "c = 0, 15 < d < 20",
+      "c = 0, 1 < d < 10",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\cot z = \\cos z/\\sin z$ 的極點 $z = k\\pi$；$|z| < 4$ 內有 $0, \\pm\\pi$ 三個單極點，留數皆為 1：積分 $= 2\\pi j\\times 3 = 6\\pi j \\approx 18.85j$。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-14",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分）Let z be a complex number. Which of the following statements is correct?",
+    "options": [
+      "$|\\sin z|^2$ is an unbounded function.",
+      "$|\\cos z|^2$ is a bounded function.",
+      "$\\log(i^2) = 2\\log i$",
+      "$\\log(e^z) = z$",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 0,
+    "explanation": "$|\\sin z|^2 = \\sin^2x + \\sinh^2y$，y → ∞ 時無界，(A) 對；$|\\cos z|^2 = \\cos^2x + \\sinh^2y$ 也無界。\n對數為多值函數，$\\log(z^2) = 2\\log z$、$\\log e^z = z$ 一般不成立（相差 $2\\pi k j$）。（若都取主值，$\\text{Log}(-1) = j\\pi = 2\\,\\text{Log}\\,j$ 恰好成立，所以 (C) 也算對。）故選 (A)",
+    "acceptedAnswerIndices": [
+      0,
+      2
+    ]
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-15",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分）Let $f(z) = z^5 + 2z^3 + 3z^2 + 2$, and let the number of zeros of f(z), counting multiplicities, inside the circle |z| = 2 be α. Which of the following statements is correct?",
+    "options": [
+      "α = 3",
+      "α = 5",
+      "α is an even number",
+      "α = 1",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 1,
+    "explanation": "Rouché：在 $|z| = 2$ 上 $|z^5| = 32 > |2z^3 + 3z^2 + 2| \\le 16 + 12 + 2 = 30$，所以零點數與 $z^5$ 相同：5 個。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-16",
+    "type": "single",
+    "points": 4,
+    "question": "（單選題，每題四分，答錯倒扣一分）Let $f(z) = x^2 + jy$, and C is the path from z = 0 to z = 1 + j2 along the parabola $y = x^2$. Compute the value of $\\int_Cf(z)dz = a + jb$. Then which of the following statements is correct?",
+    "options": [
+      "a < 0, b ≤ 0",
+      "a + b = −2/3",
+      "a + b = 2/3",
+      "a > 0, b < 0",
+      "None of the above statements are correct."
+    ],
+    "answerIndex": 2,
+    "explanation": "原卷的終點與拋物線不一致（$y = x^2$ 在 $x = 1$ 時 $y = 1$）。依拋物線 $y = x^2$ 從 0 到 $1 + j$：$z = t + jt^2$，$dz = (1 + 2jt)dt$，$f = t^2 + jt^2$：\n$$\\int_0^1(1 + j)t^2(1 + 2jt)dt = (1 + j)\\left(\\tfrac13 + \\tfrac j2\\right) = -\\tfrac16 + \\tfrac56j,\\quad a + b = \\tfrac23.$$\n（若改為沿 $y = 2x^2$ 到 $1 + 2j$，得 $-\\tfrac53 + \\tfrac53j$，a + b = 0，則選 (E)。）依拋物線方程作答，故選 (C)",
+    "acceptedAnswerIndices": [
+      2,
+      4
+    ]
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-17",
+    "type": "multiple",
+    "points": 6,
+    "question": "（多選題，每題六分，完全正確才給分，沒有倒扣）The linear independence is without doubt one of the most important concepts in linear algebra. Which of the following statements about this concept are true?",
+    "options": [
+      "The number of linearly independent columns of any matrix is equal to the number of linearly independent rows of the matrix.",
+      "A set of vectors $\\{\\mathbf v_1, \\cdots, \\mathbf v_n\\}$ is linearly independent if there exist coefficients $c_1, \\cdots, c_n$, all of them are zero, such that $c_1\\mathbf v_1 + \\cdots + c_n\\mathbf v_n = \\mathbf 0$.",
+      "The linear independence of a set of vectors is a necessary but not sufficient condition for them to be a basis of a vector space.",
+      "A square matrix is diagonalizable if and only if all its eigenvectors are linearly independent.",
+      "Let $(\\lambda_i, \\mathbf x_i)$ be the ith eigenvalue-eigenvector-pair of a square matrix. Then all $\\lambda_i$'s are distinct if and only if the set $\\{\\mathbf x_1, \\cdots, \\mathbf x_n\\}$ of eigenvectors is linearly independent."
+    ],
+    "answerIndices": [
+      0,
+      2
+    ],
+    "explanation": "(A) 行秩 = 列秩，對。(B) 定義錯：應為「只有全為零的係數才能使組合為零」。(C) 基底還需生成整個空間，所以獨立是必要不充分，對。(D) 應為「有 n 個線性獨立的特徵向量」；「所有特徵向量都獨立」不可能（特徵向量的倍數仍是特徵向量）。(E) 相異特徵值 ⇒ 特徵向量獨立，但反之不成立（例如單位矩陣）。故選 (A)(C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-18",
+    "type": "multiple",
+    "points": 6,
+    "question": "（多選題，每題六分，完全正確才給分，沒有倒扣）Let V = C[−1, 1] be the vector space of all continuous functions defined on [−1, 1], and let $V_e$ and $V_o$ denote, respectively, the set of all even and all odd functions in V. Moreover, define an inner product $\\langle f, g\\rangle := \\int_{-1}^1 f(x)g(x)dx$ for any $f(\\cdot), g(\\cdot) \\in V$. Which of the following statements are true?",
+    "options": [
+      "Both $V_e$ and $V_o$ are subspaces of V.",
+      "$V = V_e + V_o$ and $V_e \\cap V_o = \\mathbf 0$.",
+      "$V_e = V_o^\\perp$ and $V_o = V_e^\\perp$.",
+      "$\\dim V = \\dim V_e + \\dim V_o$.",
+      "Denote $\\text{dist}(f, V_e)$ as the distance induced from the defined inner product between any $f(\\cdot) \\in V$ and $V_e$. Then $\\text{dist}((x + 1)^2, V_e) = \\sqrt{8/3}$."
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "(A) 對加法與純量乘法封閉。(B) $f = \\frac{f(x) + f(-x)}{2} + \\frac{f(x) - f(-x)}{2}$，交集只有 0。(C) g 與所有奇函數正交 ⇔ g 的奇部分為 0 ⇔ g 為偶函數，對。\n(D) 空間為無限維，「維度相加」沒有意義（以無限維計不算一個成立的有限等式），不選。\n(E) $(x + 1)^2 = (x^2 + 1) + 2x$，到 $V_e$ 的距離 = 奇部分的範數 $\\|2x\\| = \\sqrt{\\int_{-1}^1 4x^2dx} = \\sqrt{8/3}$，對。故選 (A)(B)(C)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-19",
+    "type": "multiple",
+    "points": 6,
+    "question": "（多選題，每題六分，完全正確才給分，沒有倒扣）Which of the following statements are true?",
+    "options": [
+      "Given A and b of proper dimensions, when $\\mathbf b \\notin R(A)$ the linear equation $A\\mathbf x = \\mathbf b$ has no solution. However, the associated LSP (least squares problem) is always solvable and the solution is unique.",
+      "Let V be a vector space such that $V = X \\oplus Y$. Then only when $X \\perp Y$, i.e. the two subspaces are orthogonal, can two projection mappings, say $P: V \\to X$ and $Q: V \\to Y$, be defined with the complementary property P + Q = I, where I indicates the identity mapping on V.",
+      "(continue from (B)) The projections P and Q become orthogonal projections when $X \\perp Y$. Moreover, once the bases for X and Y are chosen, their union forms a basis for V, and the two projection matrices associated with projections P and Q with respect to this set of bases are all symmetric.",
+      "Any projection mapping is a linear transformation that is definitely onto, but may not be one-to-one.",
+      "Consider the vector space C[−1, 1] with an inner product $\\langle f, g\\rangle := \\int_{-1}^1 f(x)g(x)dx$. Then the set $\\{\\mathbf u_1, \\mathbf u_2\\}$ with $\\mathbf u_1 = 1/\\sqrt2$ and $\\mathbf u_2 = (\\sqrt6/2)x$ forms an orthonormal set in C[−1, 1]. Moreover, the best least squares approximation to $h(x) = x^2$ by a linear function is $\\hat h(x) = (\\sqrt2/3) + (\\sqrt6/4)x$."
+    ],
+    "answerIndices": [
+      2,
+      3
+    ],
+    "explanation": "(A) 最小平方解一定存在，但只有 A 行滿秩時才唯一。(B) 直和就能定義沿 Y 到 X 的（斜）投影，不需要正交。\n(C) 以 X、Y 基底的聯集為基底時，P、Q 的矩陣分別為 $\\text{diag}(I, 0)$、$\\text{diag}(0, I)$，對稱，對。(D) 投影 $P: V \\to X$ 映成到 X，但有非零核，不一定一對一，對。\n(E) 正交規範集合正確，但最佳近似 $\\hat h = \\langle h, \\mathbf u_1\\rangle\\mathbf u_1 + \\langle h, \\mathbf u_2\\rangle\\mathbf u_2 = \\tfrac{\\sqrt2}{3}\\cdot\\tfrac{1}{\\sqrt2} + 0 = \\tfrac13$，敘述錯。故選 (C)(D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-20",
+    "type": "multiple",
+    "points": 6,
+    "question": "（多選題，每題六分，完全正確才給分，沒有倒扣）Let $\\mathcal L(\\cdot)$ denote the Laplace transform. Which of the followings are true?",
+    "options": [
+      "$\\mathcal L(\\alpha_1\\cdot f_1 + \\alpha_2\\cdot f_2) = \\alpha_1\\cdot\\mathcal L(f_1) + \\alpha_2\\cdot\\mathcal L(f_2)$, for all $\\alpha_1, \\alpha_2 \\in \\mathbb R$ and for all functions $f_1, f_2$",
+      "if $\\mathcal L(f) = F(s)$, then $\\mathcal L\\left(\\frac{d}{dt}f\\right) = sF(s)$",
+      "if $\\mathcal L(f) = F(s)$, then $\\mathcal L(e^{at}\\cdot f) = F(s)/(s + a)$",
+      "if $\\mathcal L(f) = F(s)$, then $\\mathcal L(t^2\\cdot f) = \\frac{d^2}{ds^2}F(s)$",
+      "if $\\mathcal L(f) = F(s)$ and $\\mathcal L(g) = G(s)$, then $\\mathcal L(f\\cdot g) = (F * G)(s)$, where * denotes convolution operation"
+    ],
+    "answerIndices": [
+      0,
+      3
+    ],
+    "explanation": "(A) 線性（對可轉換的函數）。(B) 少了 $-f(0)$。(C) 應為 $F(s - a)$。(D) $\\mathcal L(t^nf) = (-1)^nF^{(n)}(s)$，n = 2 正號，對。(E) 時域摺積才對應乘積；時域乘積對應複數摺積且有 $\\frac{1}{2\\pi j}$ 因子。故選 (A)(D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-21",
+    "type": "multiple",
+    "points": 6,
+    "question": "（多選題，每題六分，完全正確才給分，沒有倒扣）Consider the homogeneous system $\\begin{bmatrix}\\dot x_1\\\\\\dot x_2\\end{bmatrix} = A\\begin{bmatrix}x_1\\\\x_2\\end{bmatrix}$, where $A = \\begin{bmatrix}a & -2\\\\2 & 1\\end{bmatrix}$",
+    "options": [
+      "the system is linear",
+      "the system is time invariant",
+      "the system has more than one equilibrium",
+      "when a < −4, any initial condition results in a solution which diverges to infinity",
+      "when −4 < a < −1, any initial condition results in a solution which converges to the origin"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "跡 $a + 1$、行列式 $a + 4$。\n(C) 只有 $a = -4$ 時才有無限多平衡點，一般只有原點。(D) $a < -4$：行列式 < 0，鞍點，初值落在穩定特徵向量上時會收斂，不是「任何」初值都發散。\n(E) $-4 < a < -1$：跡 < 0、行列式 > 0，漸近穩定，對。故選 (A)(B)(E)"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中山）",
+    "id": "106-grad-nsysumath-22",
+    "type": "multiple",
+    "points": 6,
+    "question": "（多選題，每題六分，完全正確才給分，沒有倒扣）Consider the autonomous system $\\begin{bmatrix}\\dot x_1\\\\\\dot x_2\\end{bmatrix} = \\begin{bmatrix}x_1^2 - x_2^2\\\\x_1^2 + x_2^2 - 8\\end{bmatrix}$",
+    "options": [
+      "the system is linear",
+      "the system has two equilibria",
+      "$(x_1, x_2) = (2, -2), (-2, 2)$ are equiliria of the system",
+      "$(x_1, x_2) = (-2, -2)$ is the only stable equilibrium of the system",
+      "$(x_1, x_2) = (2, -2)$ is a saddle equilibrium of the system."
+    ],
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "平衡點：$x_1^2 = x_2^2$、$x_1^2 + x_2^2 = 8$ ⇒ $(\\pm 2, \\pm 2)$ 共四個。\nJacobian $\\begin{bmatrix}2x_1 & -2x_2\\\\2x_1 & 2x_2\\end{bmatrix}$：\n- $(-2, -2)$：跡 −8、行列式 32 ⇒ 穩定焦點；\n- $(2, 2)$：跡 8、行列式 32 ⇒ 不穩定；\n- $(2, -2)$、$(-2, 2)$：行列式 −32 ⇒ 鞍點。\n故選 (C)(D)(E)"
   }
 ]
