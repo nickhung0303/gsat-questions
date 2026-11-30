@@ -363240,5 +363240,298 @@
       "(a) $f = \\dfrac{5\\times10^9}{2\\pi} \\approx 7.96\\times10^8$ Hz（796 MHz），k = ω/c ≈ 16.7 rad/m，往 −z 傳播；(b) $\\vec E = -\\hat r\\dfrac{4.52}{r}\\cos(5\\times10^9t + 16.7z)$ V/m（$= -\\eta_0H_\\phi\\hat r$）；(c) $\\vec J_d = \\nabla\\times\\vec H = \\hat r\\dfrac{200}{r}\\sin(5\\times10^9t + 16.7z)$ mA/m²；(d) $u_p = 3\\times10^8$ m/s（沿 −z）"
     ],
     "explanation": "(b) 往 −z：$\\mathbf H = \\frac1{\\eta_0}(-\\hat z)\\times\\mathbf E$；取 $\\mathbf E = -\\eta_0H_\\phi\\hat r$ 驗證：$(-\\hat z)\\times(-\\hat r) = \\hat z\\times\\hat r = \\hat\\phi$ ✓。η₀ × 12 mA = 4.52 V。（這是同軸線中 TEM 波的場形。）\n(c) 真空無傳導電流：$(\\nabla\\times\\mathbf H)_r = -\\frac{\\partial H_\\phi}{\\partial z} = \\frac{12k}{r}\\sin(\\cdot)$，$(\\nabla\\times\\mathbf H)_z = \\frac1r\\frac{\\partial(rH_\\phi)}{\\partial r} = 0$；12 × 16.7 = 200。也等於 $\\varepsilon_0\\partial_t\\mathbf E$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中正）",
+    "id": "106-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "1. (共 16%) 請寫出 Maxwell 微分形式的四大時域方程式（每道方程式各 4%）\n注意：請使用以下規定的標示符號（電場 $\\vec E$、磁場 $\\vec H$、電流密度 $\\vec J$、電荷密度 ρ、Permittivity ε、Permeability μ），未使用規定的標示符號不予計分。",
+    "blanks": [
+      "$\\nabla\\times\\vec E = -\\mu\\dfrac{\\partial\\vec H}{\\partial t}$；$\\nabla\\times\\vec H = \\vec J + \\varepsilon\\dfrac{\\partial\\vec E}{\\partial t}$；$\\nabla\\cdot(\\varepsilon\\vec E) = \\rho$；$\\nabla\\cdot(\\mu\\vec H) = 0$（均勻介質可寫成 $\\nabla\\cdot\\vec E = \\rho/\\varepsilon$、$\\nabla\\cdot\\vec H = 0$）"
+    ],
+    "explanation": "題目限定只能用 E、H、J、ρ、ε、μ，所以 D、B 要寫成 εE、μH（線性等向介質）。\n依序為法拉第定律、安培–Maxwell 定律、高斯定律、磁場高斯定律（無磁單極）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中正）",
+    "id": "106-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "2. (共 18%) 有一個在真空中的平面電磁波，其電場強度 E 為：$\\vec E = 100\\cos(\\omega t + 5z)\\vec a_x$ V/m（z 單位為公尺，t 單位為秒，$\\vec a_x$ 是 x 方向的單位向量）試計算：\n(a) 電磁波頻率 ____ Hz (4%)\n(b) 電磁波波長 ____ (4%)（原卷單位誤印為 Hz）\n(c) 磁場強度的方向 ___$\\vec a_x$ + ___$\\vec a_y$ + ___$\\vec a_z$（請以單位向量作答）(2%)\n(d) 磁場強度的大小 ____ A/m (4%)\n(e) 單位面積的功率密度 ____ W/m² (4%)\n註：真空中電磁波的速度為 3×10⁸ m/s",
+    "blanks": [
+      "(a) $f = \\dfrac{\\beta c}{2\\pi} = \\dfrac{1.5\\times10^9}{2\\pi} \\approx 2.39\\times10^8$ Hz；(b) λ = 2π/5 ≈ 1.257 m；(c) $0\\vec a_x - 1\\vec a_y + 0\\vec a_z$；(d) $\\dfrac{100}{120\\pi} \\approx 0.265$ A/m；(e) $\\dfrac{100^2}{2\\times120\\pi} \\approx 13.3$ W/m²（時間平均，沿 −z）"
+    ],
+    "explanation": "β = 5 rad/m，ω = βc = 1.5×10⁹ rad/s。$\\omega t + 5z$ 表示往 −z 傳播。\n$\\vec H = \\frac1{\\eta_0}\\vec a_k\\times\\vec E = \\frac{100}{\\eta_0}(-\\vec a_z)\\times\\vec a_x = -\\frac{100}{\\eta_0}\\vec a_y$。\n(e) $S_{av} = \\frac{E_0^2}{2\\eta_0}$；瞬時最大值為 26.5 W/m²。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中正）",
+    "id": "106-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "3. (共 16%) 假設有一條特性阻抗為 50 Ω 的傳輸線，在 1 GHz 的時候，他的波長為 0.1 m。現在將此傳輸線取 0.025 m 在尾端加上一個 1000 Ω 的電阻，形成一個 1 埠的電路，如下圖所示：試計算此電路在\n(a) 0 Hz 的輸入阻抗為 (____ + ____ j)Ω (4%)\n(b) 1 GHz 的輸入阻抗為 (____ + ____ j)Ω (4%)\n(c) 1 GHz 的輸入阻抗為 (____ + ____ j)Ω (4%)（原卷 (b)(c) 頻率相同）\n(d) 2 GHz 的輸入阻抗為 (____ + ____ j)Ω (4%)\n註：此題問的是輸入阻抗 $Z_{in}$，而非反射係數 Γ。作答請以題目格式作答，格式不合則不給分。",
+    "blanks": [
+      "(a) (1000 + 0j) Ω；(b) (2.5 + 0j) Ω；(c) (2.5 + 0j) Ω；(d) (1000 + 0j) Ω"
+    ],
+    "explanation": "$Z_{in} = Z_0\\frac{Z_L + jZ_0\\tan\\beta\\ell}{Z_0 + jZ_L\\tan\\beta\\ell}$，假設無損 TEM 線（相速與頻率無關）。\n0 Hz：βℓ = 0，線長為零的效果，$Z_{in} = Z_L$。\n1 GHz：ℓ = 0.025 m = λ/4 ⇒ $Z_{in} = \\frac{Z_0^2}{Z_L} = \\frac{2500}{1000}$。\n2 GHz：λ = 0.05 m，ℓ = λ/2 ⇒ $Z_{in} = Z_L$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-ccuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中正）",
+    "id": "106-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (10%) 通訊信號在介電質中傳播的電場特性為 $E(x, t) = 200e^{-0.01x}\\cos(1.5\\times10^{15}t - 2\\times10^7x)$ (V/m)，試求(a)波速，(b)距離波源 100 m 的波幅大小。",
+    "blanks": [
+      "(a) $u_p = \\dfrac{1.5\\times10^{15}}{2\\times10^7} = 7.5\\times10^7$ m/s；(b) $200e^{-1} \\approx 73.6$ V/m"
+    ],
+    "explanation": "α = 0.01 Np/m、β = 2×10⁷ rad/m，往 +x 傳播；$u_p = \\omega/\\beta$（對應折射率 4）。振幅 $200e^{-\\alpha x}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中正）",
+    "id": "106-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "5. (10%) (a) 若 $f = x^2yz^2$，求 $\\nabla^2f$。\n(b) 若 $\\vec F = 3x^2\\hat x + (3y + z)\\hat y + (3z - x)\\hat z$，求 $\\nabla\\cdot\\vec F$。",
+    "blanks": [
+      "(a) $\\nabla^2f = 2yz^2 + 2x^2y$；(b) $\\nabla\\cdot\\vec F = 6x + 6$"
+    ],
+    "explanation": "(a) $\\partial_x^2f = 2yz^2$、$\\partial_y^2f = 0$、$\\partial_z^2f = 2x^2y$。\n(b) $\\partial_x(3x^2) + \\partial_y(3y + z) + \\partial_z(3z - x) = 6x + 3 + 3$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中正）",
+    "id": "106-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "6. (10%) 一無失真傳輸線的單位長電阻 R′ = 20 Ω/m、單位長電桿 L′ = 0.3 μH/m、單位長電容 C′ = 63 pF/m，試求 (a)相速 $v_p$，(b)特性阻抗 $Z_0$。",
+    "blanks": [
+      "(a) $v_p = \\dfrac1{\\sqrt{L'C'}} \\approx 2.30\\times10^8$ m/s；(b) $Z_0 = \\sqrt{\\dfrac{L'}{C'}} \\approx 69.0\\,\\Omega$"
+    ],
+    "explanation": "無失真條件 R′/L′ = G′/C′，此時 $\\gamma = \\sqrt{R'G'} + j\\omega\\sqrt{L'C'}$，$Z_0 = \\sqrt{L'/C'}$ 為實數且與頻率無關，R′ 不影響相速與特性阻抗。\n（可另求 G′ = R′C′/L′ = 4.2 mS/m，α = √(R′G′) ≈ 0.29 Np/m。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中正）",
+    "id": "106-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "7. (10%) 邊長為 2a 之正方形導線，其上有電流 I，請計算 P, Q 二點的磁通密度。（P 為中心，Q 在中心左方 a/2 處）",
+    "blanks": [
+      "$B_P = \\dfrac{\\sqrt2\\mu_0I}{\\pi a}$；$B_Q \\approx 1.719\\dfrac{\\mu_0I}{\\pi a}$；方向皆為 +z（依圖右邊電流向上，為逆時針）"
+    ],
+    "explanation": "有限直線：$B = \\frac{\\mu_0I}{4\\pi d}(\\sin\\alpha_1 + \\sin\\alpha_2)$，d 為垂直距離、α 為兩端對垂足的張角。\nP：四邊 d = a、α = 45°，每邊 $\\frac{\\sqrt2\\mu_0I}{4\\pi a}$，乘 4。\nQ（x = −a/2）：左邊 d = a/2，$\\sin\\alpha = \\frac{1}{\\sqrt{1.25}}$ ⇒ $0.894\\frac{\\mu_0I}{\\pi a}$；右邊 d = 3a/2，$\\sin\\alpha = \\frac1{\\sqrt{3.25}}$ ⇒ $0.185\\frac{\\mu_0I}{\\pi a}$；上、下各 d = a，兩端水平距離 a/2 與 3a/2，$\\frac{\\mu_0I}{4\\pi a}(0.447 + 0.832)$ ⇒ 各 $0.320\\frac{\\mu_0I}{\\pi a}$。\n四邊在迴路內方向相同，相加 0.894 + 0.185 + 0.640 = 1.719；Q 靠近左邊，所以比中心大。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-ccuem-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中正）",
+    "id": "106-grad-ccuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "8. (10%) 如下圖四分之一環狀導體。當接上電壓 $V_0$ 時，請計算此導體內半徑與外半徑的直流電阻？（註：四分之一環狀導體的內半徑 a 與外半徑 b，厚度 h，且 σ 與 ε 分別為電導率與介電常數）",
+    "blanks": [
+      "$R = \\dfrac{2\\ln(b/a)}{\\pi\\sigma h}$"
+    ],
+    "explanation": "電壓加在內、外圓弧面之間，電流沿徑向流動；半徑 r 處截面為四分之一圓柱面 $\\frac{\\pi}{2}rh$。\n$dR = \\frac{dr}{\\sigma(\\pi/2)rh}$，從 a 積到 b。（也可用拉普拉斯方程 $V = V_0\\frac{\\ln(b/r)}{\\ln(b/a)}$ 求 J 再積分電流。對應電容為 $C = \\frac{\\pi\\varepsilon h}{2\\ln(b/a)}$，RC = ε/σ。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-ccuem-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中正）",
+    "id": "105-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "1. (10%) 通訊信號在介電質中傳播的電場特性為 $E(x, t) = 150e^{-0.03x}\\cos(2.7\\times10^{15}t - 1\\times10^7x)$ (V/m)，試求(a)波速，(b)距離波源 50 m 的波幅大小。",
+    "blanks": [
+      "(a) $u_p = \\dfrac{2.7\\times10^{15}}{10^7} = 2.7\\times10^8$ m/s；(b) $150e^{-1.5} \\approx 33.5$ V/m"
+    ],
+    "explanation": "α = 0.03 Np/m、β = 10⁷ rad/m，往 +x 傳播；$u_p = \\omega/\\beta$。振幅 $150e^{-0.03\\times50}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中正）",
+    "id": "105-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "2. (10%) (a) 若 $f = 4xy^2z^3$，求 $\\nabla^2f$。\n(b) 若 $\\vec F = \\hat xx^2 - \\hat y2xy$，求 $\\nabla\\cdot\\vec F$。",
+    "blanks": [
+      "(a) $\\nabla^2f = 8xz^3 + 24xy^2z$；(b) $\\nabla\\cdot\\vec F = 2x - 2x = 0$"
+    ],
+    "explanation": "(a) $\\partial_x^2f = 0$、$\\partial_y^2f = 8xz^3$、$\\partial_z^2f = 24xy^2z$。\n(b) $\\partial_x(x^2) + \\partial_y(-2xy)$；此場為無源（管狀）場。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中正）",
+    "id": "105-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) 一無失真傳輸線的單位長電阻 R′ = 9 Ω/m 及單位長電導 G′ = 1×10⁻⁴ Ω/m（應為 S/m），試求 (a)衰減常數 α，(b)特性阻抗 $Z_0$。",
+    "blanks": [
+      "(a) $\\alpha = \\sqrt{R'G'} = 0.03$ Np/m；(b) $Z_0 = \\sqrt{\\dfrac{R'}{G'}} = 300\\,\\Omega$"
+    ],
+    "explanation": "無失真條件 $\\frac{R'}{L'} = \\frac{G'}{C'}$：$\\gamma = \\sqrt{(R' + j\\omega L')(G' + j\\omega C')} = \\sqrt{R'G'}\\left(1 + j\\omega\\frac{L'}{R'}\\right)$ ⇒ α = √(R′G′)；$Z_0 = \\sqrt{L'/C'} = \\sqrt{R'/G'}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中正）",
+    "id": "105-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (10%) 如下圖四分之一環狀導體。當接上電壓 $V_0$ 時，請計算此導體二端的直流電阻？（註：四分之一環狀導體的內半徑 a 與外半徑 b，厚度 h，且 σ 與 ε 分別為電導率與介電常數；電壓接在兩個端面上，即 φ = 0 與 φ = π/2 的平面）",
+    "blanks": [
+      "$R = \\dfrac{\\pi}{2\\sigma h\\ln(b/a)}$"
+    ],
+    "explanation": "圓柱座標，電流沿 φ 方向。端面為 φ = 0（接 0 V）與 φ = π/2（接 V₀），拉普拉斯方程只與 φ 有關：$V = \\frac{2V_0}{\\pi}\\phi$。\n$\\mathbf E = -\\frac1r\\frac{\\partial V}{\\partial\\phi}\\mathbf a_\\phi = -\\frac{2V_0}{\\pi r}\\mathbf a_\\phi$，$J = \\sigma E$ 隨 1/r 變化（內側電流密度較大）。\n$I = \\int_a^b\\frac{2\\sigma V_0}{\\pi r}h\\,dr = \\frac{2\\sigma V_0h}{\\pi}\\ln\\frac ba$，R = V₀/I。（對應電容 $C = \\frac{2\\varepsilon h\\ln(b/a)}{\\pi}$，RC = ε/σ。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-ccuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中正）",
+    "id": "105-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "5. (10%) 一磁通密度 $\\vec B_1 = \\hat x4 - \\hat y6 + \\hat z12$ 由空氣(z ≥ 0)進入磁通密度為 $\\vec B_2$ 的鐵塊(z ≤ 0)，其中鐵塊的 μ = 5000μ₀。試求鐵塊中的磁通密度 $\\vec B_2$？",
+    "blanks": [
+      "$\\vec B_2 = \\hat x20000 - \\hat y30000 + \\hat z12$（與 B₁ 同單位）"
+    ],
+    "explanation": "介面 z = 0，無表面電流。\n法向 B 連續：$B_{2z} = B_{1z} = 12$。\n切向 H 連續：$\\frac{B_{2t}}{5000\\mu_0} = \\frac{B_{1t}}{\\mu_0}$ ⇒ $B_{2t} = 5000B_{1t}$。\n鐵中磁場幾乎平行介面（tan θ₂ = 5000 tan θ₁），這是磁屏蔽與磁路設計的原理。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中正）",
+    "id": "105-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "6. 請寫出 Maxwell 積分形式的四大時域方程式（16%，每道方程式各 4%）\n注意：請使用以下規定的標示符號（電場 $\\vec E$、磁場 $\\vec H$、電流密度 $\\vec J$、電荷 Q、Permittivity ε、Permeability μ），未使用規定的標示符號不予計分。",
+    "blanks": [
+      "$\\oint_C\\vec E\\cdot d\\vec l = -\\dfrac{d}{dt}\\int_S\\mu\\vec H\\cdot d\\vec s$；$\\oint_C\\vec H\\cdot d\\vec l = \\int_S\\vec J\\cdot d\\vec s + \\dfrac{d}{dt}\\int_S\\varepsilon\\vec E\\cdot d\\vec s$；$\\oint_S\\varepsilon\\vec E\\cdot d\\vec s = Q$；$\\oint_S\\mu\\vec H\\cdot d\\vec s = 0$"
+    ],
+    "explanation": "依序為法拉第定律、安培–Maxwell 定律、高斯定律、磁通守恆。D、B 依規定寫成 εE、μH（線性介質）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中正）",
+    "id": "105-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "7. 已知在某個介質中，有一個向 y 方向傳播的平面電磁波其電場強度為 $\\vec E = 377\\cos(10^9t - 10y)\\vec a_z$ (V/m)（原卷漏印 cos）。此介質的 $\\mu_r$ = 1，試問：\n(a) 此電磁波的波速為何？4%（單位請以 m/s 回答）\n(b) 此介質的介電常數 $\\varepsilon_r$ 為何？4%\n(c) 此電磁波本質阻抗(intrinsic impedance)為何？4%（請以 Ω 為單位回答）\n(d) 此電磁波的波長為何？4%（請以 m 為單位回答）\n(e) 此電磁波的頻率為何？4%（請以 Hz 為單位回答）\n提示：μ₀ = 1.25×10⁻⁶ (H/m)，ε₀ = 8.85×10⁻¹⁴ (F/m)（ε₀ 應為 8.85×10⁻¹²）",
+    "blanks": [
+      "(a) $u = 10^8$ m/s；(b) $\\varepsilon_r = 9$；(c) $\\eta = \\dfrac{\\eta_0}{3} \\approx 125\\,\\Omega$；(d) λ = 2π/10 ≈ 0.628 m；(e) $f = \\dfrac{10^9}{2\\pi} \\approx 1.59\\times10^8$ Hz"
+    ],
+    "explanation": "ω = 10⁹ rad/s、β = 10 rad/m，$u = \\omega/\\beta$。\n$u = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_r\\varepsilon_0}}$，用提示值 $1/\\sqrt{\\mu_0\\varepsilon_0} \\approx 3.0\\times10^8$ ⇒ $\\varepsilon_r = (3)^2 = 9$。\n$\\eta = \\sqrt{\\frac{\\mu_0}{9\\varepsilon_0}} = \\frac{\\sqrt{1.25\\times10^{-6}/8.85\\times10^{-12}}}{3} \\approx 125.3\\,\\Omega$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電磁學（中正）",
+    "id": "105-grad-ccuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "8. 現用一個訊號產生器裝置到一個負載($Z_L$)中，若此負載為 10 + 10j，則試問：\n(a) 此負載對應到這個 50 Ω 輸出阻抗的訊號產生器，他的反射係數的大小及角度為何？5%（請以 大小∠角度° 的格式做答，例如大小 0.5，角度 90°，則應表示為 0.5∠90°）\n(b) 若電壓源 $V_s$ 為振幅為 1V 的正弦波，請問輸入到負載的功率為何？5%（請以 W 為單位回答）\n(c) 若電壓源 $V_s$ 為振幅為 1V 的正弦波，請問反射回負載的功率為何？4%（請以 W 為單位回答）",
+    "blanks": [
+      "(a) $\\Gamma = 0.678\\angle156.5^\\circ$；(b) $P_L \\approx 1.35\\times10^{-3}$ W；(c) 反射功率 ≈ $1.15\\times10^{-3}$ W"
+    ],
+    "explanation": "(a) $\\Gamma = \\frac{Z_L - Z_s}{Z_L + Z_s} = \\frac{-40 + j10}{60 + j10} = -0.622 + j0.270$。\n(b) $I = \\frac{1}{60 + j10}$，$P_L = \\frac12|I|^2R_L = \\frac12\\cdot\\frac{1}{3700}\\times10$。\n(c) 電源可用功率 $P_{av} = \\frac{|V_s|^2}{8R_s} = 2.5$ mW；反射（未被吸收）功率 $|\\Gamma|^2P_{av} = 0.459\\times2.5$ mW。檢查：$P_{av}(1 - |\\Gamma|^2) = 1.35$ mW = P_L ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-ccuem-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
