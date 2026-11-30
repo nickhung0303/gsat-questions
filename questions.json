@@ -358167,5 +358167,419 @@
     ],
     "explanation": "共振條件：在任一節點，向左看與向右看的輸入阻抗之和為 0（或導納和為 0）。取 $Z_1$、$Z_2$ 的接點。\n向外看：長 $l_2$ 的開路線 $Z_a = -jZ_2\\cot\\beta_2l_2$。\n向中心看：長 $l_1$ 的 $Z_1$ 線，末端（中心）依對稱性為短路或開路：\n奇模（中心短路）$Z_b = jZ_1\\tan\\beta_1l_1$，$Z_a + Z_b = 0 \\Rightarrow Z_1\\tan\\beta_1l_1 = Z_2\\cot\\beta_2l_2$；\n偶模（中心開路）$Z_b = -jZ_1\\cot\\beta_1l_1$，$Z_a + Z_b = 0 \\Rightarrow Z_1\\cot\\beta_1l_1 = -Z_2\\cot\\beta_2l_2$。\n（$Z_1 = Z_2$ 時退化為均勻半波長開路諧振器。）",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/97-grad-nckuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Problem 1 (25%) Consider a parallel-plate capacitor. The area of the parallel-plate capacitor is 1 mm². The distance between the two metal electrodes is 500 nm. The relative permittivity and the conductivity of the dielectric material between the electrodes are 225 and 10⁻⁷ S/m, respectively.\n1) (15%) Please calculate the capacitance of the parallel-plate capacitor.\n2) (10%) Please calculate the resistance of the parallel-plate capacitor.",
+    "blanks": [
+      "1) $C = \\dfrac{\\varepsilon_r\\varepsilon_0A}{d} \\approx 3.98$ nF；2) $R = \\dfrac{d}{\\sigma A} = 5\\times10^6\\,\\Omega$"
+    ],
+    "explanation": "1) $C = \\frac{225\\times\\frac{10^{-9}}{36\\pi}\\times10^{-6}}{5\\times10^{-7}} = \\frac{450}{36\\pi}\\times10^{-9} = \\frac{12.5}{\\pi}$ nF ≈ 3.98 nF。\n2) $R = \\frac{5\\times10^{-7}}{10^{-7}\\times10^{-6}} = 5$ MΩ。驗算 $RC = \\varepsilon/\\sigma = \\frac{225\\times8.85\\times10^{-12}}{10^{-7}} \\approx 0.02$ s ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Problem 2 (10%) Consider two square conducting loops in free space as shown in the figure below. The small square loop is located at the center of the big square loop. The length of the edges of the big loop is $W_1$. The length of the edges of the small loop is $W_2$. Please find the mutual inductance between the two conducting loops. (Assume $W_1 \\gg W_2$.)",
+    "blanks": [
+      "$M \\approx \\dfrac{2\\sqrt2\\mu_0W_2^2}{\\pi W_1}$"
+    ],
+    "explanation": "大迴路通電流 I，在中心的磁場：每邊是長 $W_1$ 的有限直導線，距中心 $W_1/2$，$B = \\frac{\\mu_0I}{4\\pi(W_1/2)}(\\sin45^\\circ + \\sin45^\\circ) = \\frac{\\sqrt2\\mu_0I}{2\\pi W_1}$。\n四邊同方向相加：$B_0 = \\frac{2\\sqrt2\\mu_0I}{\\pi W_1}$。\n$W_2 \\ll W_1$，小迴路內磁場近似均勻：$\\Phi_{12} = B_0W_2^2$，$M = \\Phi_{12}/I$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ncuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Problem 3 (15%) Consider a uniform plane wave impinging normally upon a plane boundary between two lossless dielectric materials as shown in the figure below. Assume that the average power of the incident wave is 9 W. Please calculate the average power of the reflected wave and that of the transmitted wave. (Medium 1: εr1 = 1, μr1 = 1, σ1 = 0; Medium 2: εr2 = 8, μr2 = 2, σ2 = 0)",
+    "blanks": [
+      "反射 1 W，穿透 8 W"
+    ],
+    "explanation": "$\\eta_2 = \\eta_0\\sqrt{\\mu_r/\\varepsilon_r} = \\eta_0\\sqrt{2/8} = \\frac{\\eta_0}{2}$。\n$\\Gamma = \\frac{\\eta_0/2 - \\eta_0}{\\eta_0/2 + \\eta_0} = -\\frac13$，反射功率 $|\\Gamma|^2\\times9 = 1$ W，其餘 8 W 穿透（無損耗）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ncuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-04",
+    "type": "single",
+    "points": 5,
+    "question": "Problem 4（單選，每題 5 分）1) Which of the following does NOT support TEM mode?",
+    "options": [
+      "parallel-plate transmission line",
+      "two-wire transmission line",
+      "coaxial transmission line",
+      "rectangular waveguide",
+      "All of the above can support TEM mode."
+    ],
+    "answerIndex": 3,
+    "explanation": "TEM 需要兩個（以上）分離導體；矩形波導只有一個導體。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-05",
+    "type": "single",
+    "points": 5,
+    "question": "Problem 4（單選，每題 5 分）2) There are three air-filled parallel-plate transmission lines. For line 1, the plate width is 5 mm and dielectric thickness is 1 mm. For line 2, the plate width is 10 mm and dielectric thickness is 2 mm. For line 3, the plate width is 10 mm and dielectric thickness is 1 mm. Which of the following is TRUE for the three characteristic impedances?",
+    "options": [
+      "$Z_1 < Z_2 = Z_3$",
+      "$Z_1 = Z_3 > Z_2$",
+      "$Z_1 = Z_2 > Z_3$",
+      "$Z_1 > Z_2 > Z_3$",
+      "$Z_1 > Z_2 = Z_3$"
+    ],
+    "answerIndex": 2,
+    "explanation": "平行板線 $Z_0 = \\eta\\frac dw$：d/w 分別為 0.2、0.2、0.1。故選 (C)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-06",
+    "type": "single",
+    "points": 5,
+    "question": "Problem 4（單選，每題 5 分）3) Regarding the essential difference between a transmission line and an ordinary electric network, which of the following is FALSE?",
+    "options": [
+      "Whereas the physical dimensions of transmission lines are very much smaller than the operating wavelength, electric networks are usually a considerable fraction of a wavelength and may even be many wavelengths long.",
+      "The circuit elements in an ordinary electric network can be considered discrete.",
+      "A transmission line is a distributed-parameter network.",
+      "There are no standing waves existing in an ordinary electric network."
+    ],
+    "answerIndex": 0,
+    "explanation": "(A) 把兩者說反了：一般電路尺寸遠小於波長（集總），傳輸線長度可與波長相比甚至長很多（分佈參數）。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-07",
+    "type": "single",
+    "points": 5,
+    "question": "Problem 4（單選，每題 5 分）4) What is the input impedance of an open-circuited lossless transmission line if the length of the line is 0.75λ?",
+    "options": [
+      "Infinity",
+      "Zero",
+      "50 Ω",
+      "73 Ω",
+      "100 + j100 Ω"
+    ],
+    "answerIndex": 1,
+    "explanation": "$Z_{in} = -jZ_0\\cot\\beta l$，$\\beta l = 1.5\\pi$，$\\cot1.5\\pi = 0$；即 λ/2 重複再加 λ/4 把開路轉成短路。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-08",
+    "type": "single",
+    "points": 5,
+    "question": "Problem 4（單選，每題 5 分）5) A lossless transmission line with length = 0.5λ and characteristic impedance Z₀ = 100 Ω is terminated with a load impedance Z_L = 50 + j50 Ω. What is the input impedance of such loaded transmission line?",
+    "options": [
+      "50 + j50 Ω",
+      "100 + j50 Ω",
+      "Zero",
+      "Infinity",
+      "25 + j25 Ω"
+    ],
+    "answerIndex": 0,
+    "explanation": "半波長線的輸入阻抗等於負載阻抗（與 Z₀ 無關）。故選 (A)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-09",
+    "type": "single",
+    "points": 5,
+    "question": "Problem 4（單選，每題 5 分）6) Regarding the characteristic impedance of a transmission line, which of the following is FALSE?",
+    "options": [
+      "For a lossless transmission line, it can be calculated if the inductance and capacitance per unit length are provided.",
+      "For a lossy transmission line, it can be calculated if the inductance and capacitance per unit length are provided.",
+      "For a distortionless transmission line, it can be calculated if the inductance and capacitance per unit length are provided.",
+      "For a lossless transmission line, it can be calculated if the open-circuit and short-circuit impedances measured at the input terminal are provided."
+    ],
+    "answerIndex": 1,
+    "explanation": "一般有損線 $Z_0 = \\sqrt{\\frac{R + j\\omega L}{G + j\\omega C}}$，還需要 R、G 與頻率；無損與無失真線都等於 $\\sqrt{L/C}$；(D) $Z_0 = \\sqrt{Z_{sc}Z_{oc}}$。故選 (B)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-10",
+    "type": "single",
+    "points": 5,
+    "question": "Problem 4（單選，每題 5 分）7) For the following network in the figure, which of the following is FALSE? (Line 1: R₁ = 80 Ω, 0.25λ, load R_L1 = 64 Ω; Line 2: R₂ = 50 Ω, 0.25λ, load R_L2 = 25 Ω; Line 3: R₃ = 50 Ω)",
+    "options": [
+      "The two loads R_L1 and R_L2 receive equal power from the generator V₀.",
+      "There is no standing wave on line 3.",
+      "There is no standing wave on line 1.",
+      "Line 2 is a lossless transmission line."
+    ],
+    "answerIndex": 2,
+    "explanation": "四分之一波長轉換：線 1 輸入 $\\frac{80^2}{64} = 100\\,\\Omega$、線 2 輸入 $\\frac{50^2}{25} = 100\\,\\Omega$，並聯 50 Ω 正好匹配線 3（無駐波）。兩路輸入阻抗相同、分得相同功率，無損線全部送到負載。\n但線 1 自身 80 Ω 接 64 Ω 不匹配，線上有駐波。故選 (C)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ncuem-10.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-11",
+    "type": "single",
+    "points": 5,
+    "question": "Problem 4（單選，每題 5 分）8) Regarding the Smith chart, which of the following is FALSE?",
+    "options": [
+      "All r-circles pass through the point $\\Gamma_r = 1, \\Gamma_i = 0$.",
+      "All x-circles pass through the point $\\Gamma_r = 1, \\Gamma_i = 0$.",
+      "The centers of all r-circles lie on the $\\Gamma_r$-axis.",
+      "The centers of all x-circles lie on the $\\Gamma_r$-axis."
+    ],
+    "answerIndex": 3,
+    "explanation": "r 圓圓心 $\\left(\\frac{r}{1 + r}, 0\\right)$ 在實軸上；x 圓圓心 $\\left(1, \\frac1x\\right)$ 在直線 $\\Gamma_r = 1$ 上，不在實軸。兩族圓都通過 (1, 0)。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-12",
+    "type": "single",
+    "points": 5,
+    "question": "Problem 4（單選，每題 5 分）9) Regarding the Smith chart, which of the following is FALSE?",
+    "options": [
+      "It can be used for calculating the input impedance of a lossless terminated transmission line.",
+      "It can be used for calculating the impedance $Z_L$ of a given admittance $Y_L$.",
+      "The point representing a short-circuit on an impedance Smith chart is the point representing an open-circuit on an admittance Smith chart.",
+      "In comparison to using the Smith chart as admittance chart, using the Smith chart as impedance chart is more convenient for solving double-stub matching."
+    ],
+    "answerIndex": 3,
+    "explanation": "短截線並聯在線上，導納相加，所以單、雙短截線匹配用導納圖較方便；(B) 阻抗與導納在圖上相差 180°（λ/4）；(C) z = 0 的點就是 y = ∞。故選 (D)"
+  },
+  {
+    "examType": "研究所",
+    "year": 108,
+    "subject": "電磁學（中央）",
+    "id": "108-grad-ncuem-13",
+    "type": "single",
+    "points": 5,
+    "question": "Problem 4（單選，每題 5 分）10) For a terminated lossless transmission line, the magnitude of voltage or current standing wave is plotted in the figure. Which of the following is FALSE?（圖：負載處為極大，λ/4、3λ/4 處為極小，λ/2 處為極大）",
+    "options": [
+      "The terminating impedance is purely resistive.",
+      "The terminating impedance is higher than the characteristic impedance of the lossless transmission line if the figure shows current standing wave.",
+      "The voltage reflection coefficient is positive at the terminating load if the figure shows voltage standing wave.",
+      "If the terminating impedance is changed to be the same with the characteristic impedance of the lossless transmission line, the standing wave curve will become a straight line if the figure shows current standing wave."
+    ],
+    "answerIndex": 1,
+    "explanation": "負載處是極值 ⇒ 負載為純電阻（A 對）。若為電流駐波，負載處電流最大 ⇒ 電壓最小 ⇒ $Z_L = Z_0/S < Z_0$，所以 (B) 錯。若為電壓駐波，負載處電壓最大 ⇒ Γ > 0（C 對）。匹配時無駐波（D 對）。故選 (B)",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/108-grad-ncuem-13.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中央）",
+    "id": "107-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Problem 1 (30%) An infinitely long, straight, solid, nonmagnetic conductor with a circular cross section of radius b carries a steady current I. The conductor is aligned along the z-axis of the cylindrical coordinates, and the current flows in the positive z-direction.\na) (10%) Determine the φ-directed magnetic flux density both inside and outside the conductor.\nb) (12%) Write down the fundamental postulates of magnetostatics in nonmagnetic media both in differential and integral forms.\nc) (8%) Based on the postulates in b), explain why the magnetic flux density in a) is φ-directed.",
+    "blanks": [
+      "a) r < b：$B_\\phi = \\dfrac{\\mu_0Ir}{2\\pi b^2}$；r > b：$B_\\phi = \\dfrac{\\mu_0I}{2\\pi r}$；b) $\\nabla\\cdot\\mathbf B = 0$、$\\nabla\\times\\mathbf B = \\mu_0\\mathbf J$；$\\oint_S\\mathbf B\\cdot d\\mathbf s = 0$、$\\oint_C\\mathbf B\\cdot d\\mathbf l = \\mu_0I$；c) 由 Biot–Savart（$d\\mathbf l\\times\\mathbf R$）知 B 沒有 z 分量；若有 $B_r$，對同軸圓柱面 $\\oint\\mathbf B\\cdot d\\mathbf s = 2\\pi rLB_r \\ne 0$ 違反無散度，所以只剩 $B_\\phi$"
+    ],
+    "explanation": "a) 電流均勻分布，半徑 r 的圓形安培迴路內電流 $I\\frac{r^2}{b^2}$（r < b）或 I（r > b），$B_\\phi2\\pi r = \\mu_0I_{enc}$。\nc) 對稱性：無限長、軸對稱 ⇒ B 只與 r 有關。電流元 $I\\,dz\\,\\mathbf a_z$ 與 $\\mathbf R$ 的外積垂直於 $\\mathbf a_z$ ⇒ $B_z = 0$。\n徑向分量會使穿出同軸封閉圓柱的淨磁通不為零（兩端面貢獻為 0），與 $\\nabla\\cdot\\mathbf B = 0$ 矛盾 ⇒ $B_r = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中央）",
+    "id": "107-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Problem 2 (15%) You are given the expressions for the electric field and magnetic field intensities, i.e., $\\vec E(x, y, z, t)$ and $\\vec H(x, y, z, t)$, of a uniform plane wave.\na) (10%) Please describe how you determine whether the plane wave is linearly polarized, circularly polarized, or elliptically polarized.\nb) (5%) If the plane wave is circularly polarized, please describe how you determine whether it is left-handed or right-handed.",
+    "blanks": [
+      "a) 由 $\\vec E\\times\\vec H$ 得傳播方向，把 E 拆成兩個與之垂直的正交分量 $E_1\\cos(\\omega t + \\phi_1)$、$E_2\\cos(\\omega t + \\phi_2)$：相位差 0 或 π（或任一分量為 0）為線極化；$E_1 = E_2$ 且相位差 ±π/2 為圓極化；其餘為橢圓極化；b) 固定一點觀察 E 隨時間旋轉的方向，以右手大拇指指向傳播方向，四指旋向與 E 一致為右旋（RHCP，IEEE 定義），相反為左旋"
+    ],
+    "explanation": "a) 等價地看固定點上 E 端點的軌跡：直線、圓、橢圓。\nb) 判別法：若相量 $\\mathbf E = E_0(\\hat{\\mathbf u}_1 - j\\hat{\\mathbf u}_2)$ 且 $\\hat{\\mathbf u}_1\\times\\hat{\\mathbf u}_2 = \\hat{\\mathbf k}$，則 $\\hat{\\mathbf u}_2$ 分量落後 90°，E 由 $\\hat{\\mathbf u}_1$ 轉向 $\\hat{\\mathbf u}_2$，為右旋。光學界的定義（迎著波看）與 IEEE 相反，作答時應註明。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中央）",
+    "id": "107-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Problem 3 (15%) Consider a uniform plane wave propagating in a lossy nonmagnetic dielectric material. The frequency of the plane wave is 40 GHz. The dielectric constant and conductivity of the dielectric material are 12 and 2 S/m, respectively. Assume that all the losses are due to the non-zero conductivity.\na) (5%) Please calculate the loss tangent.\nb) (10%) Please calculate the attenuation constant.",
+    "blanks": [
+      "a) $\\tan\\delta = \\dfrac{\\sigma}{\\omega\\varepsilon} = \\dfrac{3}{40} = 0.075$；b) α ≈ $\\dfrac\\sigma2\\sqrt{\\dfrac\\mu\\varepsilon} = \\dfrac{120\\pi}{\\sqrt{12}} = 20\\sqrt3\\pi \\approx 109$ Np/m"
+    ],
+    "explanation": "a) $\\omega\\varepsilon = 2\\pi\\times4\\times10^{10}\\times12\\times\\frac{10^{-9}}{36\\pi} = \\frac{80}{3}$，$\\tan\\delta = 2\\big/\\frac{80}{3}$。\nb) $\\tan\\delta \\ll 1$，低損耗近似 $\\alpha \\approx \\frac{\\sigma\\eta}{2}$，$\\eta = \\frac{120\\pi}{\\sqrt{12}}$，$\\frac\\sigma2 = 1$。\n（精確式 $\\alpha = \\omega\\sqrt{\\frac{\\mu\\varepsilon}{2}\\left(\\sqrt{1 + \\tan^2\\delta} - 1\\right)}$ 也得 108.8 Np/m。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中央）",
+    "id": "107-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Problem 4 (20%) A 1-GHz transmitter with an output impedance of 50 Ω has a maximum average output power of 1 W when it is connected a 50-Ω antenna using a 10-m lossless transmission with a characteristic impedance of 50 Ω.\na) (4%) What is the definition of the characteristic impedance of the transmission line?\nb) (4%) The transmitter can be regarded as a voltage source $V_g$ with an internal impedance $Z_g$ of 50 Ω. Find the magnitude of $V_g$.\nc) (4%) If the antenna is replaced by an unknown-load antenna and the average power delivered to the unknown-load antenna is 0.19 W, find the magnitude of reflection coefficient and voltage standing-wave ratio of the unknown-load antenna.\nd) (8%) If the input impedance of the antenna is changed to 50+j50 Ω, find the input reflection coefficient and the average power delivered to the antenna.",
+    "blanks": [
+      "a) 單一行進波的電壓與電流之比 $Z_0 = V^+/I^+ = \\sqrt{\\frac{R + j\\omega L}{G + j\\omega C}}$（無損時 $\\sqrt{L/C}$）；b) $|V_g| = 20$ V（峰值；有效值 $10\\sqrt2$ V）；c) |Γ| = 0.9，VSWR = 19；d) $\\Gamma_L = \\frac{1 + 2j}{5} = 0.2 + j0.4$（|Γ| ≈ 0.447），送到天線 0.8 W"
+    ],
+    "explanation": "b) 匹配時最大功率 $\\frac{|V_g|^2}{8R_g} = 1 \\Rightarrow |V_g|^2 = 400$。\nc) $Z_g = Z_0$ 時電源送出的入射功率固定為 1 W，負載吸收 $1 - |\\Gamma|^2 = 0.19$。$S = \\frac{1.9}{0.1}$。\nd) $\\Gamma_L = \\frac{j50}{100 + j50} = \\frac{j}{2 + j}$，負載吸收 $1\\times(1 - 0.2) = 0.8$ W；線長 10 m 只改變反射係數在線上的相位（輸入端 Γ 大小同為 0.447），因 $Z_g = Z_0$，反射波被電源吸收不再反射。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電磁學（中央）",
+    "id": "107-grad-ncuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Problem 5 (20%)\na) (2%) What type of coordinate system is used in a Smith Chart?\nb) (2%) What are the two families of circles and arcs that make up a Smith chart?\nc) (2%) On the Smith chart shown in next page, what is the only straight line shown?\nd) (2%) What is the process of normalization with regard to a Smith chart?\ne) (12%) A 50-Ω transmission line is connected to a load impedance $Z_L$, which is equal to 20−j25 Ω. A single-stub (short-circuited stub) tuner is used to match the load to the line, and the schematic is shown in Fig. 1. Use the Smith chart to find all the possible position l and length d of the tuner, and determine the reflection coefficient and the voltage standing-wave ratio of the load.",
+    "blanks": [
+      "a) 反射係數的複數平面（$\\Gamma_r$–$\\Gamma_i$ 直角座標，|Γ| ≤ 1 的單位圓）；b) 等電阻 r 圓與等電抗 x 圓弧；c) 實軸（x = 0，純電阻線）；d) 把阻抗除以 $Z_0$（$z = Z/Z_0$，導納乘 $Z_0$）；e) $\\Gamma_L \\approx 0.525\\angle-120.5^\\circ$，VSWR ≈ 3.21；解一 l ≈ 0.0016λ、d ≈ 0.108λ；解二 l ≈ 0.164λ、d ≈ 0.392λ（皆可加 λ/2 的整數倍）"
+    ],
+    "explanation": "e) $z_L = 0.4 - j0.5$，$\\Gamma_L = \\frac{-0.6 - j0.5}{1.4 - j0.5}$。\n並聯短截線用導納：$y_L = \\frac{1}{0.4 - j0.5} = 0.976 + j1.220$，幾乎已在 g = 1 圓上。沿 |Γ| 不變的圓往電源方向轉，第一次與 g = 1 圓相交在 $y = 1 + j1.235$（l ≈ 0.0016λ），第二次在 $y = 1 - j1.235$（l ≈ 0.164λ）。\n短路短截線導納 $-j\\cot\\beta d$ 要抵消電納：$y = 1 + j1.235$ 時需 $-j1.235$ ⇒ $\\cot\\beta d = 1.235$ ⇒ d ≈ 0.108λ；$y = 1 - j1.235$ 時需 $+j1.235$ ⇒ d ≈ 0.392λ。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-ncuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中央）",
+    "id": "106-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Problem 1 (20%) There is a sphere of charge of radius b. Its volume charge density $\\rho_v(R) = \\rho_0(1 - R/b)$, where R is the distance from the observation point to the center of the sphere. Find\na) (10%) the electric potential when R < b.\nb) (10%) the energy required to assemble the sphere of charge.",
+    "blanks": [
+      "a) $V(R) = \\dfrac{\\rho_0}{\\varepsilon_0}\\left(\\dfrac{b^2}{6} - \\dfrac{R^2}{6} + \\dfrac{R^3}{12b}\\right)$；b) $W = \\dfrac{13\\pi\\rho_0^2b^5}{630\\varepsilon_0} \\approx 0.0648\\dfrac{\\rho_0^2b^5}{\\varepsilon_0}$"
+    ],
+    "explanation": "$Q(R) = \\int_0^R\\rho_0\\left(1 - \\frac rb\\right)4\\pi r^2dr = 4\\pi\\rho_0\\left(\\frac{R^3}{3} - \\frac{R^4}{4b}\\right)$，總電荷 $\\frac{\\pi\\rho_0b^3}{3}$。\n內部 $E = \\frac{Q(R)}{4\\pi\\varepsilon_0R^2} = \\frac{\\rho_0}{\\varepsilon_0}\\left(\\frac R3 - \\frac{R^2}{4b}\\right)$；表面電位 $V(b) = \\frac{Q}{4\\pi\\varepsilon_0b} = \\frac{\\rho_0b^2}{12\\varepsilon_0}$。\na) $V(R) = V(b) + \\int_R^bE\\,dR$，整理即得，R = b 時回到 $\\frac{\\rho_0b^2}{12\\varepsilon_0}$ ✓。\nb) $W = \\frac12\\int\\rho_vV\\,dv = \\frac{2\\pi\\rho_0^2b^5}{\\varepsilon_0}\\int_0^1(1 - u)\\left(\\frac16 - \\frac{u^2}{6} + \\frac{u^3}{12}\\right)u^2du$，積分值 $\\frac{13}{1260}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中央）",
+    "id": "106-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Problem 2 (20%) A long, round wire of radius b and conductivity σ is coated with a material of conductivity 0.2σ.\na) (10%) What must be the thickness of the coating so that the resistance per unit length of the uncoated wire is reduced by 30%?\nb) (10%) Find the equivalent circuit of the coated wire in terms of the resistances of the uncoated wire and the coating.",
+    "blanks": [
+      "a) 外半徑 $c = \\sqrt{1 + \\frac{15}{7}}\\,b \\approx 1.773b$，厚度約 0.773b；b) 兩者並聯：$R' = \\dfrac{R_1R_2}{R_1 + R_2}$，$R_1 = \\dfrac{1}{\\sigma\\pi b^2}$、$R_2 = \\dfrac{1}{0.2\\sigma\\pi(c^2 - b^2)}$"
+    ],
+    "explanation": "電流沿軸流，內部導線與外層鍍層兩端電壓相同 ⇒ 並聯，電導相加：$G' = \\sigma\\pi b^2 + 0.2\\sigma\\pi(c^2 - b^2)$。\n電阻降為 70%：$G' = \\frac{G_1}{0.7}$ ⇒ $0.2(c^2 - b^2) = b^2\\left(\\frac1{0.7} - 1\\right) = \\frac37b^2$ ⇒ $c^2 - b^2 = \\frac{15}{7}b^2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中央）",
+    "id": "106-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Problem 3 (10%) Show that Gauss's law is consistent with Ampère-Maxwell equation and the equation of continuity.",
+    "blanks": [
+      "對 $\\nabla\\times\\mathbf H = \\mathbf J + \\partial_t\\mathbf D$ 取散度：$0 = \\nabla\\cdot\\mathbf J + \\partial_t(\\nabla\\cdot\\mathbf D)$；代入連續方程 $\\nabla\\cdot\\mathbf J = -\\partial_t\\rho_v$ 得 $\\partial_t(\\nabla\\cdot\\mathbf D - \\rho_v) = 0$，與高斯定律 $\\nabla\\cdot\\mathbf D = \\rho_v$ 相容（只要某一時刻成立，永遠成立）"
+    ],
+    "explanation": "旋度的散度恆為 0 是關鍵。也可反過來說：由高斯定律與安培–馬克士威定律可以推出電荷守恆；三者中任兩條可推第三條（加上初始條件）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中央）",
+    "id": "106-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Problem 4 (20%)\na) (10%) For a plane wave propagating in an unbounded medium, describe how one determines whether the wave is linearly polarized, circularly polarized, or elliptically polarized.\nb) (10%) For a plane wave impinging upon a plane boundary between two media, describe the definitions of parallel polarization and perpendicular polarization.",
+    "blanks": [
+      "a) 把 E 寫成垂直傳播方向的兩正交分量 $E_1\\cos(\\omega t)$、$E_2\\cos(\\omega t + \\phi)$：φ = 0 或 π 為線極化；$E_1 = E_2$ 且 φ = ±90° 為圓極化；其他為橢圓極化；b) 入射面由入射波傳播方向與界面法向量決定。電場在入射面內為平行極化（TM，p 波）；電場垂直入射面（平行界面）為垂直極化（TE，s 波）"
+    ],
+    "explanation": "a) 也可以看固定點上 E 端點的軌跡（直線／圓／橢圓）；圓、橢圓再依旋轉方向分左右旋。\nb) 任意極化都可以拆成這兩個分量分別計算反射、穿透係數（兩者的 Fresnel 公式不同，布魯斯特角只出現在平行極化）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電磁學（中央）",
+    "id": "106-grad-ncuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Problem 5 (30%) Consider a load impedance $Z_L$ = 25 Ω to be matched to the system impedance, $Z_0$, which is equal to 100 Ω. As shown in the figures below, three different types of matching networks can be used to match $Z_L$ to $Z_0$. For each matching network, find the unknown parameter(s).\na) (10%) Quarter-wave transmission line: find the characteristic impedance of the line, $Z_T$.\nb) (10%) Single-stub matching: using the attached Smith Chart, find the length of the cascaded line, d, and the length of the open stub, l, in terms of wavelength λ. Show only the solution with shortest lengths.\nc) (10%) Double-stub matching: using the attached Smith Chart, find the lengths of the two open stubs, $l_1$ and $l_2$, in terms of wavelength λ. Show only the solution with shortest lengths.",
+    "blanks": [
+      "a) $Z_T = \\sqrt{25\\times100} = 50\\,\\Omega$；b) d ≈ 0.074λ（該處 y = 1 − j1.5），開路短截線 l ≈ 0.156λ（提供 +j1.5）；c) 依圖 l₁ 短截線接在負載處、與 l₂ 相距 λ/8 時無解：負載 $g_L = 4$ 落在禁止區（需 $g \\le 1/\\sin^2(\\pi/4) = 2$），必須在負載與短截線之間再加一段線把導納移出禁止區"
+    ],
+    "explanation": "$z_L = 0.25$，$y_L = 4$，$|\\Gamma| = 0.6$。\nb) 沿線往電源方向：$y(d) = \\frac{4 + j\\tan\\beta d}{1 + j4\\tan\\beta d}$，令實部 = 1，最短 d ≈ 0.0738λ，得 $y = 1 - j1.5$。開路短截線導納 $j\\tan\\beta l = +j1.5$ ⇒ $l = \\frac{\\tan^{-1}1.5}{2\\pi}\\lambda \\approx 0.156\\lambda$。（另一解 d ≈ 0.426λ、l ≈ 0.344λ 較長。）\nc) 雙短截線間距 λ/8：負載處的導納（加上 l₁ 的 $jb_1$ 後）經 λ/8 線必須落在 g = 1 圓上，等價於負載點的 g 必須在「旋轉後的 g = 1 圓」內，其上限 $g_{max} = \\frac{1}{\\sin^2\\beta d} = 2$。$g_L = 4 > 2$，不論 $l_1$ 為何都無法匹配。實務解法：在負載與 l₁ 短截線之間插入一小段線（例如 λ/8 左右）或改變短截線間距。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-ncuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
