@@ -355777,5 +355777,224 @@
       "$\\sin\\theta_{B\\perp} = \\sqrt{\\dfrac{1 - \\mu_1\\epsilon_2/(\\mu_2\\epsilon_1)}{1 - (\\mu_1/\\mu_2)^2}}$，$\\sin\\theta_{B\\parallel} = \\sqrt{\\dfrac{1 - \\mu_2\\epsilon_1/(\\mu_1\\epsilon_2)}{1 - (\\epsilon_1/\\epsilon_2)^2}}$；非磁性介質 $\\theta_{B\\parallel} = \\tan^{-1}\\sqrt{\\epsilon_2/\\epsilon_1}$，$\\theta_{B\\perp}$ 不存在"
     ],
     "explanation": "令反射係數為 0：垂直極化 $\\eta_2\\cos\\theta_i = \\eta_1\\cos\\theta_t$、平行極化 $\\eta_2\\cos\\theta_t = \\eta_1\\cos\\theta_i$，配合 Snell 定律 $\\sqrt{\\mu_1\\epsilon_1}\\sin\\theta_i = \\sqrt{\\mu_2\\epsilon_2}\\sin\\theta_t$ 消去 $\\theta_t$，平方整理即得兩式。\nμ₁ = μ₂ 時垂直極化式的分母為 0（分子不為 0），無解；平行極化化簡為 $\\tan\\theta_{B\\parallel} = \\sqrt{\\epsilon_2/\\epsilon_1} = n_2/n_1$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（台聯大）",
+    "id": "103-grad-tcuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "一、A positive point charge Q is at the center of a spherical dielectric shell of an inner radius $R_i$ and an outer radius $R_o$ of following figure. The dielectric constant of the shell is $\\varepsilon_r$. Determine all $\\bar E$, V, $\\bar D$ and $\\bar P$ as functions of the radial distance R.\n(一) R > $R_o$ (5%)\n(二) $R_i$ < R < $R_o$ (10%)\n(三) R < $R_i$ (5%)",
+    "blanks": [
+      "各區 $\\bar D = \\bar a_R\\dfrac{Q}{4\\pi R^2}$。(一) $\\bar E = \\bar a_R\\dfrac{Q}{4\\pi\\varepsilon_0R^2}$，$V = \\dfrac{Q}{4\\pi\\varepsilon_0R}$，$\\bar P = 0$；(二) $\\bar E = \\bar a_R\\dfrac{Q}{4\\pi\\varepsilon_0\\varepsilon_rR^2}$，$V = \\dfrac{Q}{4\\pi\\varepsilon_0}\\left[\\dfrac{1}{\\varepsilon_r}\\left(\\dfrac1R - \\dfrac1{R_o}\\right) + \\dfrac1{R_o}\\right]$，$\\bar P = \\bar a_R\\left(1 - \\dfrac1{\\varepsilon_r}\\right)\\dfrac{Q}{4\\pi R^2}$；(三) $\\bar E = \\bar a_R\\dfrac{Q}{4\\pi\\varepsilon_0R^2}$，$V = \\dfrac{Q}{4\\pi\\varepsilon_0}\\left[\\dfrac1R - \\dfrac1{R_i} + \\dfrac{1}{\\varepsilon_r}\\left(\\dfrac1{R_i} - \\dfrac1{R_o}\\right) + \\dfrac1{R_o}\\right]$，$\\bar P = 0$"
+    ],
+    "explanation": "對稱性 + 高斯定律（只計自由電荷）：$\\oint\\bar D\\cdot d\\bar s = Q \\Rightarrow D_R = \\frac{Q}{4\\pi R^2}$，處處成立。\n$\\bar E = \\bar D/\\varepsilon$：殼內 $\\varepsilon = \\varepsilon_0\\varepsilon_r$，其他區域為 $\\varepsilon_0$。$\\bar P = \\bar D - \\varepsilon_0\\bar E$，只有介質殼內不為 0。\n電位從無窮遠積分 $V(R) = -\\int_\\infty^RE\\,dR$，跨區時把各段相加：外部 $\\frac{Q}{4\\pi\\varepsilon_0R}$；殼內再加上 $\\frac{Q}{4\\pi\\varepsilon_0\\varepsilon_r}\\left(\\frac1R - \\frac1{R_o}\\right)$；最內層再加 $\\frac{Q}{4\\pi\\varepsilon_0}\\left(\\frac1R - \\frac1{R_i}\\right)$。\n介質殼內外表面分別有束縛面電荷 $\\mp\\left(1 - \\frac1{\\varepsilon_r}\\right)\\frac{Q}{4\\pi R^2}$（內面負、外面正），使殼內電場減弱。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-tcuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（台聯大）",
+    "id": "103-grad-tcuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "二、(一) Consider two identical circular loops, each of radius b, carrying the same electric direct current $I_0$. The centers of the loops are at (0, 0, h) and (0, 0, −h) and the loops lie in the z = h and z = −h planes.\n1. Calculate the magnetic flux density on the z-axis by using Biot-Savart law. (10%)\n2. Plot $\\bar B(z)$ by using your result in (a). (2%)\n(二) For the source-free EM wave in free space,\n1. Prove that $\\nabla\\cdot\\bar S = -\\frac{\\partial}{\\partial t}\\frac12(\\bar E\\cdot\\bar D + \\bar B\\cdot\\bar H)$ where $\\bar S$ is the Poynting vector, defined as $\\bar S = \\bar E\\times\\bar H$. (6%)\n2. State the physical meanings of the proved equation. (2%)",
+    "blanks": [
+      "(一) 1. $\\bar B(z) = \\bar a_z\\dfrac{\\mu_0I_0b^2}{2}\\left[\\dfrac{1}{(b^2 + (z - h)^2)^{3/2}} + \\dfrac{1}{(b^2 + (z + h)^2)^{3/2}}\\right]$（電流同向）；2. 對 z = 0 對稱的曲線，2h < b 時中央為單峰、2h > b 時在 z ≈ ±h 出現雙峰，2h = b（Helmholtz 線圈）時中央最平坦，|z| → ∞ 以 $z^{-3}$ 衰減；(二) 1. 用 $\\nabla\\cdot(\\bar E\\times\\bar H) = \\bar H\\cdot\\nabla\\times\\bar E - \\bar E\\cdot\\nabla\\times\\bar H$ 代入 Maxwell 方程；2. 流出某體積的電磁功率等於該體積內電磁能的減少率（能量守恆）"
+    ],
+    "explanation": "(一) 單一圓環在軸上距中心 ζ 處：Biot–Savart 中 $d\\bar l\\times\\bar R$ 的徑向分量對稱抵消，只剩 z 分量 $dB_z = \\frac{\\mu_0I_0}{4\\pi}\\frac{b\\,dl}{(b^2 + \\zeta^2)^{3/2}}$，繞一圈 $dl$ 積分得 $2\\pi b$：$B_z = \\frac{\\mu_0I_0b^2}{2(b^2 + \\zeta^2)^{3/2}}$。兩環分別以 ζ = z ∓ h 代入相加。\n在 z = 0 處 $B_z' = 0$，$B_z'' \\propto 4h^2 - b^2$，所以 2h = b 時二階導數也為 0，中央附近場最均勻。\n(二) $\\nabla\\times\\bar E = -\\frac{\\partial\\bar B}{\\partial t}$、$\\nabla\\times\\bar H = \\frac{\\partial\\bar D}{\\partial t}$（無源）：\n$\\nabla\\cdot\\bar S = -\\bar H\\cdot\\frac{\\partial\\bar B}{\\partial t} - \\bar E\\cdot\\frac{\\partial\\bar D}{\\partial t}$。真空中 $\\bar D = \\varepsilon_0\\bar E$，$\\bar E\\cdot\\frac{\\partial\\bar D}{\\partial t} = \\frac{\\partial}{\\partial t}\\frac12\\bar E\\cdot\\bar D$，磁場同理，得證。\n對體積積分並用散度定理：$\\oint\\bar S\\cdot d\\bar s = -\\frac{d}{dt}\\int(w_e + w_m)dv$，Poynting 向量是能量流密度。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（台聯大）",
+    "id": "103-grad-tcuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "三、(一) Obtain the wave equations governing the E and H fields in a source-free conducting medium with constitutive parameters ε, μ, and σ. (5%)\n(二) What is meant by the polarization of a wave? When is a wave linearly polarized? Circularly polarized? (5%)\n(三) What is meant by the wave impedance of the total field? When is this impedance equal to the intrinsic impedance of the medium? (5%)",
+    "blanks": [
+      "(一) $\\nabla^2\\bar E - \\mu\\sigma\\dfrac{\\partial\\bar E}{\\partial t} - \\mu\\varepsilon\\dfrac{\\partial^2\\bar E}{\\partial t^2} = 0$（H 相同）；相量形式 $\\nabla^2\\bar E - \\gamma^2\\bar E = 0$，$\\gamma^2 = j\\omega\\mu(\\sigma + j\\omega\\varepsilon)$；(二) 極化：固定位置上電場向量端點隨時間描出的軌跡；兩正交分量同相或反相時為線極化，振幅相等且相差 ±90° 時為圓極化；(三) 總場（入射 + 反射）在某點的橫向 E 與橫向 H 之比 $Z(z)$；只有單一行進波（無反射，例如負載匹配或無限延伸）時才等於介質本質阻抗 η"
+    ],
+    "explanation": "(一) 傳導電流 $\\bar J = \\sigma\\bar E$：$\\nabla\\times\\bar E = -\\mu\\partial_t\\bar H$、$\\nabla\\times\\bar H = \\sigma\\bar E + \\varepsilon\\partial_t\\bar E$。對第一式取旋度，無淨電荷時 $\\nabla\\cdot\\bar E = 0$，即得；σ 項代表損耗（擴散）。\n(二) 一般為橢圓極化。$E_x = E_1\\cos(\\omega t)$、$E_y = E_2\\cos(\\omega t + \\phi)$：φ = 0 或 π 為線極化；$E_1 = E_2$、φ = ±π/2 為圓極化（旋轉方向決定左右旋）。\n(三) $Z(z) = \\frac{E_x(z)}{H_y(z)}$。有反射時 $Z(z) = \\eta\\frac{e^{-j\\beta z} + \\Gamma e^{j\\beta z}}{e^{-j\\beta z} - \\Gamma e^{j\\beta z}}$ 隨位置改變；Γ = 0 時 Z = η。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（台聯大）",
+    "id": "103-grad-tcuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "四、The short-circuit and open-circuit impedances measured at the input terminals of a lossless transmission line of length ℓ = 1 (m), which is less than a quarter wavelength, are j150 (Ω) and −j50 (Ω), respectively.\n(一) Find the characteristic impedance and propagation constant of the line. (10%)\n(二) Consider now, a short-circuited line with a new length of 2ℓ = 2 (m). The operating frequency remains unchanged.\n1. Find the input impedance of this new short-circuited line. (5%)\n2. Is this new length less or greater than a quarter wavelength? Explain your answer. (2%)\n(三) How long should the short-circuited line be in order for it to appear as an open circuit at the input terminals? (3%)\nYou may find possible use of the following results: $\\tan(jA) = j\\tanh A$; $\\tanh(jA) = j\\tan A$; $j\\tanh^{-1}A = \\tan^{-1}(jA)$; $\\tanh^{-1}(jA) = j\\tan^{-1}A$; $\\tan\\frac\\pi6 = \\frac1{\\sqrt3}$; $\\tan\\frac\\pi4 = 1$; $\\tan\\frac\\pi3 = \\sqrt3$; $\\sqrt3 \\approx 1.732$",
+    "blanks": [
+      "(一) $Z_0 = 50\\sqrt3 \\approx 86.6\\,\\Omega$，$\\gamma = j\\beta = j\\dfrac\\pi3$ (1/m)；(二) 1. $-j150\\,\\Omega$；2. 大於 λ/4（λ = 6 m，λ/4 = 1.5 m），輸入電抗由電感性變為電容性也說明了這點；(三) 1.5 m（+ 3n m）"
+    ],
+    "explanation": "$Z_{sc} = jZ_0\\tan\\beta\\ell$、$Z_{oc} = -jZ_0\\cot\\beta\\ell$（無損時 $\\gamma = j\\beta$，題給 tanh 公式即用於此）。\n$Z_0 = \\sqrt{Z_{sc}Z_{oc}} = \\sqrt{7500}$；$\\tan\\beta\\ell = \\sqrt{-Z_{sc}/Z_{oc}} = \\sqrt3 \\Rightarrow \\beta\\ell = \\frac\\pi3$（ℓ < λ/4 取第一象限），β = π/3 rad/m。\n(二) $Z_{in} = jZ_0\\tan\\frac{2\\pi}{3} = j(86.6)(-1.732) = -j150\\,\\Omega$。短路線長度小於 λ/4 時為電感性，介於 λ/4 與 λ/2 間為電容性。\n(三) $\\beta l = \\frac\\pi2 \\Rightarrow l = \\frac{\\pi/2}{\\pi/3} = 1.5$ m，再加 λ/2 = 3 m 的整數倍也可以。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（台聯大）",
+    "id": "103-grad-tcuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "五、Consider electromagnetic waves confined by a hollow rectangular metallic cavity of size a × b × c.\n(一) Please clearly explain or prove why the method of separating variables can be used here. (5%)\n(二) In terms of the complex representation (or the so-called harmonic fields), the time-dependent terms of electric field intensity E and magnetic field intensity H are called the phase terms. What are the phasor relationship between E and H? Are all E in phase? Please clearly answer these problems. (5%)\n(三) Based on the Maxwell's equations, derive the allowed E and H so concerned here. Here you are asked to solve the expressions for all spatial dependent functions of six components while omitting the coefficients, i.e., those constant terms, of these six components. (15%)",
+    "blanks": [
+      "(一) 每個直角座標分量都滿足標量 Helmholtz 方程，邊界（六個牆面）都是座標面，所以可令 $f = X(x)Y(y)Z(z)$；(二) E 與 H 相位差 90°（駐波，$\\bar H = \\frac{j}{\\omega\\mu}\\nabla\\times\\bar E$），同一模態中各 E 分量同相；(三) $TE_{mnp}$（對 z）：$H_z \\propto \\cos k_xx\\cos k_yy\\sin k_zz$、$E_x \\propto \\cos k_xx\\sin k_yy\\sin k_zz$、$E_y \\propto \\sin k_xx\\cos k_yy\\sin k_zz$、$H_x \\propto \\sin k_xx\\cos k_yy\\cos k_zz$、$H_y \\propto \\cos k_xx\\sin k_yy\\cos k_zz$、$E_z = 0$；$TM_{mnp}$：$E_z \\propto \\sin k_xx\\sin k_yy\\cos k_zz$、$E_x \\propto \\cos k_xx\\sin k_yy\\sin k_zz$、$E_y \\propto \\sin k_xx\\cos k_yy\\sin k_zz$、$H_x \\propto \\sin k_xx\\cos k_yy\\cos k_zz$、$H_y \\propto \\cos k_xx\\sin k_yy\\cos k_zz$、$H_z = 0$；$k_x = \\frac{m\\pi}a$、$k_y = \\frac{n\\pi}b$、$k_z = \\frac{p\\pi}c$，共振 $k^2 = k_x^2 + k_y^2 + k_z^2$"
+    ],
+    "explanation": "(一) 腔內無源、均勻：$\\nabla^2\\bar E + k^2\\bar E = 0$，直角座標下拉普拉斯算子對各分量分開作用，且 $\\partial_x^2 + \\partial_y^2 + \\partial_z^2$ 為三項之和，代入 XYZ 乘積後可拆成三個常微分方程 $X'' + k_x^2X = 0$ 等，$k_x^2 + k_y^2 + k_z^2 = k^2$；牆面為 x、y、z 的常數面，邊界條件也能各自套用在 X、Y、Z 上。\n(二) 由 $\\nabla\\times\\bar E = -j\\omega\\mu\\bar H$，空間函數為實數時 H 比 E 多一個 j，即時間上差 90°：電能最大時磁能為 0，兩者交換，像 LC 共振。同一模態中各 E 分量的係數可取同為實數，所以同相（彼此只差正負號）。\n(三) 牆上切向 E 為 0：$E_x$ 在 y = 0、b 與 z = 0、c 為 0 ⇒ $\\sin k_yy\\sin k_zz$；$E_y$ 同理；$E_z$ 在 x、y 牆為 0 ⇒ $\\sin k_xx\\sin k_yy$；再由 $\\nabla\\cdot\\bar E = 0$ 決定剩下的變數為 cos。H 由 $\\nabla\\times\\bar E$ 求出（sin ↔ cos 互換），自動滿足法向 B 為 0。\nTE 要 m 或 n 可為 0 但 p ≥ 1；TM 要 m、n ≥ 1，p 可為 0。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（台聯大）",
+    "id": "101-grad-tcuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) A parallel-plate capacitor of width W, length L, and separation d has a solid dielectric slab of permittivity ε in the space between the plates. The capacitor is to be charged to a voltage $V_0$ by a battery, as indicated in following figure. Assume that the dielectric slab is withdrawn to position shown.\n(a) Form Gauss's law to determine the system capacitance with voltage $V_0$.\n(b) Determine the force acting on the slab with the switch closed.\n(c) Determine the force acting on the slab after the switch is first opened.",
+    "blanks": [
+      "（x 為介質板仍在極板間的長度）(a) $C(x) = \\dfrac{W}{d}[\\varepsilon x + \\varepsilon_0(L - x)]$；(b) $F_x = \\dfrac{W(\\varepsilon - \\varepsilon_0)V_0^2}{2d}$，方向把介質板拉回極板間（+x）；(c) 開關剛打開時電荷固定 $Q = C(x)V_0$，$F = \\dfrac{Q^2}{2C^2}\\dfrac{dC}{dx}$，在該位置與 (b) 相同，之後隨 x 改變（$\\propto 1/C^2$）"
+    ],
+    "explanation": "(a) 介質區與空氣區並聯，兩區電場都是 $V_0/d$。高斯定律：極板上自由電荷 $Q = D\\cdot\\text{面積}$，介質區 $\\varepsilon\\frac{V_0}{d}Wx$、空氣區 $\\varepsilon_0\\frac{V_0}{d}W(L - x)$，$C = Q/V_0$。\n(b) 電壓固定（電池接著）：$F_x = +\\frac{\\partial W_e}{\\partial x}\\Big|_V = \\frac{V_0^2}{2}\\frac{dC}{dx} = \\frac{V_0^2W}{2d}(\\varepsilon - \\varepsilon_0) > 0$，邊緣電場把介質吸進去。\n(c) 電荷固定：$F_x = -\\frac{\\partial W_e}{\\partial x}\\Big|_Q = \\frac{Q^2}{2C^2}\\frac{dC}{dx}$；剛打開時 $Q/C = V_0$，力的大小、方向與 (b) 相同；板被吸入後 C 變大、電壓下降，力隨之變小。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-tcuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（台聯大）",
+    "id": "101-grad-tcuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "In free space, a sinusoidal uniform plane wave with the electric field intensity\n$$\\bar E_i(y, z) = 2(\\hat a_y + \\hat a_z\\sqrt3)e^{j12(\\sqrt3y - z)}\\quad(V/m)$$\nstrikes the surface of the perfect conductor at z = 0 as shown,\n(a) (3%) Find the angular frequency of the wave.\n(b) (2%) Determine the angle of incidence $\\theta_i$.\n(c) (10%) Show that no average power is propagated in the z direction.",
+    "blanks": [
+      "(a) ω = 7.2×10⁹ rad/s；(b) θᵢ = 60°；(c) 反射波與入射波振幅相同、$k_z$ 相反，總場沿 z 為駐波，兩者的 z 向平均功率大小相等、方向相反，$\\langle S_z\\rangle = 0$"
+    ],
+    "explanation": "(a) $e^{-j\\bar k\\cdot\\bar r}$ 與 $e^{j12(\\sqrt3y - z)}$ 比較：$\\bar k = 12(-\\sqrt3\\hat a_y + \\hat a_z)$，$k = 24$ rad/m，$\\omega = kc = 7.2\\times10^9$ rad/s。驗算 $\\bar E\\cdot\\bar k = 0$ ✓。\n(b) 法線為 z：$\\cos\\theta_i = \\frac{k_z}{k} = \\frac{12}{24} \\Rightarrow \\theta_i = 60^\\circ$（入射面為 yz 面，E 在入射面內，平行極化）。\n(c) 完全導體表面切向 E 為 0，反射波 $\\bar k_r = 12(-\\sqrt3\\hat a_y - \\hat a_z)$、振幅與入射相同。總場的 z 相關部分為 $e^{-jk_zz} \\pm e^{jk_zz}$，即 $\\sin k_zz$、$\\cos k_zz$ 型駐波。\n$H_x$ 與 $E_y$ 的 z 依存一個是 sin、一個是 cos，相乘後在時間平均下為純虛數，$\\langle S_z\\rangle = \\frac12\\mathrm{Re}(E_xH_y^* - E_yH_x^*) = 0$；而 y 方向的分量不為 0，功率沿導體表面（−y 方向）傳送。\n（等價說法：入射波的 $\\langle S_z\\rangle = \\frac{|E|^2}{2\\eta_0}\\cos\\theta_i$，反射波為其負值，相加為 0。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-tcuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（台聯大）",
+    "id": "101-grad-tcuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "The plane wave propagating in the air has the electric field intensity as follows:\n$$\\bar E(t, x, z) = -\\hat a_x1.8\\cos(2\\pi ft - 4x - 3z) + \\hat a_y3\\sin(2\\pi ft - 4x - 3z) + \\hat a_z2.4\\cos(2\\pi ft - 4x - 3z)\\quad(V/m)$$\n(a) (3%) Find the frequency of the wave.\n(b) (2%) Find the angle between the z-axis and the propagating direction.\n(c) (6%) What polarization is this wave (linearly or circularly polarized)? Does the polarization rotate in right hand or left hand?\n(d) (4%) If this wave incident on a plane boundary at z = 0 between the air and a medium of $\\varepsilon_r$ = 16, what are the transmission (refraction) angle and transmission coefficients for different polarization components of the wave?",
+    "blanks": [
+      "(a) f ≈ 239 MHz（$k = 5$、$f = \\frac{5c}{2\\pi}$）；(b) 53.1°；(c) 圓極化，左旋（IEEE 定義）；(d) $\\theta_t \\approx 11.5^\\circ$；垂直極化（$\\hat a_y$ 分量）$\\tau_\\perp \\approx 0.266$，平行極化（xz 面內分量）$\\tau_\\parallel \\approx 0.355$"
+    ],
+    "explanation": "(a) $\\bar k = 4\\hat a_x + 3\\hat a_z$，$k = 5$ rad/m，$f = \\frac{kc}{2\\pi} = \\frac{1.5\\times10^9}{2\\pi} \\approx 2.39\\times10^8$ Hz。\n(b) $\\cos\\theta = \\frac{3}{5}$ ⇒ θ = 53.13°。\n(c) 兩個分量 $\\bar u_1 = (-1.8, 0, 2.4)$（大小 3，在入射面內且垂直 k）與 $3\\hat a_y$，振幅相等、時間相差 90° ⇒ 圓極化。\n固定點上 $\\bar E = 3\\hat u_1\\cos\\omega t + 3\\hat a_y\\sin\\omega t$，由 $\\hat u_1$ 轉向 $\\hat a_y$；$\\hat u_1\\times\\hat a_y = -\\hat k$，旋轉軸與傳播方向相反 ⇒ 左旋。\n(d) $n_2 = 4$：$\\sin\\theta_t = \\frac{\\sin53.13^\\circ}{4} = 0.2$ ⇒ $\\theta_t \\approx 11.54^\\circ$，$\\cos\\theta_t = 0.980$。\n$\\eta_2 = \\eta_0/4$：$\\tau_\\perp = \\frac{2\\eta_2\\cos\\theta_i}{\\eta_2\\cos\\theta_i + \\eta_1\\cos\\theta_t} = \\frac{0.3}{0.15 + 0.980} \\approx 0.266$；$\\tau_\\parallel = \\frac{2\\eta_2\\cos\\theta_i}{\\eta_2\\cos\\theta_t + \\eta_1\\cos\\theta_i} = \\frac{0.3}{0.245 + 0.6} \\approx 0.355$。兩分量穿透比例不同，折射後變成橢圓極化。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（台聯大）",
+    "id": "101-grad-tcuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15%) If the characteristic impedance $Z_0$ of the transmission line is 50 Ω, please determine the input reflection coefficient $\\Gamma_{in}$ in the following cases:\n(a) The loading is one 100 Ω resistor in parallel with another 100 Ω resistor.\n(b) The loading is a capacitor C in series with an inductor L, and the frequency is set at the resonance frequency, i.e., $\\omega = 2\\pi f = \\frac1{\\sqrt{LC}}$.\n(c) The loading is a negative resistor with its resistance R equal to −50 Ω.",
+    "blanks": [
+      "(a) 0；(b) −1；(c) 分母為 0，$\\Gamma \\to \\infty$（反射係數無界，代表負阻可以產生振盪）"
+    ],
+    "explanation": "$\\Gamma = \\frac{Z_L - Z_0}{Z_L + Z_0}$（題目未給線長，視為負載端的反射係數）。\n(a) 100 ∥ 100 = 50 Ω，匹配。\n(b) 串聯 LC 在共振時阻抗為 0，相當於短路。\n(c) $\\frac{-50 - 50}{-50 + 50} = \\frac{-100}{0}$，反射波可以比入射波大（負阻提供能量），這是負阻振盪器的原理；|Γ| > 1 的負載落在 Smith 圖單位圓外。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（台聯大）",
+    "id": "101-grad-tcuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 points) Please make a simple sketch of the Smith chart and then indicate the following points on your Smith chart:\n(a) Normalized loading impedance $z_L$ equal to 1 − j.\n(b) Input reflection coefficient equal to $0.5e^{j\\pi}$.",
+    "blanks": [
+      "(a) r = 1 圓與 x = −1 圓的交點，在下半圓，對應 $\\Gamma = 0.2 - j0.4 \\approx 0.447\\angle-63.4^\\circ$；(b) 實軸上圓心左側、離圓心一半半徑處，對應 $z = \\frac13$（r = 1/3 圓與實軸的交點）"
+    ],
+    "explanation": "Smith 圖：單位圓內，實軸左端 z = 0（短路）、右端 z = ∞（開路）、圓心 z = 1；等電阻圓都相切於右端點，等電抗圓弧上半為感性、下半為容性。\n(a) $\\Gamma = \\frac{z - 1}{z + 1} = \\frac{-j}{2 - j} = \\frac{-j(2 + j)}{5} = 0.2 - j0.4$。\n(b) Γ = −0.5 在負實軸上；$z = \\frac{1 + \\Gamma}{1 - \\Gamma} = \\frac{0.5}{1.5} = \\frac13$，純電阻。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（台聯大）",
+    "id": "101-grad-tcuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "A z-oriented hollow rectangular metallic waveguide has a uniform cross section of width a and height b. For allowed $TE_{mn}$ and $TM_{mn}$ modes, we can derive $E_x$, $E_y$, $E_z$, $H_x$, $H_y$, and $H_z$ as functions of x, y, and z, and they are the superposition of plane waves. Let us consider $TE_{mn}$ modes here and answer the following four problems without resorting to the well-known $E_z$-$H_z$ formula.\n(a) (3%) Please explain why the ratio of $E_x$ and $H_y$ is a constant.\n(b) (3%) Please give the above ratio $E_x/H_y$ and explain your result.\n(c) (3%) Please discuss whether the ratio $E_y/H_z$ is a constant or not.\n(d) (3%) If we operate the waveguide which is used to guide a signal from a microwave source to an antenna under its cut-off frequency, please discuss what kinds of results may happen.",
+    "blanks": [
+      "(a) 所有分量都帶相同的 $e^{-j\\beta z}$，由法拉第定律 y 分量 $-j\\beta E_x = -j\\omega\\mu H_y$（TE 時 $E_z = 0$），兩者空間分布相同；(b) $\\dfrac{E_x}{H_y} = \\dfrac{\\omega\\mu}{\\beta} = Z_{TE} = \\dfrac{\\eta}{\\sqrt{1 - (f_c/f)^2}}$；(c) 不是常數，$E_y \\propto \\sin k_xx\\cos k_yy$、$H_z \\propto \\cos k_xx\\cos k_yy$，比值隨 x 變化且相差 90° 相位；(d) 低於截止頻率時波沿 z 指數衰減，天線收不到功率，訊號幾乎全被反射回微波源（源端嚴重失配，可能損壞或不穩）"
+    ],
+    "explanation": "(a) $(\\nabla\\times\\bar E)_y = \\partial_zE_x - \\partial_xE_z = -j\\beta E_x$（TE：$E_z = 0$），等於 $-j\\omega\\mu H_y$，所以 $E_x$ 與 $H_y$ 只差一個常數倍，空間形狀相同。\n(b) 這個比值是 TE 波阻抗，可看成每個組成平面波的橫向阻抗：平面波以斜角 θ 在牆間反射，$\\beta = k\\cos\\theta$，$Z = \\eta/\\cos\\theta$。f → $f_c$ 時 β → 0，Z → ∞。\n(c) $H_z$ 是縱向分量，$E_y$ 是橫向分量，兩者之間沒有類似的簡單關係（$H_z$ 由 $\\partial_xE_y - \\partial_yE_x$ 決定，含 x 微分）。\n(d) 截止以下 β 為純虛數：$e^{-\\alpha z}$，$\\alpha = k_c\\sqrt{1 - (f/f_c)^2}$，波阻抗為純虛數，沒有實功率傳送。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（台聯大）",
+    "id": "101-grad-tcuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 13,
+    "question": "(13%) Let us consider a hollow rectangular metallic cavity (or cavity resonator) of size a × b × d. By using the Maxwell's equations, please derive $E_y$.",
+    "blanks": [
+      "$E_y = E_0\\sin\\dfrac{m\\pi x}{a}\\cos\\dfrac{n\\pi y}{b}\\sin\\dfrac{p\\pi z}{d}$（TE、TM 模態相同形式），共振條件 $\\left(\\frac{m\\pi}a\\right)^2 + \\left(\\frac{n\\pi}b\\right)^2 + \\left(\\frac{p\\pi}d\\right)^2 = \\omega^2\\mu\\varepsilon$"
+    ],
+    "explanation": "無源 Maxwell 方程 ⇒ $\\nabla^2E_y + k^2E_y = 0$。分離變數 $E_y = X(x)Y(y)Z(z)$：$X'' + k_x^2X = 0$ 等三式，$k_x^2 + k_y^2 + k_z^2 = k^2$。\n邊界條件：$E_y$ 在 x = 0、a 與 z = 0、d 的牆上是切向分量，必須為 0 ⇒ $X = \\sin\\frac{m\\pi x}{a}$、$Z = \\sin\\frac{p\\pi z}{d}$。\n在 y = 0、b 的牆上 $E_y$ 是法向分量；由 $\\nabla\\cdot\\bar E = 0$，且 $E_x$、$E_z$ 在這兩面為切向（= 0），得 $\\partial_yE_y = 0$ ⇒ $Y = \\cos\\frac{n\\pi y}{b}$。\n所以 $E_y \\propto \\sin\\frac{m\\pi x}a\\cos\\frac{n\\pi y}b\\sin\\frac{p\\pi z}d$，m、p ≥ 1（否則為零），n ≥ 0。"
   }
 ]
