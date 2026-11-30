@@ -363533,5 +363533,262 @@
     ],
     "explanation": "(a) $\\Gamma = \\frac{Z_L - Z_s}{Z_L + Z_s} = \\frac{-40 + j10}{60 + j10} = -0.622 + j0.270$。\n(b) $I = \\frac{1}{60 + j10}$，$P_L = \\frac12|I|^2R_L = \\frac12\\cdot\\frac{1}{3700}\\times10$。\n(c) 電源可用功率 $P_{av} = \\frac{|V_s|^2}{8R_s} = 2.5$ mW；反射（未被吸收）功率 $|\\Gamma|^2P_{av} = 0.459\\times2.5$ mW。檢查：$P_{av}(1 - |\\Gamma|^2) = 1.35$ mW = P_L ✓。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-ccuem-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中正）",
+    "id": "104-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. (20%) 一雷射光束在大氣中傳播的電場特性為 $E(x, t) = 130e^{-0.04x}\\cos(2.7\\times10^{15}t - 9\\times10^6x)$ (V/m)，試求(a)波速，(b)距離波源 100 m 的波幅大小。",
+    "blanks": [
+      "(a) $u_p = \\dfrac{2.7\\times10^{15}}{9\\times10^6} = 3\\times10^8$ m/s；(b) $130e^{-4} \\approx 2.38$ V/m"
+    ],
+    "explanation": "α = 0.04 Np/m、β = 9×10⁶ rad/m，往 +x 傳播；$u_p = \\omega/\\beta$。振幅 $130e^{-0.04\\times100}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中正）",
+    "id": "104-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "2. (10%) 若 $f = x^2y + xz^3$，求在點 P(−4, 1, 3) 的 ∇f。",
+    "blanks": [
+      "$\\nabla f = (2xy + z^3)\\hat x + x^2\\hat y + 3xz^2\\hat z$，在 P 點為 $19\\hat x + 16\\hat y - 108\\hat z$"
+    ],
+    "explanation": "代入 x = −4、y = 1、z = 3：$2(-4)(1) + 27 = 19$；$16$；$3(-4)(9) = -108$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中正）",
+    "id": "104-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) 如下圖所示環狀圓柱導體。當接上電壓 $V_0$ 時，請計算此導體（σ = k + m/ρ）二端的直流電阻？（註：ρ 是環型圓柱導體的半徑，k 和 m 為常數；內半徑 a、外半徑 b、長度 L，電壓接在內、外圓柱面之間）",
+    "blanks": [
+      "$R = \\dfrac{1}{2\\pi kL}\\ln\\dfrac{kb + m}{ka + m}$（徑向電流）；（若改為電壓接在兩端面、電流沿軸向，則 $R = \\dfrac{L}{2\\pi\\left[\\dfrac k2(b^2 - a^2) + m(b - a)\\right]}$）"
+    ],
+    "explanation": "電流 I 由內面徑向流到外面，半徑 ρ 處 $J = \\frac{I}{2\\pi\\rho L}$，$E = J/\\sigma$。\n$V_0 = \\int_a^b\\frac{I\\,d\\rho}{2\\pi L\\rho(k + m/\\rho)} = \\frac{I}{2\\pi L}\\int_a^b\\frac{d\\rho}{k\\rho + m}$。\n檢查：m = 0 時回到 $\\frac{\\ln(b/a)}{2\\pi kL}$ ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-ccuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中正）",
+    "id": "104-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (10%) 有二線圈分別帶有電流 $I_1$ 與 $I_2$，其電感分別為 $L_1$ 與 $L_2$ 且其互感為 M。試求此系統在電流比 $I_2/I_1$ 為最小時的磁能？（應解讀為：電流比為何值時磁能最小，以及該最小磁能）",
+    "blanks": [
+      "$W_m = \\dfrac12L_1I_1^2 + MI_1I_2 + \\dfrac12L_2I_2^2$；令 $x = I_2/I_1$，$\\dfrac{dW}{dx} = 0$ ⇒ $x = -\\dfrac{M}{L_2}$，此時 $W_{min} = \\dfrac12I_1^2\\left(L_1 - \\dfrac{M^2}{L_2}\\right)$"
+    ],
+    "explanation": "$W = \\frac12I_1^2\\left(L_1 + 2Mx + L_2x^2\\right)$，對 x 為開口向上的拋物線。\n因磁能 $W = \\int\\frac{B^2}{2\\mu}dv \\ge 0$，最小值也必須 ≥ 0 ⇒ $M^2 \\le L_1L_2$，即耦合係數 $k = \\frac{M}{\\sqrt{L_1L_2}} \\le 1$（這正是此題的用意）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中正）",
+    "id": "104-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "5. 一個窄頻帶的信號在有損介電質內傳播，其 loss tangent 在頻率是 550 kHz 時為 0.2。已知此介電質的介電常數是 2.5。試求這個介質的 attenuation constant (Np/m) (4%)、phase constant (rad/m) (4%)、相位速度 $u_p$ (m/s) (4%) 以及群速度 $u_g$ (m/s) (4%)。",
+    "blanks": [
+      "α ≈ 1.81×10⁻³ Np/m；β ≈ 1.83×10⁻² rad/m；$u_p \\approx 1.887\\times10^8$ m/s；$u_g \\approx 1.905\\times10^8$ m/s（假設損耗來自固定導電率 σ = 0.2ωε）"
+    ],
+    "explanation": "$\\alpha = \\omega\\sqrt{\\frac{\\mu\\varepsilon}{2}}\\left[\\sqrt{1 + p^2} - 1\\right]^{1/2}$、$\\beta = \\omega\\sqrt{\\frac{\\mu\\varepsilon}{2}}\\left[\\sqrt{1 + p^2} + 1\\right]^{1/2}$，p = 0.2，ω = 2π × 550 kHz，ε = 2.5ε₀。\n（低損近似：$\\alpha \\approx \\frac{p}{2}\\beta_0 = 1.82\\times10^{-3}$、$\\beta \\approx \\beta_0(1 + p^2/8) = 1.83\\times10^{-2}$。）\n$u_p = \\omega/\\beta$；群速 $u_g = (d\\beta/d\\omega)^{-1}$，σ 固定時 p 隨 1/ω 變化，數值微分得 1.905×10⁸ m/s。無損時兩者都等於 $c/\\sqrt{2.5} = 1.896\\times10^8$ m/s；有損時 $u_p$ 略小、$u_g$ 略大。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中正）",
+    "id": "104-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "6. 請寫出 Maxwell 四大方程式 (16%)\n注意：* 用微分形式表示 * 以時域方式來表示 * 使用以下規定的標示符號：電場 $\\vec E$、磁場 $\\vec H$、電荷密度 ρ、電流 $\\vec J$、Permittivity ε、Permeability μ",
+    "blanks": [
+      "$\\nabla\\times\\vec E = -\\mu\\dfrac{\\partial\\vec H}{\\partial t}$；$\\nabla\\times\\vec H = \\vec J + \\varepsilon\\dfrac{\\partial\\vec E}{\\partial t}$；$\\nabla\\cdot(\\varepsilon\\vec E) = \\rho$；$\\nabla\\cdot(\\mu\\vec H) = 0$"
+    ],
+    "explanation": "依序為法拉第定律、安培–Maxwell 定律、高斯定律、磁通守恆；D、B 依規定寫成 εE、μH（線性等向介質）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中正）",
+    "id": "104-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "7. 將一個長 40 m、特性阻抗為 50 Ω 的有損的傳輸線一端接地後，得到由此傳輸線另一端看進去的輸入阻抗為 55 + 5j Ω。已知此傳輸線的 phase constant 小於 0.02π (rad/m)。試求此傳輸線的 phase constant 為多少 rad/m (9%)。試求此傳輸線的 attenuation constant 為多少 Np/m (9%)。",
+    "blanks": [
+      "β ≈ 0.0300 rad/m；α ≈ 0.0337 Np/m"
+    ],
+    "explanation": "末端短路：$Z_{in} = Z_0\\tanh\\gamma l$ ⇒ $\\tanh\\gamma l = 1.1 + j0.1$。\n$\\gamma l = \\tanh^{-1}z = \\frac12\\ln\\frac{1 + z}{1 - z} = \\frac12\\ln\\frac{2.1 + j0.1}{-0.1 - j0.1}$，主值 $\\gamma l = 1.3495 + j1.2019$。\n虛部可加 nπ；βl < 0.02π × 40 = 0.8π = 2.513，且 β > 0 ⇒ 只有 n = 0：βl = 1.2019，β = 1.2019/40。\nαl = 1.3495 ⇒ α = 1.3495/40。（若 Z₀ 為實數的近似；有損線 Z₀ 嚴格說是複數。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中正）",
+    "id": "103-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "1. (10%) 請計算下圖同軸電纜之傳播速度(propagation velocity) $u_p$ 與特徵阻抗(characteristic impedance) $Z_0$。（其中 $Z_0 = \\dfrac{60}{\\sqrt{\\varepsilon_r}}\\ln\\left(\\dfrac ba\\right)$；圖中 a = 0.5 mm、b = 2 mm、$\\varepsilon_r$ = 3.5）",
+    "blanks": [
+      "$u_p = \\dfrac{c}{\\sqrt{3.5}} \\approx 1.60\\times10^8$ m/s；$Z_0 = \\dfrac{60}{\\sqrt{3.5}}\\ln4 \\approx 44.5\\,\\Omega$"
+    ],
+    "explanation": "TEM 線相速等於介質中的光速；$\\frac{60}{1.871} = 32.07$，ln 4 = 1.386。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-ccuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中正）",
+    "id": "103-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "2. (10%) 若 $\\vec F = -xy\\hat a_x + 3x^2yz\\hat a_y + xz^3\\hat a_z$，求在點 P(−3, 1, 2) 的 $\\nabla\\cdot\\vec F$。（原卷印為「∇ F」，依向量場取散度）",
+    "blanks": [
+      "$\\nabla\\cdot\\vec F = -y + 3x^2z + 3xz^2$，在 P 點為 −1 + 54 − 36 = 17"
+    ],
+    "explanation": "$\\partial_x(-xy) = -y$；$\\partial_y(3x^2yz) = 3x^2z$；$\\partial_z(xz^3) = 3xz^2$。代入 x = −3、y = 1、z = 2。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中正）",
+    "id": "103-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "3. (20%) 如下圖所示四分之一環狀導體。當接上電壓 $V_0$ 時，請計算此導體二端的直流電阻？（內半徑 a、外半徑 b、厚度 h、導電率 σ；電壓接在 φ = 0 與 φ = π/2 兩個端面）",
+    "blanks": [
+      "$R = \\dfrac{\\pi}{2\\sigma h\\ln(b/a)}$"
+    ],
+    "explanation": "圓柱座標，V 只與 φ 有關：$V = \\frac{2V_0}{\\pi}\\phi$，$\\mathbf E = -\\frac{2V_0}{\\pi r}\\mathbf a_\\phi$（內側電場較大）。\n$I = \\int_a^b\\sigma\\frac{2V_0}{\\pi r}h\\,dr = \\frac{2\\sigma hV_0}{\\pi}\\ln\\frac ba$，R = V₀/I。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-ccuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中正）",
+    "id": "103-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (10%) 請描述磁滯現象（Hysteresis）。",
+    "blanks": [
+      "鐵磁材料的磁化 B（或 M）不只取決於當下的 H，也與過去的磁化歷程有關：H 由零增加時 B 沿初始磁化曲線上升至飽和；H 減回零時 B 不回到零，留下剩磁 $B_r$；需加反向磁場到矯頑力 $-H_c$ 才使 B 歸零；H 週期變化時 B–H 形成封閉的磁滯迴線。迴線包圍的面積等於每個週期單位體積的磁滯損耗（轉成熱）。窄迴線的軟磁材料（矽鋼、鐵氧體）用於變壓器與電感，寬迴線的硬磁材料用於永久磁鐵"
+    ],
+    "explanation": "成因：磁域壁移動與磁域轉向不可逆，受晶格缺陷釘扎。\n每週期損耗 $W = \\oint H\\,dB$（J/m³），功率與頻率成正比；另有渦電流損耗（與頻率平方成正比）。溫度超過居里溫度時鐵磁性消失。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中正）",
+    "id": "103-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "5. (16%) 請寫出 Maxwell 微分形式的四大時域方程式\n注意：請使用以下規定的標示符號：電場 $\\vec E$、磁場 $\\vec H$、電流 $\\vec J$、電荷 Q、Permittivity ε、Permeability μ",
+    "blanks": [
+      "$\\nabla\\times\\vec E = -\\mu\\dfrac{\\partial\\vec H}{\\partial t}$；$\\nabla\\times\\vec H = \\vec J + \\varepsilon\\dfrac{\\partial\\vec E}{\\partial t}$；$\\nabla\\cdot(\\varepsilon\\vec E) = \\dfrac{dQ}{dv}$（體電荷密度）；$\\nabla\\cdot(\\mu\\vec H) = 0$"
+    ],
+    "explanation": "微分形式的高斯定律右邊是電荷「密度」；題目只給 Q，所以寫成單位體積電荷 dQ/dv（即 ρ）。D、B 依規定寫成 εE、μH。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中正）",
+    "id": "103-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "6. 在真空中(Permittivity = ε₀，Permeability = μ₀)放置兩個長為 L 的導線，相距為 d，且 L ≫ d。在這兩個導線上流著大小相等、方向相同的電流，如圖一所示。請問：\na. (6%) 這兩個導線所承受的磁力方向(相吸或相斥)，且大小為何(以 L, d, I, μ₀ 表示)？\nb. (6%) 現在假設這兩個導線之間存在一個電位差為 V，請問這兩個導線所承受的靜電力方向(相吸或相斥)，且大小為何(以 L, d, V, ε₀ 表示)？\nc. (6%) 假設現在兩個導線所承受的電力以及磁力達成靜力平衡，請用(μ₀, ε₀, L, V, I)來表示 d。",
+    "blanks": [
+      "a. 相吸，$F_m = \\dfrac{\\mu_0I^2L}{2\\pi d}$；b. 相吸（兩線帶等量異號電荷 ±λ），$F_e = \\dfrac{\\lambda^2L}{2\\pi\\varepsilon_0d}$；導線半徑 r ≪ d 時 $\\lambda = \\dfrac{\\pi\\varepsilon_0V}{\\ln(d/r)}$，$F_e = \\dfrac{\\pi\\varepsilon_0V^2L}{2d\\ln^2(d/r)}$；c. 平衡需 $\\lambda^2 = \\mu_0\\varepsilon_0I^2$，與 d 本身無關；以線半徑 r 表示時 $\\ln\\dfrac dr = \\dfrac{\\pi V}{I}\\sqrt{\\dfrac{\\varepsilon_0}{\\mu_0}}$ ⇒ $d = r\\exp\\left(\\dfrac{\\pi V}{I}\\sqrt{\\dfrac{\\varepsilon_0}{\\mu_0}}\\right)$"
+    ],
+    "explanation": "a. 同向電流相吸，單位長度力 $\\frac{\\mu_0I^2}{2\\pi d}$。\nb. 雙導線單位長度電容 $C' = \\frac{\\pi\\varepsilon_0}{\\ln(d/r)}$（需要導線半徑 r，題目未給），λ = C′V；一條線電荷在另一條處產生 $E = \\frac{\\lambda}{2\\pi\\varepsilon_0d}$，力 = λEL。\nc. 電力與磁力都與 1/d 成正比，令兩者相等 d 會消去，只剩 $\\lambda = I\\sqrt{\\mu_0\\varepsilon_0} = I/c$；也就是電荷以光速流動時電力與磁力恰好抵消（相對論的結果）。題目要求只用 μ₀, ε₀, L, V, I 表示 d，在不給導線半徑的情況下無法得到，必須引入 r。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-ccuem-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中正）",
+    "id": "103-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "7. 圖二是一個由一個訊號產生器(等效為一個電壓源以及源端內阻)、兩個在 1 GHz 之下的四分之波長的傳輸線(特性阻抗分別為 $Z_{01}$ = 100 Ω 以及 $Z_{02}$ = 20 Ω)、以及兩個終端電阻($R_{L1}$ = 10 Ω，$R_{L2}$ = 1000 Ω)：\na. (4%) 試計算在 1 GHz 之下由平面 A 看進去的等效阻抗為何？（注意：請以 R + jX 的形式表示所計算出來的阻抗，且單位使用 Ω）\nb. (4%) 假設訊號產生器內的電壓源是一個 1 GHz，振幅為 1 V 的正弦波，請計算 $R_{L1}$ 以及 $R_{L2}$ 所接受的功率分別為多少瓦 (W)？\nc. (4%) 試計算在直流的情況下由平面 A 看進去的等效阻抗為多少歐姆 (Ω)？\nd. (4%) 假設訊號產生器內的電壓源換成一個電壓為 1 V 的直流電壓，請計算 $R_{L1}$ 以及 $R_{L2}$ 所接受的功率分別為多少瓦 (W)？",
+    "blanks": [
+      "a. $Z_A \\approx 0.400 + j0\\,\\Omega$（1000 Ω ∥ 0.4 Ω = 0.39984 Ω）；b. $P_{L1} \\approx 3.15\\times10^{-8}$ W，$P_{L2} \\approx 7.87\\times10^{-5}$ W；c. $10\\parallel1000 \\approx 9.90\\,\\Omega$；d. $P_{L1} \\approx 2.73\\times10^{-3}$ W，$P_{L2} \\approx 2.73\\times10^{-5}$ W"
+    ],
+    "explanation": "兩條線在平面 A 並聯（圖中交叉的線只改變極性，不影響阻抗）。\na. 四分之一波長轉換 $Z_{in} = Z_0^2/R_L$：線 1 為 10000/10 = 1000 Ω，線 2 為 400/1000 = 0.4 Ω。\nb. $V_A = 1\\times\\frac{0.39984}{50.39984} = 7.93$ mV（振幅）；無損線送入的功率等於負載功率：$P = \\frac{|V_A|^2}{2Z_{in}}$。\nc. 直流時傳輸線只是導線，兩電阻直接並聯。\nd. $V_A = \\frac{9.901}{59.901} = 0.1653$ V，$P = V_A^2/R$（直流不除 2）。\n可見 λ/4 線讓高頻時功率幾乎全給 R_L2，直流時則幾乎全給 R_L1。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-ccuem-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
