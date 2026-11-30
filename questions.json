@@ -346919,5 +346919,117 @@
     ],
     "explanation": "【有限增益頻寬的反相積分器】反相端電壓 $v_- = -V_o/A(s)$；反相端節點：\n$$\\frac{V_i - v_-}{R_i} = sC_i(v_- - V_o).$$\n代入整理：$\\dfrac{V_o}{V_i} = -\\dfrac{1}{sR_iC_i + \\dfrac{1 + sR_iC_i}{A(s)}}$，$A(s) = \\dfrac{A_0}{1 + s/\\omega_0}$。\n分母 $= \\dfrac{1}{A_0}\\left[1 + s\\left(A_0R_iC_i + R_iC_i + \\tfrac{1}{\\omega_0}\\right) + \\dfrac{s^2R_iC_i}{\\omega_0}\\right]$。\n$A_0 \\gg 1$、$\\omega_0 \\gg 1/(R_iC_i)$ 時，二次式近似分解為 $(1 + sA_0R_iC_i)\\left(1 + \\dfrac{s}{A_0\\omega_0}\\right)$：\n$$\\frac{V_o}{V_i} \\approx -\\frac{A_0}{(1 + sA_0R_iC_i)\\left(1 + \\frac{s}{\\omega_t}\\right)},\\quad \\omega_t = A_0\\omega_0.$$\n低頻極點 $\\dfrac{1}{A_0R_iC_i}$（直流增益有限 $-A_0$，不是理想積分器的無限大），在兩極點之間才近似理想 $-\\dfrac{1}{sR_iC_i}$，高頻再受運放單位增益頻寬限制。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-ccuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電子學（中正）",
+    "id": "111-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Fig. P1 shows a two-stage OP AMP with all transistors using the following parameters: $\\mu_nC_{ox} = 2\\mu_pC_{ox}$ = 200 µA/V², $V_{tn} = -V_{tp}$ = 0.6 V, $|V_A|$ = 20 V, $(W/L)_{M1,M2,M5,M6,M7}$ = 6.25, and $(W/L)_{M3,M4,M8}$ = 12.5. (Note: Transistors $M_1$, $M_2$, and $M_7$ are matched; $M_3$ and $M_4$ are matched; and $M_5$ and $M_6$ are matched. $V_{GSi|i=1\\text{-}8}$, $r_{oi|i=1\\text{-}8}$ and $g_{mi|i=1\\text{-}8}$ stand for dc voltages of gate-source voltage, output resistance, and transconductance of $M_{i|i=1\\text{-}8}$, respectively.)\n(a) Assume that two inputs are grounded and channel length modulation effects are ignored, please calculate $V_{GS1}$, $V_{GS3}$, $V_{GS5}$, and $V_{GS8}$. Then, please identify the input common mode range. (5%)\n(b) Please calculate the overall voltage gain ($v_o/v_{id}$), where $v_{id} = v_I^+ - v_I^-$. (8%)\n(c) Please show that the common mode gain ($A_{cm}$) of the current-mirror loaded differential amplifier is approximately equal to $-1/(2r_{o2}\\times g_{m5})$. (12%)\n(d) Please calculate the CMRR of the current-mirror loaded differential amplifier. (5%)",
+    "blanks": [
+      "(a) $V_{GS1} = 1.0$ V，$V_{GS3} = 0.8$ V，$V_{GS5} = -1.0$ V，$V_{GS8} = -1.0$ V；共模範圍 $-1.3\\ \\text{V} \\le V_{CM} \\le 2.1$ V；(b) $|A| = 100\\times 50 = 5000$ V/V；(c) 見詳解；(d) $A_{cm} \\approx -0.01$，CMRR $\\approx 10^4$（80 dB）"
+    ],
+    "explanation": "【兩級 CMOS 運放】$I_{REF} = 0.1$ mA，$M_2$（尾電流）、$M_7$ 各 0.1 mA，$M_3$、$M_4$、$M_5$、$M_6$ 各 0.05 mA。\n(a) $M_1$：$0.1 = \\tfrac12(0.2)(6.25)V_{OV}^2 \\Rightarrow V_{OV} = 0.4$，$V_{GS1} = 1.0$ V。\n$M_3$：$0.05 = \\tfrac12(0.2)(12.5)V_{OV}^2 \\Rightarrow V_{OV} = 0.2$，$V_{GS3} = 0.8$ V。\n$M_5$：$0.05 = \\tfrac12(0.1)(6.25)V_{OV}^2 \\Rightarrow |V_{OV}| = 0.4$，$V_{GS5} = -1.0$ V。\n$M_8$：$0.1 = \\tfrac12(0.1)(12.5)V_{OV}^2 \\Rightarrow |V_{OV}| = 0.4$，$V_{GS8} = -1.0$ V（第一級輸出直流 $2.5 - 1.0 = 1.5$ V，正好提供 $M_8$ 所需）。\n共模範圍：上限由 $M_3$ 飽和決定，汲極 1.5 V ⇒ $V_{CM} \\le 1.5 + 0.6 = 2.1$ V；下限由 $M_2$ 飽和決定，共源點 ≥ $-2.5 + 0.4 = -2.1$ V ⇒ $V_{CM} \\ge -2.1 + 0.8 = -1.3$ V。\n(b) $g_{m3} = \\dfrac{2(0.05)}{0.2} = 0.5$ mA/V，$r_{o4} = r_{o6} = \\dfrac{20}{0.05\\,\\text{m}} = 400\\,\\text{k}$：$A_1 = g_{m3}(r_{o4}\\|r_{o6}) = 100$。\n$g_{m8} = \\dfrac{2(0.1)}{0.4} = 0.5$ mA/V，$r_{o7} = r_{o8} = 200\\,\\text{k}$：$A_2 = g_{m8}(r_{o7}\\|r_{o8}) = 50$。總增益大小 5000（約 74 dB）。\n(c) 共模輸入 $v_{icm}$：尾端電阻 $r_{o2}$，每邊電流 $i \\approx \\dfrac{v_{icm}}{2r_{o2}}$（$g_mr_o \\gg 1$）。\n左邊電流流入二極體接法的 $M_5$，$M_6$ 鏡射同樣的 $i$；右邊 $M_4$ 也抽 $i$，兩者幾乎相消。殘差來自 $M_5$ 的二極體阻抗：左邊節點電壓 $v_1 = -\\dfrac{i}{g_{m5}}$，在右邊節點造成的誤差電流經高阻輸出節點轉為電壓。\n精確推導（$M_4$ 汲極看入為疊接型高阻）可得 $v_o \\approx v_1 = -\\dfrac{i}{g_{m5}}$，因此\n$$A_{cm} = \\frac{v_o}{v_{icm}} \\approx -\\frac{1}{2r_{o2}g_{m5}}.$$\n(d) $g_{m5} = \\dfrac{2(0.05)}{0.4} = 0.25$ mA/V，$r_{o2} = 200\\,\\text{k}$：$A_{cm} \\approx -\\dfrac{1}{2(200\\,\\text{k})(0.25\\,\\text{m})} = -0.01$；\n$\\text{CMRR} = \\dfrac{A_d}{|A_{cm}|} = \\dfrac{100}{0.01} = 10^4$（80 dB）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電子學（中正）",
+    "id": "111-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "Fig. P2 shows an amplifier circuit, in which the transistor $M_1$ has $g_m$ = 2 mA/V, $r_o$ = 20 KΩ, $C_{gs}$ = 40 fF, $C_{gd}$ = 10 fF, and $C_{db}$ = 10 fF. Please use open-circuit time constants method to find the upper-3-dB frequency ($f_H$), also determine the unity-gain frequency.",
+    "blanks": [
+      "$A_M = -20$，$\\sum\\tau \\approx 5.2$ ns，$f_H \\approx 30.6$ MHz；單位增益頻率約 $20\\times 30.6 \\approx 612$ MHz"
+    ],
+    "explanation": "【CS 放大器的開路時間常數】$R_L' = r_o\\|20\\,\\text{k} = 10\\,\\text{k}$，$A_M = -g_mR_L' = -20$，$R_{sig} = 20\\,\\text{k}$。\n- $C_{gs}$：$\\tau = 40\\,\\text{f}\\times 20\\,\\text{k} = 0.8$ ns；\n- $C_{gd}$：$\\tau = 10\\,\\text{f}\\times[R_{sig}(1 + g_mR_L') + R_L'] = 10\\,\\text{f}\\times 430\\,\\text{k} = 4.3$ ns；\n- $C_{db}$（圖中輸出端 10 fF）：$\\tau = 10\\,\\text{f}\\times 10\\,\\text{k} = 0.1$ ns。\n$\\sum\\tau = 5.2$ ns，$f_H \\approx \\dfrac{1}{2\\pi(5.2\\,\\text{ns})} \\approx 30.6$ MHz。\n單位增益頻率 ≈ 增益頻寬積：$20\\times 30.6 \\approx 612$ MHz（單極點近似）。\n（若輸出另有 10 fF 負載，$\\sum\\tau = 5.3$ ns，$f_H \\approx 30$ MHz。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電子學（中正）",
+    "id": "111-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "Please implement the CMOS realization of the logic function: $Y = (A\\cdot B + C\\cdot D)\\cdot E$.",
+    "blanks": [
+      "先做 $\\bar Y = \\overline{(AB + CD)E}$：PDN = [(A 串 B) ∥ (C 串 D)] 串 E；PUN = [(A ∥ B) 串 (C ∥ D)] ∥ E；再接一個反相器得 Y（共 12 顆）"
+    ],
+    "explanation": "【互補 CMOS 只能直接做反相函數】\n1. 複合閘產生 $\\bar Y$：\n- PDN（NMOS）：A、B 串聯，C、D 串聯，兩支路並聯，再與 E 串聯；導通條件 $(AB + CD)E$。\n- PUN（PMOS，對偶）：A ∥ B 與 C ∥ D 串聯，整組再與 E 並聯。\n2. 後接 CMOS 反相器得 $Y = (AB + CD)E$。\n共 10 + 2 = 12 顆電晶體。"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電子學（中正）",
+    "id": "111-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "For a silicon-based pn diode with cross-sectional area $10^{-4}$ cm², the doping of p-side and n-side are $5\\times 10^{17}/\\text{cm}^3$ and $5\\times 10^{16}/\\text{cm}^3$, respectively. The intrinsic carrier concentration ($n_i$), the thermal voltage ($V_T$) and the dielectric constant at 300K are $1.5\\times 10^{10}\\ \\text{cm}^{-3}$, 25.9 mV and $1.05\\times 10^{-10}$ F/m, respectively.\n(a) To determine the carrier concentrations ($p_p$, $n_p$, $n_n$, $p_n$) on the both sides of pn diode.? (5%)\n(b) What's the built-in potential ($V_0$) over the junction. (5%)",
+    "blanks": [
+      "(a) $p_p = 5\\times 10^{17}$、$n_p = 450$、$n_n = 5\\times 10^{16}$、$p_n = 4500\\ \\text{cm}^{-3}$；(b) $V_0 \\approx 0.838$ V"
+    ],
+    "explanation": "(a) 多數載子 ≈ 摻雜：$p_p = 5\\times 10^{17}$，$n_n = 5\\times 10^{16}\\ \\text{cm}^{-3}$；少數載子 $n_p = \\dfrac{n_i^2}{N_A} = \\dfrac{2.25\\times 10^{20}}{5\\times 10^{17}} = 450$，$p_n = \\dfrac{2.25\\times 10^{20}}{5\\times 10^{16}} = 4500\\ \\text{cm}^{-3}$。\n(b) $V_0 = V_T\\ln\\dfrac{N_AN_D}{n_i^2} = 0.0259\\ln(1.11\\times 10^{14}) \\approx 0.0259\\times 32.3 \\approx 0.838$ V。"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電子學（中正）",
+    "id": "111-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Fig. P5 is a feedback transconductance amplifier. All the MOS transistors are operated at $|V_{ov}|$ = 0.2V and with $|V_t|$ = 0.5V and $|V_A|$ = 20V. The values of resistors $R_S$ and $R_F$ are 10 kΩ.\n(a) If the $M_1$ gate is at zero dc voltage. Under negative feedback, what will be the gate voltage at $M_2$? (5%)\n(b) Please approximate the β value of feedback network. (5%)\n(c) Please determine the open-loop gain A. (5%)\n(d) Find the value of $R_{out}$. (5%)",
+    "blanks": [
+      "(a) 0 V；(b) $\\beta \\approx R_F = 10\\,\\text{k}\\Omega$；(c) $A \\approx 100\\times\\dfrac{6}{1 + 60} \\approx 9.8$ mA/V；(d) $R_{out} \\approx 2.04\\,\\text{M}\\Omega\\times 99.4 \\approx 203\\,\\text{M}\\Omega$"
+    ],
+    "explanation": "【串-串回授轉導放大器】差動對 $M_1$/$M_2$（電流鏡 $M_3$/$M_4$ 負載）→ $M_5$（NMOS，源極接 $R_F$ 與 0.6 mA 電流源）；$R_F$ 上端接回 $M_2$ 閘極。\n(a) 負回授使差動輸入近似虛短路：$V_{G2} \\approx V_{G1} = 0$ V（此時 $R_F$ 無直流電流，$M_5$ 的 0.6 mA 全由電流源吸收）。\n(b) 輸出電流 $I_o$ 的信號成分全部流過 $R_F$（電流源交流開路），$V_f = I_oR_F$ ⇒ $\\beta \\approx R_F = 10\\,\\text{k}\\Omega$。\n(c) 第一級每管 0.1 mA：$g_m = \\dfrac{2(0.1)}{0.2} = 1$ mA/V，$r_o = \\dfrac{20}{0.1\\,\\text{m}} = 200\\,\\text{k}$，$A_1 = g_m(r_{o2}\\|r_{o4}) = 100$。\n$M_5$：$g_{m5} = \\dfrac{2(0.6)}{0.2} = 6$ mA/V，源極退化 $R_F$：$\\dfrac{I_o}{v_{g5}} = \\dfrac{6}{1 + 60} \\approx 0.098$ mA/V。\n$A = \\dfrac{I_o}{V_s} \\approx 100\\times 0.098 \\approx 9.8$ mA/V，$A\\beta \\approx 98$，$A_f \\approx \\dfrac{9.8}{99} \\approx 0.099$ mA/V（≈ $1/R_F$）。\n(d) $r_{o5} = \\dfrac{20}{0.6\\,\\text{m}} \\approx 33.3\\,\\text{k}$；開迴路 $R_o = r_{o5} + R_F(1 + g_{m5}r_{o5}) \\approx 33.3\\,\\text{k} + 10\\,\\text{k}\\times 201 \\approx 2.04\\,\\text{M}\\Omega$；\n$R_{out} = R_o(1 + A\\beta) \\approx 2.04\\,\\text{M}\\times 99 \\approx 2\\times 10^8\\,\\Omega$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 111,
+    "subject": "電子學（中正）",
+    "id": "111-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Fig. P6 is a common-gate amplifier with current-mirror biased, all of the transistors are with $k_n = k_p$ = 5 mA/V², $|V_A|$ = 30 V, and $|V_t|$ = 0.8 V. $R_S$ is 50 Ω and $v_{sig}$ just only plays as ac signal without dc component.\n(a) Estimating $r_o$ for all transistors.? (5%)\n(b) What's the transconductance of $M_1$ with a prediction of over-drive voltage $V_{OV1}$? (5%)\n(c) Finding the values of $R_{in}$? (5%)\n(d) Finding the values of $R_{out}$? (5%)",
+    "blanks": [
+      "(a) $r_o = 600\\,\\text{k}\\Omega$；(b) $V_{OV1} \\approx 0.141$ V，$g_{m1} \\approx 0.707$ mA/V；(c) $R_{in} \\approx 2.8\\,\\text{k}\\Omega$；(d) 由 $M_1$ 汲極看入 $R_{out} \\approx 621\\,\\text{k}\\Omega$（並聯負載 $r_{o2}$ 後約 306 kΩ）"
+    ],
+    "explanation": "【電流鏡偏壓的共閘極放大器】所有電晶體 50 µA（$k = \\mu C_{ox}W/L$，$I = \\tfrac12kV_{OV}^2$）。\n(a) $r_o = \\dfrac{30}{50\\,\\mu} = 600\\,\\text{k}\\Omega$。\n(b) $V_{OV1} = \\sqrt{\\dfrac{2(50\\,\\mu)}{5\\,\\text{m}}} \\approx 0.141$ V，$g_{m1} = \\dfrac{2I}{V_{OV}} \\approx 0.707$ mA/V（$g_mr_o \\approx 424$）。\n(c) 共閘極、負載 $R_L = r_{o2} = 600\\,\\text{k}$：$R_{in} = \\dfrac{r_{o1} + R_L}{1 + g_{m1}r_{o1}} = \\dfrac{1.2\\,\\text{M}}{425} \\approx 2.8\\,\\text{k}\\Omega$（負載很大時遠大於 $1/g_m$）。\n(d) 由 $M_1$ 汲極看入：$R_{out} = r_{o1} + R_S(1 + g_{m1}r_{o1}) = 600\\,\\text{k} + 50\\times 425 \\approx 621\\,\\text{k}\\Omega$；與 $R_L = r_{o2}$ 並聯後輸出節點約 306 kΩ。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
