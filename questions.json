@@ -356533,5 +356533,372 @@
       "(a) ρ < a：$\\vec H = \\hat a_\\phi\\dfrac{J_0\\rho}{2}\\left(1 - \\dfrac{\\rho^2}{2a^2}\\right)$；ρ > a：$\\vec H = \\hat a_\\phi\\dfrac{J_0a^2}{4\\rho}$；(b) $\\vec A = -\\hat a_z\\dfrac{\\mu_0J_0a^2}{4}\\ln\\dfrac\\rho a$"
     ],
     "explanation": "(a) 安培定律：半徑 ρ 內電流 $I(\\rho) = \\int_0^\\rho J_0\\left(1 - \\frac{r^2}{a^2}\\right)2\\pi r\\,dr = \\pi J_0\\rho^2\\left(1 - \\frac{\\rho^2}{2a^2}\\right)$，$H_\\phi = \\frac{I(\\rho)}{2\\pi\\rho}$；外部總電流 $\\frac{\\pi J_0a^2}{2}$。\n(b) $\\vec A = A_z(\\rho)\\hat a_z$，$\\vec B = \\nabla\\times\\vec A = -\\frac{dA_z}{d\\rho}\\hat a_\\phi$，所以 $\\frac{dA_z}{d\\rho} = -\\frac{\\mu_0J_0a^2}{4\\rho}$，積分並用 $A_z(a) = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（成大）",
+    "id": "110-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A spherical shell has a and b as inner and outer radii, respectively. If polarization vector $\\vec P = 4r\\hat a_r$ C/m² in spherical coordinate system, determine (a) the total bound charge on the inner surface, (b) the total bound charge on the outer surface, (c) the total bound volume charge, (d) the electric field everywhere.",
+    "blanks": [
+      "(a) $-16\\pi a^3$ C；(b) $16\\pi b^3$ C；(c) $-16\\pi(b^3 - a^3)$ C；(d) $a < r < b$：$\\vec E = -\\dfrac{4r}{\\varepsilon_0}\\hat a_r$；其他區域 $\\vec E = 0$"
+    ],
+    "explanation": "(a) $\\rho_{ps} = \\vec P\\cdot\\hat a_n$，內面法向 $-\\hat a_r$：$-4a$，乘面積 $4\\pi a^2$。\n(b) 外面 $+4b\\times4\\pi b^2$。\n(c) $\\rho_{pv} = -\\nabla\\cdot\\vec P = -\\frac1{r^2}\\frac{d}{dr}(4r^3) = -12$，乘體積 $\\frac43\\pi(b^3 - a^3)$。三者總和為 0 ✓。\n(d) 沒有自由電荷且球對稱，高斯定律 $\\oint\\vec D\\cdot d\\vec s = 0$ ⇒ D = 0 處處成立。殼內 $\\varepsilon_0\\vec E = \\vec D - \\vec P = -\\vec P$；殼外沒有極化，E = 0（也可由總束縛電荷為 0 驗證）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（成大）",
+    "id": "110-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A spherical capacitor has inner radius a and outer radius b and is filled with an inhomogeneous dielectric with $\\varepsilon = \\varepsilon_0k/r^2$. Find the capacitance of the capacitor.",
+    "blanks": [
+      "$C = \\dfrac{4\\pi\\varepsilon_0k}{b - a}$"
+    ],
+    "explanation": "內球帶 Q：$D = \\frac{Q}{4\\pi r^2}$，$E = \\frac{D}{\\varepsilon} = \\frac{Q}{4\\pi\\varepsilon_0k}$（與 r 無關，均勻場）。\n$V = \\int_a^bE\\,dr = \\frac{Q(b - a)}{4\\pi\\varepsilon_0k}$，$C = Q/V$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（成大）",
+    "id": "110-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A point charge of 10 μC is located at (1, 1, 1) in a rectangular coordinate system, and the positive portions of the coordinate planes occupied by three mutually perpendicular plane conductors maintained at zero potential. Find the force on the charge due to the conductors.",
+    "blanks": [
+      "$\\vec F \\approx -0.109(\\hat a_x + \\hat a_y + \\hat a_z)$ N，大小約 0.189 N，指向原點"
+    ],
+    "explanation": "三個互相垂直的接地半平面圍成一個卦限，用 7 個像電荷：坐標變號一次的 3 個為 −q、變號兩次的 3 個為 +q、(−1, −1, −1) 為 −q。\n$k q^2 = 9\\times10^9\\times(10^{-5})^2 = 0.9$ N·m²。各組對 (1, 1, 1) 的力（都沿 (1, 1, 1) 方向對稱相加）：\n距 2 的三個 −q：$-\\frac{0.9}{4}(1, 1, 1)$；距 $2\\sqrt2$ 的三個 +q：$+\\frac{0.9}{4\\sqrt2}(1, 1, 1)$；距 $2\\sqrt3$ 的 −q：$-\\frac{0.9}{12\\sqrt3}(1, 1, 1)$。\n係數 $0.9(-0.25 + 0.1768 - 0.0481) = -0.109$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（成大）",
+    "id": "110-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "For a magnetic vector potential in free space,\n$$\\vec A = (2x^2y + yz)\\hat a_x + (xy^2 - xz^3)\\hat a_y - (6xyz - 2x^2y^2)\\hat a_z\\ \\text{Wb/m}$$\nFind the magnetic flux through a loop described by x = 1, 0 < y < 2, 0 < z < 2.",
+    "blanks": [
+      "Φ = 8 Wb（以 $+\\hat a_x$ 為法向）"
+    ],
+    "explanation": "$B_x = \\frac{\\partial A_z}{\\partial y} - \\frac{\\partial A_y}{\\partial z} = -(6xz - 4x^2y) + 3xz^2$，x = 1：$B_x = 4y - 6z + 3z^2$。\n$\\Phi = \\int_0^2\\int_0^2(4y - 6z + 3z^2)dy\\,dz = 16 - 24 + 16 = 8$ Wb。\n（也可用 $\\oint\\vec A\\cdot d\\vec l$ 沿正方形邊界計算，結果相同。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（成大）",
+    "id": "110-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A conducting rod moves with a constant velocity of $3\\hat a_z$ m/s parallel to a long straight wire carrying a current of 15 A as in the figure. Calculate the emf induced in the rod and state which end is at the higher potential.",
+    "blanks": [
+      "$|\\mathcal E| = \\dfrac{3\\mu_0I}{2\\pi}\\ln3 \\approx 9.89\\,\\mu$V，靠近導線的 A 端電位較高"
+    ],
+    "explanation": "導線沿 z、電流向上，桿 AB 沿徑向從 ρ = 0.2 m 到 0.6 m，以 $3\\hat a_z$ 平行導線移動。$\\vec B = \\frac{\\mu_0I}{2\\pi\\rho}\\hat a_\\phi$。\n$\\vec u\\times\\vec B = 3\\hat a_z\\times B\\hat a_\\phi = -3B\\hat a_\\rho$，把正電荷推向導線（A 端）。\n$\\mathcal E = \\int_A^B(\\vec u\\times\\vec B)\\cdot d\\vec l = -\\frac{3\\mu_0I}{2\\pi}\\int_{0.2}^{0.6}\\frac{d\\rho}{\\rho} = -3\\times2\\times10^{-7}\\times15\\times\\ln3$，負號表示 A 端較高。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-nckuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（成大）",
+    "id": "110-grad-nckuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "The magnetic field phasor of an electromagnetic wave in air is given by $\\vec H(y) = \\hat a_z1.83\\times10^{-4}e^{-j4y}$ A·m⁻¹\n(a) Find the angular frequency ω of the wave such that $\\vec H$ satisfies all of Maxwell's equations. (b) Find the corresponding time-harmonic electric field $\\vec E$. (c) Find the electric flux density $\\vec D$ and the displacement-current density $\\vec J_d$.",
+    "blanks": [
+      "(a) ω = 1.2×10⁹ rad/s；(b) $\\vec E(y, t) = -\\hat a_x0.069\\cos(1.2\\times10^9t - 4y)$ V/m；(c) $\\vec D = -\\hat a_x6.1\\times10^{-13}e^{-j4y}$ C/m²，$\\vec J_d = -\\hat a_xj7.32\\times10^{-4}e^{-j4y}$ A/m²"
+    ],
+    "explanation": "(a) 空氣中 $k = \\omega/c = 4$ ⇒ ω = 1.2×10⁹ rad/s。\n(b) 無源 $\\nabla\\times\\vec H = j\\omega\\varepsilon_0\\vec E$：$\\nabla\\times\\vec H = \\hat a_x\\frac{\\partial H_z}{\\partial y} = -j4(1.83\\times10^{-4})\\hat a_x$，\n$\\vec E = \\frac{-j7.32\\times10^{-4}}{j\\omega\\varepsilon_0}\\hat a_x = -\\frac{7.32\\times10^{-4}}{1.2\\times10^9\\times\\frac{10^{-9}}{36\\pi}}\\hat a_x \\approx -0.069\\hat a_x$（$= -\\eta_0H$，$\\vec E\\times\\vec H$ 指向 +y ✓）。\n(c) $\\vec D = \\varepsilon_0\\vec E$；$\\vec J_d = j\\omega\\vec D = \\nabla\\times\\vec H$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（成大）",
+    "id": "110-grad-nckuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Consider a ground-to-air communication system as shown in the figure. The receiver antenna is on an aircraft over a huge lake circling at a horizontal distance of ~10 km from the transmitted antenna as it waits for a landing time. The transmitted antenna is located at the shore mounted on top of a 100-m tower above the lake surface overlooking the lake and transmitted a parallel-polarized (with respect to the plane of incident) signal. The pilot of the aircraft experiences noise (sometimes called ghosting effect) in his receiver due to the destructive interference between direct wave and the ground-reflected wave and needs to adjust his altitude to minimize this interference. Assuming the lake to be flat and lossless with $\\varepsilon_r$ = 80, find the critical height of the aircraft for the pilot in order to achieve clear transmission between the transmitter and the receiver.",
+    "blanks": [
+      "h ≈ 1.02 km（反射點入射角等於布魯斯特角 83.6°）"
+    ],
+    "explanation": "平行極化在布魯斯特角入射時不反射，地面反射波消失，就沒有干涉。\n$\\tan\\theta_B = \\sqrt{80} = 8.944$ ⇒ $\\theta_B \\approx 83.6^\\circ$（從法線量起）。\n鏡像法：把發射天線鏡射到水面下 100 m，反射波等於從鏡像點直線到飛機，與鉛直方向夾角滿足 $\\tan\\theta = \\frac{10000}{100 + h}$。\n令 $\\frac{10000}{100 + h} = 8.944$ ⇒ $100 + h = 1118$ m ⇒ h ≈ 1018 m。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-nckuem-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（成大）",
+    "id": "110-grad-nckuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A parallel-plate waveguide with a plate separation of 2 cm is to be used to connect a 12-GHz microwave transmitter to an antenna. Find all the propagation modes if the waveguide is filled with polyethylene (assume it is lossless, with $\\varepsilon_r$ = 2.25, $\\mu_r$ = 1).",
+    "blanks": [
+      "TEM、$TE_1$、$TM_1$、$TE_2$、$TM_2$"
+    ],
+    "explanation": "$f_{c,m} = \\frac{m\\,c}{2d\\sqrt{\\varepsilon_r}} = \\frac{m\\times3\\times10^8}{2\\times0.02\\times1.5} = 5m$ GHz。\n12 GHz 以下：m = 0（TEM，無截止）、m = 1（5 GHz）、m = 2（10 GHz）；m = 3 為 15 GHz，不能傳。TE 從 m = 1 開始、TM 從 m = 0（即 TEM）開始。"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（成大）",
+    "id": "110-grad-nckuem-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "For the system shown below, find the lowest values of l for which no reflection occurs for a uniform plane wave having the electric field\n$$\\vec E = E_0\\cos4\\pi\\times10^9t\\cos\\pi\\times10^9t\\,\\hat a_x$$\nat z = 0 normally incident on the interface from medium 1. (Medium 1: $\\mu_0, \\varepsilon_0$; Medium 2: $\\mu_0, 4\\varepsilon_0$, 0 < z < l; Medium 3: $\\mu_0, \\varepsilon_0$.)",
+    "blanks": [
+      "l = 15 cm"
+    ],
+    "explanation": "積化和差：$\\vec E = \\frac{E_0}2[\\cos(5\\pi\\times10^9t) + \\cos(3\\pi\\times10^9t)]\\hat a_x$，含 2.5 GHz 與 1.5 GHz 兩個頻率。\n介質 1、3 相同，中間層厚度為介質中半波長的整數倍時看不見（$Z_{in} = \\eta_3 = \\eta_1$），兩個頻率都要成立。\n介質 2 中 $\\lambda = \\frac{c}{2f}$：2.5 GHz → 6 cm，半波長 3 cm；1.5 GHz → 10 cm，半波長 5 cm。\n最小公倍數 15 cm（各為 5 與 3 個半波長）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/110-grad-nckuem-09.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 110,
+    "subject": "電磁學（成大）",
+    "id": "110-grad-nckuem-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "At the far field, an antenna produces a time-average power as\n$$\\mathcal P_{ave} = \\frac{2\\sin\\theta\\cos\\phi}{r^2}\\ \\text{W/m}^2,\\quad 0 < \\theta < \\pi,\\ 0 < \\phi < \\pi/2$$\nCalculate the directivity gain and the directivity of the antenna.",
+    "blanks": [
+      "$G_d(\\theta, \\phi) = 8\\sin\\theta\\cos\\phi$（在給定範圍內，其餘為 0），指向性 D = 8（≈ 9.03 dB）"
+    ],
+    "explanation": "輻射強度 $U = r^2\\mathcal P_{ave} = 2\\sin\\theta\\cos\\phi$。\n總功率 $P_{rad} = \\int_0^{\\pi/2}\\int_0^\\pi2\\sin\\theta\\cos\\phi\\sin\\theta\\,d\\theta\\,d\\phi = 2\\cdot\\frac\\pi2\\cdot1 = \\pi$ W。\n$G_d = \\frac{4\\pi U}{P_{rad}} = 8\\sin\\theta\\cos\\phi$；最大值在 θ = π/2、φ = 0，D = 8。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（成大）",
+    "id": "109-grad-nckuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "The Maxwell's equations in differential form are $\\nabla\\cdot\\vec D = \\rho_v$ (Gauss' law for electric field), $\\nabla\\cdot\\vec B = 0$, $\\nabla\\times\\vec E = -\\frac{\\partial\\vec B}{\\partial t}$, $\\nabla\\times\\vec H = \\vec J + \\frac{\\partial\\vec D}{\\partial t}$ (Ampere's law)\n(a) Present the procedure to transform Gauss' law for electric field and Ampere's law in terms of scalar potential and vector potential, that is,\n$$\\nabla^2V + \\frac{\\partial}{\\partial t}(\\nabla\\cdot\\vec A) = -\\frac{\\rho_v}{\\varepsilon},\\quad \\nabla^2\\vec A - \\nabla(\\nabla\\cdot\\vec A) = -\\mu\\vec J + \\mu\\varepsilon\\nabla\\left(\\frac{\\partial V}{\\partial t}\\right) + \\mu\\varepsilon\\frac{\\partial^2\\vec A}{\\partial t^2}$$\n(b) Explain why the scalar potential and vector potential can also be found by solving the following equations:\n$$\\nabla^2V - \\mu\\varepsilon\\frac{\\partial^2V}{\\partial t^2} = -\\frac{\\rho_v}{\\varepsilon},\\quad \\nabla^2\\vec A - \\mu\\varepsilon\\frac{\\partial^2\\vec A}{\\partial t^2} = -\\mu\\vec J$$",
+    "blanks": [
+      "(a) 由 $\\nabla\\cdot\\vec B = 0$ 令 $\\vec B = \\nabla\\times\\vec A$，代入法拉第定律得 $\\vec E = -\\nabla V - \\partial_t\\vec A$，再代入高斯定律與安培定律並用 $\\nabla\\times\\nabla\\times\\vec A = \\nabla(\\nabla\\cdot\\vec A) - \\nabla^2\\vec A$；(b) A 的散度可自由選擇，取 Lorenz 規範 $\\nabla\\cdot\\vec A = -\\mu\\varepsilon\\partial_tV$ 使兩式解耦成非齊次波動方程"
+    ],
+    "explanation": "(a) $\\nabla\\times(\\vec E + \\partial_t\\vec A) = 0$ ⇒ $\\vec E + \\partial_t\\vec A = -\\nabla V$。\n高斯定律：$\\nabla\\cdot\\varepsilon\\vec E = -\\varepsilon\\nabla^2V - \\varepsilon\\partial_t(\\nabla\\cdot\\vec A) = \\rho_v$，即第一式。\n安培定律：$\\frac1\\mu\\nabla\\times\\nabla\\times\\vec A = \\vec J + \\varepsilon\\partial_t(-\\nabla V - \\partial_t\\vec A)$，展開旋度的旋度後乘 −μ 移項即第二式。\n(b) $\\vec A$ 只由旋度決定，散度可任意選（規範自由度），對應的 V 也跟著調整，E、B 不變。\n選 $\\nabla\\cdot\\vec A = -\\mu\\varepsilon\\frac{\\partial V}{\\partial t}$：第一式的 $\\partial_t(\\nabla\\cdot\\vec A) = -\\mu\\varepsilon\\partial_t^2V$；第二式的 $-\\nabla(\\nabla\\cdot\\vec A)$ 與 $\\mu\\varepsilon\\nabla\\partial_tV$ 抵消，即得兩條波動方程，解為推遲位勢。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（成大）",
+    "id": "109-grad-nckuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "An infinite sheet of uniform charge density $\\rho_s$ is situated coincident with the xy plane at z = 0. The sheet has a hole of radius a centered at the origin. (a) Show that the electric potential V is $-\\frac{\\rho_s}{2\\varepsilon_0}\\left(\\sqrt{a^2 + z^2} - a\\right)$ and (b) Find the electric field $\\vec E$ at points along the z-axis.",
+    "blanks": [
+      "(a) 以原點為電位零點，$V(z) = -\\int_0^zE_z\\,dz = -\\frac{\\rho_s}{2\\varepsilon_0}\\left(\\sqrt{a^2 + z^2} - a\\right)$；(b) $\\vec E = \\hat a_z\\dfrac{\\rho_s}{2\\varepsilon_0}\\dfrac{z}{\\sqrt{a^2 + z^2}}$"
+    ],
+    "explanation": "無限大電荷面的電位直接積分會發散，所以先求電場再取原點為參考點。\n半徑 r、寬 dr 的圓環在軸上只有 z 分量：$dE_z = \\frac{\\rho_s2\\pi r\\,dr}{4\\pi\\varepsilon_0}\\frac{z}{(r^2 + z^2)^{3/2}}$，\n$E_z = \\frac{\\rho_sz}{2\\varepsilon_0}\\int_a^\\infty\\frac{r\\,dr}{(r^2 + z^2)^{3/2}} = \\frac{\\rho_sz}{2\\varepsilon_0\\sqrt{a^2 + z^2}}$。\n$V(z) - V(0) = -\\int_0^zE_z\\,dz' = -\\frac{\\rho_s}{2\\varepsilon_0}\\left[\\sqrt{a^2 + z'^2}\\right]_0^z$。a → 0 時 E 回到無限大平面的 $\\frac{\\rho_s}{2\\varepsilon_0}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（成大）",
+    "id": "109-grad-nckuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A conducting sphere of radius a has a total charge Q uniformly distributed on its surface. If the sphere is embedded in a medium with permittivity variation as $\\varepsilon = \\varepsilon_0\\left(1 + \\frac ar\\right)^2$, find (a) the energy stored and (b) polarization vector.",
+    "blanks": [
+      "(a) $W_e = \\dfrac{Q^2}{16\\pi\\varepsilon_0a}$；(b) $\\vec P = \\hat a_r\\dfrac{Q}{4\\pi}\\left[\\dfrac1{r^2} - \\dfrac1{(r + a)^2}\\right]$（r > a）"
+    ],
+    "explanation": "$D = \\frac{Q}{4\\pi r^2}$、$E = \\frac{Q}{4\\pi\\varepsilon_0(r + a)^2}$。\n(a) $W_e = \\frac12\\int DE\\,dv = \\frac{Q^2}{8\\pi\\varepsilon_0}\\int_a^\\infty\\frac{dr}{(r + a)^2} = \\frac{Q^2}{16\\pi\\varepsilon_0a}$。\n(b) $\\vec P = \\vec D - \\varepsilon_0\\vec E$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（成大）",
+    "id": "109-grad-nckuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A square toroid is shown as the following figure. The length of the side of the square cross section is a. Show that the self-inductance of the toroid is\n$$L = \\frac{\\mu_0N^2a}{2\\pi}\\ln\\left[\\frac{2\\rho_0 + a}{2\\rho_0 - a}\\right]$$\nwhere N is the number of turns and $\\rho_0$ is the mean radius of the toroid.",
+    "blanks": [
+      "安培定律 $B = \\dfrac{\\mu_0NI}{2\\pi\\rho}$，截面磁通 $\\Phi = \\displaystyle\\int_{\\rho_0 - a/2}^{\\rho_0 + a/2}\\frac{\\mu_0NI}{2\\pi\\rho}a\\,d\\rho$，$L = N\\Phi/I$"
+    ],
+    "explanation": "在環內取半徑 ρ 的圓形路徑，包住 N 圈電流：$H\\cdot2\\pi\\rho = NI$。\n正方形截面高 a、半徑由 $\\rho_0 - \\frac a2$ 到 $\\rho_0 + \\frac a2$：$\\Phi = \\frac{\\mu_0NIa}{2\\pi}\\ln\\frac{\\rho_0 + a/2}{\\rho_0 - a/2}$。\n磁通鏈 $N\\Phi$，除以 I 即得，分子分母同乘 2 就是題目形式。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-nckuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:180px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（成大）",
+    "id": "109-grad-nckuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A section of an electromagnet with a plate below it carrying a load is shown in the figure below. The electromagnet has a contact area of 200 cm² per pole, and the middle pole has a winding of 1000 turns with I = 3A. Calculate the maximum mass that can be lifted. Assume that the reluctance of the electromagnet and the plate is negligible.",
+    "blanks": [
+      "總吸力約 7.54×10⁴ N，可吊起約 7.7×10³ kg（中柱 B ≈ 2.51 T、兩側柱各 1.26 T；忽略飽和）"
+    ],
+    "explanation": "三個氣隙各 1 mm、面積 200 cm²，每個氣隙磁阻 $\\mathcal R_g = \\frac{g}{\\mu_0A}$。中柱氣隙與兩側（並聯）串聯：$\\mathcal R = 1.5\\mathcal R_g$。\n$\\Phi = \\frac{NI}{1.5\\mathcal R_g}$ ⇒ 中柱 $B_m = \\frac{\\mu_0NI}{1.5g} = \\frac{4\\pi\\times10^{-7}\\times3000}{1.5\\times10^{-3}} \\approx 2.51$ T，側柱 $B_m/2$。\n吸力 $F = \\sum\\frac{B^2A}{2\\mu_0}$：中柱 $\\approx 5.03\\times10^4$ N，兩側合計 $\\approx 2.51\\times10^4$ N，總 $\\approx 7.54\\times10^4$ N。\n$m = F/g \\approx 7.7\\times10^3$ kg。（實際鐵心在 2.5 T 早已飽和，此為理想磁路估算。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-nckuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（成大）",
+    "id": "109-grad-nckuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A magnetic field is given in the xz-plane by $\\vec B = B_0\\cos\\pi(x - v_0t)\\hat a_y$ Wb/m². Consider a rigid square loop situated in the xz-plane with its vertices at (x, 0, 1), (x, 0, 2), (x + 1, 0, 2) and (x + 1, 0, 1). What would be the induced emf if the loop is moving with the velocity $\\vec v = v_0\\hat a_x$ m/s?",
+    "blanks": [
+      "emf = 0"
+    ],
+    "explanation": "迴路面積 1×1，磁通 $\\Phi = \\int_x^{x+1}B_0\\cos\\pi(x' - v_0t)dx' = \\frac{B_0}{\\pi}[\\sin\\pi(x + 1 - v_0t) - \\sin\\pi(x - v_0t)] = -\\frac{2B_0}{\\pi}\\sin\\pi(x - v_0t)$。\n迴路以 $v_0$ 移動，$x = x_0 + v_0t$，$x - v_0t = x_0$ 固定，所以 Φ 不隨時間改變，emf = 0。\n物理意義：場型本身也以 $v_0$ 往 +x 移動，迴路與場相對靜止；拆開看，變壓器電動勢與運動電動勢大小相等、互相抵消。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（成大）",
+    "id": "109-grad-nckuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "The xy-plane serves as the interface between two different media. Media 1 (z < 0) is filled with a material whose relative permeability is $\\mu_{r1}$ = 6, and medium 2 (z > 0) is filled with a material whose relative permeability is $\\mu_{r2}$ = 4. If the material carries surface current density $\\vec K = (1/\\mu_0)\\hat a_y$ mA/m on the interface, and magnetic flux density field $\\vec B_2 = 5\\hat a_x + 8\\hat a_z$ mWb/m² in media 2, find the magnetic flux density field and magnetic intensity field in media 1.",
+    "blanks": [
+      "$\\vec B_1 = 1.5\\hat a_x + 8\\hat a_z$ mWb/m²，$\\vec H_1 = \\dfrac{1}{\\mu_0}(0.25\\hat a_x + 1.333\\hat a_z)$ mA/m ≈ 199 $\\hat a_x$ + 1061 $\\hat a_z$ A/m"
+    ],
+    "explanation": "$\\vec H_2 = \\frac{\\vec B_2}{4\\mu_0} = \\frac1{\\mu_0}(1.25\\hat a_x + 2\\hat a_z)$ mA/m。\n法向 B 連續：$B_{1z} = 8$。\n切向：$\\hat a_{n2}\\times(\\vec H_1 - \\vec H_2) = \\vec K$，$\\hat a_{n2}$ 由介質 2 指向介質 1 $= -\\hat a_z$。$-\\hat a_z\\times(\\Delta H_x\\hat a_x) = -\\Delta H_x\\hat a_y = \\frac1{\\mu_0}\\hat a_y$ ⇒ $H_{1x} = \\frac{1.25 - 1}{\\mu_0}$，$H_{1y} = 0$。\n$B_{1x} = 6\\mu_0H_{1x} = 1.5$；$H_{1z} = \\frac{8}{6\\mu_0}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（成大）",
+    "id": "109-grad-nckuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A uniform plane wave propagating in a medium has $\\vec E = 2e^{-\\alpha z}\\sin(10^8t - \\beta z)\\hat a_y$ V/m. If the medium is characterized by permittivity $\\varepsilon = \\frac{10^{-9}}{36\\pi}$ F/m and permeability μ = 20 × 4π × 10⁻⁷ H/m, and conductivity σ = 3 S/m, find α, β, and magnetic intensity field.",
+    "blanks": [
+      "α = β ≈ 61.4（Np/m、rad/m）；$\\vec H = -\\hat a_x0.0691e^{-61.4z}\\sin(10^8t - 61.4z - \\pi/4)$ A/m"
+    ],
+    "explanation": "損耗正切 $\\frac{\\sigma}{\\omega\\varepsilon} = \\frac{3}{10^8\\times8.84\\times10^{-12}} \\approx 3390 \\gg 1$，良導體。\n$\\alpha = \\beta = \\sqrt{\\frac{\\omega\\mu\\sigma}{2}} = \\sqrt{\\frac{10^8\\times2.513\\times10^{-5}\\times3}{2}} \\approx 61.4$。\n$\\eta = \\sqrt{\\frac{\\omega\\mu}{\\sigma}}\\angle45^\\circ \\approx 28.9\\angle45^\\circ\\,\\Omega$。\nE 沿 y、往 +z：$\\vec H = \\frac1\\eta\\hat a_z\\times\\vec E$，$\\hat a_z\\times\\hat a_y = -\\hat a_x$，振幅 2/28.9，相位落後 45°。"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（成大）",
+    "id": "109-grad-nckuem-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A 75 Ω lossless transmission line is terminated with an inductive load given by (45 + j60) Ω, as shown below. Calculate (a) the load reflection coefficient $\\Gamma_L$, (b) the standing-wave ratio SWR on the line, (c) the percentage time-average incident power that is absorbed by the load, and (d) the line voltages $V_{max}$ and $V_{min}$ positions that are nearest to the load.",
+    "blanks": [
+      "(a) $\\Gamma_L = j0.5 = 0.5\\angle90^\\circ$；(b) SWR = 3；(c) 75%；(d) $V_{max}$ 在距負載 λ/8，$V_{min}$ 在 3λ/8"
+    ],
+    "explanation": "(a) $\\Gamma_L = \\frac{-30 + j60}{120 + j60} = \\frac{(-30 + j60)(120 - j60)}{18000} = \\frac{j9000}{18000}$。\n(b) $\\frac{1 + 0.5}{1 - 0.5} = 3$。(c) $1 - |\\Gamma|^2 = 0.75$。\n(d) 電壓最大在相角 $\\theta_\\Gamma - 2\\beta d = 0$：$d = \\frac{90^\\circ}{720^\\circ}\\lambda = \\frac\\lambda8$；最小再加 λ/4。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-nckuem-09.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 109,
+    "subject": "電磁學（成大）",
+    "id": "109-grad-nckuem-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A metallic cavity resonator filled with air is built from a section of a waveguide with dimension a = 4.755 cm and b = 2.215 cm by shorting the waveguide with two conducting plates with length d along z-axis. The cavity is required to resonate at 8 GHz in the $TE_{101}$ mode. (a) Find the length d of the shorted section necessary. (b) Give the name ($TE_{mnl}$ or $TM_{mnl}$, looking in the z direction) of the dominant mode (the one with the lowest resonant frequency) and what is its resonant frequency?",
+    "blanks": [
+      "(a) d ≈ 2.04 cm；(b) $TM_{110}$，約 7.47 GHz"
+    ],
+    "explanation": "(a) $f_{101} = \\frac c2\\sqrt{\\frac1{a^2} + \\frac1{d^2}} = 8$ GHz：$\\left(\\frac{8}{15}\\right)^2 = 0.2844 = 0.04423 + \\frac1{d^2}$（以 cm 計）⇒ d ≈ 2.040 cm。\n(b) 三個尺寸 4.755 > 2.215 > 2.040，最低模態用最大的兩個尺寸 a、b：對 z 方向來說是 $TM_{110}$（$E_z$ 不需沿 z 變化）。\n$f_{110} = 15\\sqrt{\\frac1{4.755^2} + \\frac1{2.215^2}} = 15\\sqrt{0.04423 + 0.20383} \\approx 7.47$ GHz < 8 GHz。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/109-grad-nckuem-10.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
