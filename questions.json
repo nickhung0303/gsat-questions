@@ -363790,5 +363790,280 @@
     ],
     "explanation": "兩條線在平面 A 並聯（圖中交叉的線只改變極性，不影響阻抗）。\na. 四分之一波長轉換 $Z_{in} = Z_0^2/R_L$：線 1 為 10000/10 = 1000 Ω，線 2 為 400/1000 = 0.4 Ω。\nb. $V_A = 1\\times\\frac{0.39984}{50.39984} = 7.93$ mV（振幅）；無損線送入的功率等於負載功率：$P = \\frac{|V_A|^2}{2Z_{in}}$。\nc. 直流時傳輸線只是導線，兩電阻直接並聯。\nd. $V_A = \\frac{9.901}{59.901} = 0.1653$ V，$P = V_A^2/R$（直流不除 2）。\n可見 λ/4 線讓高頻時功率幾乎全給 R_L2，直流時則幾乎全給 R_L1。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-ccuem-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中正）",
+    "id": "102-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "1. 有三個平面形的介質置於兩個理想導體中，形成一個電容的結構，其橫切面如圖一所示。本結構中介質的相對介電係數（$\\varepsilon_{r1}$ = 9、$\\varepsilon_{r2}$ = 4、$\\varepsilon_{r3}$ = 12），以及厚度（$t_1$ = 0.5 μm、$t_2$ = 3 μm、$t_3$ = 0.5 μm）標註在圖一。\na. 試計算在這兩個理想導體中的電容密度為多少 pF/mm²。(6%)（提示 1：電容密度即 1 mm² 的面積之下，有多少 pF 的電容值）（提示 2：真空中介電常數 ε₀ = 8.85×10⁻¹² F/m）\nb. 現在將一個直流電壓源 Vi 加在本電容結構中。假設介質 1～介質 3 能承受的最高電場強度皆為 (10⁶ V/m)。若超過這電場強度，則此介質就會損壞。假設逐漸增加 Vi，請問哪個介質最先損壞。(6%)\nc. 承上題，計算此電容結構最高能承受的電壓為多少伏特 (V)？(6%)",
+    "blanks": [
+      "a. ≈ 10.4 pF/mm²；b. 介質 2（εr = 4 最小，電場最大）；c. ≈ 3.39 V"
+    ],
+    "explanation": "三層串聯：$\\frac{1}{C'} = \\frac{1}{\\varepsilon_0}\\left(\\frac{t_1}{9} + \\frac{t_2}{4} + \\frac{t_3}{12}\\right) = \\frac{8.472\\times10^{-7}}{\\varepsilon_0}$，$C' = 1.045\\times10^{-5}$ F/m² = 10.45 pF/mm²（1 F/m² = 10⁶ pF/mm²）。\nb. 法向 D 連續，$E_i = D/\\varepsilon_i$，εr 最小的層電場最大。\nc. $E_2 = 10^6$ ⇒ $D = 4\\varepsilon_0\\times10^6$；$V = D\\sum\\frac{t_i}{\\varepsilon_i} = 4\\times10^6\\times8.472\\times10^{-7}$。此時 E₁ = 4.4×10⁵、E₃ = 3.3×10⁵ V/m。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-ccuem-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中正）",
+    "id": "102-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "2. 請寫出 Maxwell 四大方程式 (16%)\n注意：* 用積分形式表示 * 以時域方式來表示 * 使用規定的標示符號：電場 $\\vec E$、磁場 $\\vec H$、電荷 Q、Permittivity ε、Permeability μ",
+    "blanks": [
+      "$\\oint_C\\vec E\\cdot d\\vec l = -\\dfrac{d}{dt}\\int_S\\mu\\vec H\\cdot d\\vec s$；$\\oint_C\\vec H\\cdot d\\vec l = I + \\dfrac{d}{dt}\\int_S\\varepsilon\\vec E\\cdot d\\vec s$（I 為穿過 S 的傳導電流，可寫成 dQ/dt 的形式）；$\\oint_S\\varepsilon\\vec E\\cdot d\\vec s = Q$；$\\oint_S\\mu\\vec H\\cdot d\\vec s = 0$"
+    ],
+    "explanation": "依序為法拉第定律、安培–Maxwell 定律、高斯定律、磁通守恆。規定符號沒有電流，安培定律的傳導電流項可寫成 I（或流過曲面的電荷率）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中正）",
+    "id": "102-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 16,
+    "question": "3. 圖二中標示出四個位於 Smith Chart 上不同位置的反射係數（$\\Gamma_A$ = 0、$\\Gamma_B$ = 1∠180°、$\\Gamma_C$ = 1∠0°、$\\Gamma_D$ = 0.5∠45°），若本系統的特性阻抗 $Z_0$ 為 50 Ω。請將這四個反射係數所對應的阻抗值計算出來。(16%)（注意：請以 R + jX 的形式表示所計算出來的阻抗，且單位使用 Ω）",
+    "blanks": [
+      "$Z_A = 50 + j0$；$Z_B = 0 + j0$（短路）；$Z_C$ → ∞（開路）；$Z_D \\approx 69.1 + j65.1\\,\\Omega$"
+    ],
+    "explanation": "$Z = Z_0\\frac{1 + \\Gamma}{1 - \\Gamma}$。\n$\\Gamma_D = 0.354 + j0.354$：$\\frac{1.354 + j0.354}{0.646 - j0.354}$，乘共軛 ⇒ $\\frac{(1.354 + j0.354)(0.646 + j0.354)}{0.542} = \\frac{0.749 + j0.708}{0.542}$，× 50。\nΓ_D 在上半圓，為電感性。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/102-grad-ccuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中正）",
+    "id": "102-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (a)(5%) 試描繪外加電場作用在一獨立電中性導體後之電力線分佈情形。（電場方向自行假設）\n(b)(5%) 承(a)小題，此時感應電荷形成，其作用為何？",
+    "blanks": [
+      "(a) 導體內部 E = 0、沒有電力線；外部電力線彎向導體並垂直於表面進出：迎著電場來向的一側電力線終止於導體（負電荷），另一側由導體發出（正電荷），遠處恢復原本的均勻場；(b) 感應電荷（正負等量、總和為零）在導體內產生與外加場大小相等、方向相反的電場，使導體內部總電場為零、導體成為等位體，同時使表面附近外部電場垂直於表面"
+    ],
+    "explanation": "以導體球、外加場 $E_0\\hat x$ 為例：表面電荷 $\\rho_s = 3\\varepsilon_0E_0\\cos\\theta$，外部場等於均勻場加上一個電偶極場。\n感應電荷只出現在表面（內部 ρ = 0），形成過程約在鬆弛時間 ε/σ 內完成，對金屬極短。"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中正）",
+    "id": "102-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "5. 試判斷下列兩個電場是否皆源自於電荷分佈(charge distribution)所形成，並分別證明之。\n(a)(5%) $\\vec E(\\rho, \\phi, z) = \\hat\\phi\\dfrac{\\rho}{\\rho_0}E_0$；\n(b)(5%) $\\vec E(\\rho, \\phi, z) = \\hat\\rho\\dfrac{a}{\\rho^2}(1 + \\cos\\phi) + \\hat\\phi\\dfrac{a}{\\rho^2}\\sin\\phi$",
+    "blanks": [
+      "(a) 不是：$\\nabla\\times\\vec E = \\hat z\\dfrac{2E_0}{\\rho_0} \\ne 0$，不是靜電場（只能由時變磁場感應產生），且 ∇·E = 0、沒有電荷；(b) 是：$\\nabla\\times\\vec E = 0$，可由電荷產生，對應電荷密度 $\\rho_v = \\varepsilon_0\\nabla\\cdot\\vec E = -\\dfrac{\\varepsilon_0a}{\\rho^3}$"
+    ],
+    "explanation": "(a) $(\\nabla\\times\\vec E)_z = \\frac1\\rho\\frac{\\partial(\\rho E_\\phi)}{\\partial\\rho} = \\frac1\\rho\\cdot\\frac{2\\rho E_0}{\\rho_0}$；∇·E = $\\frac1\\rho\\partial_\\phi E_\\phi = 0$。\n(b) $(\\nabla\\times\\vec E)_z = \\frac1\\rho\\left[\\frac{\\partial(\\rho E_\\phi)}{\\partial\\rho} - \\frac{\\partial E_\\rho}{\\partial\\phi}\\right] = \\frac1\\rho\\left[-\\frac{a\\sin\\phi}{\\rho^2} + \\frac{a\\sin\\phi}{\\rho^2}\\right] = 0$，其他分量也為 0。\n$\\nabla\\cdot\\vec E = \\frac1\\rho\\frac{\\partial(\\rho E_\\rho)}{\\partial\\rho} + \\frac1\\rho\\frac{\\partial E_\\phi}{\\partial\\phi} = -\\frac{a(1 + \\cos\\phi)}{\\rho^3} + \\frac{a\\cos\\phi}{\\rho^3} = -\\frac{a}{\\rho^3}$。（電位 $V = \\frac{a(1 + \\cos\\phi)}{\\rho}$ 可驗證 E = −∇V。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中正）",
+    "id": "102-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "6. (a)(5%) 向量場 $\\vec B(r, \\theta, \\phi) = \\hat r\\dfrac{1}{r^2}\\sin\\phi\\cos^2\\theta$ 是否代表一靜態磁通密度(static magnetic flux density)分佈，請說明之。\n(b)(5%) 對應於上述向量場 $\\vec B$ 的電流密度為何？",
+    "blanks": [
+      "(a) 是：$\\nabla\\cdot\\vec B = \\dfrac{1}{r^2}\\dfrac{\\partial}{\\partial r}(r^2B_r) = \\dfrac1{r^2}\\dfrac{\\partial}{\\partial r}(\\sin\\phi\\cos^2\\theta) = 0$，滿足無磁單極條件；(b) $\\vec J = \\dfrac{1}{\\mu_0}\\nabla\\times\\vec B = \\dfrac{1}{\\mu_0r^3}\\left[\\hat\\theta\\dfrac{\\cos\\phi\\cos^2\\theta}{\\sin\\theta} + \\hat\\phi\\sin\\phi\\sin2\\theta\\right]$"
+    ],
+    "explanation": "(b) 球座標，只有 $B_r$：$(\\nabla\\times\\vec B)_\\theta = \\frac1r\\left[\\frac{1}{\\sin\\theta}\\frac{\\partial B_r}{\\partial\\phi} - \\frac{\\partial(rB_\\phi)}{\\partial r}\\right] = \\frac{\\cos\\phi\\cos^2\\theta}{r^3\\sin\\theta}$；$(\\nabla\\times\\vec B)_\\phi = \\frac1r\\left[\\frac{\\partial(rB_\\theta)}{\\partial r} - \\frac{\\partial B_r}{\\partial\\theta}\\right] = \\frac{2\\sin\\phi\\cos\\theta\\sin\\theta}{r^3}$；$(\\nabla\\times\\vec B)_r = 0$。\n靜磁 $\\nabla\\times\\vec H = \\vec J$，真空中 $\\vec H = \\vec B/\\mu_0$。（可檢查 ∇·J = 0。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 102,
+    "subject": "電磁學（中正）",
+    "id": "102-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "7. 頻率為 2.5 GHz 之平面波由介質 1($\\varepsilon_{r1}$ = 8，$\\mu_{r1}$ = 2，$\\sigma_1$ = 0)垂直入射進入介質 2($\\varepsilon_{r2}$ = 2，$\\mu_{r2}$ = 2，$\\sigma_2$ = 0)，兩介質相接之介面為座標系統之原點(z = 0)，入射波之電場部分為 $\\vec E = 250e^{-j\\beta_1z}\\hat x$。試問：\n(a)(5%) 在介質 1 中之反射係數 Γ(z)。\n(b)(5%) 反射之電場波之振幅大小。\n(c)(5%) 穿透之磁場波之振幅大小。\n(d)(5%) 於位置(z = −2.25 cm)處之阻抗大小。",
+    "blanks": [
+      "(a) $\\Gamma(z) = \\dfrac13e^{j2\\beta_1z}$，$\\beta_1 = \\dfrac{2\\pi\\times2.5\\times10^9\\times4}{c} \\approx 209.4$ rad/m（λ₁ = 3 cm）；(b) ≈ 83.3 V/m；(c) $\\dfrac{4}{3}\\times\\dfrac{250}{377} \\approx 0.884$ A/m；(d) $Z(-2.25\\text{ cm}) = \\dfrac{\\eta_1}{2} = \\dfrac{\\eta_0}{4} \\approx 94.2\\,\\Omega$（純電阻）"
+    ],
+    "explanation": "$n_1 = \\sqrt{8\\times2} = 4$、$\\eta_1 = \\eta_0\\sqrt{2/8} = \\eta_0/2$；$\\eta_2 = \\eta_0\\sqrt{2/2} = \\eta_0$。\n$\\Gamma_0 = \\frac{\\eta_2 - \\eta_1}{\\eta_2 + \\eta_1} = \\frac13$，$\\tau = 1 + \\Gamma_0 = \\frac43$。\n(c) 穿透 E = 333.3 V/m，$H = E/\\eta_2$。\n(d) z = −0.75λ₁ ⇒ $2\\beta_1z = -3\\pi$ ⇒ Γ = −1/3（電壓極小處）；$Z = \\eta_1\\frac{1 + \\Gamma}{1 - \\Gamma} = \\eta_1\\cdot\\frac{2/3}{4/3}$，即 $\\eta_1/S$，S = 2。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中正）",
+    "id": "101-grad-ccuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Note: ε₀ = 8.854×10⁻¹² F/m, μ₀ = 1.26×10⁻⁶ H/m\n1. (15%) (a) Please determine the expression for the capacitance C of a metallic sphere of radius a situated in air.\n(b) In terms of the resistance R between the metallic sphere and the grounding reference in air (at infinity), the corresponding relaxation time is $RC = \\dfrac{\\varepsilon_0}{\\sigma}$. If the metallic sphere of radius 6 cm is buried in a homogeneous earth of conductivity σ = 10⁻³ S/m and relative dielectric constant $\\varepsilon_r$ = 3, its center is at a depth 5m with respect to the ground surface. Please determine the resistance R between the metallic sphere and the grounding reference in earth.\n(c) A 12 kV potential with respect to the reference point at infinity supports a steady current flowing through the metallic sphere of (b), please determine the tangential component of the electric field intensity vector on the earth surface using the image theory and superposition principle.",
+    "blanks": [
+      "(a) $C = 4\\pi\\varepsilon_0a$；(b) 忽略地表：$R = \\dfrac{1}{4\\pi\\sigma a} \\approx 1326\\,\\Omega$；計入地表（鏡像）：$R = \\dfrac{1}{4\\pi\\sigma}\\left(\\dfrac1a + \\dfrac1{2d}\\right) \\approx 1334\\,\\Omega$；(c) I ≈ 9.0 A，地表上距球正上方水平距離 ρ 處 $E_t = \\dfrac{I\\rho}{2\\pi\\sigma(\\rho^2 + d^2)^{3/2}} \\approx \\dfrac{1432\\rho}{(\\rho^2 + 25)^{3/2}}$ V/m（徑向向外），在 ρ = d/√2 ≈ 3.54 m 處最大約 22 V/m"
+    ],
+    "explanation": "(a) 孤立球電位 $\\frac{Q}{4\\pi\\varepsilon_0a}$。\n(b) $R = \\frac{\\varepsilon}{\\sigma C}$，介質中 $C = 4\\pi\\varepsilon a$ ⇒ $R = \\frac{1}{4\\pi\\sigma a}$（與 ε 無關）。地表上方 σ = 0，電流不能穿出，相當於在地表上方對稱位置（距球心 2d）放一個同號的鏡像電流源；球電位 $V = \\frac{I}{4\\pi\\sigma}\\left(\\frac1a + \\frac1{2d}\\right)$。\n(c) I = 12000/1334。實際電流源與鏡像源到地表點的距離都是 $r = \\sqrt{\\rho^2 + d^2}$，各自電場 $\\frac{I}{4\\pi\\sigma r^2}$；垂直分量相消、水平分量相加：$2\\cdot\\frac{I}{4\\pi\\sigma r^2}\\cdot\\frac{\\rho}{r}$。（跨步電壓問題。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中正）",
+    "id": "101-grad-ccuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "2. (15%) As seen in Fig.1, a conducting cone (angle θ₀) is placed on a grounded conducting plane with a tiny gap separating it from the plane. The cone is maintained at a voltage $V_0$ Volts.\n(a) (5%) Use Laplace's equation to find the electric potential V(r, θ, φ) in the region θ₀ < θ < π（ref: $\\int\\frac{d\\theta}{\\sin\\theta} = \\ln(\\tan\\frac\\theta2) + C$）\n(b) (10%) Please also derive the electric filed in the region θ₀ < θ < π and the charge density on the two conductors.（錐頂在原點、軸向上，接地平面為 θ = π/2，場區實際為 θ₀ < θ < π/2）",
+    "blanks": [
+      "(a) $V = V_0\\dfrac{\\ln\\tan(\\theta/2)}{\\ln\\tan(\\theta_0/2)}$；(b) $\\mathbf E = -\\hat\\theta\\dfrac{V_0}{r\\sin\\theta\\ln\\tan(\\theta_0/2)}$（θ₀ < 90° 時 ln tan(θ₀/2) < 0，E 沿 +θ̂，由錐指向平面）；錐面 $\\rho_s = -\\dfrac{\\varepsilon_0V_0}{r\\sin\\theta_0\\ln\\tan(\\theta_0/2)}$（> 0）；接地平面 $\\rho_s = \\dfrac{\\varepsilon_0V_0}{r\\ln\\tan(\\theta_0/2)}$（< 0）"
+    ],
+    "explanation": "V 只與 θ 有關：$\\frac{1}{r^2\\sin\\theta}\\frac{d}{d\\theta}\\left(\\sin\\theta\\frac{dV}{d\\theta}\\right) = 0$ ⇒ $V = A\\ln\\tan\\frac\\theta2 + B$。θ = π/2 時 V = 0 ⇒ B = 0；θ = θ₀ 時 V = V₀。\n$E_\\theta = -\\frac1r\\frac{dV}{d\\theta} = -\\frac{A}{r\\sin\\theta}$。\n錐面法向（指向場區）$+\\hat\\theta$：$\\rho_s = \\varepsilon_0E_\\theta(\\theta_0)$；平面法向（指向場區，往上）$-\\hat\\theta$：$\\rho_s = -\\varepsilon_0E_\\theta(\\pi/2)$。兩者都隨 1/r 增大，往錐頂集中。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ccuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中正）",
+    "id": "101-grad-ccuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) The polarization vector of a dielectric rod with radius 10cm along the y-axis from y = 0 to 5m is $\\vec P = (y^2 + 5)\\hat y$,\n(a) Please derive the bound volume charge density and the surface polarization charge on each surface,\n(b) How about the total bound charge?",
+    "blanks": [
+      "(a) $\\rho_{pv} = -\\nabla\\cdot\\vec P = -2y$ C/m³；端面 y = 5 m：$\\rho_{ps} = \\vec P\\cdot\\hat y = 30$ C/m²；端面 y = 0：$\\rho_{ps} = \\vec P\\cdot(-\\hat y) = -5$ C/m²；側面：$\\rho_{ps} = 0$（P 平行於側面）；(b) 總束縛電荷 = 0（體積 −0.25π C，兩端面合計 +0.25π C）"
+    ],
+    "explanation": "截面積 π(0.1)² = 0.01π m²。\n體積：$\\int_0^5(-2y)(0.01\\pi)dy = -0.25\\pi$；端面：$(30 - 5)\\times0.01\\pi = 0.25\\pi$。\n介質整體電中性，束縛電荷總和必為零。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中正）",
+    "id": "101-grad-ccuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "4. (10%) A wire bent as shown in Fig. 2, lies in the xy-plane and carries a current I flowing from −(a+L) to (a+L). If the magnetic flux density in the region is $B\\hat z$, please to determine the magnetic force acting on the wire.（導線：沿 x 軸由 x = −(a+L) 到 −a 的直線、半徑 a 的半圓弧、再由 x = a 到 a+L 的直線）",
+    "blanks": [
+      "$\\vec F = -2IB(a + L)\\hat y$"
+    ],
+    "explanation": "均勻磁場中任意形狀導線所受的力只取決於起點到終點的直線向量：$\\vec F = I\\int d\\vec l\\times\\vec B = I\\vec L_{eff}\\times\\vec B$，$\\vec L_{eff} = 2(a + L)\\hat x$。\n$\\hat x\\times\\hat z = -\\hat y$。半圓弧部分的力為 $2IaB$（同方向），兩直線部分各 $ILB$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ccuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中正）",
+    "id": "101-grad-ccuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "5. (15%) Consider a standard air-filled rectangular waveguide with dimensions a = 8 cm, b = 4 cm and L = 6 m, as shown in Fig. 3.\n(a) What wave modes can propagate along this waveguide at a frequency of f = 4.5 GHz?\n(b) What is the dominant (operating) frequency range of this waveguide?\n(c) If two signals (f₁ = 2 GHz, f₂ = 3 GHz) are launched at the same instant of time at one end of the waveguide, find the time lag between the two signals as they are received on the other end of the waveguide.",
+    "blanks": [
+      "(a) TE₁₀（1.875 GHz）、TE₂₀ 與 TE₀₁（3.75 GHz）、TE₁₁ 與 TM₁₁（4.19 GHz）；(b) 1.875～3.75 GHz；(c) 2 GHz 需 ≈ 57.2 ns、3 GHz 需 ≈ 25.6 ns，時間差 ≈ 31.6 ns"
+    ],
+    "explanation": "$f_{c,mn} = \\frac c2\\sqrt{(m/a)^2 + (n/b)^2}$：$f_{c10} = \\frac{c}{0.16} = 1.875$ GHz；下一個 TE₂₀ = TE₀₁ = 3.75 GHz；(1,1) = 4.19 GHz；(2,1) = 5.30 GHz > 4.5。\n(c) 兩個頻率都只有 TE₁₀；訊號以群速 $u_g = c\\sqrt{1 - (f_c/f)^2}$ 前進：2 GHz 時 0.349c，3 GHz 時 0.781c；t = L/u_g。低頻成分較慢到達（色散）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/101-grad-ccuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中正）",
+    "id": "101-grad-ccuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "6. (15%) The instantaneous magnetic field intensity vector of a wave propagating in a lossy non-magnetic medium ($\\varepsilon_r$ = 10, $\\mu_r$ = 1) is given by\n$\\vec H(t, x) = 5e^{-\\alpha x}[\\cos(2.4\\times10^8t - 2.83x)\\hat z + \\sin(2.4\\times10^8t - 2.83x)\\hat y]$\n(a) Determine the attenuation coefficient α?\n(b) Determine the instantaneous electric field intensity vector?\n(c) If this wave is incident normally on a perfect conductor plane, please determine the polarization of the reflected wave?",
+    "blanks": [
+      "(a) α ≈ 1.26 Np/m（對應 σ ≈ 0.024 S/m）；(b) $\\eta \\approx 97.6\\angle24.0^\\circ\\,\\Omega$，$\\vec E = 488e^{-1.26x}\\left[\\cos(2.4\\times10^8t - 2.83x + 24^\\circ)\\hat y - \\sin(2.4\\times10^8t - 2.83x + 24^\\circ)\\hat z\\right]$ V/m；(c) 入射波為左旋圓極化（IEEE，沿 +x），反射波為右旋圓極化（沿 −x）"
+    ],
+    "explanation": "(a) 無損時 $\\beta_0 = \\omega\\sqrt{\\mu\\varepsilon} = 2.4\\times10^8\\sqrt{1.26\\times10^{-6}\\times10\\times8.854\\times10^{-12}} = 2.535$；有損 $\\gamma^2 = (\\alpha + j\\beta)^2 = -\\omega^2\\mu\\varepsilon + j\\omega\\mu\\sigma$ ⇒ $\\beta^2 - \\alpha^2 = \\beta_0^2$ ⇒ $\\alpha = \\sqrt{2.83^2 - 2.535^2}$；$\\sigma = \\frac{2\\alpha\\beta}{\\omega\\mu}$。\n(b) $\\eta = \\frac{j\\omega\\mu}{\\gamma} = \\frac{302.4\\angle90^\\circ}{3.097\\angle65.97^\\circ}$。往 +x：$\\vec E = \\eta\\vec H\\times\\hat x$；H 相量 $5(\\hat z - j\\hat y)$，$\\vec H\\times\\hat x = 5(\\hat y + j\\hat z)$，E 相位再超前 24°。\n(c) $\\hat y + j\\hat z$ 且 $\\hat y\\times\\hat z = \\hat x$（傳播方向）⇒ 左旋圓（$\\hat a_1 - j\\hat a_2$ 才是右旋）。PEC 反射後切向 E 反號、傳播方向反轉，旋向相對新的傳播方向變為右旋。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中正）",
+    "id": "101-grad-ccuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "7. (8%) A radar antenna radiates a 20-GHz electromagnetic wave with the amplitude of the electric field intensity approximately given by the following function of the distance r from the radar: $E_m(r) = (5/r)$ (kV/m). According to IEEE standard, the safety limits for human exposure to electromagnetic radiation allows the maximum time-average intensity of the Poynting vector in uncontrolled environment is $(P_{avg})_{max}$ = 100 W/m² for frequencies between 15 GHz and 300 GHz.\n(a) Based on this standard, what is the radius of the unsafe zone around the antenna?\n(b) From your opinion, for the frequencies below 15 GHz, the maximum intensity of the safety limit should be increased or reduced? Briefly explain your reason.",
+    "blanks": [
+      "(a) r ≈ 18.2 m；(b) 應降低（更嚴格）：頻率越低集膚深度越大，電磁波能深入人體內部組織加熱（而非只在皮膚表層），且在數十 MHz～數百 MHz 會與人體尺寸共振而吸收最多，所以低頻（尤其 30–300 MHz）的容許功率密度應較低"
+    ],
+    "explanation": "(a) $P_{avg} = \\frac{E_m^2}{2\\eta_0} = \\frac{(5000/r)^2}{2\\times377} \\le 100$ ⇒ $r^2 \\ge \\frac{2.5\\times10^7}{75400} = 331.6$。\n(b) IEEE C95.1 在 30–300 MHz 的限值約 2 W/m²（一般大眾），比毫米波段的 10–100 W/m² 低得多。"
+  },
+  {
+    "examType": "研究所",
+    "year": 101,
+    "subject": "電磁學（中正）",
+    "id": "101-grad-ccuem-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "8. (12%) Write the differential form of time-harmonic Maxwell's equations",
+    "blanks": [
+      "$\\nabla\\times\\mathbf E = -j\\omega\\mathbf B$；$\\nabla\\times\\mathbf H = \\mathbf J + j\\omega\\mathbf D$；$\\nabla\\cdot\\mathbf D = \\rho_v$；$\\nabla\\cdot\\mathbf B = 0$（E、H、D、B、J、ρv 為相量，時間因子 $e^{j\\omega t}$）"
+    ],
+    "explanation": "由時域方程把 ∂/∂t 換成 jω 得到；在線性介質中 D = εE、B = μH、J = σE，第二式可寫成 $\\nabla\\times\\mathbf H = (\\sigma + j\\omega\\varepsilon)\\mathbf E$。"
   }
 ]
