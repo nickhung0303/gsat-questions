@@ -358581,5 +358581,222 @@
     ],
     "explanation": "$z_L = 0.25$，$y_L = 4$，$|\\Gamma| = 0.6$。\nb) 沿線往電源方向：$y(d) = \\frac{4 + j\\tan\\beta d}{1 + j4\\tan\\beta d}$，令實部 = 1，最短 d ≈ 0.0738λ，得 $y = 1 - j1.5$。開路短截線導納 $j\\tan\\beta l = +j1.5$ ⇒ $l = \\frac{\\tan^{-1}1.5}{2\\pi}\\lambda \\approx 0.156\\lambda$。（另一解 d ≈ 0.426λ、l ≈ 0.344λ 較長。）\nc) 雙短截線間距 λ/8：負載處的導納（加上 l₁ 的 $jb_1$ 後）經 λ/8 線必須落在 g = 1 圓上，等價於負載點的 g 必須在「旋轉後的 g = 1 圓」內，其上限 $g_{max} = \\frac{1}{\\sin^2\\beta d} = 2$。$g_L = 4 > 2$，不論 $l_1$ 為何都無法匹配。實務解法：在負載與 l₁ 短截線之間插入一小段線（例如 λ/8 左右）或改變短截線間距。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-ncuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中央）",
+    "id": "104-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Problem 1 (10%) Consider a parallel-plate capacitor. The area of the parallel-plate capacitor is 1 mm². The distance between the two metal electrodes is 500 nm. The relative permittivity and the conductivity of the dielectric material between the electrodes are 565 and 5×10⁻⁷ S/m, respectively.\na) (5%) Please calculate the capacitance of the parallel-plate capacitor.\nb) (5%) Please calculate the resistance of the parallel-plate capacitor.",
+    "blanks": [
+      "a) $C = \\dfrac{565\\varepsilon_0\\times10^{-6}}{5\\times10^{-7}} = 1130\\varepsilon_0 \\approx 10$ nF；b) $R = \\dfrac{d}{\\sigma A} = 1$ MΩ"
+    ],
+    "explanation": "a) $1130\\times\\frac{10^{-9}}{36\\pi} = \\frac{1130}{36\\pi}$ nF ≈ 9.99 nF。\nb) $\\frac{5\\times10^{-7}}{5\\times10^{-7}\\times10^{-6}} = 10^6\\,\\Omega$。（$RC = \\varepsilon/\\sigma \\approx 0.01$ s。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中央）",
+    "id": "104-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Problem 2 (10%) Consider two square conducting loops in free space as shown in the figure below. The small square loop is located at the center of the big square loop. The length of the edges of the big loop is $W_1$. The length of the edges of the small loop is $W_2$. Please find the mutual inductance between the two conducting loops. (You may assume $W_1 \\gg W_2$.)",
+    "blanks": [
+      "$M \\approx \\dfrac{2\\sqrt2\\mu_0W_2^2}{\\pi W_1}$"
+    ],
+    "explanation": "大迴路電流 I 在中心：每一邊（長 $W_1$、距中心 $W_1/2$）貢獻 $\\frac{\\mu_0I}{4\\pi(W_1/2)}(2\\sin45^\\circ) = \\frac{\\sqrt2\\mu_0I}{2\\pi W_1}$，四邊同向，$B_0 = \\frac{2\\sqrt2\\mu_0I}{\\pi W_1}$。\n小迴路面積 $W_2^2$ 內近似均勻：$M = \\frac{B_0W_2^2}{I}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-ncuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中央）",
+    "id": "104-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Problem 3 (30%) Consider a uniform plane wave which is left-hand circularly polarized and travels in the +z direction. This wave is incident normally on a perfectly conducting wall at z = 0.\na) (10%) Write down the phasor expression for the electric field of the incident wave.\nb) (10%) What is the polarization of the reflected wave? (Detailed explanation is required.)\nc) (10%) Write down the expression for the Poynting vector of the reflected wave based on a cosine time reference.",
+    "blanks": [
+      "a) $\\mathbf E_i = E_0(\\mathbf a_x + j\\mathbf a_y)e^{-j\\beta z}$（IEEE 定義的左旋）；b) $\\mathbf E_r = -E_0(\\mathbf a_x + j\\mathbf a_y)e^{j\\beta z}$，空間中旋轉方向不變但傳播方向反向，對 −z 而言為右旋圓極化；c) $\\mathcal P_r = -\\mathbf a_z\\dfrac{E_0^2}{\\eta_0}$（瞬時值為常數，等於時間平均的兩倍；入射功率被全部反射）"
+    ],
+    "explanation": "a) 時域 $E_x = E_0\\cos(\\omega t - \\beta z)$、$E_y = -E_0\\sin(\\omega t - \\beta z)$；z = 0 處 E 由 +x 轉向 −y，以 +z 為大拇指是順時針 ⇒ 左旋。\nb) 完全導體 Γ = −1。反射波時域 $E_x = -E_0\\cos(\\omega t + \\beta z)$、$E_y = E_0\\sin(\\omega t + \\beta z)$：z = 0 處 E 由 −x 轉向 +y…仍是同一個轉向（從 +z 方向看順時針），但大拇指改指 −z，順時針變成逆時針 ⇒ 右旋。\nc) $\\mathbf H_r = \\frac1{\\eta_0}(-\\mathbf a_z)\\times\\mathbf E_r$，$\\mathcal P_r = \\mathbf E_r\\times\\mathbf H_r = -\\mathbf a_z\\frac{|\\mathbf E_r(t)|^2}{\\eta_0}$，而圓極化 $|\\mathbf E_r(t)|^2 = E_0^2(\\cos^2 + \\sin^2) = E_0^2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中央）",
+    "id": "104-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Problem 4 (20%) A load of 35+j50 Ω is connected to a 10 GHz signal generator with a 50-Ω air transmission line. The sinusoidal voltage source and the output impedance of the signal generator are 1∠0° V and 50 Ω, respectively. The transmission line is lossless and its length is 3.6 cm.\na) (3%) Find the voltage at the output of the signal generator.\nb) (3%) Find the voltage at the load.\nc) (3%) Find the voltage standing-wave ratio on the transmission line.\nd) (3%) Find the average power delivered to the load.\ne) (6%) Based on the single-stub matching and the Smith Chart, find the position and length of a shorted-circuit stub to match the characteristic impedance, and draw all the results in your answer sheets.\nf) (1%) What is the characteristic impedance of the transmission line?\ng) (1%) Can the Smith Chart be used for impedance calculations on a lossy transmission line?",
+    "blanks": [
+      "a) $Z_{in} \\approx 40.9 - j55.7\\,\\Omega$，$V_{in} \\approx 0.648\\angle-22.2^\\circ$ V；b) $V_L \\approx 0.619\\angle-47.5^\\circ$ V；c) $|\\Gamma| \\approx 0.529$，VSWR ≈ 3.25；d) ≈ 1.80 mW；e) 距負載 0.275λ ≈ 0.83 cm 並聯長 0.108λ ≈ 0.32 cm 的短路短截線（另一解 0.436λ ≈ 1.31 cm、0.392λ ≈ 1.18 cm）；f) 50 Ω；g) 可以，但損耗使 |Γ| 沿線往電源方向遞減，軌跡是向內的螺線而非圓"
+    ],
+    "explanation": "λ = 3 cm，l = 1.2λ ≡ 0.2λ（βl = 72°），$z_L = 0.7 + j1$，$\\Gamma_L = \\frac{-0.3 + j}{1.7 + j} \\approx 0.529\\angle76.2^\\circ$。\na) $z_{in} = \\frac{z_L + j\\tan72^\\circ}{1 + jz_L\\tan72^\\circ}$，$V_{in} = \\frac{Z_{in}}{Z_{in} + 50}$。\nb) 由 $V_{in} = V^+(e^{j\\beta l} + \\Gamma_Le^{-j\\beta l})$ 解出 $V^+$，$V_L = V^+(1 + \\Gamma_L)$。\nd) $P = \\frac12|I_{in}|^2R_{in} = \\frac12\\frac{|V_L|^2R_L}{|Z_L|^2}$（兩者相等，無損）。\ne) 並聯短截線用導納：從 $y_L = 0.470 - j0.671$ 沿 |Γ| = 0.529 圓往電源方向，與 g = 1 圓交於 $1 \\pm j1.248$；短路短截線導納 $-j\\cot\\beta d$ 要抵消電納。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中央）",
+    "id": "104-grad-ncuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Problem 5 (15%)\na) (1%) What is meant by a cutoff frequency of a rectangular waveguide?\nb) (1%) Explain why the rectangular waveguide cannot support TEM waves.\nc) (1%) What is meant by the dominant mode of the rectangular waveguide?\nd) (1%) What are cavity resonators? (1%) What are their most desirable properties?\ne) (10%) An air-filled waveguide has the inner dimensions of 3 cm × 2 cm. At 10 GHz, determine the maximum average power transmitted along the waveguide without breakdown inside for the TE₁₀ mode. The dielectric strength of air is 3 MV/m.",
+    "blanks": [
+      "a) 模態能傳播的最低頻率，低於此 β 為虛數、波沿導波方向衰減；b) TEM 需兩個分離導體，空心波導只有一個導體（橫向場須滿足拉普拉斯方程，邊界等電位 ⇒ 場為 0）；c) 截止頻率最低的模態（a > b 時為 TE₁₀）；d) 用導體壁包住的封閉空間，只在離散的共振頻率存在駐波；優點是高 Q 值（低損耗、窄頻寬），可做濾波器、振盪器的頻率選擇元件；e) $P_{max} = \\dfrac{E_{max}^2ab}{4Z_{TE}} \\approx 3.1$ MW"
+    ],
+    "explanation": "e) $f_c = \\frac{c}{2a} = 5$ GHz，$Z_{TE} = \\frac{\\eta_0}{\\sqrt{1 - (5/10)^2}} \\approx 435\\,\\Omega$。\nTE₁₀ 中 $E_y = E_0\\sin\\frac{\\pi x}a$，平均功率 $P = \\frac{E_0^2}{2Z_{TE}}\\cdot\\frac{ab}{2}$。令 $E_0 = 3\\times10^6$ V/m：$P = \\frac{9\\times10^{12}\\times6\\times10^{-4}}{4\\times435} \\approx 3.10\\times10^6$ W。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（中央）",
+    "id": "104-grad-ncuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Problem 6 (15%)\na) (8%) Consider an infinitely long line charge with a line charge density $\\rho_l$ lying on the z axis in free space. The line charge moves along the z axis towards +z direction at a constant velocity u. Please find the expressions of the electric field intensity and magnetic flux density in cylindrical coordinates.\nb) (7%) Consider an infinitely long conducting wire carrying a dc current I. The conducting wire lies on the z axis in free space. The dc current flows in +z direction. Please find the expressions of the electric field intensity and magnetic flux density in cylindrical coordinates.",
+    "blanks": [
+      "a) $\\mathbf E = \\mathbf a_r\\dfrac{\\rho_l}{2\\pi\\varepsilon_0r}$，$\\mathbf B = \\mathbf a_\\phi\\dfrac{\\mu_0\\rho_lu}{2\\pi r}$；b) 導線電中性，外部 $\\mathbf E = 0$（理想導體；有限導電率時導線內有很小的軸向 $E = J/\\sigma$），$\\mathbf B = \\mathbf a_\\phi\\dfrac{\\mu_0I}{2\\pi r}$"
+    ],
+    "explanation": "a) 高斯定律得 E；移動的線電荷就是電流 $I = \\rho_lu$，安培定律得 B（u ≪ c 的情況，或把它看成穩態電流）。兩者關係 $\\mathbf B = \\frac{1}{c^2}\\mathbf u\\times\\mathbf E$。\nb) 一般導線中移動的電子與固定的正離子電荷抵消，沒有淨線電荷，所以沒有徑向電場，只有磁場。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中央）",
+    "id": "103-grad-ncuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "1. Draw all the results in your answer sheets.\n(a) (1%) Where is the point with the lowest impedance on the Smith Chart?\n(b) (1%) Where is the point with the highest impedance on the Smith Chart?\n(c) (2%) Plot the locus of the input reflection coefficient of a one-port shunt capacitor on the Smith Chart from DC to infinite frequency.\n(d) (2%) Plot the locus of the input reflection coefficient of a λ/4-long short-stub transmission line at 1 GHz on the Smith Chart from DC to 1 GHz.\n(e) (2%) Plot the locus of the input reflection coefficient of an one λ-long open-stub transmission line at 8 GHz on the Smith Chart from DC to 1 GHz.\n(f) (12%) Assume $\\Gamma_r$ and $\\Gamma_i$ are the real and imaginary parts of the voltage reflection coefficient Γ, r and x are the normalized resistance and normalized reactance of the load impedance $Z_L$, respectively. Determine the equations for the locus of the resistance and reactance on the Smith Chart.",
+    "blanks": [
+      "(a) 最左端 Γ = −1（短路，z = 0）；(b) 最右端 Γ = +1（開路，z = ∞）；(c) 沿單位圓下半部，從開路點 Γ = 1（DC）順時針到短路點 Γ = −1（∞）；(d) βl 由 0 到 π/2，$z = j\\tan\\beta l$ 從 0 到 j∞：沿單位圓上半部，從 Γ = −1 順時針到 Γ = +1；(e) 1 GHz 時長度為 λ/8，$z = -j\\cot\\beta l$ 從 −j∞ 到 −j1：沿單位圓下半部，從 Γ = +1 順時針到 Γ = −j；(f) r 圓：$\\left(\\Gamma_r - \\frac{r}{1 + r}\\right)^2 + \\Gamma_i^2 = \\left(\\frac1{1 + r}\\right)^2$；x 圓：$(\\Gamma_r - 1)^2 + \\left(\\Gamma_i - \\frac1x\\right)^2 = \\left(\\frac1x\\right)^2$"
+    ],
+    "explanation": "(c) 單埠並聯電容的輸入阻抗 $z = \\frac{1}{j\\omega CZ_0}$ 為純電抗（|Γ| = 1），電抗從 −∞ 變到 0。\n(d)(e) 無損短截線也是純電抗，軌跡都在單位圓上；頻率增加時沿圓周往電源方向（順時針）轉，轉角 2βl。8 GHz 時 1λ ⇒ 1 GHz 時 λ/8。\n(f) 由 $z = r + jx = \\frac{1 + \\Gamma}{1 - \\Gamma}$，分開實部與虛部：$r = \\frac{1 - \\Gamma_r^2 - \\Gamma_i^2}{(1 - \\Gamma_r)^2 + \\Gamma_i^2}$、$x = \\frac{2\\Gamma_i}{(1 - \\Gamma_r)^2 + \\Gamma_i^2}$，各自配方即得兩族圓（都通過 Γ = 1）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中央）",
+    "id": "103-grad-ncuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "2. Answer the following questions:\n(a) (2%) List the cutoff frequencies and dominant modes for the coaxial cable and parallel-plate waveguide.\n(b) (2%) List four features for the rectangular waveguide.\n(c) (2%) Which statements below are true for the antenna? 1) The antenna is a reciprocal device. 2) The same antenna can serve as a receiving or transmitting device. 3) The antenna is a key component in any wireless system. 4) The antenna size increases with the frequency. 5) The antenna is a component that radiates the RF power.\n(d) (5%) A metallic, water-filled ($\\varepsilon_r$), rectangular waveguide has the inner dimensions of a by b (a > 2b). If only one mode is allowed to propagate, what is the bandwidth of this waveguide?\n(e) (4%) Assume the length of the waveguide is d, and d > a > 2b, determine the dominant mode and frequency for the rectangular cavity resonator.",
+    "blanks": [
+      "(a) 兩者主模皆為 TEM，截止頻率 0；(b) 例：只有一個導體、不能傳 TEM；具高通特性（有截止頻率）；有色散（相速、群速隨頻率變）；損耗低、可承受大功率、屏蔽好；(c) 1)、2)、3)、5) 正確，4) 錯（頻率越高、波長越短，天線越小）；(d) 單模範圍 $\\dfrac{c}{2a\\sqrt{\\varepsilon_r}} < f < \\dfrac{c}{a\\sqrt{\\varepsilon_r}}$，頻寬 $\\dfrac{c}{2a\\sqrt{\\varepsilon_r}}$；(e) 主模 $TE_{101}$，$f_{101} = \\dfrac{c}{2\\sqrt{\\varepsilon_r}}\\sqrt{\\dfrac1{a^2} + \\dfrac1{d^2}}$"
+    ],
+    "explanation": "(d) $TE_{10}$：$\\frac{c}{2a\\sqrt{\\varepsilon_r}}$；第二個模態：$TE_{20}$ 為 $\\frac{c}{a\\sqrt{\\varepsilon_r}}$，$TE_{01}$ 為 $\\frac{c}{2b\\sqrt{\\varepsilon_r}}$，a > 2b ⇒ $2b < a$ ⇒ $TE_{01}$ 比 $TE_{20}$ 高，所以上限由 $TE_{20}$ 決定。\n(e) 尺寸 d > a > b，最低共振用最大的兩個尺寸、各取一個半波：m = 1、n = 0、p = 1。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中央）",
+    "id": "103-grad-ncuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "3. (10%) An electron is moving at constant velocity in vacuum. Will it generate any electromagnetic wave that would propagate through the space? Please explain why.",
+    "blanks": [
+      "不會。等速運動的電荷只帶著自己的場（隨電荷移動的電場與磁場）一起前進，沒有向無窮遠輻射的能量；輻射需要加速度"
+    ],
+    "explanation": "在與電子一起運動的參考系中，它是靜止電荷，只有靜電場；換到實驗室參考系只是一個勞倫茲變換後的場（被壓扁的庫倫場加上對應的磁場），Poynting 向量對包圍電荷的大球面積分在 R → ∞ 時趨近 0（場隨 1/R² 衰減，功率隨 1/R⁴）。\n輻射場與加速度成正比（Larmor 公式 $P = \\frac{q^2a^2}{6\\pi\\varepsilon_0c^3}$），a = 0 時沒有輻射。（若在介質中速度超過介質光速，會有契忍可夫輻射，但題目為真空。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中央）",
+    "id": "103-grad-ncuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "4. Consider a plane wave obliquely impinging upon a plane boundary between two dielectric materials.\n(a) (5%) Please describe the definitions of perpendicular polarization and parallel polarization.\n(b) (15%) Assume that both materials are nonmagnetic. Please mathematically prove that the magnitude of the reflection coefficient for perpendicular polarization is always greater than or equal to that for parallel polarization, i.e., $|\\Gamma_\\perp| \\ge |\\Gamma_\\parallel|$.",
+    "blanks": [
+      "(a) 入射面由傳播方向與界面法向量決定；E 垂直入射面為垂直極化（TE，s），E 在入射面內為平行極化（TM，p）；(b) 非磁性時 $\\Gamma_\\perp = -\\dfrac{\\sin(\\theta_i - \\theta_t)}{\\sin(\\theta_i + \\theta_t)}$、$\\Gamma_\\parallel = \\dfrac{\\tan(\\theta_i - \\theta_t)}{\\tan(\\theta_i + \\theta_t)}$，故 $\\left|\\dfrac{\\Gamma_\\parallel}{\\Gamma_\\perp}\\right| = \\dfrac{|\\cos(\\theta_i + \\theta_t)|}{\\cos(\\theta_i - \\theta_t)} \\le 1$"
+    ],
+    "explanation": "由 $\\Gamma_\\perp = \\frac{n_1\\cos\\theta_i - n_2\\cos\\theta_t}{n_1\\cos\\theta_i + n_2\\cos\\theta_t}$（$\\eta \\propto 1/n$），用 Snell 定律 $n_1\\sin\\theta_i = n_2\\sin\\theta_t$ 把 $n_2/n_1$ 換成 $\\sin\\theta_i/\\sin\\theta_t$，化簡為正弦形式；$\\Gamma_\\parallel$ 同法得正切形式。\n相除：$\\frac{\\Gamma_\\parallel}{\\Gamma_\\perp} = -\\frac{\\cos(\\theta_i + \\theta_t)}{\\cos(\\theta_i - \\theta_t)}$。\n$\\theta_i, \\theta_t \\in [0, \\frac\\pi2]$ ⇒ $\\cos(\\theta_i - \\theta_t) \\ge |\\cos(\\theta_i + \\theta_t)|$（展開兩式相差 $2\\sin\\theta_i\\sin\\theta_t \\ge 0$，且兩者和為 $2\\cos\\theta_i\\cos\\theta_t \\ge 0$）。\n正向入射時兩者相等（大小），布魯斯特角時 $\\theta_i + \\theta_t = \\frac\\pi2$、$\\Gamma_\\parallel = 0$。全反射時兩者大小都是 1，等號也成立。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中央）",
+    "id": "103-grad-ncuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "5. Assume there is a coaxial cable, with a solid inner conductor. The radii of inner and outer conductors are a and b, respectively. The constants of interest for the insulating material are ε, μ, and σ.\n(a) (10%) Determine the inductance per unit length of the line.\n(b) (10%) Determine the capacitance per unit length of the line.",
+    "blanks": [
+      "(a) $L' = \\dfrac{\\mu}{2\\pi}\\ln\\dfrac ba + \\dfrac{\\mu_0}{8\\pi}$（後項為實心內導體的內電感，低頻、電流均勻分布；高頻集膚效應時可忽略）；(b) $C' = \\dfrac{2\\pi\\varepsilon}{\\ln(b/a)}$（另有漏電導 $G' = \\dfrac{2\\pi\\sigma}{\\ln(b/a)}$）"
+    ],
+    "explanation": "(a) 外電感：$H = \\frac{I}{2\\pi r}$，單位長度磁通 $\\int_a^b\\frac{\\mu I}{2\\pi r}dr$。內電感：r < a 時 $H = \\frac{Ir}{2\\pi a^2}$，用能量 $\\frac12L_iI^2 = \\int_0^a\\frac{\\mu_0H^2}{2}2\\pi r\\,dr$ 得 $\\frac{\\mu_0}{8\\pi}$。\n(b) 內導體帶 $\\rho_l$，$E = \\frac{\\rho_l}{2\\pi\\varepsilon r}$，$V = \\frac{\\rho_l}{2\\pi\\varepsilon}\\ln\\frac ba$。$G'/C' = \\sigma/\\varepsilon$；$L'C' = \\mu\\varepsilon$（只計外電感時）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電磁學（中央）",
+    "id": "103-grad-ncuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "6. (15%) Three positive static point charges Q₁, Q₂, and Q₃ locate at (1, 0, 0), (−2, 0, 0), and (0, 0, 0), respectively. In addition, there is an infinite grounded plane situated in y-z plane. Find the electric potential and the electric field intensity at (2, 0, 0).",
+    "blanks": [
+      "$V = \\dfrac{Q_1}{4\\pi\\varepsilon_0}\\cdot\\dfrac23 = \\dfrac{Q_1}{6\\pi\\varepsilon_0}$，$\\mathbf E = \\dfrac{Q_1}{4\\pi\\varepsilon_0}\\cdot\\dfrac89\\mathbf a_x = \\dfrac{2Q_1}{9\\pi\\varepsilon_0}\\mathbf a_x$（只有 Q₁ 有影響）"
+    ],
+    "explanation": "接地的 yz 平面把 x > 0 與 x < 0 兩側隔開，Q₂ 在另一側，其場被導體屏蔽，對 x > 0 沒有影響；Q₃ 在接地導體上，等於導體本身的電荷，會被大地吸走（其像電荷與本身抵消），也沒有影響。\nx > 0 區域：Q₁ 與其像 −Q₁（在 (−1, 0, 0)）。觀察點距 Q₁ 為 1、距像電荷為 3：\n$V = \\frac{Q_1}{4\\pi\\varepsilon_0}\\left(1 - \\frac13\\right)$，$E_x = \\frac{Q_1}{4\\pi\\varepsilon_0}\\left(\\frac1{1^2} - \\frac1{3^2}\\right)$（兩者都沿 +x）。"
   }
 ]
