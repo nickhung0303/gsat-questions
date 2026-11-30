@@ -345959,5 +345959,117 @@
       "3 對 8 解碼器：位址 $A_2A_1A_0$ 及其反相，每條字元線 $WL_k$ 由一個 3 輸入 NOR（輸入取適當的 $A_i$ 或 $\\bar A_i$）產生，例如 $WL_0 = \\overline{A_2 + A_1 + A_0}$、$WL_5 = \\overline{\\bar A_2 + A_1 + \\bar A_0}$；亦可用 3 輸入 NAND 再接反相器"
     ],
     "explanation": "【3 對 8 列解碼器】8 個字 ⇒ 3 位位址 $A_2A_1A_0$。\n電路：\n1. 三個反相器產生 $\\bar A_2$、$\\bar A_1$、$\\bar A_0$。\n2. 每條字元線 $WL_k$（k = 0～7）用一個 3 輸入 NOR 閘：對 k 的二進位中為 0 的位元接 $A_i$、為 1 的位元接 $\\bar A_i$，只有位址等於 k 時三個輸入全為 0，NOR 輸出 1。\n例：$WL_0 = \\overline{A_2 + A_1 + A_0}$，$WL_7 = \\overline{\\bar A_2 + \\bar A_1 + \\bar A_0}$。\n3. 電晶體層級：CMOS NOR3 為三顆 NMOS 並聯（下拉）與三顆 PMOS 串聯（上拉）；字元線負載大（接 8 個單元的存取電晶體），NOR 後面通常再加緩衝器（兩級反相器）驅動。\n另一種做法：每條字元線用 NAND3 加反相器（PMOS 不必串聯，速度較好）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中正）",
+    "id": "103-grad-ccuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "In each of the following statements, determine whether the statement is True or False. Describe your reasons to support your choices.\n(a) As the biasing current increases, the MOS transconductance increases linearly with respect to biasing current. (5%)\n(b) The dominant current in MOS devices is drift current. (5%)\n(c) When the substrate reverse bias of an NMOS device is increased, the threshold voltage will decrease. (5%)",
+    "blanks": [
+      "(a) False：飽和區 $g_m = \\sqrt{2k_nI_D}$，與 $\\sqrt{I_D}$ 成正比；(b) True（強反轉時通道電流以漂移為主，次臨界區才以擴散為主）；(c) False：基體效應使 $V_t$ 增加"
+    ],
+    "explanation": "(a) 錯。平方律下 $g_m = \\sqrt{2\\mu_nC_{ox}\\frac WLI_D} = \\dfrac{2I_D}{V_{OV}}$，固定尺寸時 $g_m \\propto \\sqrt{I_D}$；只有在次臨界區（或 BJT）$g_m$ 才與電流成正比。\n(b) 對。強反轉時源汲之間沿通道的橫向電場推動反轉層電荷，電流以漂移為主；在弱反轉（次臨界）時才以擴散為主。\n(c) 錯。$V_t = V_{t0} + \\gamma\\left(\\sqrt{2\\phi_f + V_{SB}} - \\sqrt{2\\phi_f}\\right)$，基板逆偏增加使空乏區電荷變多，需要更大的閘極電壓才能反轉，$V_t$ 上升。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中正）",
+    "id": "103-grad-ccuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Find the voltage gain of the differential amplifier circuit of Fig. P2 under the condition that $I_1 = 60\\,\\mu$A, $V_t = 1$V, $W_1 = W_2 = 3.5\\,\\mu$m, $L_1 = L_2 = 0.35\\,\\mu$m, $C_{ox}\\mu_n = 150\\,\\mu\\text{A/V}^2$, $C_{ox}\\mu_p = 75\\,\\mu\\text{A/V}^2$, $V_A$ (Both NMOS and PMOS) = 20V.",
+    "blanks": [
+      "$A_d = g_m(r_{o2}\\|r_{o4}) = 0.3\\ \\text{mA/V}\\times 333\\,\\text{k}\\Omega \\approx 100$ V/V"
+    ],
+    "explanation": "【主動負載差動對】每管 30 µA，$W/L = 10$：$g_m = \\sqrt{2(150)(10)(30)}\\ \\mu\\text{A/V} = 300\\,\\mu$A/V。\n$r_o = \\dfrac{20}{30\\,\\mu} \\approx 667\\,\\text{k}\\Omega$（NMOS、PMOS 相同），$R_{out} = r_{o2}\\|r_{o4} \\approx 333\\,\\text{k}\\Omega$。\n$A_d = \\dfrac{v_{out}}{v_{in+} - v_{in-}} = g_mR_{out} \\approx 100$ V/V（PMOS 參數不影響增益，只影響偏壓）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中正）",
+    "id": "103-grad-ccuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Consider a feedback amplifier for which the open-loop transfer function A(s) is given by\n$$A(s) = \\left(\\frac{10}{1 + s/10^5}\\right)^3$$\n(a) Draw the Bode plot. (10%)\n(b) Let the feedback factor β be a constant independent of frequency. Find the frequency $\\omega_{180}$ at which the phase shift is 180°. (5%)\n(c) Show that the feedback amplifier will be stable if the feedback factor is less than a critical value $\\beta_{cr}$ and find the value of $\\beta_{cr}$. (10%)",
+    "blanks": [
+      "(a) 60 dB 平台，$10^5$ rad/s 起 −60 dB/dec，相位由 0 到 −270°（轉角處 −135°）；(b) $\\omega_{180} = \\sqrt3\\times 10^5 \\approx 1.73\\times 10^5$ rad/s；(c) $|A(j\\omega_{180})| = 125$，$\\beta_{cr} = 0.008$"
+    ],
+    "explanation": "【三重極點放大器的穩定性】$A(s) = \\dfrac{1000}{(1 + s/10^5)^3}$。\n(a) 大小：低頻 60 dB，$10^5$ rad/s 處為三重極點（實際比漸近線低 9 dB），之後 −60 dB/dec，約在 $10^6$ rad/s 降到 0 dB；相位：每個極點 0～−90°，總共由 0° 到 −270°，在 $10^5$ rad/s 為 −135°。\n(b) $3\\tan^{-1}\\dfrac{\\omega}{10^5} = 180° \\Rightarrow \\dfrac{\\omega}{10^5} = \\tan 60° = \\sqrt3$，$\\omega_{180} \\approx 1.73\\times 10^5$ rad/s。\n(c) $|A(j\\omega_{180})| = \\dfrac{1000}{(1 + 3)^{3/2}} = \\dfrac{1000}{8} = 125$。\n迴路增益 $\\beta|A(j\\omega_{180})| < 1$ 時，在相位達 −180° 之前大小已小於 1，Nyquist 曲線不包圍 −1，系統穩定 ⇒ $\\beta < \\beta_{cr} = \\dfrac{1}{125} = 0.008$（閉迴路增益須大於約 $1/\\beta_{cr} = 125$，約 42 dB）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中正）",
+    "id": "103-grad-ccuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "The circuit of Fig. P4 is fabricated with the following process parameters: $C_{ox}\\mu_n = 100\\,\\mu\\text{A/V}^2$, $C_{ox}\\mu_p = 50\\,\\mu\\text{A/V}^2$, and $V_{tn} = |V_{tp}| = 0.5$V. Assume that $5(W/L)_{QREF} = 4(W/L)_{Q1} = 3(W/L)_{Q2} = 2(W/L)_{Q3} = 1.5(W/L)_{Q4}$, $2(W/L)_{A1} = (W/L)_{A2} = 20$, L = 2 µm for $Q_{A1}$ and $Q_{A2}$, λ = 0 for $Q_{REF}$ and $Q_1 \\sim Q_4$, $V'_A$ = 10 V/µm for $Q_{A1}$, and $V'_A$ = 5 V/µm for $Q_{A2}$.\n(a) Calculate $I_1$ and $I_2$. (5%)\n(b) In case both $Q_{A1}$ and $Q_{A2}$ are biased at saturation region, please find the voltage gains $v_{o1}/v_{i1}$ and $v_{o2}/v_{i2}$. (10%)",
+    "blanks": [
+      "(a) $I_1 = 0.125$ mA，$I_2 \\approx 0.222$ mA；(b) $v_{o1}/v_{i1} = -g_{mA1}r_{oA1} = -0.5\\times 160 = -80$，$v_{o2}/v_{i2} = -g_{mA2}r_{oA2} \\approx -0.667\\times 45 = -30$"
+    ],
+    "explanation": "【電流鏡與電流源負載的 CS 放大器】以 $(W/L)_{REF} = 1$ 為單位：$Q_1 = 1.25$、$Q_2 = \\tfrac53$、$Q_3 = 2.5$、$Q_4 = \\tfrac{10}{3}$；$(W/L)_{A1} = 10$、$(W/L)_{A2} = 20$。\n(a) $I_1 = 0.1\\times 1.25 = 0.125$ mA；$Q_2$ 送出 $0.1\\times\\tfrac53 = 0.1667$ mA 給二極體接法的 $Q_3$，$Q_4$ 鏡射 $\\times\\dfrac{10/3}{2.5} = \\tfrac43$：$I_2 \\approx 0.222$ mA。\n(b) $Q_{A1}$（NMOS 共源，負載為理想電流源 $Q_1$）：$g_m = \\sqrt{2(0.1)(10)(0.125)} = 0.5$ mA/V，$V_A = 10\\times 2 = 20$ V，$r_o = \\dfrac{20}{0.125} = 160\\,\\text{k}\\Omega$ ⇒ $\\dfrac{v_{o1}}{v_{i1}} = -80$。\n$Q_{A2}$（PMOS 共源，負載為理想電流源 $Q_4$）：$g_m = \\sqrt{2(0.05)(20)(0.222)} \\approx 0.667$ mA/V，$V_A = 5\\times 2 = 10$ V，$r_o = \\dfrac{10}{0.222} = 45\\,\\text{k}\\Omega$ ⇒ $\\dfrac{v_{o2}}{v_{i2}} \\approx -30$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中正）",
+    "id": "103-grad-ccuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(a) Please explain the miller theorem. (5%)\n(b) Please determine the input and output poles of the circuits shown in Fig. P5. Assume that the parasitic capacitances of a MOS transistor are $C_{GS}$, $C_{GD}$, and $C_{DB}$. (10%)",
+    "blanks": [
+      "(a) 跨接阻抗 Z、兩端電壓比 K 時，可拆成輸入端 $\\frac{Z}{1 - K}$ 與輸出端 $\\frac{Z}{1 - 1/K}$ 接地；(b) 圖 (a)：$A_v = -g_{m1}/g_{m2}$，$\\omega_{in} = \\dfrac{1}{R_i[C_{GS1} + (1 + g_{m1}/g_{m2})C_{GD1}]}$，$\\omega_{out} \\approx \\dfrac{g_{m2}}{C_{DB1} + C_{GD1} + C_{GS2} + C_{DB2}}$；圖 (b)：$R_o = r_{o1}\\|r_{o2}$，$\\omega_{in} = \\dfrac{1}{R_i[C_{GS2} + (1 + g_{m2}R_o)C_{GD2}]}$，$\\omega_{out} \\approx \\dfrac{1}{R_o(C_{GD2} + C_{DB2} + C_{GD1} + C_{DB1})}$"
+    ],
+    "explanation": "(a) Miller 定理：一個阻抗 Z 跨在兩節點之間，若 $V_2 = KV_1$，從節點 1 流進 Z 的電流 $\\dfrac{V_1(1 - K)}{Z}$，等效為節點 1 對地 $Z_1 = \\dfrac{Z}{1 - K}$、節點 2 對地 $Z_2 = \\dfrac{Z}{1 - 1/K}$。電容 C 在反相增益 $-A$ 下等效為輸入端 $C(1 + A)$（米勒放大）。\n(b) 圖 (a)：$Q_1$ 共源、$Q_2$ 為二極體接法 PMOS 負載（輸出電阻約 $1/g_{m2}$），增益 $-g_{m1}/g_{m2}$。\n- 輸入極點：$\\omega_{in} = \\dfrac{1}{R_i[C_{GS1} + (1 + g_{m1}/g_{m2})C_{GD1}]}$；\n- 輸出極點：輸出節點電容 $C_{DB1} + C_{GD1}(1 + g_{m2}/g_{m1}) + C_{GS2} + C_{DB2}$（$Q_2$ 閘汲相接，$C_{GD2}$ 被短路），電阻 $1/g_{m2}$。\n圖 (b)：$Q_2$（PMOS）共源，$Q_1$ 為電流源負載，$R_o = r_{o1}\\|r_{o2}$，增益 $-g_{m2}R_o$。\n- 輸入極點：$\\omega_{in} = \\dfrac{1}{R_i[C_{GS2} + (1 + g_{m2}R_o)C_{GD2}]}$；\n- 輸出極點：電容 $C_{DB1} + C_{GD1} + C_{DB2} + C_{GD2}(1 + \\frac{1}{g_{m2}R_o})$，電阻 $R_o$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 103,
+    "subject": "電子學（中正）",
+    "id": "103-grad-ccuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(a) A CMOS inverter is designated using the following parameters: $V_{DD}$ = 1.8 V, $V_{tn}$ = 0.5 V, $|V_{tp}|$ = 0.5V, $C_{ox}\\mu_n = 300\\,\\mu\\text{A/V}^2$, $C_{ox}\\mu_p = 75\\,\\mu\\text{A/V}^2$, $(W/L)_{PMOS}$ = 1.08 µm/0.18 µm, $(W/L)_{NMOS}$ = 0.27 µm/0.18 µm, and ignore the channel length modulation. Please calculate the noise margins. (10%)\n(b) Assume that an equivalent capacitance $C_L$ exists between the output node of the CMOS inverter and ground. In case the inverter is switched at a frequency of f Hz with a supply voltage of $V_{DD}$, please derive the dynamic power dissipation of the inverter. (5%)\n(c) If two CMOS inverters are designated with the characteristics shown in Fig. 6P(a), please sketch the overall voltage-transfer characteristic (VTC) for the circuit configurations shown in Fig. 6P(b). (5%)",
+    "blanks": [
+      "(a) $k_n = k_p = 450\\,\\mu\\text{A/V}^2$（匹配），$V_{IL} = 0.8$ V、$V_{IH} = 1.0$ V，$NM_H = NM_L = 0.8$ V；(b) $P = fC_LV_{DD}^2$；(c) A→B：非反相，$V_{in} < V_1$ 時輸出 0、$> V_1$ 時 $V_{DD}$；B→A：同樣是非反相，切換點在 $V_2$（由第一級決定）"
+    ],
+    "explanation": "(a) $k_n = 300\\times 1.5 = 450\\,\\mu\\text{A/V}^2$，$k_p = 75\\times 6 = 450\\,\\mu\\text{A/V}^2$，匹配反相器：\n$V_{IL} = \\dfrac{3V_{DD} + 2V_t}{8} = \\dfrac{5.4 + 1}{8} = 0.8$ V，$V_{IH} = \\dfrac{5V_{DD} - 2V_t}{8} = 1.0$ V；\n$NM_L = V_{IL} - 0 = 0.8$ V，$NM_H = 1.8 - 1.0 = 0.8$ V。\n(b) 每個週期輸出由 0 充到 $V_{DD}$ 再放電，電源送出 $C_LV_{DD}^2$ 的能量（一半存在電容、一半消耗在 PMOS，放電時存的那半消耗在 NMOS）：$P_D = fC_LV_{DD}^2$。\n(c) 兩個反相器串接為非反相緩衝器，切換點由第一級決定：\n- A→B：$V_{in} < V_1$ 時 A 輸出 $V_{DD}$、B 輸出 0；$V_{in} > V_1$ 時輸出 $V_{DD}$ ⇒ 在 $V_1$ 由 0 跳到 $V_{DD}$。\n- B→A：同理在 $V_2$ 由 0 跳到 $V_{DD}$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
