@@ -342192,5 +342192,221 @@
       "1"
     ],
     "explanation": "【交換積分順序】區域為 $0 \\le x \\le \\pi$、$\\dfrac x2 \\le y \\le x$（兩塊合起來正好是這個三角形）：\n$$\\int_0^\\pi\\frac{\\sin x}{x}\\left(x - \\frac x2\\right)dx = \\frac12\\int_0^\\pi\\sin x\\,dx = 1.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中山）",
+    "id": "104-grad-nsysumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Let u be a solution to the heat equation: $\\dfrac{\\partial u}{\\partial t} = \\dfrac{\\partial^2u}{\\partial x^2}$ with boundary conditions: $u(0, x) = f(x)$, $0 \\le x \\le 1$, and $\\dfrac{\\partial u}{\\partial x}(t, 0) = \\dfrac{\\partial u}{\\partial x}(t, 1) = 0$, $0 \\le t < \\infty$.\n(a) (10%) Define the thermal energy $\\mathcal T(t) = \\int_0^1 u(t, x)dx$. Show that under the above assumptions, $\\mathcal T(t)$ is constant in time; i.e., $\\mathcal T(t) = \\mathcal T(0) = \\int_0^1 f(x)dx$, for all t ≥ 0.\n(b) (10%) Let $f(x) = \\cos(\\pi x)$. Find the solution u.",
+    "blanks": [
+      "(a) $\\mathcal T'(t) = \\int_0^1u_{xx}dx = u_x(t, 1) - u_x(t, 0) = 0$；(b) $u(t, x) = e^{-\\pi^2t}\\cos(\\pi x)$"
+    ],
+    "explanation": "(a) 對 t 微分（積分與微分可交換）：\n$$\\mathcal T'(t) = \\int_0^1 u_t\\,dx = \\int_0^1 u_{xx}\\,dx = u_x(t, 1) - u_x(t, 0) = 0,$$\n所以 $\\mathcal T(t)$ 為常數，等於 $\\mathcal T(0) = \\int_0^1 f(x)dx$（兩端絕熱，總熱量守恆）。\n(b) Neumann 邊界的模態為 $\\cos(n\\pi x)e^{-n^2\\pi^2t}$；初值只含 $n = 1$：\n$u(t, x) = e^{-\\pi^2t}\\cos(\\pi x)$（與 (a) 一致：$\\int_0^1\\cos\\pi x\\,dx = 0$）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中山）",
+    "id": "104-grad-nsysumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Let $\\mathbf F = (y^2 + axz + yz)\\mathbf i + (z^2 + bxy + xz)\\mathbf j + (x^2 + cyz + xy)\\mathbf k$.\n(a). (10%) Find the values of the constants a, b, c for which F is conservative.\n(b). (15%) For the values found in (a), find a surface S with the following property: the path integral $\\int_P^Q\\mathbf F\\cdot d\\mathbf r$ is equal to 0 for any two points P, Q (connected by any curve C) on the surface S.",
+    "blanks": [
+      "(a) $a = b = c = 2$；(b) 位勢 $\\varphi = xy^2 + yz^2 + zx^2 + xyz$，S 取任一等位面，例如 $xy^2 + yz^2 + zx^2 + xyz = 0$"
+    ],
+    "explanation": "(a) 旋度為零：\n- $\\partial P/\\partial y = 2y + z$，$\\partial Q/\\partial x = by + z$ ⇒ $b = 2$；\n- $\\partial P/\\partial z = ax + y$，$\\partial R/\\partial x = 2x + y$ ⇒ $a = 2$；\n- $\\partial Q/\\partial z = 2z + x$，$\\partial R/\\partial y = cz + x$ ⇒ $c = 2$。\n(b) 位勢函數：$\\varphi = xy^2 + x^2z + yz^2 + xyz$（驗證 $\\varphi_x = y^2 + 2xz + yz$、$\\varphi_y = 2xy + z^2 + xz$、$\\varphi_z = x^2 + 2yz + xy$）。\n$\\int_P^Q\\mathbf F\\cdot d\\mathbf r = \\varphi(Q) - \\varphi(P)$，只要 P、Q 在同一個等位面 $\\varphi = C$ 上就為 0（與路徑無關），所以 S 可取 $xy^2 + yz^2 + zx^2 + xyz = C$，例如 $C = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中山）",
+    "id": "104-grad-nsysumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 13,
+    "question": "下面的問題共有(a)~(c)三個子題；每個子題都只要寫出提問的答案即可(不須寫出答案背後的推導)。\nLet α ≠ 0 and $A \\in \\mathbb R^{n\\times n}$, and let Λ(A) denote the set of all eigenvalues of A.\n(a) Suppose I + αA is nonsingular, thus, for any nonzero scalar α, $\\Omega_\\alpha := (I - \\alpha^{-1}A)(I + \\alpha A)^{-1}$ is a well-defined $\\mathbb R^{n\\times n}$ matrix. Then we know from knowledge of eigensystem of a square matrix that, corresponding to any λ ∈ Λ(A), there is a μ ∈ Λ($\\Omega_\\alpha$). What is the mathematical relation between λ and μ? (3%)\n(b) If $\\Omega_1$, that is $(I - A)(I + A)^{-1}$, is an orthogonal matrix, then what mathematical relation between A and $A^T$ can be derived? (5%)\n(c) If $\\Omega_\\alpha$ is an idempotent matrix, then what are all possible values of det A? (5%)",
+    "blanks": [
+      "(a) $\\mu = \\dfrac{1 - \\lambda/\\alpha}{1 + \\alpha\\lambda}$；(b) $A^T = -A$（A 反對稱）；(c) $\\det A = 0$ 或 $\\alpha^n$"
+    ],
+    "explanation": "(a) $A$ 與 $\\Omega_\\alpha$ 可同時以 A 的特徵向量作用：$A\\mathbf v = \\lambda\\mathbf v \\Rightarrow \\Omega_\\alpha\\mathbf v = \\dfrac{1 - \\lambda/\\alpha}{1 + \\alpha\\lambda}\\mathbf v$。\n(b) Cayley 轉換：$\\Omega_1^T\\Omega_1 = I$ ⇔ $(I + A^T)^{-1}(I - A^T)(I - A)(I + A)^{-1} = I$ ⇔ $(I - A^T)(I - A) = (I + A^T)(I + A)$ ⇔ $A + A^T = 0$，即 $A^T = -A$。\n(c) 冪等 ⇒ 特徵值 $\\mu \\in \\{0, 1\\}$：\n$\\mu = 0 \\Rightarrow \\lambda = \\alpha$；$\\mu = 1 \\Rightarrow 1 - \\lambda/\\alpha = 1 + \\alpha\\lambda \\Rightarrow \\lambda = 0$。\nA 的特徵值只能是 0 或 α，所以 $\\det A = 0$（只要有一個 0）或 $\\alpha^n$（全部為 α）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中山）",
+    "id": "104-grad-nsysumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "本問題共有(a)、(b)兩個子題，每個子題都只要寫出提問的答案即可(不須寫出答案背後的推導)。\n(a) Write out the set\n$$S := \\left\\{P = \\begin{bmatrix}\\alpha & \\beta \\\\ 0 & \\gamma\\end{bmatrix} \\in \\mathbb R^{2\\times 2}\\ \\Big|\\ [\\alpha\\ \\beta\\ \\gamma]^T \\in N([1\\ -2\\ -1])\\ \\text{but}\\ [\\alpha\\ \\beta\\ \\gamma]^T \\notin \\left(R([1\\ 0\\ -1]^T)\\right)^\\perp\\right\\},$$\nwhere N(•) and R(•) indicate the null space and the range of a matrix, respectively. (5%)\n(b) Consider the inner product space $V = (\\mathbb R^{2\\times 2}, \\langle\\bullet,\\bullet\\rangle)$, where $\\langle A, B\\rangle := tr(A^TB)$ for A and B in $\\mathbb R^{2\\times 2}$. Describe $S^\\perp$ as the span of a set of orthonormal vectors in $\\mathbb R^{2\\times 2}$. (7%)",
+    "blanks": [
+      "(a) $S = \\left\\{\\begin{bmatrix} 2\\beta + \\gamma & \\beta \\\\ 0 & \\gamma \\end{bmatrix} : \\beta \\ne 0,\\ \\gamma \\in \\mathbb R\\right\\}$；(b) $S^\\perp = \\text{span}\\left\\{\\begin{bmatrix}0&0\\\\1&0\\end{bmatrix}, \\dfrac{1}{\\sqrt6}\\begin{bmatrix}1&-2\\\\0&-1\\end{bmatrix}\\right\\}$"
+    ],
+    "explanation": "(a) 零空間條件：$\\alpha - 2\\beta - \\gamma = 0$ ⇒ $\\alpha = 2\\beta + \\gamma$。\n「不在 $(1, 0, -1)$ 的正交補」⇔ 與 $(1, 0, -1)$ 不正交：$\\alpha - \\gamma \\ne 0$ ⇔ $2\\beta \\ne 0$ ⇔ $\\beta \\ne 0$。\n(b) $S^\\perp$ 只與 S 張成的子空間有關：$\\text{span}(S) = \\text{span}\\left\\{\\begin{bmatrix}2&1\\\\0&0\\end{bmatrix}, \\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}\\right\\}$。\n$X = \\begin{bmatrix}p&q\\\\r&s\\end{bmatrix}$ 與兩者正交：$2p + q = 0$、$p + s = 0$ ⇒ $X = \\begin{bmatrix}p&-2p\\\\r&-p\\end{bmatrix}$。\n基底 $\\begin{bmatrix}0&0\\\\1&0\\end{bmatrix}$（範數 1）與 $\\begin{bmatrix}1&-2\\\\0&-1\\end{bmatrix}$（範數 $\\sqrt6$），兩者已正交，正規化即得。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中山）",
+    "id": "104-grad-nsysumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Let C be a circle |z| = 2 described in the counterclockwise direction.\n(a)(5%) Compute the following integral\n$$\\oint_C\\frac{e^{kz^n}}{z}dz,\\quad n \\text{ is a positive integer}$$\n(b)(10%) Suppose the answer you obtained in Part (a) is $jn\\pi$. Use Part (a) to evaluate\n$$\\int_0^{2\\pi}e^{2k\\cos(n\\theta)}\\sin(2k\\sin(n\\theta))\\,d\\theta.$$",
+    "blanks": [
+      "(a) $2\\pi j$；(b) 0"
+    ],
+    "explanation": "(a) $e^{kz^n}$ 為整函數，只有 $z = 0$ 的單極點，留數 $e^0 = 1$：$\\oint = 2\\pi j$。\n(b) 在圓 $z = re^{j\\theta}$ 上 $\\dfrac{dz}{z} = j\\,d\\theta$，令 $c = kr^n$：\n$$\\oint_C\\frac{e^{kz^n}}{z}dz = j\\int_0^{2\\pi}e^{c\\cos n\\theta}\\left[\\cos(c\\sin n\\theta) + j\\sin(c\\sin n\\theta)\\right]d\\theta = -\\int_0^{2\\pi}e^{c\\cos n\\theta}\\sin(c\\sin n\\theta)d\\theta + j\\int_0^{2\\pi}e^{c\\cos n\\theta}\\cos(c\\sin n\\theta)d\\theta.$$\n積分值為純虛數（不論是 (a) 的 $2\\pi j$ 或題設的 $jn\\pi$），實部為 0：\n$$\\int_0^{2\\pi}e^{2k\\cos n\\theta}\\sin(2k\\sin n\\theta)\\,d\\theta = 0.$$\n（$c = 2k$ 對應 $r^n = 2$；這個結論對任何 c 都成立，也可由被積函數在 $\\theta \\to 2\\pi - \\theta$ 下為奇函數直接看出。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中山）",
+    "id": "104-grad-nsysumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Define the Fourier transform of a signal f(t) as $F(j\\omega) = \\int_{-\\infty}^\\infty f(t)e^{-j\\omega t}dt$, and its inverse Fourier transform is $f(t) = \\dfrac{1}{2\\pi}\\int_{-\\infty}^\\infty F(j\\omega)e^{j\\omega t}d\\omega$. It is already known that the Fourier transform of signal $x(t) = \\sin(at)/(\\pi t)$ is\n$$X(j\\omega) = \\begin{cases} 1, & |\\omega| < a \\\\ 0, & |\\omega| > a \\end{cases}$$\nand $\\mathcal F\\{tf(t)\\} = j\\dfrac{d}{d\\omega}F(j\\omega)$. Compute the Fourier transform of the signal\n$$x(t) = t\\left(\\frac{\\sin(t)\\sin(t/2)}{\\pi t^2}\\right).$$",
+    "blanks": [
+      "$X(j\\omega) = \\begin{cases} \\tfrac{j}{2}, & -\\tfrac32 < \\omega < -\\tfrac12 \\\\ -\\tfrac{j}{2}, & \\tfrac12 < \\omega < \\tfrac32 \\\\ 0, & \\text{其他} \\end{cases}$"
+    ],
+    "explanation": "【乘積 → 摺積，再用頻域微分】\n令 $g(t) = \\dfrac{\\sin t\\sin(t/2)}{\\pi t^2} = \\pi\\cdot\\dfrac{\\sin t}{\\pi t}\\cdot\\dfrac{\\sin(t/2)}{\\pi t}$。\n時域相乘 ⇒ 頻域摺積除以 $2\\pi$：$G(j\\omega) = \\pi\\cdot\\dfrac{1}{2\\pi}(X_1 * X_{1/2})(\\omega) = \\dfrac12(X_1 * X_{1/2})$，\n其中 $X_1$、$X_{1/2}$ 為寬 2、寬 1 的單位矩形。摺積為梯形：$|\\omega| \\le \\tfrac12$ 時 1，$\\tfrac12 < |\\omega| < \\tfrac32$ 時 $\\tfrac32 - |\\omega|$。\n$G(j\\omega) = \\tfrac12$（$|\\omega| < \\tfrac12$）、$\\tfrac12\\left(\\tfrac32 - |\\omega|\\right)$（$\\tfrac12 < |\\omega| < \\tfrac32$）、0（其他）。\n$x(t) = t\\,g(t)$ ⇒ $X = j\\dfrac{dG}{d\\omega}$：$\\dfrac{dG}{d\\omega} = -\\tfrac12$（$\\tfrac12 < \\omega < \\tfrac32$）、$+\\tfrac12$（$-\\tfrac32 < \\omega < -\\tfrac12$）。\n所以 $X(j\\omega) = -\\tfrac j2$（$\\tfrac12 < \\omega < \\tfrac32$）、$\\tfrac j2$（$-\\tfrac32 < \\omega < -\\tfrac12$），其餘為 0。\n（驗證：$x(t) = \\dfrac{\\cos(t/2) - \\cos(3t/2)}{2\\pi t}$ 為奇函數，轉換為純虛數奇函數。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中山）",
+    "id": "105-grad-nsysumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Consider the differential equation: $\\ddot y(t) + b\\dot y(t) + 5y(t) = u(t)$\n(a) (5%) Let u(t) ≡ 0. For what range of the values of b will the solutions (w.r.t. non-zero initial conditions) to the equation exhibit oscillatory behavior.\n(b) (10%) For b = 4. Find the forced solutions for $u(t) = 4e^{2t}\\sin t$ and $u(t) = 4e^{2t}\\cos t$. Express the solutions in the form of $c_1e^{\\sigma_1t}\\sin(\\omega_1t + \\phi_1)$ and $c_2e^{\\sigma_2t}\\cos(\\omega_2t + \\phi_2)$, respectively.\n(c) (10%) Let b = 2, u(t) = cos ωt, and the initial conditions being zero. For what value of ω does the solution to the equation have the biggest amplitude.",
+    "blanks": [
+      "(a) $-2\\sqrt5 < b < 2\\sqrt5$；(b) $y = \\dfrac{1}{2\\sqrt5}e^{2t}\\sin(t - 26.57°)$ 與 $y = \\dfrac{1}{2\\sqrt5}e^{2t}\\cos(t - 26.57°)$（$\\phi = -\\tan^{-1}\\tfrac12$）；(c) $\\omega = \\sqrt3$（穩態振幅最大為 $\\tfrac14$）"
+    ],
+    "explanation": "(a) 特徵方程 $r^2 + br + 5 = 0$，振盪 ⇔ 複數根 ⇔ $b^2 < 20$。\n(b) 用複數輸入 $4e^{(2 + j)t}$：$y_p = \\dfrac{4}{(2 + j)^2 + 4(2 + j) + 5}e^{(2 + j)t} = \\dfrac{4}{16 + 8j}e^{(2 + j)t} = \\dfrac{2 - j}{10}e^{(2 + j)t}$。\n$\\dfrac{2 - j}{10} = \\dfrac{1}{2\\sqrt5}e^{-j\\phi}$，$\\phi = \\tan^{-1}\\tfrac12 \\approx 26.57°$。取虛部／實部：\n$u = 4e^{2t}\\sin t$：$y = \\dfrac{1}{2\\sqrt5}e^{2t}\\sin(t - 26.57°)$；$u = 4e^{2t}\\cos t$：$y = \\dfrac{1}{2\\sqrt5}e^{2t}\\cos(t - 26.57°)$。\n(c) 暫態會衰減，穩態振幅 $\\dfrac{1}{\\sqrt{(5 - \\omega^2)^2 + 4\\omega^2}}$。令 $w = \\omega^2$，最小化 $(5 - w)^2 + 4w$：$-2(5 - w) + 4 = 0 \\Rightarrow w = 3$，$\\omega = \\sqrt3$，振幅 $\\dfrac{1}{\\sqrt{4 + 12}} = \\dfrac14$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中山）",
+    "id": "105-grad-nsysumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Let D be the region bounded by the four curves: xy = 1, xy = 3, $y = x^2$, $2y = x^2$. Find the area of D (計算 D 的面積). HINT: Let u = xy and $v = x^2/y$. Express dxdy in terms of dudv.",
+    "blanks": [
+      "$\\dfrac23\\ln 2 \\approx 0.462$"
+    ],
+    "explanation": "【變數變換】$u = xy \\in [1, 3]$，$v = x^2/y \\in [1, 2]$（$y = x^2 \\Leftrightarrow v = 1$，$2y = x^2 \\Leftrightarrow v = 2$）。\n$$\\frac{\\partial(u, v)}{\\partial(x, y)} = \\begin{vmatrix} y & x \\\\ 2x/y & -x^2/y^2 \\end{vmatrix} = -\\frac{x^2}{y} - \\frac{2x^2}{y} = -3v,$$\n所以 $dx\\,dy = \\dfrac{du\\,dv}{3v}$。\n$$\\text{Area} = \\int_1^3\\int_1^2\\frac{1}{3v}dv\\,du = 2\\cdot\\frac13\\ln 2 = \\frac23\\ln 2.$$"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中山）",
+    "id": "105-grad-nsysumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "The linear equation $A\\mathbf x = \\mathbf b$ with $A \\in \\mathbb R^{m\\times n}$ is known to be solvable if and only if b lies in the range of A, i.e. $\\mathbf b \\in R(A)$, which is always true for a full row A, i.e. rank(A) = m. For such a case, the unique solution with the smallest $\\|\\cdot\\|_2$ can be computed by a formula. However, this formula fails when rank(A) < m e.g. $A = \\begin{bmatrix}1&2&-1\\\\-1&-2&1\\end{bmatrix}$. A general way to decompose any matrix, called the full rank decomposition (f.r.d.), helps to solve the problem. It says that any $A \\in \\mathbb R^{m\\times n}$ with rank(A) = k ≤ min(m, n) can be decomposed as A = BC with $B \\in \\mathbb R^{m\\times k}$ full column and $C \\in \\mathbb R^{k\\times n}$ full row. There are different ways to obtain matrices B and C, e.g. applying the elementary row and column operations to matrix A.\n(a) Consider the solvable linear eqn. $\\begin{bmatrix}1&2&-1\\\\-1&-2&1\\end{bmatrix}\\mathbf x = \\begin{bmatrix}1\\\\-1\\end{bmatrix}$. By doing the elementary row operations to the augmented matrix, one can see that $x_1$ is the leading variable and $x_2 =: \\alpha$ and $x_3 =: \\beta$ are two free variables set by α and β, respectively. 請寫出(不用推導) the general form of the solution x and the values of α and β such that the corresponding x has the smallest $\\|\\cdot\\|_2$. (2%+2%+2%)\nNow, let's consider the eqn. $A\\mathbf x = BC\\mathbf x = \\mathbf b$ where A = BC is the f.r.d. mentioned above. It can be shown that R(A) = R(B). Hence the eqn. $BC\\mathbf x = \\mathbf b$ is solvable if and only if $\\mathbf b \\in R(B)$.\n(b) Suppose $\\mathbf b \\in R(B)$. 請推導出 the unique solution $\\mathbf x_{\\min}$ with the smallest $\\|\\cdot\\|_2$. (5%)\n(c) Derive an f.r.d. of $A = \\begin{bmatrix}1&2&-1\\\\-1&-2&1\\end{bmatrix}$ and use the formula expressed in (b) to compute the solution $\\mathbf x_{\\min}$ and $\\|\\mathbf x_{\\min}\\|_2$ of the linear eqn. above. (需推導並計算) (2%+2%)",
+    "blanks": [
+      "(a) $\\mathbf x = (1 - 2\\alpha + \\beta,\\ \\alpha,\\ \\beta)^T$，$\\alpha = \\tfrac13$，$\\beta = -\\tfrac16$；(b) $\\mathbf x_{\\min} = C^T(CC^T)^{-1}(B^TB)^{-1}B^T\\mathbf b$；(c) $B = \\begin{bmatrix}1\\\\-1\\end{bmatrix}$、$C = [1\\ 2\\ -1]$，$\\mathbf x_{\\min} = \\left(\\tfrac16, \\tfrac13, -\\tfrac16\\right)^T$，$\\|\\mathbf x_{\\min}\\|_2 = \\tfrac{1}{\\sqrt6}$"
+    ],
+    "explanation": "(a) 第二列為第一列的 $-1$ 倍，只剩 $x_1 + 2x_2 - x_3 = 1$：$\\mathbf x = (1 - 2\\alpha + \\beta, \\alpha, \\beta)$。\n最小化 $(1 - 2\\alpha + \\beta)^2 + \\alpha^2 + \\beta^2$：偏微分為 0 得 $\\alpha = \\tfrac13$、$\\beta = -\\tfrac16$，$\\mathbf x = (\\tfrac16, \\tfrac13, -\\tfrac16)$。\n(b) B 行滿秩，$\\mathbf b \\in R(B)$ ⇒ $C\\mathbf x = \\mathbf y$ 其中 $\\mathbf y = (B^TB)^{-1}B^T\\mathbf b$ 唯一（$B\\mathbf y = \\mathbf b$ 的唯一解）。\nC 列滿秩，$C\\mathbf x = \\mathbf y$ 的最小範數解在 $R(C^T)$ 中：$\\mathbf x = C^T\\mathbf z$，$CC^T\\mathbf z = \\mathbf y$ ⇒\n$$\\mathbf x_{\\min} = C^T(CC^T)^{-1}(B^TB)^{-1}B^T\\mathbf b\\ \\ (= A^+\\mathbf b).$$\n(c) $A = \\begin{bmatrix}1\\\\-1\\end{bmatrix}[1\\ 2\\ -1]$：$B^TB = 2$，$B^T\\mathbf b = 2$ ⇒ $y = 1$；$CC^T = 6$ ⇒ $\\mathbf x_{\\min} = \\tfrac16(1, 2, -1)^T$，$\\|\\mathbf x_{\\min}\\|_2 = \\sqrt{\\tfrac{6}{36}} = \\tfrac{1}{\\sqrt6}$，與 (a) 相同。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中山）",
+    "id": "105-grad-nsysumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Let $P = \\begin{bmatrix}1&\\alpha\\\\\\beta&\\gamma\\end{bmatrix}$ be a projection or an idempotent matrix over $\\mathbb R^2$.\n(a) 請寫出(不用推導) the set S of all possible P with rank(P) = 1. (4%)\nFrom the obtained set S you'll see that the elements of S can actually be classified into two groups, one group depends on the parameter α, denoting these elements by $P_\\alpha$, and the other group depends on the parameter β, denoting these elements by $P_\\beta$. In other words, $S = \\{P_\\alpha, \\alpha \\in \\mathbb R\\} \\cup \\{P_\\beta, \\beta \\in \\mathbb R\\}$.\n(b) 請寫出(不用推導) the two subspaces $N(P_\\alpha)$ and $R(P_\\beta)$ of $\\mathbb R^2$ in the form of the span of certain linearly independent vectors, respectively, where R(·) and N(·) represent range and null space of a matrix. Moreover, 請寫出(不用推導) all possible values of α so that the angle between $R(P_\\alpha)$ and $N(P_\\alpha)$ is π/4. (2%+2%+2%)",
+    "blanks": [
+      "(a) $S = \\left\\{\\begin{bmatrix}1&\\alpha\\\\0&0\\end{bmatrix} : \\alpha \\in \\mathbb R\\right\\} \\cup \\left\\{\\begin{bmatrix}1&0\\\\\\beta&0\\end{bmatrix} : \\beta \\in \\mathbb R\\right\\}$；(b) $N(P_\\alpha) = \\text{span}\\{(-\\alpha, 1)^T\\}$，$R(P_\\beta) = \\text{span}\\{(1, \\beta)^T\\}$，$\\alpha = \\pm 1$"
+    ],
+    "explanation": "(a) 秩 1 的冪等矩陣特徵值為 1、0：跡 $1 + \\gamma = 1 \\Rightarrow \\gamma = 0$；行列式 $\\gamma - \\alpha\\beta = 0 \\Rightarrow \\alpha\\beta = 0$。\n所以 $\\begin{bmatrix}1&\\alpha\\\\0&0\\end{bmatrix}$（$\\beta = 0$）或 $\\begin{bmatrix}1&0\\\\\\beta&0\\end{bmatrix}$（$\\alpha = 0$），兩者驗證 $P^2 = P$ 成立。\n(b) $P_\\alpha$：$R = \\text{span}\\{(1, 0)\\}$，$N = \\text{span}\\{(-\\alpha, 1)\\}$；$P_\\beta$：$R = \\text{span}\\{(1, \\beta)\\}$，$N = \\text{span}\\{(0, 1)\\}$。\n$R(P_\\alpha)$ 與 $N(P_\\alpha)$ 夾角：$\\cos\\theta = \\dfrac{|\\alpha|}{\\sqrt{1 + \\alpha^2}} = \\dfrac{1}{\\sqrt2} \\Rightarrow \\alpha = \\pm 1$（$\\alpha = 0$ 時為正交投影，夾角 90°）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中山）",
+    "id": "105-grad-nsysumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 17,
+    "question": "Let z = x + jy, x, y ∈ R, and f(z) = cos z.\n(a) (8%) Compute |f(z)|, express your answer in terms of cos x and sinh y.\n(b) (9%) Let R denote the region 0 ≤ x ≤ π, 0 ≤ y ≤ 1. Compute the maximum value of |f(z)| in R, and find the point(s) z which achieve(s) this maximum value.",
+    "blanks": [
+      "(a) $|\\cos z| = \\sqrt{\\cos^2x + \\sinh^2y}$；(b) 最大值 $\\cosh 1 \\approx 1.543$，在 $z = j$ 與 $z = \\pi + j$"
+    ],
+    "explanation": "(a) $\\cos(x + jy) = \\cos x\\cosh y - j\\sin x\\sinh y$：\n$|\\cos z|^2 = \\cos^2x\\cosh^2y + \\sin^2x\\sinh^2y = \\cos^2x(1 + \\sinh^2y) + \\sin^2x\\sinh^2y = \\cos^2x + \\sinh^2y$。\n(b) $\\cos^2x \\le 1$（等號在 $x = 0, \\pi$），$\\sinh^2y$ 在 $y = 1$ 最大，兩者可同時達到：\n$|f|_{\\max} = \\sqrt{1 + \\sinh^21} = \\cosh 1 \\approx 1.543$，發生在 $z = j$ 與 $z = \\pi + j$（符合最大模原理：極值在邊界上）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中山）",
+    "id": "105-grad-nsysumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 13,
+    "question": "(a) (3%) Compute the Fourier transform $F_1(\\omega) = \\int_{-\\infty}^\\infty f_1(t)e^{-j\\omega t}dt$ of a signal $f_1(t)$ defined as\n$$f_1(t) = \\begin{cases} h, & |t| < T_1 \\\\ 0, & |t| > T_1 \\end{cases}.$$\n(b) (4%) Let $F_2(\\omega)$ be the Fourier transform of a signal $f_2(t)$. Compute the Fourier transform of $f_2(t - t_0)$.\n(c) (6%) Utilize the following equation\n$$\\int_{-\\infty}^t f(\\tau)d\\tau \\Leftrightarrow \\frac{1}{j\\omega}F(j\\omega) + \\pi F(0)\\delta(\\omega)$$\nand the formulas you obtained in (a) and (b), compute the Fourier transform of the following signal\n$$f(t) = \\begin{cases} 0, & t < 1 \\\\ t - 1, & 1 \\le t \\le 3 \\\\ 2, & 3 < t \\end{cases}$$\nCredit will not be given if you use other methods.",
+    "blanks": [
+      "(a) $F_1 = \\dfrac{2h\\sin(\\omega T_1)}{\\omega}$；(b) $e^{-j\\omega t_0}F_2(\\omega)$；(c) $F(\\omega) = \\dfrac{2\\sin\\omega}{j\\omega^2}e^{-j2\\omega} + 2\\pi\\delta(\\omega)$"
+    ],
+    "explanation": "(a) $F_1 = h\\displaystyle\\int_{-T_1}^{T_1}e^{-j\\omega t}dt = \\frac{2h\\sin\\omega T_1}{\\omega}$。\n(b) 令 $\\tau = t - t_0$：$\\mathcal F\\{f_2(t - t_0)\\} = e^{-j\\omega t_0}F_2(\\omega)$。\n(c) $f(t) = \\displaystyle\\int_{-\\infty}^t g(\\tau)d\\tau$，$g = f'$ 為 $1 < t < 3$ 時高度 1 的矩形 = (a) 中 $h = 1$、$T_1 = 1$ 的脈波延遲 $t_0 = 2$：\n$G(\\omega) = \\dfrac{2\\sin\\omega}{\\omega}e^{-j2\\omega}$，$G(0) = 2$。\n$$F(\\omega) = \\frac{G(\\omega)}{j\\omega} + \\pi G(0)\\delta(\\omega) = \\frac{2\\sin\\omega}{j\\omega^2}e^{-j2\\omega} + 2\\pi\\delta(\\omega).$$"
   }
 ]
