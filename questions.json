@@ -351578,5 +351578,563 @@
       "(a) $A^n = PD^nP^{-1}$ 代入級數；(b) $X = k_1\\begin{bmatrix}1\\\\-1\\\\0\\end{bmatrix} + k_2\\begin{bmatrix}1\\\\1\\\\0\\end{bmatrix}e^{2t} + k_3\\begin{bmatrix}0\\\\0\\\\1\\end{bmatrix}e^{3t} + \\begin{bmatrix}(\\frac t2 - \\frac14)e^{2t}\\\\-e^t + (\\frac t2 + \\frac14)e^{2t}\\\\\\frac{t^2}{2}e^{3t}\\end{bmatrix}$"
     ],
     "explanation": "(a) $A^n = (PDP^{-1})^n = PD^nP^{-1}$，故 $e^{At} = \\sum\\frac{t^nA^n}{n!} = P\\left(\\sum\\frac{t^nD^n}{n!}\\right)P^{-1} = Pe^{Dt}P^{-1}$，而 $e^{Dt} = \\mathrm{diag}(e^{\\lambda_it})$。\n本題特徵值 0、2、3，特徵向量 $(1, -1, 0)$、$(1, 1, 0)$、$(0, 0, 1)$。\n(b) 在特徵座標下各分量獨立（等同 $X = e^{At}\\mathbf c + \\int e^{A(t-\\tau)}F\\,d\\tau$）：\n$x_3' = 3x_3 + te^{3t} \\Rightarrow x_3 = \\frac{t^2}{2}e^{3t}$；$s = x_1 + x_2$：$s' = 2s + e^t + e^{2t} \\Rightarrow s = -e^t + te^{2t}$；\n$d = x_1 - x_2$：$d' = e^t - e^{2t} \\Rightarrow d = e^t - \\frac12e^{2t}$。$x_1 = \\frac{s + d}{2}$、$x_2 = \\frac{s - d}{2}$，代回兩式驗算成立。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中興）",
+    "id": "104-grad-nchumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "Suppose P and R are both square matrices of the same order (e.g., both are n by n).\n(a) (6%) If P is positive definite and R is nonsingluar, show that $R^TPR$ is also positive definite.\n(b) (6%) Use (a) to show that the product of two positive definite matrices of the same order has positive eigenvalues.",
+    "blanks": [
+      "(a) $\\mathbf x^TR^TPR\\mathbf x = (R\\mathbf x)^TP(R\\mathbf x) > 0$（$R\\mathbf x \\ne 0$）；(b) $PQ$ 相似於 $P^{1/2}QP^{1/2} = (P^{1/2})^TQP^{1/2}$，後者正定，特徵值皆正"
+    ],
+    "explanation": "(a) $R^TPR$ 對稱。對任意 $\\mathbf x \\ne 0$，R 可逆 ⇒ $\\mathbf y = R\\mathbf x \\ne 0$，$\\mathbf x^TR^TPR\\mathbf x = \\mathbf y^TP\\mathbf y > 0$。\n(b) 設 P、Q 正定，P 有正定平方根 $P^{1/2}$（對稱、可逆）。\n$P^{-1/2}(PQ)P^{1/2} = P^{1/2}QP^{1/2}$，所以 PQ 與 $P^{1/2}QP^{1/2}$ 相似、特徵值相同。\n由 (a)（取 $R = P^{1/2}$、中間矩陣為 Q），$P^{1/2}QP^{1/2}$ 正定，特徵值皆正，故 PQ 的特徵值皆正（雖然 PQ 本身不一定對稱）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中興）",
+    "id": "104-grad-nchumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "This problem projects $b = (b_1, \\ldots, b_m)$ onto the line through $a = (1, \\ldots, 1)$. We solve m equations ax = b in 1 unknown (by least squares).\n(a) (6%) Solve $a^Ta\\hat x = a^Tb$ to show that $\\hat x$ is the mean (the average) of the b's.\n(b) (6%) Find $e = b - a\\hat x$ and the variance $\\|e\\|^2$ and the standard deviation $\\|e\\|$.",
+    "blanks": [
+      "(a) $\\hat x = \\frac{1}{m}\\sum b_i = \\bar b$；(b) $e = (b_1 - \\bar b, \\ldots, b_m - \\bar b)$，$\\|e\\|^2 = \\sum(b_i - \\bar b)^2$，$\\|e\\| = \\sqrt{\\sum(b_i - \\bar b)^2}$"
+    ],
+    "explanation": "(a) $a^Ta = m$、$a^Tb = \\sum b_i$ ⇒ $\\hat x = \\frac{\\sum b_i}{m}$。\n(b) $a\\hat x = (\\bar b, \\ldots, \\bar b)$，誤差向量各分量為與平均的差。\n（依題目定義稱 $\\|e\\|^2$ 為 variance；統計上的樣本變異數還要再除以 m 或 m − 1。）\n另可驗證 $a^Te = \\sum(b_i - \\bar b) = 0$，誤差與 a 正交，符合最小平方性質。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中興）",
+    "id": "104-grad-nchumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "Consider the space $S = \\{u: [0, T] \\to R \\mid |u(t)| \\le 1, \\forall t \\in [0, T]\\}$.\n(a) (6%) Is S a vector space over real scalar r ∈ R? Please explain your answer.\n(b) (6%) Let $P^n$ be the space of polynomials of degree at most n. Consider the map $L: P^2 \\to P^3$ defined as $L(p(x)) = (x + 1)p(x - 2)$. Is L a linear map? Please explain your answer.",
+    "blanks": [
+      "(a) 不是（對純量乘法不封閉，如 u ≡ 1 時 2u ∉ S）；(b) 是線性映射"
+    ],
+    "explanation": "(a) 取 $u(t) \\equiv 1 \\in S$，$2u(t) = 2$，$|2u| > 1$，不在 S 中；加法也不封閉（$u + u$）。故 S 不是向量空間（只是凸集合）。\n(b) 對任意 p、q 與純量 α、β：$L(\\alpha p + \\beta q) = (x + 1)[\\alpha p(x - 2) + \\beta q(x - 2)] = \\alpha L(p) + \\beta L(q)$；\n且 deg p ≤ 2 時 $(x + 1)p(x - 2)$ 次數 ≤ 3，確實落在 $P^3$。所以 L 是線性映射。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中興）",
+    "id": "104-grad-nchumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "Given the following matrix\n$$A = \\begin{bmatrix}1&0&0\\\\1&2&0\\\\2&3&3\\end{bmatrix}$$\n(a) (4%) What are the eigenvalues of this matrix?\n(b) (4%) What is the determinant of this matrix?\n(c) (2%) When will this matrix have its inverse? Please tell us your reason.\n(d) (4%) Please evaluate $(A - I)(A - 2I)(A - 3I) + A$, where I is a 3-by-3 identity matrix.",
+    "blanks": [
+      "(a) 1、2、3；(b) 6；(c) 可逆，因為行列式 6 ≠ 0（沒有零特徵值）；(d) $A$"
+    ],
+    "explanation": "(a) 下三角矩陣，特徵值為對角元。\n(b) 行列式 = 對角線乘積 = 特徵值乘積 = 6。\n(c) det ≠ 0 ⇒ 可逆。\n(d) 特徵多項式 $(\\lambda - 1)(\\lambda - 2)(\\lambda - 3)$，由 Cayley–Hamilton $(A - I)(A - 2I)(A - 3I) = 0$，所求為 A。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中興）",
+    "id": "104-grad-nchumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Solve the initial value problem of the following differential equation.\n(a) (5%) $x^2y'' - 4xy' + 6y = x^4e^x$; y(1) = 2, y'(1) = 4\n(b) (5%) $y(1 + x) + 2x\\dfrac{dy}{dx} = 0$; y(4) = 6",
+    "blanks": [
+      "(a) $y = 2x^2 - ex^3 + x^2e^x$；(b) $y = \\dfrac{12e^{2 - x/2}}{\\sqrt x}$"
+    ],
+    "explanation": "(a) Euler 方程 $m^2 - 5m + 6 = 0 \\Rightarrow m = 2, 3$。參數變異（標準式右邊 $x^2e^x$）：$W = x^4$，\n$u_1' = -\\frac{x^3\\cdot x^2e^x}{x^4} = -xe^x \\Rightarrow u_1 = -(x - 1)e^x$；$u_2' = \\frac{x^2\\cdot x^2e^x}{x^4} = e^x \\Rightarrow u_2 = e^x$；$y_p = x^2u_1 + x^3u_2 = x^2e^x$。\n$y(1) = c_1 + c_2 + e = 2$；$y'(1) = 2c_1 + 3c_2 + 3e = 4$ ⇒ $c_2 = -e$、$c_1 = 2$。\n(b) 可分離：$\\frac{dy}{y} = -\\frac{1 + x}{2x}dx \\Rightarrow \\ln y = -\\frac12\\ln x - \\frac x2 + C$，$y = Cx^{-1/2}e^{-x/2}$；$y(4) = \\frac C2e^{-2} = 6 \\Rightarrow C = 12e^2$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中興）",
+    "id": "104-grad-nchumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5%) Find the general solution of $y'' - \\dfrac4xy' + \\dfrac4{x^2}y = x^2 + 1$ for x > 0.",
+    "blanks": [
+      "$y = c_1x + c_2x^4 + \\frac{x^4}{3}\\ln x - \\frac{x^2}{2}$"
+    ],
+    "explanation": "齊次為 Euler 方程：$m^2 - 5m + 4 = 0 \\Rightarrow y_1 = x$、$y_2 = x^4$，$W = 3x^4$。\n$u_1' = -\\frac{x^4(x^2 + 1)}{3x^4} \\Rightarrow u_1 = -\\frac{x^3}{9} - \\frac x3$；$u_2' = \\frac{x(x^2 + 1)}{3x^4} \\Rightarrow u_2 = \\frac13\\ln x - \\frac1{6x^2}$。\n$y_p = xu_1 + x^4u_2 = \\frac{x^4}{3}\\ln x - \\frac{x^4}{9} - \\frac{x^2}{2}$，$-\\frac{x^4}{9}$ 併入齊次解。可代回驗算。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中興）",
+    "id": "104-grad-nchumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Find the general solution of the given system\n(a) (8%) $X' = \\begin{bmatrix}4&1&0\\\\0&4&1\\\\0&0&4\\end{bmatrix}X$　(b) (7%) $X' = \\begin{bmatrix}1&-1&2\\\\-1&1&0\\\\-1&0&1\\end{bmatrix}X$",
+    "blanks": [
+      "(a) $X = e^{4t}\\left[c_1\\begin{bmatrix}1\\\\0\\\\0\\end{bmatrix} + c_2\\begin{bmatrix}t\\\\1\\\\0\\end{bmatrix} + c_3\\begin{bmatrix}t^2/2\\\\t\\\\1\\end{bmatrix}\\right]$；(b) $X = c_1e^t\\begin{bmatrix}0\\\\2\\\\1\\end{bmatrix} + c_2e^t\\begin{bmatrix}\\sin t\\\\\\cos t\\\\\\cos t\\end{bmatrix} + c_3e^t\\begin{bmatrix}-\\cos t\\\\\\sin t\\\\\\sin t\\end{bmatrix}$"
+    ],
+    "explanation": "(a) A = 4I + N，N 為冪零（$N^3 = 0$）：$e^{At} = e^{4t}(I + Nt + \\frac{N^2t^2}{2})$，其各行即三個解。\n(b) $\\det(A - \\lambda I) = (1 - \\lambda)^3 + (1 - \\lambda) = (1 - \\lambda)[(1 - \\lambda)^2 + 1]$，λ = 1、$1 \\pm i$。\nλ = 1：$x = 0$、$y = 2z$ ⇒ $(0, 2, 1)$。\nλ = 1 + i：由第三、二列 $x = -iz$、$y = z$ ⇒ $\\mathbf v = (-i, 1, 1)$（第一列驗算成立）。\n$e^{(1+i)t}\\mathbf v$ 的實部與虛部給另外兩個實數解。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中興）",
+    "id": "104-grad-nchumath-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 6,
+    "question": "(6%) Solve the following integral equation:\n$$y(t) + e^t\\int_0^ty(\\tau)e^{-\\tau}d\\tau = \\cos t$$",
+    "blanks": [
+      "$y(t) = \\cos t - \\sin t$"
+    ],
+    "explanation": "$e^t\\int_0^ty(\\tau)e^{-\\tau}d\\tau = \\int_0^ty(\\tau)e^{t - \\tau}d\\tau = (y * e^t)(t)$。\nLaplace：$Y + \\frac{Y}{s - 1} = \\frac{s}{s^2 + 1} \\Rightarrow Y\\frac{s}{s - 1} = \\frac{s}{s^2 + 1} \\Rightarrow Y = \\frac{s - 1}{s^2 + 1}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "工程數學（中興）",
+    "id": "104-grad-nchumath-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "Find the Laplace transform of the following functions:\n(a) (6%) $\\frac12te^{2t}\\sin 2t$.　(b) (8%) $f(t) = \\begin{cases}t^2, & \\text{if } t < \\frac\\pi2,\\\\\\sin t, & \\text{if } \\frac\\pi2 \\le t < \\pi.\\end{cases}$",
+    "blanks": [
+      "(a) $\\dfrac{2(s - 2)}{[(s - 2)^2 + 4]^2}$；(b)（t ≥ π 時取 0）$F(s) = \\dfrac2{s^3} - e^{-\\pi s/2}\\left(\\dfrac2{s^3} + \\dfrac\\pi{s^2} + \\dfrac{\\pi^2}{4s}\\right) + e^{-\\pi s/2}\\dfrac{s}{s^2 + 1} + \\dfrac{e^{-\\pi s}}{s^2 + 1}$"
+    ],
+    "explanation": "(a) $\\mathcal L\\{t\\sin 2t\\} = -\\frac{d}{ds}\\frac{2}{s^2 + 4} = \\frac{4s}{(s^2 + 4)^2}$，乘 $e^{2t}$ 平移 s → s − 2，再乘 ½。\n(b) 原卷未給 t ≥ π 的值，取 0：$f = t^2[u(t) - u(t - \\frac\\pi2)] + \\sin t[u(t - \\frac\\pi2) - u(t - \\pi)]$。\n$\\mathcal L\\{t^2u(t - a)\\} = e^{-as}\\mathcal L\\{(t + a)^2\\} = e^{-as}(\\frac2{s^3} + \\frac{2a}{s^2} + \\frac{a^2}{s})$，a = π/2；\n$\\sin(t + \\frac\\pi2) = \\cos t$、$\\sin(t + \\pi) = -\\sin t$，逐項代入即得。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中興）",
+    "id": "105-grad-nchumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "(12 pts)\n(1) Write down three equations for the line b = C + Dt to go through b = 7 at t = −1, b = 7 at t = 1, and b = 21 at t = 2. Find the least-squares solution $\\hat{\\bar x} = (C, D)^T$.\n(2) For the same three points as in (1), find the best-fit (least-squares) line through the origin.",
+    "blanks": [
+      "(1) $C - D = 7$、$C + D = 7$、$C + 2D = 21$；$\\hat x = (9, 4)$，即 b = 9 + 4t；(2) b = 7t"
+    ],
+    "explanation": "(1) $A = \\begin{bmatrix}1&-1\\\\1&1\\\\1&2\\end{bmatrix}$、$\\mathbf b = (7, 7, 21)$；$A^TA = \\begin{bmatrix}3&2\\\\2&6\\end{bmatrix}$、$A^T\\mathbf b = (35, 42)$。\n解 $3C + 2D = 35$、$2C + 6D = 42$ ⇒ C = 9、D = 4。\n(2) 過原點 b = Dt：$\\hat D = \\frac{\\sum t_ib_i}{\\sum t_i^2} = \\frac{-7 + 7 + 42}{1 + 1 + 4} = 7$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中興）",
+    "id": "105-grad-nchumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) Let A be a 40×30 matrix of rank 10.\n(1) (5 pts) How many independent vectors satisfy Ax = 0? Please explain your answer.\n(2) (5 pts) How many independent vectors satisfy $A^Ty = 0$? Please explain your answer.",
+    "blanks": [
+      "(1) 20；(2) 30"
+    ],
+    "explanation": "(1) 零空間 $N(A) \\subset \\mathbf R^{30}$，維度 = 行數 − 秩 = 30 − 10 = 20。\n(2) 左零空間 $N(A^T) \\subset \\mathbf R^{40}$，維度 = 列數 − 秩 = 40 − 10 = 30（$A^T$ 的秩也是 10）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中興）",
+    "id": "105-grad-nchumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "(18 pts) Given a matrix\n$$A = \\begin{bmatrix}1&2&3\\\\0&2&3\\\\0&0&3\\end{bmatrix}$$\n(1) (4 pts) Find the determinant of A\n(2) (4 pts) Find the product of the eigenvalues of A\n(3) (4 pts) Find the sum of the eigenvalues of A\n(4) (6 pts) Find the eigenvectors of A",
+    "blanks": [
+      "(1) 6；(2) 6；(3) 6；(4) λ = 1：$(1, 0, 0)$；λ = 2：$(2, 1, 0)$；λ = 3：$(9, 6, 2)$"
+    ],
+    "explanation": "上三角，特徵值 1、2、3：行列式 = 乘積 = 6，和 = 跡 = 6。\nλ = 2：$A - 2I$ 給 $z = 0$、$-x + 2y = 0$ ⇒ $(2, 1, 0)$。\nλ = 3：$-y + 3z = 0$、$-2x + 2y + 3z = 0$ ⇒ $y = 3z$、$x = \\frac92z$，取 z = 2 得 $(9, 6, 2)$；驗算 $A(9, 6, 2)^T = (27, 18, 6)^T$ ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中興）",
+    "id": "105-grad-nchumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) Suppose A and B are two matrices with size m×n and n×m respectively. Show that the nonzero eigenvalues of AB and BA are the same.",
+    "blanks": [
+      "若 $AB\\mathbf x = \\lambda\\mathbf x$（λ ≠ 0、x ≠ 0），則 $B\\mathbf x \\ne 0$ 且 $BA(B\\mathbf x) = \\lambda(B\\mathbf x)$；反之亦然"
+    ],
+    "explanation": "設 λ ≠ 0 為 AB 的特徵值，$AB\\mathbf x = \\lambda\\mathbf x$、$\\mathbf x \\ne 0$。\n令 $\\mathbf y = B\\mathbf x$：若 $\\mathbf y = 0$，則 $\\lambda\\mathbf x = A\\mathbf y = 0$，與 λ ≠ 0、x ≠ 0 矛盾，所以 $\\mathbf y \\ne 0$。\n$BA\\mathbf y = B(AB\\mathbf x) = \\lambda B\\mathbf x = \\lambda\\mathbf y$，λ 也是 BA 的特徵值。\n對調 A、B 的角色得反方向，故兩者非零特徵值相同（λ = 0 不一定，因為兩矩陣大小不同）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中興）",
+    "id": "105-grad-nchumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 pts) Solve the following two problems.\n(1) (8 pts) Find the Laplace transform of\n$$f(t) = \\begin{cases}t^3, & 0 \\le t < 2,\\\\t - 2, & 2 \\le t.\\end{cases}$$\n(2) (7 pts) Find the inverse Laplace transform of $\\ln\\dfrac{(s^2 + 3)(s + 1)}{s^3}$.",
+    "blanks": [
+      "(1) $F(s) = \\dfrac6{s^4} - e^{-2s}\\left(\\dfrac6{s^4} + \\dfrac{12}{s^3} + \\dfrac{11}{s^2} + \\dfrac8s\\right)$；(2) $f(t) = \\dfrac{3 - 2\\cos\\sqrt3t - e^{-t}}{t}$"
+    ],
+    "explanation": "(1) $f = t^3 + (t - 2 - t^3)u(t - 2)$。\n$\\mathcal L\\{(t - 2)u(t - 2)\\} = \\frac{e^{-2s}}{s^2}$；$\\mathcal L\\{t^3u(t - 2)\\} = e^{-2s}\\mathcal L\\{(t + 2)^3\\} = e^{-2s}(\\frac6{s^4} + \\frac{12}{s^3} + \\frac{12}{s^2} + \\frac8s)$。\n合併 $\\frac1{s^2} - \\frac{12}{s^2} = -\\frac{11}{s^2}$。\n(2) $F = \\ln(s^2 + 3) + \\ln(s + 1) - 3\\ln s$，用 $\\mathcal L\\{tf(t)\\} = -F'(s)$：\n$-F' = -\\frac{2s}{s^2 + 3} - \\frac1{s + 1} + \\frac3s \\Rightarrow tf(t) = -2\\cos\\sqrt3t - e^{-t} + 3$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中興）",
+    "id": "105-grad-nchumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(20 pts) Find the general solution of the following differential equation. If initial values are given, solve the initial value problem.\n(1) (6 pts) $y'' + 2y' + y = \\frac1xe^{-x}$; y(1) = 0, y'(1) = 0.\n(2) (6 pts) $xy' - y = \\dfrac{y}{\\ln(y) - \\ln(x)}$.\n(3) (8 pts) $y^{(3)} - 13y'' + 12y = \\cosh(2x)$.",
+    "blanks": [
+      "(1) $y = e^{-x}(1 - x + x\\ln x)$；(2) $\\left(\\ln\\frac yx\\right)^2 = 2\\ln x + C$；(3) $y = c_1e^x + c_2e^{(6+4\\sqrt3)x} + c_3e^{(6-4\\sqrt3)x} - \\frac1{64}e^{2x} - \\frac1{96}e^{-2x}$"
+    ],
+    "explanation": "(1) 齊次解 $e^{-x}$、$xe^{-x}$，$W = e^{-2x}$；參數變異：$u_1' = -1$、$u_2' = \\frac1x$ ⇒ $y_p = -xe^{-x} + x\\ln x\\,e^{-x}$。\n$y = e^{-x}(c_1 + c_2x + x\\ln x)$；$y(1) = e^{-1}(c_1 + c_2) = 0$，$y'(1) = e^{-1}(1 - c_1) = 0$ ⇒ $c_1 = 1$、$c_2 = -1$。\n(2) 齊次型，令 y = vx：$x(v + xv') - vx = \\frac{vx}{\\ln v} \\Rightarrow \\frac{\\ln v}{v}dv = \\frac{dx}{x}$，積分得 $\\frac12(\\ln v)^2 = \\ln x + C$。\n(3) 依原卷為 $13y''$：特徵方程 $r^3 - 13r^2 + 12 = (r - 1)(r^2 - 12r - 12)$，$r = 1, 6 \\pm 4\\sqrt3$。\n$\\cosh 2x = \\frac12(e^{2x} + e^{-2x})$，$P(2) = -32$、$P(-2) = -48$ ⇒ $y_p = \\frac{e^{2x}}{2(-32)} + \\frac{e^{-2x}}{2(-48)}$。\n（若原意為 $y''' - 13y' + 12y$，特徵根為 1、3、−4，特解 $-\\frac{e^{2x}}{12} + \\frac{e^{-2x}}{60}$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "工程數學（中興）",
+    "id": "105-grad-nchumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 pts) Find the general solution of the given system.\n(1) (7 pts) $X' = \\begin{bmatrix}0&0&5\\\\0&5&0\\\\5&0&0\\end{bmatrix}X + \\begin{bmatrix}5\\\\-10\\\\40\\end{bmatrix}$.\n(2) (8 pts) $X' = \\begin{bmatrix}2&-1\\\\4&2\\end{bmatrix}X + \\begin{bmatrix}\\sin 2t\\\\2\\cos 2t\\end{bmatrix}e^{2t}$.",
+    "blanks": [
+      "(1) $X = c_1\\begin{bmatrix}1\\\\0\\\\1\\end{bmatrix}e^{5t} + c_2\\begin{bmatrix}0\\\\1\\\\0\\end{bmatrix}e^{5t} + c_3\\begin{bmatrix}1\\\\0\\\\-1\\end{bmatrix}e^{-5t} + \\begin{bmatrix}-8\\\\2\\\\-1\\end{bmatrix}$；(2) $X = e^{2t}\\left[c_1\\begin{bmatrix}\\cos 2t\\\\2\\sin 2t\\end{bmatrix} + c_2\\begin{bmatrix}\\sin 2t\\\\-2\\cos 2t\\end{bmatrix} + \\begin{bmatrix}0\\\\\\sin 2t\\end{bmatrix}\\right]$"
+    ],
+    "explanation": "(1) 特徵值：中間 5（$\\mathbf e_2$）；$x_1, x_3$ 區塊 $\\begin{bmatrix}0&5\\\\5&0\\end{bmatrix}$ 給 ±5，向量 $(1, 0, \\pm1)$。\n常數強迫項取常數特解 $X_p = -A^{-1}F$，$A^{-1} = \\frac15\\begin{bmatrix}0&0&1\\\\0&1&0\\\\1&0&0\\end{bmatrix}$ ⇒ $X_p = -\\frac15(40, -10, 5) = (-8, 2, -1)$。\n(2) 特徵值 $2 \\pm 2i$，強迫項共振。令 $X = e^{2t}Y$：$y_1' = -y_2 + \\sin 2t$、$y_2' = 4y_1 + 2\\cos 2t$。\n試 $y_1 = 0$、$y_2 = \\sin 2t$：第一式 $0 = -\\sin 2t + \\sin 2t$ ✓、第二式 $2\\cos 2t = 0 + 2\\cos 2t$ ✓，即為特解。\n齊次解：$\\lambda = 2 + 2i$ 的特徵向量 $(1, -2i)$，$e^{2it}(1, -2i)$ 的實部、虛部為 $(\\cos 2t, 2\\sin 2t)$、$(\\sin 2t, -2\\cos 2t)$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中興）",
+    "id": "106-grad-nchumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(20pts) Let A be a 3×3 diagonal matrix and\n$$\\mathbf A = \\begin{bmatrix}2&2&2\\\\0&3&3\\\\0&0&4\\end{bmatrix}.$$\n(1) (5pts) Find the determinant of A.\n(2) (5pts) Find the eigenvalues of A.\n(3) (5pts) Find the eigenvectors of A.\n(4) (5pts) Compute $(\\mathbf A - 2\\mathbf I)(\\mathbf A - 3\\mathbf I)(\\mathbf A - 4\\mathbf I) + \\mathbf A + 5\\mathbf I$, where I is a 3×3 identity matrix.",
+    "blanks": [
+      "(1) 24；(2) 2、3、4；(3) λ = 2：$(1, 0, 0)$；λ = 3：$(2, 1, 0)$；λ = 4：$(4, 3, 1)$；(4) $\\mathbf A + 5\\mathbf I = \\begin{bmatrix}7&2&2\\\\0&8&3\\\\0&0&9\\end{bmatrix}$"
+    ],
+    "explanation": "（原卷寫 diagonal，實為上三角矩陣。）\n(1)(2) 上三角：行列式 = 對角線乘積 2·3·4 = 24，特徵值為對角元。\n(3) λ = 3：$-x + 2y + 2z = 0$、$z = 0$ ⇒ $(2, 1, 0)$；λ = 4：$-y + 3z = 0$、$-2x + 2y + 2z = 0$ ⇒ $(4, 3, 1)$，驗算 $\\mathbf A(4, 3, 1)^T = 4(4, 3, 1)^T$ ✓。\n(4) Cayley–Hamilton：$(\\mathbf A - 2\\mathbf I)(\\mathbf A - 3\\mathbf I)(\\mathbf A - 4\\mathbf I) = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中興）",
+    "id": "106-grad-nchumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10pts) Suppose A is a real and symmetric matrix with order n, and has a repeated eigenvalue. Then for every i in {1, 2, … n}, there exists an eigenvector whose ith component is 0.",
+    "blanks": [
+      "證明：重複特徵值 λ 的特徵空間 E 維度 ≥ 2（實對稱可對角化），與超平面 $\\{x_i = 0\\}$（維度 n − 1）的交集維度 ≥ 2 + (n − 1) − n = 1，取其中非零向量即可"
+    ],
+    "explanation": "實對稱矩陣可正交對角化，每個特徵值的幾何重數 = 代數重數；λ 重複 ⇒ $\\dim E_\\lambda \\ge 2$。\n令 $H_i = \\{\\mathbf x : x_i = 0\\}$，$\\dim H_i = n - 1$。\n$\\dim(E_\\lambda \\cap H_i) \\ge \\dim E_\\lambda + \\dim H_i - n \\ge 2 + (n - 1) - n = 1$，\n所以存在非零向量同時在 $E_\\lambda$ 與 $H_i$ 中，即第 i 個分量為 0 的特徵向量。\n（具體作法：取 $E_\\lambda$ 中兩獨立向量 $\\mathbf u, \\mathbf v$，$v_i\\mathbf u - u_i\\mathbf v$ 的第 i 分量為 0；若兩者第 i 分量都為 0 直接取 $\\mathbf u$。）"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中興）",
+    "id": "106-grad-nchumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) Let $v_1$, $v_2$, and $v_3$ be independent vectors in $\\mathcal R^n$. Please answer the following questions. (Notice that no points will be given without any proofs of your answers.)\n(1) (5 pts) Are vectors $w_1 = 3v_1$, $w_2 = 2v_1 - v_2$, and $w_3 = v_1 + v_3$ independent?\n(2) (5 pts) Let A be a nonsingular n×n matrix. Are vectors $Av_1$, $Av_2$, and $Av_3$ independent?",
+    "blanks": [
+      "(1) 是；(2) 是"
+    ],
+    "explanation": "(1) 設 $aw_1 + bw_2 + cw_3 = (3a + 2b + c)v_1 - bv_2 + cv_3 = 0$，由 $v_i$ 獨立：$-b = 0$、$c = 0$、$3a + 2b + c = 0 \\Rightarrow a = 0$。\n（等價地，係數矩陣 $\\begin{bmatrix}3&2&1\\\\0&-1&0\\\\0&0&1\\end{bmatrix}$ 行列式 −3 ≠ 0。）\n(2) $\\sum c_iAv_i = A(\\sum c_iv_i) = 0$，A 可逆 ⇒ $\\sum c_iv_i = 0$ ⇒ 所有 $c_i = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中興）",
+    "id": "106-grad-nchumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) Matrix A is 2X2 symmetric, and Markov and one of the real eigenvalues is y with −1 < y < 1:\n(1) (5 pts.) What is this matrix A in terms of y?\n(2) (5 pts.) Compute the eigenvectors of A.",
+    "blanks": [
+      "(1) $A = \\frac12\\begin{bmatrix}1 + y&1 - y\\\\1 - y&1 + y\\end{bmatrix}$；(2) λ = 1：$(1, 1)$；λ = y：$(1, -1)$"
+    ],
+    "explanation": "Markov 矩陣各行和為 1，必有特徵值 1；另一特徵值為 y，跡 = 1 + y。\n對稱 + 行和為 1 ⇒ $A = \\begin{bmatrix}a&1 - a\\\\1 - a&a\\end{bmatrix}$，跡 2a = 1 + y ⇒ $a = \\frac{1 + y}{2}$。\n$A(1, 1)^T = (1, 1)^T$；$A(1, -1)^T = (2a - 1)(1, -1)^T = y(1, -1)^T$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中興）",
+    "id": "106-grad-nchumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "(5 pts) Find the Laplace transform of $t^3 + t^2e^{-2} + e^{2t}\\sin t$.",
+    "blanks": [
+      "$\\dfrac6{s^4} + \\dfrac{2e^{-2}}{s^3} + \\dfrac1{(s - 2)^2 + 1}$（若第二項原意為 $t^2e^{-2t}$，則為 $\\frac{2}{(s + 2)^3}$）"
+    ],
+    "explanation": "$\\mathcal L\\{t^n\\} = \\frac{n!}{s^{n+1}}$；$e^{-2}$ 是常數，直接乘上；$\\mathcal L\\{\\sin t\\} = \\frac1{s^2 + 1}$，乘 $e^{2t}$ 平移 s → s − 2。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中興）",
+    "id": "106-grad-nchumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) Define a function f(t) for t > 0 by $f(t) = \\begin{cases}0 & 0 < t < 2\\\\2 & 2 < t < 4\\\\0 & t > 4\\end{cases}$. Solve (for t > 0) the initial value problem\n$$y'' + 3y' + 2y = f(t),\\ y(0) = 0,\\ y'(0) = 1.$$",
+    "blanks": [
+      "$y = e^{-t} - e^{-2t} + g(t - 2)u(t - 2) - g(t - 4)u(t - 4)$，其中 $g(t) = 1 - 2e^{-t} + e^{-2t}$"
+    ],
+    "explanation": "$f = 2[u(t - 2) - u(t - 4)]$。\n$(s^2 + 3s + 2)Y - 1 = \\frac{2(e^{-2s} - e^{-4s})}{s} \\Rightarrow Y = \\frac{1}{(s + 1)(s + 2)} + \\frac{2(e^{-2s} - e^{-4s})}{s(s + 1)(s + 2)}$。\n$\\frac1{(s + 1)(s + 2)} \\to e^{-t} - e^{-2t}$；$\\frac{2}{s(s + 1)(s + 2)} = \\frac1s - \\frac2{s + 1} + \\frac1{s + 2} \\to g(t)$，再用第二平移定理。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中興）",
+    "id": "106-grad-nchumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 pts) Find the general solution of the given system.\n(1) (5 pts) $X' = \\begin{bmatrix}2&8\\\\-1&-2\\end{bmatrix}X$.\n(2) (10 pts) $X' = \\begin{bmatrix}2&1&6\\\\0&2&5\\\\0&0&2\\end{bmatrix}X$.",
+    "blanks": [
+      "(1) $X = c_1\\begin{bmatrix}4\\cos 2t\\\\-\\cos 2t - \\sin 2t\\end{bmatrix} + c_2\\begin{bmatrix}4\\sin 2t\\\\\\cos 2t - \\sin 2t\\end{bmatrix}$；(2) $X = e^{2t}\\begin{bmatrix}1&t&6t + \\frac52t^2\\\\0&1&5t\\\\0&0&1\\end{bmatrix}\\mathbf c$"
+    ],
+    "explanation": "(1) $\\lambda^2 + 4 = 0 \\Rightarrow \\lambda = \\pm2i$；λ = 2i：$(2 - 2i)x + 8y = 0$，取 $\\mathbf v = (4, -1 + i)$。\n$e^{2it}\\mathbf v$ 的實部、虛部即兩個實數解。\n(2) λ = 2 三重根，$A = 2I + N$，$N = \\begin{bmatrix}0&1&6\\\\0&0&5\\\\0&0&0\\end{bmatrix}$、$N^2 = \\begin{bmatrix}0&0&5\\\\0&0&0\\\\0&0&0\\end{bmatrix}$、$N^3 = 0$。\n$e^{At} = e^{2t}(I + Nt + \\frac{t^2}{2}N^2)$，各行即三個獨立解。"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "工程數學（中興）",
+    "id": "106-grad-nchumath-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(20 pts) Find the general solutions of the following differential equations. If initial values are given, solve the initial value problem.\n(1) (6 pts) $x^3\\dfrac{dy}{dx} + x^2y = 2y^{-4/3}$.\n(2) (7 pts) $y'' - 2y' + y = 2\\sin(3x)$; y(0) = 2, y'(0) = 1.\n(3) (7 pts) $x^3y^{(3)} - 3x^2y'' + 6xy' - 6y = \\ln(x)$; y(1) = 4, y'(1) = y''(1) = 1",
+    "blanks": [
+      "(1) $y^{7/3} = \\dfrac{14}{x^2} + Cx^{-7/3}$；(2) $y = \\left(\\frac{47}{25} - \\frac25x\\right)e^x + \\frac{3\\cos 3x - 4\\sin 3x}{25}$；(3) $y = 11x - \\frac{41}{4}x^2 + \\frac{32}{9}x^3 - \\frac{\\ln x}{6} - \\frac{11}{36}$"
+    ],
+    "explanation": "(1) $y' + \\frac yx = 2x^{-3}y^{-4/3}$，Bernoulli（n = −4/3），令 $w = y^{7/3}$：$w' + \\frac{7}{3x}w = \\frac{14}{3}x^{-3}$。\n積分因子 $x^{7/3}$：$(wx^{7/3})' = \\frac{14}{3}x^{-2/3} \\Rightarrow wx^{7/3} = 14x^{1/3} + C$。\n(2) 特徵根 1 重根。特解 $A\\cos 3x + B\\sin 3x$：$-8A - 6B = 0$、$6A - 8B = 2$ ⇒ $A = \\frac3{25}$、$B = -\\frac4{25}$。\n$c_1 = 2 - \\frac3{25} = \\frac{47}{25}$；$y'(0) = c_1 + c_2 - \\frac{12}{25} = 1 \\Rightarrow c_2 = -\\frac25$。\n(3) Euler：$m(m - 1)(m - 2) - 3m(m - 1) + 6m - 6 = (m - 1)(m - 2)(m - 3)$。令 $t = \\ln x$：$(D - 1)(D - 2)(D - 3)y = t$，\n特解 $at + b$：$11a - 6(at + b) = t \\Rightarrow a = -\\frac16$、$b = -\\frac{11}{36}$。\n代初值：$c_1 + c_2 + c_3 = \\frac{155}{36}$、$c_1 + 2c_2 + 3c_3 = \\frac76$、$2c_2 + 6c_3 = \\frac56$ ⇒ $c_1 = 11$、$c_2 = -\\frac{41}{4}$、$c_3 = \\frac{32}{9}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中興）",
+    "id": "107-grad-nchumath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) Find the projection of a general vector $\\mathbf a = [a_1, a_2, a_3]$ in $\\mathbb R^3$ on the plane x − y + z = 0.",
+    "blanks": [
+      "$\\mathbf a - k(1, -1, 1) = (a_1 - k, a_2 + k, a_3 - k)$，$k = \\frac{a_1 - a_2 + a_3}{3}$；投影矩陣 $\\frac13\\begin{bmatrix}2&1&-1\\\\1&2&1\\\\-1&1&2\\end{bmatrix}$"
+    ],
+    "explanation": "法向量 $\\mathbf n = (1, -1, 1)$，$\\|\\mathbf n\\|^2 = 3$。投影 = $\\mathbf a - \\frac{\\mathbf a\\cdot\\mathbf n}{3}\\mathbf n$，即 $P = I - \\frac{\\mathbf n\\mathbf n^T}{3}$。\n驗算：$(a_1 - k) - (a_2 + k) + (a_3 - k) = 3k - 3k = 0$，落在平面上。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中興）",
+    "id": "107-grad-nchumath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "(10 pts) If u and a are vectors in $R^n$, and $\\mathbf a \\ne \\mathbf 0$, then u can be expressed as $\\mathbf u = \\mathbf w_1 + \\mathbf w_2$, where $\\mathbf w_1$ is a scalar multiple of a and $\\mathbf w_2$ is orthogonal to a. What are $\\mathbf w_1$ and $\\mathbf w_2$? Give your derivation of the results.",
+    "blanks": [
+      "$\\mathbf w_1 = \\dfrac{\\mathbf u\\cdot\\mathbf a}{\\mathbf a\\cdot\\mathbf a}\\mathbf a$，$\\mathbf w_2 = \\mathbf u - \\dfrac{\\mathbf u\\cdot\\mathbf a}{\\mathbf a\\cdot\\mathbf a}\\mathbf a$"
+    ],
+    "explanation": "設 $\\mathbf w_1 = c\\mathbf a$，則 $\\mathbf w_2 = \\mathbf u - c\\mathbf a$ 要與 a 正交：$(\\mathbf u - c\\mathbf a)\\cdot\\mathbf a = 0 \\Rightarrow c = \\frac{\\mathbf u\\cdot\\mathbf a}{\\|\\mathbf a\\|^2}$（a ≠ 0 才能除）。\n這個分解唯一，$\\mathbf w_1$ 即 u 在 a 方向的正交投影。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中興）",
+    "id": "107-grad-nchumath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 pts) For\n$$A = \\begin{bmatrix}1&3&5\\\\1&1&0\\\\1&1&2\\\\1&3&3\\end{bmatrix},\\ \\mathbf b = \\begin{bmatrix}3\\\\5\\\\7\\\\-3\\end{bmatrix}$$\n(a) (5 pts) Construct an orthogonal basis for columns of A.\n(b) (5 pts) Find a QR factorization of A (i.e., A = QR), where Q is an m×n matrix whose columns form an orthonormal basis for columns A and R is an n×n upper triangular invertible matrix with positive entries on its diagonal.\n(c) (5 pts) Find the least-squares solution of Ax = b with the use of QR factorization of A.",
+    "blanks": [
+      "(a) $(1, 1, 1, 1)$、$(1, -1, -1, 1)$、$(1, -1, 1, -1)$；(b) $Q = \\frac12\\begin{bmatrix}1&1&1\\\\1&-1&-1\\\\1&-1&1\\\\1&1&-1\\end{bmatrix}$，$R = \\begin{bmatrix}2&4&5\\\\0&2&3\\\\0&0&2\\end{bmatrix}$；(c) $\\hat{\\mathbf x} = (10, -6, 2)$"
+    ],
+    "explanation": "(a) Gram–Schmidt：$\\mathbf v_1 = \\mathbf a_1 = (1, 1, 1, 1)$；\n$\\mathbf v_2 = \\mathbf a_2 - \\frac{8}{4}\\mathbf v_1 = (1, -1, -1, 1)$；\n$\\mathbf v_3 = \\mathbf a_3 - \\frac{10}{4}\\mathbf v_1 - \\frac64\\mathbf v_2 = (1, -1, 1, -1)$。\n(b) 三個向量長度都是 2，$Q = [\\mathbf v_i/2]$，$R = Q^TA$。\n(c) $R\\hat{\\mathbf x} = Q^T\\mathbf b = (6, -6, 4)$，回代：$x_3 = 2$、$2x_2 + 6 = -6 \\Rightarrow x_2 = -6$、$2x_1 - 24 + 10 = 6 \\Rightarrow x_1 = 10$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中興）",
+    "id": "107-grad-nchumath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 pts) Given the following matrix\n$$A = \\begin{bmatrix}2&2&1\\\\0&3&3\\\\0&0&4\\end{bmatrix}$$\n(a) (4 pts) What are the eigenvalues of this matrix?\n(b) (4 pts) What is the determinant of this matrix?\n(c) (4 pts) When will this matrix have its inverse? Please tell us your reason.\n(d) (3 pts) Please evaluate $(A - 2I)(A - 3I)(A - 4I) + A$, where I is a 3-by-3 identity matrix.",
+    "blanks": [
+      "(a) 2、3、4；(b) 24；(c) 可逆，因 det = 24 ≠ 0（無零特徵值）；(d) A"
+    ],
+    "explanation": "上三角：特徵值為對角元，行列式為其乘積；由 Cayley–Hamilton，$(A - 2I)(A - 3I)(A - 4I) = 0$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中興）",
+    "id": "107-grad-nchumath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 pts) Answer/Solve the following question/problems.\n(a) (3 pts) Identify three main properties (ODE/PDE; order; linear/nonlinear) of the given differential equation. For example, $dy/dx + 5y = e^x$ is a linear ODE of order 1.\n$$(x^2 + 1)\\partial^2u/\\partial x^2 - (x - \\sqrt t)\\partial^3u/\\partial t^3 + 2\\partial u/\\partial t = 0.$$\n(b) (6 pts) Find a one-parameter family of solutions for $(y\\ln x)dx/dy = [(y + 1)/x]^2$.\n(c) (6 pts) Find general solution for $y'' + 4y' + 4y = (3 + x)e^{-2x}$.",
+    "blanks": [
+      "(a) PDE、三階、線性；(b) $\\frac{x^3}{3}\\ln x - \\frac{x^3}{9} = \\frac{y^2}{2} + 2y + \\ln|y| + C$；(c) $y = \\left(c_1 + c_2x + \\frac32x^2 + \\frac16x^3\\right)e^{-2x}$"
+    ],
+    "explanation": "(a) 未知函數 u(x, t) 有兩個自變數 ⇒ PDE；最高階導數 $\\partial^3u/\\partial t^3$ ⇒ 三階；u 與其導數都一次、係數只與 x、t 有關 ⇒ 線性。\n(b) 分離變數：$x^2\\ln x\\,dx = \\frac{(y + 1)^2}{y}dy = (y + 2 + \\frac1y)dy$，分部積分 $\\int x^2\\ln x\\,dx = \\frac{x^3}{3}\\ln x - \\frac{x^3}{9}$。\n(c) 特徵根 −2 重根，令 $y = ue^{-2x}$：$u'' = 3 + x \\Rightarrow u = \\frac32x^2 + \\frac16x^3 + c_1 + c_2x$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中興）",
+    "id": "107-grad-nchumath-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "(15 pts) Solve the following system of differential equations:\n$$\\begin{cases}4\\dfrac{d}{dt}i_1 + 3i_2 = 3e^{-4t}\\\\\\dfrac{d}{dt}i_2 + 4i_2 - 4i_1 = 0\\end{cases}$$",
+    "blanks": [
+      "$i_2 = c_1e^{-t} + c_2e^{-3t} + e^{-4t}$，$i_1 = \\frac34c_1e^{-t} + \\frac14c_2e^{-3t}$"
+    ],
+    "explanation": "由第二式 $i_1 = \\frac14(i_2' + 4i_2)$，代入第一式：$i_2'' + 4i_2' + 3i_2 = 3e^{-4t}$。\n特徵根 −1、−3；特解 $Ae^{-4t}$：$(16 - 16 + 3)A = 3 \\Rightarrow A = 1$。\n$i_1 = \\frac14(i_2' + 4i_2)$：$e^{-4t}$ 項 $-4 + 4 = 0$ 消失。代回第一式驗算成立（原卷未給初值）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "工程數學（中興）",
+    "id": "107-grad-nchumath-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "(20 pts) (a) (10 pts) Determine the Laplace transform for the function g defined by\n$$g(t) = \\begin{cases}0 & \\text{if } 0 \\le t < 2\\\\t^2 + 1 & \\text{if } t \\ge 2\\end{cases}.$$\n(b) (10 pts) Solve the following initial value problem by the Laplace transform: $y'' + 4y' + 3y = e^t$; y(0) = 0, y'(0) = 2.",
+    "blanks": [
+      "(a) $G(s) = e^{-2s}\\left(\\dfrac2{s^3} + \\dfrac4{s^2} + \\dfrac5s\\right)$；(b) $y = \\frac18e^t + \\frac34e^{-t} - \\frac78e^{-3t}$"
+    ],
+    "explanation": "(a) $g = (t^2 + 1)u(t - 2)$，$\\mathcal L\\{f(t)u(t - 2)\\} = e^{-2s}\\mathcal L\\{f(t + 2)\\}$，$(t + 2)^2 + 1 = t^2 + 4t + 5$。\n(b) $(s^2 + 4s + 3)Y - 2 = \\frac1{s - 1}$：$Y = \\frac{2}{(s + 1)(s + 3)} + \\frac{1}{(s - 1)(s + 1)(s + 3)}$。\n$\\frac{2}{(s + 1)(s + 3)} = \\frac1{s + 1} - \\frac1{s + 3}$；$\\frac{1}{(s - 1)(s + 1)(s + 3)} = \\frac{1/8}{s - 1} - \\frac{1/4}{s + 1} + \\frac{1/8}{s + 3}$。\n驗算 y(0) = 0、y'(0) = 2 ✓。"
   }
 ]
