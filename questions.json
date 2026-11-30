@@ -355649,5 +355649,133 @@
       "z ≈ 0.55 mm（$3.45\\delta$）"
     ],
     "explanation": "良導體 $\\alpha = 1/\\delta$。功率按 $e^{-2\\alpha z}$ 衰減（場振幅 $e^{-\\alpha z}$，以 dB 表示兩者相同）：\n$-30\\text{ dB} \\Rightarrow e^{-2z/\\delta} = 10^{-3} \\Rightarrow z = \\frac{\\delta\\ln1000}{2} = 3.454\\times0.16\\text{ mm} \\approx 0.553$ mm。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（台聯大）",
+    "id": "104-grad-tcuem-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "For a vector function $\\vec A = \\vec a_rr^2 + \\vec a_z2z$, verify the divergence theorem for the cylinder defined by r = 1, z = −1, and z = 1. (5%)",
+    "blanks": [
+      "兩邊都等於 8π"
+    ],
+    "explanation": "體積分：$\\nabla\\cdot\\vec A = \\frac1r\\frac{\\partial}{\\partial r}(r\\cdot r^2) + \\frac{\\partial(2z)}{\\partial z} = 3r + 2$，\n$\\int_V = \\int_0^1\\int_0^{2\\pi}\\int_{-1}^1(3r + 2)r\\,dz\\,d\\phi\\,dr = 4\\pi\\int_0^1(3r^2 + 2r)dr = 4\\pi(1 + 1) = 8\\pi$。\n面積分：側面 r = 1：$A_r = 1$，面積 $2\\pi\\cdot1\\cdot2 = 4\\pi$；頂面 z = 1：$A_z = 2$、面積 π，得 2π；底面 z = −1：$A_z = -2$、外法向 $-\\vec a_z$，得 2π。合計 8π ✓。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（台聯大）",
+    "id": "104-grad-tcuem-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A very long, thin conducting cylinder of radius b is split into four quarter-cylinders, as shown below. The quarter-cylinders in the first and third quadrants are biased at potential $-V_0$, and those in second and fourth quadrants are biased at potential $V_0$. Determine the potential distribution inside the cylinder. (15%)",
+    "blanks": [
+      "$V(r, \\phi) = -\\dfrac{4V_0}{\\pi}\\displaystyle\\sum_{m\\ \\text{odd}}\\frac1m\\left(\\frac rb\\right)^{2m}\\sin2m\\phi = -\\frac{2V_0}{\\pi}\\tan^{-1}\\frac{2r^2b^2\\sin2\\phi}{b^4 - r^4}$"
+    ],
+    "explanation": "二維拉普拉斯方程在圓內的有限解 $V = \\sum r^n(A_n\\cos n\\phi + B_n\\sin n\\phi)$。\n邊界值以 π 為週期：(0, π/2) 為 $-V_0$、(π/2, π) 為 $+V_0$。令 ψ = 2φ，就是振幅 $V_0$ 的方波取負號：$V(b, \\phi) = -\\frac{4V_0}{\\pi}\\sum_{m\\text{ odd}}\\frac{\\sin2m\\phi}{m}$。\n每一項乘上 $(r/b)^{2m}$ 即滿足方程與邊界條件。利用 $\\sum_{m\\text{ odd}}\\frac{x^m\\sin m\\theta}{m} = \\frac12\\tan^{-1}\\frac{2x\\sin\\theta}{1 - x^2}$（$x = r^2/b^2$、θ = 2φ）可得封閉形式。\n檢查：中心 V = 0；φ = π/4（第一象限中央）靠近邊界時趨近 $-V_0$ ✓。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-tcuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（台聯大）",
+    "id": "104-grad-tcuem-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "An a-c voltage source of amplitude $V_0$ and angular frequency ω, $v_c = V_0\\times\\sin\\omega t$, is connected across a parallel-plate capacitor $C_1$ in following figure.\n(A) Verify that the displacement current ($i_c$) in the capacitor is the same as the conduction current in the wires. (5%)\n(B) Determine the magnetic field intensity at a distance r from the wire. (5%)",
+    "blanks": [
+      "(A) 導線電流 $i_c = C_1\\frac{dv_c}{dt} = C_1V_0\\omega\\cos\\omega t$；極板間 $i_D = A\\frac{\\partial D}{\\partial t} = \\frac{\\varepsilon A}{d}V_0\\omega\\cos\\omega t = C_1V_0\\omega\\cos\\omega t$，相等；(B) $H = \\dfrac{C_1V_0\\omega\\cos\\omega t}{2\\pi r}$（環繞導線）"
+    ],
+    "explanation": "(A) 設極板面積 A、間距 d，忽略邊緣效應，極板間 $E = v_c/d$、$D = \\varepsilon v_c/d$。\n位移電流密度 $\\partial D/\\partial t$ 乘上面積：$i_D = \\frac{\\varepsilon A}{d}\\frac{dv_c}{dt}$，而 $C_1 = \\frac{\\varepsilon A}{d}$，所以 $i_D = C_1\\frac{dv_c}{dt}$，等於流進電容的傳導電流。這正是安培定律需要加入位移電流項才能自洽的原因。\n(B) 在導線周圍取半徑 r 的圓形安培迴路（導線視為長直導線）：$H\\cdot2\\pi r = i_c$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-tcuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（台聯大）",
+    "id": "104-grad-tcuem-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "From Maxwell equations, please derive the source-free homogenous vector electromagnetic wave equation. (10%)",
+    "blanks": [
+      "$\\nabla^2\\vec E - \\mu\\epsilon\\dfrac{\\partial^2\\vec E}{\\partial t^2} = 0$，$\\nabla^2\\vec H - \\mu\\epsilon\\dfrac{\\partial^2\\vec H}{\\partial t^2} = 0$"
+    ],
+    "explanation": "無源、簡單介質：$\\nabla\\times\\vec E = -\\mu\\frac{\\partial\\vec H}{\\partial t}$、$\\nabla\\times\\vec H = \\epsilon\\frac{\\partial\\vec E}{\\partial t}$、$\\nabla\\cdot\\vec E = 0$、$\\nabla\\cdot\\vec H = 0$。\n對第一式取旋度：$\\nabla\\times\\nabla\\times\\vec E = -\\mu\\frac{\\partial}{\\partial t}\\nabla\\times\\vec H = -\\mu\\epsilon\\frac{\\partial^2\\vec E}{\\partial t^2}$。\n恆等式 $\\nabla\\times\\nabla\\times\\vec E = \\nabla(\\nabla\\cdot\\vec E) - \\nabla^2\\vec E = -\\nabla^2\\vec E$，即得 E 的波動方程；H 同理。波速 $1/\\sqrt{\\mu\\epsilon}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（台聯大）",
+    "id": "104-grad-tcuem-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "A slightly lossy transmission line of characteristic impedance $Z_0$, length l = λ/2, and propagation constant γ = α + jβ (with αl = 1) is short-circuited at one end. This short-circuited line is equivalent to an R-L-C series resonant circuit with resonant radian frequency $\\omega_0$.\n(A) Determine R, L, and C of this equivalent resonant circuit. (18%)\n(B) What is the Q-factor of this resonator? (2%)\n（註：「αl = 1」應為「αl ≪ 1」，即微損耗線的條件，依此作答。）",
+    "blanks": [
+      "(A) $R = Z_0\\alpha l$，$L = \\dfrac{\\pi Z_0}{2\\omega_0}$，$C = \\dfrac{2}{\\pi Z_0\\omega_0}$；(B) $Q = \\dfrac{\\pi}{2\\alpha l} = \\dfrac{\\beta}{2\\alpha}$"
+    ],
+    "explanation": "短路線 $Z_{in} = Z_0\\tanh(\\gamma l) = Z_0\\tanh(\\alpha l + j\\beta l)$。在 $\\omega = \\omega_0 + \\Delta\\omega$ 附近，$\\beta l = \\pi + \\pi\\frac{\\Delta\\omega}{\\omega_0}$（TEM 線 β 與 ω 成正比，ω₀ 時 l = λ/2）。\ntanh 週期 jπ，且 αl、$\\pi\\Delta\\omega/\\omega_0$ 都很小：$Z_{in} \\approx Z_0\\left(\\alpha l + j\\pi\\frac{\\Delta\\omega}{\\omega_0}\\right)$。\n串聯 RLC 在共振附近 $Z = R + j\\left(\\omega L - \\frac1{\\omega C}\\right) \\approx R + j2L\\Delta\\omega$。比較：$R = Z_0\\alpha l$、$2L = \\frac{\\pi Z_0}{\\omega_0}$、$C = \\frac{1}{\\omega_0^2L}$。\n(B) $Q = \\frac{\\omega_0L}{R} = \\frac{\\pi}{2\\alpha l}$；因 βl = π，也等於 $\\frac{\\beta}{2\\alpha}$。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（台聯大）",
+    "id": "104-grad-tcuem-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "Electric magnetic waves are guided within a z-oriented rectangular metallic waveguide where waves are bounced by conducting walls x = 0, x = a, y = 0, and y = b. Based on basic electromagnetism, we know six components $E_x$, $E_y$, $E_z$, $H_x$, $H_y$, and $H_z$ are equal to (a constant)×(superposition of plane waves).\n(A) Without resorting to the $E_z$-$H_z$ formula, clearly explain why $E_x/H_y = -E_y/H_x$ = constant. In your answer sheets, you are asked to give such a constant for both TE and TM modes. (6%)\n(B) Based on basic electromagnetism, derive $E_x$, $E_y$, and $E_z$. Here you asked to mathematically derive the above-mentioned superposition of plane waves only, i.e., neglecting the constant term. (15%)\n(C) Clearly discuss the behavior (or propagation) of an injected electromagnetic wave, which frequency is less than the cut-off frequency of any $TE_{mn}$ and $TM_{mn}$ modes, within the waveguide. (4%)",
+    "blanks": [
+      "(A) TE：$Z_{TE} = \\dfrac{\\omega\\mu}{\\beta}$；TM：$Z_{TM} = \\dfrac{\\beta}{\\omega\\epsilon}$；(B) TM：$E_z \\propto \\sin k_xx\\sin k_yy$、$E_x \\propto \\cos k_xx\\sin k_yy$、$E_y \\propto \\sin k_xx\\cos k_yy$；TE：$E_z = 0$，$E_x \\propto \\cos k_xx\\sin k_yy$、$E_y \\propto \\sin k_xx\\cos k_yy$（皆乘 $e^{-j\\beta z}$，$k_x = m\\pi/a$、$k_y = n\\pi/b$）；(C) 截止以下 β 為虛數，場沿 z 指數衰減（消逝模），不傳送實功率，入射波幾乎全被反射"
+    ],
+    "explanation": "(A) 所有場分量都含 $e^{-j\\beta z}$，所以 ∂/∂z → −jβ。把法拉第定律的 x、y 分量寫出：$\\partial_yE_z + j\\beta E_y = -j\\omega\\mu H_x$、$-j\\beta E_x - \\partial_xE_z = -j\\omega\\mu H_y$。\nTE（$E_z = 0$）：直接得 $\\frac{E_x}{H_y} = -\\frac{E_y}{H_x} = \\frac{\\omega\\mu}{\\beta}$。\nTM（$H_z = 0$）：改用安培定律 $\\partial_yH_z + j\\beta H_y = j\\omega\\epsilon E_x$、$-j\\beta H_x - \\partial_xH_z = j\\omega\\epsilon E_y$，得 $\\frac{E_x}{H_y} = -\\frac{E_y}{H_x} = \\frac{\\beta}{\\omega\\epsilon}$。\n比值與位置無關，稱為波阻抗。\n(B) 在 x、y 方向以分離變數解 Helmholtz 方程，並要求導體壁上切向電場為 0：$E_x$ 在 y = 0、b 為 0 ⇒ $\\sin k_yy$；$E_y$ 在 x = 0、a 為 0 ⇒ $\\sin k_xx$；$E_z$ 在四面牆都為 0 ⇒ $\\sin k_xx\\sin k_yy$；再由 $\\nabla\\cdot\\vec E = 0$ 決定另一變數為 cos。\n寫成平面波：$\\sin k_xx\\sin k_yy\\,e^{-j\\beta z} = -\\frac14\\sum_{\\pm,\\pm}(\\pm)(\\pm)e^{-j(\\pm k_xx \\pm k_yy + \\beta z)}$，即四個波向量 $(\\pm k_x, \\pm k_y, \\beta)$ 的平面波在牆間來回反射疊加，$k_x^2 + k_y^2 + \\beta^2 = \\omega^2\\mu\\epsilon$。\n(C) $\\beta = \\sqrt{\\omega^2\\mu\\epsilon - k_c^2}$，$f < f_c$ 時 $\\beta = -j\\alpha$，$e^{-\\alpha z}$ 衰減；波阻抗為純虛數，只有儲能無平均功率流，像截止濾波器（短距離仍可穿隧耦合）。"
+  },
+  {
+    "examType": "研究所",
+    "year": 104,
+    "subject": "電磁學（台聯大）",
+    "id": "104-grad-tcuem-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Please write down the Brewster angles with perpendicular polarization ($\\theta_{B\\perp}$) and parallel polarization ($\\theta_{B\\parallel}$). (15%)",
+    "blanks": [
+      "$\\sin\\theta_{B\\perp} = \\sqrt{\\dfrac{1 - \\mu_1\\epsilon_2/(\\mu_2\\epsilon_1)}{1 - (\\mu_1/\\mu_2)^2}}$，$\\sin\\theta_{B\\parallel} = \\sqrt{\\dfrac{1 - \\mu_2\\epsilon_1/(\\mu_1\\epsilon_2)}{1 - (\\epsilon_1/\\epsilon_2)^2}}$；非磁性介質 $\\theta_{B\\parallel} = \\tan^{-1}\\sqrt{\\epsilon_2/\\epsilon_1}$，$\\theta_{B\\perp}$ 不存在"
+    ],
+    "explanation": "令反射係數為 0：垂直極化 $\\eta_2\\cos\\theta_i = \\eta_1\\cos\\theta_t$、平行極化 $\\eta_2\\cos\\theta_t = \\eta_1\\cos\\theta_i$，配合 Snell 定律 $\\sqrt{\\mu_1\\epsilon_1}\\sin\\theta_i = \\sqrt{\\mu_2\\epsilon_2}\\sin\\theta_t$ 消去 $\\theta_t$，平方整理即得兩式。\nμ₁ = μ₂ 時垂直極化式的分母為 0（分子不為 0），無解；平行極化化簡為 $\\tan\\theta_{B\\parallel} = \\sqrt{\\epsilon_2/\\epsilon_1} = n_2/n_1$。"
   }
 ]
