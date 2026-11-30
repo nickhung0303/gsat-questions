@@ -340797,5 +340797,233 @@
     ],
     "explanation": "【CC-CE 串接】兩管各 1 mA：$g_m = 40$ mA/V，$r_\\pi = 2.5\\,\\text{k}\\Omega$，$r_e \\approx 25\\,\\Omega$。\n(a) $Q_1$ 射極接理想電流源與 $Q_2$ 的 $r_{\\pi2}$：$R_{in} = (\\beta + 1)(r_{e1} + r_{\\pi2}) = 101\\times 2.525\\,\\text{k} \\approx 255\\,\\text{k}\\Omega$。\n(b) $\\dfrac{v_{b1}}{v_{sig}} = \\dfrac{255}{260} = 0.981$，$\\dfrac{v_{b2}}{v_{b1}} = \\dfrac{2.5}{2.525} = 0.990$，$\\dfrac{v_o}{v_{b2}} = -g_mR_L = -200$（$I_2$ 理想）；$A_M \\approx -194$ V/V。\n(c) $C_\\pi + C_\\mu = \\dfrac{g_m}{2\\pi f_T} = \\dfrac{0.04}{2\\pi(5\\times 10^8)} = 12.7$ pF ⇒ $C_\\pi \\approx 7.7$ pF。\n(d) 開路時間常數：\n- $C_{\\mu1}$（基極到地）：$R = R_{sig}\\|R_{in} \\approx 4.90\\,\\text{k}\\Omega$，$\\tau = 24.5$ ns；\n- $C_{\\pi1}$：$R = r_\\pi\\,\\Big\\|\\,\\dfrac{R_{sig} + r_{\\pi2}}{1 + g_mr_{\\pi2}} = 2.5\\,\\text{k}\\|74\\,\\Omega \\approx 72\\,\\Omega$，$\\tau \\approx 0.56$ ns；\n- $C_{\\pi2}$（$Q_2$ 基極到地）：$R = r_{\\pi2}\\,\\|\\,\\left(r_{e1} + \\dfrac{R_{sig}}{\\beta + 1}\\right) = 2.5\\,\\text{k}\\|74.5\\,\\Omega \\approx 72\\,\\Omega$，$\\tau \\approx 0.56$ ns；\n- $C_{\\mu2}$：$R = R_{b2}(1 + g_mR_L) + R_L = 72(201) + 5000 \\approx 19.5\\,\\text{k}\\Omega$，$\\tau \\approx 97.7$ ns。\n$\\sum\\tau \\approx 123$ ns，$f_H \\approx \\dfrac{1}{2\\pi(123\\,\\text{ns})} \\approx 1.3$ MHz（主要由 $C_{\\mu2}$ 決定；CC 級把驅動 $Q_2$ 的電阻降到約 72 Ω，大幅減輕米勒效應）。",
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nsysuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中山）",
+    "id": "105-grad-nsysuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "A bandpass filter shown in Fig. 1 is designed to have lower cutoff frequency 100 rad/s and higher cutoff frequency $10^4$ rad/s. (a) (20%) Give a rough estimate on the required values of $C_1$ and $C_2$. (b) (10%) Given an input cos(1000t), roughly determine the amplitude of associated output in steady state.",
+    "blanks": [
+      "(a) $C_2 \\approx 10\\,\\mu$F，$C_1 \\approx 10$ nF；(b) 約 10（精確 9.9，輸出 $\\approx -9.9\\cos 1000t$）"
+    ],
+    "explanation": "【反相帶通：$Z_1 = 1\\,\\text{k} + 1/sC_2$，$Z_f = 10\\,\\text{k}\\|(1/sC_1)$】\n$$T(s) = -\\frac{Z_f}{Z_1} = -\\frac{10\\,\\text{k}}{1\\,\\text{k}}\\cdot\\frac{s/\\omega_L}{1 + s/\\omega_L}\\cdot\\frac{1}{1 + s/\\omega_H},\\quad \\omega_L = \\frac{1}{(1\\,\\text{k})C_2},\\ \\omega_H = \\frac{1}{(10\\,\\text{k})C_1}.$$\n(a) $\\omega_L = 100 \\Rightarrow C_2 = 10\\,\\mu$F；$\\omega_H = 10^4 \\Rightarrow C_1 = 10$ nF。\n(b) $\\omega = 1000$ rad/s 在通帶中央：中頻增益 $-10$；兩個角頻率的修正 $\\dfrac{1}{\\sqrt{1 + 0.01}}\\cdot\\dfrac{1}{\\sqrt{1 + 0.01}} \\approx 0.99$，輸出振幅約 9.9（相位約 180°）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nsysuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中山）",
+    "id": "105-grad-nsysuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Consider the oscillator in Fig. 2, which comprises an LCR and a non-inverting amplifier in a feedback connection. (a) (10%) Determine the value of R to meet the Barkhausen criterion, so as to get sustained sinewave oscillation. (b) (10%) Determine the capacitance C so that the circuit oscillates at $10^4$ rad/s.",
+    "blanks": [
+      "(a) $R \\to \\infty$（開路，放大器增益為 1）；(b) $C = 10\\,\\mu$F"
+    ],
+    "explanation": "【串聯 LC 帶通回授】\n回授網路：$V_{out}$ 經串聯 L、C 到同相端，同相端經 1 kΩ 接地：\n$$\\beta(j\\omega) = \\frac{1\\,\\text{k}}{1\\,\\text{k} + j\\left(\\omega L - \\frac{1}{\\omega C}\\right)}.$$\n在 $\\omega_0 = 1/\\sqrt{LC}$ 時 LC 串聯阻抗為 0，$\\beta = 1$、相位 0。\n(a) Barkhausen：$A\\beta = 1 \\Rightarrow A = 1 + \\dfrac{10\\,\\text{k}}{R} = 1 \\Rightarrow R \\to \\infty$（拿掉 R，成為電壓隨耦器）。實際上要讓 $A$ 稍大於 1 才能起振，再靠限幅穩定振幅。\n(b) $\\omega_0 = \\dfrac{1}{\\sqrt{LC}} = 10^4 \\Rightarrow C = \\dfrac{1}{10^8\\times 10^{-3}} = 10\\,\\mu$F。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nsysuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中山）",
+    "id": "105-grad-nsysuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Figure 3(a) shows a simple circuit for converting a 50-Hz ac voltage to a 24-V dc voltage, in which an ideal diode D1 works as a half-wave rectifier, and a 24-V zener diode D2 as a simple regulator. Suppose that the load current is 4 mA and the bias current of the zener diode is set to 1 mA. For simplicity, the ac source $V_s$ is modeled as a square-wave source as shown in Fig.3(b). Determine the required resistance and the average power consumption of R1.",
+    "blanks": [
+      "$R_1 \\approx 19.6\\,\\text{k}\\Omega$（導通半週電流 9 mA），$R_1$ 平均功率約 0.79 W"
+    ],
+    "explanation": "【方波輸入的半波整流＋稽納穩壓】50 Hz，半週 10 ms。\n- $V_s = +200$ V 的半週：D1 導通，$R_1$ 兩端 $200 - 24 = 176$ V，電流 $I_{R1}$ 供應負載 4 mA、稽納 1 mA，並替電容補回另一半週放掉的電荷。\n- $V_s = -200$ V 的半週：D1 截止，100 µF 電容供應 4 mA（10 ms 放掉 40 µC，壓降 0.4 V；稽納在此期間幾乎不導通）。\n導通半週需補回 40 µC ⇒ 平均 4 mA，所以 $I_{R1} = 4 + 1 + 4 = 9$ mA：\n$$R_1 = \\frac{176\\ \\text{V}}{9\\ \\text{mA}} \\approx 19.6\\,\\text{k}\\Omega.$$\n$R_1$ 只在一半時間有電流：$P_{avg} = \\tfrac12\\cdot\\dfrac{176^2}{19.6\\,\\text{k}} = \\tfrac12(176)(9\\,\\text{mA}) \\approx 0.79$ W。\n（若忽略電容補電，只取 5 mA，則 $R_1 = 35.2\\,\\text{k}\\Omega$、$P \\approx 0.44$ W，但負半週將無法維持穩壓。）",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nsysuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:480px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 105,
+    "subject": "電子學（中山）",
+    "id": "105-grad-nsysuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Figure 4 shows a common-gate MOSFET amplifier $M_1$ that senses the voltage at the source and produces the output at the drain. The body terminal and source terminal of MOSFET $M_1$ are tied together. Assume that the transistor $M_1$ is in saturation and it has the device parameters: W/L = 500, $\\mu_nC_{ox} = 100\\,\\mu\\text{A/V}^2$, $V_{TH} = 0.5$ V. To minimize wave reflection, the equivalent input resistance $R_{eq}$ of the common-gate stage can be used to impedance match a 75-Ω coaxial cable. (a) (20%) Neglect the channel-length modulation. Determine $V_G$ and $I_D$ to meet the condition that the resistance looking into node S equals 75 Ω. (b) (10%) Assume the impendence of the bypass capacitor $C_1$ is negligibly small at the input signal frequency. Under the presumption of impedance matching, determine the amplification gain between $V_{sig}$ and $V_{out}$.",
+    "blanks": [
+      "(a) $g_m = 12.5$ mA/V，$I_D \\approx 1.56$ mA，$V_G \\approx 2.63$ V；(b) $V_{out}/V_{sig} = 10$"
+    ],
+    "explanation": "【共閘極阻抗匹配】基體接源極，無基體效應。\n(a) $R_{eq} = \\dfrac{1}{g_m}\\Big\\|1.2\\,\\text{k}\\Omega = 75\\,\\Omega \\Rightarrow \\dfrac{1}{g_m} = \\dfrac{1}{1/75 - 1/1200} = 80\\,\\Omega$，$g_m = 12.5$ mA/V。\n$k_n = 100\\,\\mu\\times 500 = 50\\ \\text{mA/V}^2$：$I_D = \\dfrac{g_m^2}{2k_n} = \\dfrac{156.25}{100} \\approx 1.56$ mA，$V_{OV} = \\dfrac{2I_D}{g_m} = 0.25$ V。\n$V_S = 1.5625\\times 1.2 = 1.875$ V，$V_G = V_S + V_{TH} + V_{OV} = 1.875 + 0.5 + 0.25 \\approx 2.63$ V。\n(b) 匹配時源極節點電壓為 $V_{sig}/2$（75 Ω 源阻抗對 75 Ω 負載）；共閘極增益 $g_mR_D = 12.5\\times 1.6 = 20$：\n$$\\frac{V_{out}}{V_{sig}} = \\frac12\\times 20 = 10\\ \\text{（同相）}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nsysuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電子學（中山）",
+    "id": "106-grad-nsysuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Figure 1 shows a Colpitts oscillator. Assume $\\beta = 100$, $V_{BE} = 0.7$ V, and $V_T = 25$ mV for BJT Q. (a) (10%) Estimate the quality factor of the equivalent small-signal LCR circuit seen at the collector of Q. (b) (10%) If the sustained oscillation occurs, what will be the oscillation frequency (in Hz)? (c) (10%) Calculate the small-signal transconductance $g_m$ of the transistor Q, and determine if the feedback gain is large enough to cause oscillation. Justify your answer.",
+    "blanks": [
+      "(a) $Q \\approx 29$（只計 2.7 kΩ；計入射極反射負載約 26）；(b) $f_0 \\approx 984$ kHz；(c) $g_m \\approx 39.6$ mA/V，迴路增益約 $g_mR\\dfrac{C_1}{C_1 + C_2} \\approx 3 > 1$，可以振盪"
+    ],
+    "explanation": "【共基極 Colpitts 振盪器】基極 1.7 V，射極 1.0 V，$I_E = 1$ mA（1 kΩ），$I_C \\approx 0.99$ mA。\n集極：15 µH 與 2.7 kΩ 並聯接 12 V；1.8 nF（$C_1$）由集極接射極，56 nF（$C_2$）由射極接地，回授取自電容分壓。\n(b) 串聯電容 $C_{eq} = \\dfrac{1.8\\times 56}{57.8} = 1.744$ nF：\n$$f_0 = \\frac{1}{2\\pi\\sqrt{LC_{eq}}} = \\frac{1}{2\\pi\\sqrt{15\\,\\mu\\times 1.744\\,\\text{n}}} \\approx 984\\ \\text{kHz}.$$\n(a) $\\omega_0L = 2\\pi(984\\,\\text{k})(15\\,\\mu) \\approx 92.7\\,\\Omega$，$Q \\approx \\dfrac{2.7\\,\\text{k}}{92.7} \\approx 29$。\n（射極端 $r_e\\|1\\,\\text{k} \\approx 24.4\\,\\Omega$ 經電容分壓反射到集極約 $24.4/0.0311^2 \\approx 25\\,\\text{k}\\Omega$，與 2.7 kΩ 並聯約 2.44 kΩ，Q 約 26。）\n(c) $g_m = \\dfrac{0.99}{0.025} \\approx 39.6$ mA/V。共基極增益 $g_mR_L$，回授比 $\\dfrac{C_1}{C_1 + C_2} = \\dfrac{1.8}{57.8} \\approx 0.031$：\n迴路增益 $\\approx 39.6\\times 2.44\\times 0.031 \\approx 3.0 > 1$（不計反射負載為 3.3），滿足起振條件，振幅會增大到非線性使平均迴路增益降為 1。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nsysuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電子學（中山）",
+    "id": "106-grad-nsysuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Suppose we want to convert $v_i(t) = \\cos(10^6t)$ to $v_o(t) = A\\times\\sin(10^6t)$ by a phase shift circuit in Fig. 2. Determine the value of R, and what will be the output amplitude A in this case?",
+    "blanks": [
+      "$R = 10\\,\\text{k}\\Omega$，$A = -1$（相移 +90°，$v_o = -\\sin 10^6t$）"
+    ],
+    "explanation": "【一階全通相移器】同相端 $v_+ = v_i\\dfrac{sCR}{1 + sCR}$，兩個 10 kΩ 使 $v_o = 2v_+ - v_i$：\n$$T(s) = \\frac{sCR - 1}{sCR + 1},\\quad |T| = 1,\\quad \\angle T = 180° - 2\\tan^{-1}(\\omega RC).$$\n相位只能在 0°～180° 之間，要變成正弦需要相移 ±90°：取 $+90°$ ⇒ $\\tan^{-1}(\\omega RC) = 45°$，$\\omega RC = 1$：\n$$R = \\frac{1}{10^6\\times 100\\times 10^{-12}} = 10\\,\\text{k}\\Omega.$$\n此時 $T = \\dfrac{j - 1}{j + 1} = j$，$v_o = \\cos(10^6t + 90°) = -\\sin(10^6t)$，所以 $A = -1$（振幅 1）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nsysuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電子學（中山）",
+    "id": "106-grad-nsysuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "A series RC circuit is utilized to equalize the impedance of an inductive load in Fig. 3. Determine the value of C in Fig. 3 so that the overall impedance Z becomes a pure resistance of 50 ohm in the entire frequency band.",
+    "blanks": [
+      "$C = \\dfrac{L}{R^2} = 6$ nF"
+    ],
+    "explanation": "【恆阻網路】$Z = (R + 1/sC)\\,\\|\\,(R + sL)$，$R = 50\\,\\Omega$：\n$$Z = \\frac{(R + \\frac{1}{sC})(R + sL)}{2R + sL + \\frac{1}{sC}} = \\frac{R^2 + \\frac{L}{C} + R\\left(sL + \\frac{1}{sC}\\right)}{2R + sL + \\frac{1}{sC}}.$$\n若 $R^2 = \\dfrac LC$，分子 $= R\\left(2R + sL + \\dfrac{1}{sC}\\right)$，$Z = R$ 對所有頻率成立。\n$C = \\dfrac{L}{R^2} = \\dfrac{15\\times 10^{-6}}{2500} = 6$ nF。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nsysuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 106,
+    "subject": "電子學（中山）",
+    "id": "106-grad-nsysuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Figure 4 shows a MOSFET transistor M that makes a constant current source for a 20-kΩ load. The body terminal and source terminal of MOSFET M are tied together. Assume that $V_{DD} = 15$ V, and the transistor M has the device parameters: W/L = 80, $\\mu_nC_{ox} = 50\\,\\mu\\text{A/V}^2$, $V_{TH} = 0.7$ V, $\\lambda = 0.1$. Suppose we want to have $I_D = 0.5$ mA. (a) (10%) Determine $V_G$. (b) (10%) Determine the minimum allowed $V_{DD}$ that still assures that M works properly as a constant current source. (c) (10%) Suppose the 15V supply voltage has 1% variations on it (i.e., $\\Delta V_{DD} = \\pm 0.15$V). Estimate the percentage change in current $I_D$. Note: $I_D = \\frac12\\mu_nC_{ox}\\frac WL(V_{GS} - V_{TH})^2(1 + \\lambda V_{DS})$ for M in saturation.",
+    "blanks": [
+      "(a) $V_G \\approx 1.615$ V；(b) $V_{DD,\\min} \\approx 9.9$ V；(c) $\\Delta I_D \\approx \\pm 1.25\\,\\mu$A，約 ±0.25%"
+    ],
+    "explanation": "【源極退化的 MOS 電流源】$\\tfrac12\\mu_nC_{ox}\\frac WL = 2\\ \\text{mA/V}^2$，源極 1 kΩ、汲極 20 kΩ。\n(a) $V_S = 0.5$ V，$V_D = 15 - 10 = 5$ V，$V_{DS} = 4.5$ V：\n$0.5 = 2V_{OV}^2(1.45) \\Rightarrow V_{OV} \\approx 0.415$ V，$V_G = 0.5 + 0.7 + 0.415 \\approx 1.615$ V。\n(b) $V_{DD}$ 下降到 M 剛好進入三極區（$V_{DS} = V_{OV}$）：$V_G$ 固定，令 $I_D$ 由 $I_D = 2(0.915 - I_D)^2[1 + 0.1(0.915 - I_D)]$ 解得 $I_D \\approx 0.451$ mA、$V_{OV} \\approx 0.464$ V：\n$$V_{DD,\\min} = V_S + V_{OV} + 20\\,\\text{k}\\cdot I_D = 0.451 + 0.464 + 9.02 \\approx 9.9\\ \\text{V}.$$\n（若假設電流維持 0.5 mA，估計約 $0.5 + 0.415 + 10 \\approx 10.9$ V。）\n(c) $r_o = \\dfrac{1/\\lambda + V_{DS}}{I_D} = 29\\,\\text{k}\\Omega$，$g_m = \\dfrac{2I_D}{V_{OV}} \\approx 2.41$ mA/V；\n從汲極看入 $R_o = r_o(1 + g_mR_S) + R_S \\approx 29\\times 3.41 + 1 \\approx 100\\,\\text{k}\\Omega$。\n$\\Delta I_D = \\dfrac{\\Delta V_{DD}}{20\\,\\text{k} + R_o} = \\dfrac{0.15}{120\\,\\text{k}} \\approx 1.25\\,\\mu$A，約 ±0.25%。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/106-grad-nsysuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電子學（中山）",
+    "id": "107-grad-nsysuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Figure 1 shows an amplifier made of a single MOSFET that is biased with $I_D = 0.5$ mA. Assume that all capacitors $C_1$, $C_2$ and $C_3$ are large enough to act like shorted in the frequency band of interest, and the parasitic capacitances of the MOSFET Q and the series gate resistance are negligible. The transistor Q has the device parameters: W/L = 80, $\\mu_nC_{ox} = 50\\,\\mu\\text{A/V}^2$, $V_{TH} = 0.7$ V, $\\lambda = 0.1$. (a) (20%) Draw the ac equivalent circuit. Determine the frequency (in rad/s) at which the amplifier achieves the peak gain, and determine this maximum gain. (b) (10%) Find the bandwidth of the amplifier (in rad/s). Note: $I_D = \\frac12\\mu_nC_{ox}\\frac WL(V_{GS} - V_{TH})^2(1 + \\lambda V_{DS})$ for Q in saturation.",
+    "blanks": [
+      "(a) $\\omega_0 = 10^6$ rad/s，最大增益 $\\approx -g_mr_o = -40$；(b) 頻寬 $\\approx 250$ rad/s（$Q = 4000$）"
+    ],
+    "explanation": "【調諧放大器】\n(a) 交流等效：閘極接 $v_{sig}$（$R_1$ 對地），源極經 $C_2$ 接地；汲極到交流地為受控電流源 $g_mv_{gs}$、$r_o$ 與並聯 LC（5 µH ∥ 200 nF）三者並聯，輸出經 $C_3$ 取出（開路）。\n$g_m \\approx \\sqrt{2(4\\ \\text{mA/V}^2)(0.5)} = 2$ mA/V（忽略 $1 + \\lambda V_{DS}$ 修正），$r_o = \\dfrac{1}{\\lambda I_D} = 20\\,\\text{k}\\Omega$。\nLC 並聯阻抗在 $\\omega_0 = \\dfrac{1}{\\sqrt{LC}} = \\dfrac{1}{\\sqrt{5\\,\\mu\\times 200\\,\\text{n}}} = 10^6$ rad/s 時為無限大，只剩 $r_o$：\n$$|A|_{\\max} = g_mr_o = 2\\times 20 = 40\\ \\text{（反相，}-40\\text{）}.$$\n(b) 並聯 RLC：$B = \\dfrac{1}{r_oC} = \\dfrac{1}{20\\,\\text{k}\\times 200\\,\\text{n}} = 250$ rad/s，$Q = \\omega_0/B = 4000$。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nsysuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電子學（中山）",
+    "id": "107-grad-nsysuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Use the Barkhausen criterion to determine the values of R and C so that the Wien-bridge circuit in Fig. 2 oscillates at 100 kHz.",
+    "blanks": [
+      "$R = 5\\,\\text{k}\\Omega$，$C \\approx 25.3$ nF"
+    ],
+    "explanation": "【正、負回授在諧振頻率平衡】（同相端經 R 接地、20 kΩ 接輸出；反相端經 5 kΩ 接地，並經串聯 C–L–20 kΩ 接輸出）\n$\\beta_+ = \\dfrac{R}{R + 20\\,\\text{k}}$；$\\beta_-(j\\omega) = \\dfrac{5\\,\\text{k}}{25\\,\\text{k} + j\\left(\\omega L - \\frac{1}{\\omega C}\\right)}$。\n理想運放要維持等幅振盪需 $\\beta_+ = \\beta_-(j\\omega_0)$ 且相位為 0：\n- 相位條件：串聯 LC 諧振 $\\omega_0 = \\dfrac{1}{\\sqrt{LC}}$，此時 $\\beta_- = 0.2$（實數）。\n$C = \\dfrac{1}{\\omega_0^2L} = \\dfrac{1}{(2\\pi\\times 10^5)^2(10^{-4})} \\approx 25.3$ nF。\n- 大小條件：$\\dfrac{R}{R + 20\\,\\text{k}} = 0.2 \\Rightarrow R = 5\\,\\text{k}\\Omega$（實際起振時取略不同的值，再由限幅機制穩定振幅）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nsysuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電子學（中山）",
+    "id": "107-grad-nsysuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "(a) (20%) Determine the values of R and C in Fig. 3 so that the average power dissipation on resistor R is maximized. (b) (10%) Calculate this maximum power.",
+    "blanks": [
+      "(a) $C = 10\\,\\mu$F，$R = 50\\,\\Omega$；(b) $P_{\\max} = 2.5$ mW"
+    ],
+    "explanation": "【最大功率轉移】源為 $\\cos(10^4t)$（振幅 1 V），內阻 50 Ω，負載為 L、C、R 並聯。\n(a) 要讓負載為純電阻且等於 50 Ω：LC 在 $\\omega = 10^4$ 諧振（並聯阻抗無限大）\n$C = \\dfrac{1}{\\omega^2L} = \\dfrac{1}{10^8\\times 10^{-3}} = 10\\,\\mu$F；再取 $R = 50\\,\\Omega$ 匹配。\n(b) R 上電壓振幅 0.5 V：$P = \\dfrac{(0.5)^2}{2\\times 50} = 2.5$ mW（$= \\dfrac{V_m^2}{8R_s}$）。",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nsysuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
+  },
+  {
+    "examType": "研究所",
+    "year": 107,
+    "subject": "電子學（中山）",
+    "id": "107-grad-nsysuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "An emitter follower in Fig. 4 is used to drive a very high impedance. $C_1$ forms a high-pass filter with the divider resistances and the resistance looking into the base. Choose the value of $C_1$ so that the resulting cutoff frequency is 1 kHz.",
+    "blanks": [
+      "$R_{in} \\approx 68\\,\\text{k}\\Omega$，$C_1 \\approx 2.3$ nF"
+    ],
+    "explanation": "【射極隨耦器的輸入耦合】（$V_{BE} = 0.7$ V，$V_T = 25$ mV，信號源內阻視為 0）\n直流：$V_{Th} = 7.5$ V，$R_{Th} = 75\\,\\text{k}\\Omega$：$I_E = \\dfrac{7.5 - 0.7}{7.5\\,\\text{k} + 75\\,\\text{k}/101} \\approx 0.825$ mA，$r_e \\approx 30\\,\\Omega$。\n從基極看入（負載為高阻抗）：$(\\beta + 1)(r_e + 7.5\\,\\text{k}) \\approx 761\\,\\text{k}\\Omega$；\n$R_{in} = 150\\,\\text{k}\\|150\\,\\text{k}\\|761\\,\\text{k} = 75\\|761 \\approx 68.3\\,\\text{k}\\Omega$。\n$$C_1 = \\frac{1}{2\\pi(1\\,\\text{kHz})(68.3\\,\\text{k}\\Omega)} \\approx 2.3\\ \\text{nF}.$$",
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/107-grad-nsysuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />"
   }
 ]
