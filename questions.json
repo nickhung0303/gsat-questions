@@ -374499,5 +374499,1159 @@
     ],
     "answerIndex": 1,
     "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "一個矽基 PN 接面二極體的雜質摻雜濃度分別為 $N_A$ 與 $N_D$，在室溫下於接面之處測得電位差 $V_0$。若 P 與 N 的雜質摻雜濃度同時上升為原來的 2 倍，在室溫下於接面之處測得新的電位差為 $V_0 + \\Delta V_0$，請計算出 $\\Delta V_0$（以 mV 表示，四捨五入取至整數位）。在 300 K，熱電壓 $V_T$ 為 26 mV，矽的電子數密度 $n_i$ 為 $1.08\\times10^{10}$/cm³。",
+    "blanks": [
+      "36"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "圖 2 為使用二極體做為穩壓器的電路圖，輸入電壓正規值為 5 V，電阻 $R_1$ 為 100 Ω。二極體 $D_1$ 的順向導通電壓約為 0.75 V，齊納二極體 $D_2$ 的反向崩潰電壓為 2.75 V 且小訊號阻抗值為 10 Ω，試求此穩壓器的輸入電源電壓調整率（Line regulation = $\\delta V_{out}/\\delta V_{in}$），計算到小數點第 3 位數。在 300 K，熱電壓 $V_T$ 為 26 mV。",
+    "blanks": [
+      "0.105"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "於圖 3 之中，輸入訊號 $V_{in}$ 是一個具有直流電位為 0 V 的弦波訊號，其弦波振幅為 20 mV 且輸出阻抗 $R_s$ 為 5 千歐姆，電晶體 $Q_1$ 的電流增益 β 為無限大，反向飽和電流 $I_S$ 為 $3\\times10^{-16}$ A，在集極電流為 0.2 mA 時，電晶體基極與射極之間的電壓差為 0.7 V。求 $R_E$ 為 ____ kOhm（答案到小數點第一位），使通過 $R_E$ 的直流電流為 0.2 mA，並且 $Q_1$ 的集極直流電壓為 0.5 V。",
+    "blanks": [
+      "11.5"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "如以下電路圖 4 所示，設定 $I_D = 150$ μA，$R_D = 3$ kΩ 時，NMOS 電晶體正好偏壓於飽和區邊緣（edge of saturation region）。此 NMOS 電晶體 W = 3 μm，L = 1 μm，$\\mu_nC_{ox} = 100$ μA/V²，不考慮通道調變效應。請算出 $V_G$ = ____ V（四捨五入取至小數點後第 2 位）。",
+    "blanks": [
+      "1.45"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "如以下電路圖 5 所示，請算出 $v_o/v_{sig}$ = ____ V/V（四捨五入取至整數位）。此 NMOS 電晶體 W = 25 μm，L = 1 μm，$\\mu_nC_{ox} = 400$ μA/V²，不考慮通道調變效應和基體效應，$C_1$ 及 $C_2$ 是無限大。",
+    "blanks": [
+      "10"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "如以下電路圖所示，請算出 $v_o/v_i$ = ____ V/V（四捨五入取至整數位）。此 NMOS 電晶體 $W_1 = 18$ μm，$L_1 = 1$ μm；$W_2 = 72$ μm，$L_2 = 1$ μm；$W_3 = 2$ μm，$L_3 = 1$ μm。不考慮通道調變效應和基體效應。",
+    "blanks": [
+      "-2"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "如以下電路圖 7 所示，請算出 $v_o/v_{sig}$ = ____ V/V（四捨五入取至整數位）。此 NMOS 電晶體 W = 25 μm，L = 1 μm，臨界電壓 $V_{TH} = 0.5$ V，$\\mu_nC_{ox} = 400$ μA/V²。不考慮通道調變效應和基體效應，$C_{C1}$ 及 $C_{C2}$ 是無限大。",
+    "blanks": [
+      "-3"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "附圖 8，求出 $V_B$ = ____ V（四捨五入取至小數點後第一位）。臨界電壓 $|V_{th}| = 1$ V，$\\mu_pC_{ox} = 100$ μA/V²，$(W/L)_1 = 10$，$(W/L)_2 = 40$，請忽略通道長度調變效應。",
+    "blanks": [
+      "1.5"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "附圖 9，差動放大器中電晶體的 β = 99。計算輸入差動電阻 $R_{id}$ = ____ kΩ（四捨五入取至整數位）。請忽略 $r_o$。假設 $R_c = 10$ kΩ，$R_E = 0.4$ kΩ，$R_S = 5$ kΩ，和 $V_T = 25$ mV。",
+    "blanks": [
+      "90"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-09.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "參考附圖 10，該電路為一組交叉耦合對。求出小訊號輸入阻抗 $Z_{in}$ = ____ Ω（四捨五入取至整數位）。假設兩個電晶體相同，β = 99，$V_T = 25$ mV，且每個電晶體的集極電流為 $I_C = 0.5$ mA。忽略 Early 效應。",
+    "blanks": [
+      "-101"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-10.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-11",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "附圖 11 電路中的各項參數如下：$g_{m1} = 10$ mS；$R_1 = R_2 = 10$ kΩ；$C_1 = 10$ pF；$C_2 = 100$ pF。極點（pole）的角頻率從低到高：$\\omega_{p1} < \\omega_{p2}$。第一個零點（zero）角頻率 $\\omega_Z$。計算 $\\omega_{p2}/\\omega_{p1}$（四捨五入取到整數位）。計算時忽略電晶體的通道長度調變效應與寄生電容。",
+    "blanks": [
+      "1010"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-11.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-12",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "一個負回授放大器，其迴路增益 $|A(s)\\cdot\\beta|$ 為 40 dB，$A(s)\\cdot\\beta$ 的第一個極點頻率為 100 Hz，第二個極點頻率為 25 kHz。求此放大器的相位裕度（phase margin, PM）。四捨五入取至小數點後第一位。",
+    "blanks": [
+      "70.1"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-13",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "（第 13–16 題電路：見圖 13。所有 NPN 與 PNP 的 $I_S$ 相同，$V_T = 26$ mV，$|V_{BEon}| = 0.7$ V，$|V_{CEsat}| = 0.3$ V；Q1～Q4 的 β = 100，Q0、Q5、Q6、Q7 的 β 為無限大；VCC = 17 V，R0 = 30 kΩ，R1 = R2 = 20 kΩ，R3 = R4 = 15 kΩ；Q5、Q6、Q7 的 Early voltage $V_A = 130$ V，其餘 BJT 的 $V_A$ 為無限大。）\n在維持所有 BJTs 都操作在主動區（active region）的條件下，此放大器可容許的最高直流共模輸入電壓（DC common-mode input voltage）= ____ V（四捨五入取至小數點後第一位）。",
+    "blanks": [
+      "11.8"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-13.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-14",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "（第 13–16 題電路：見圖 13。所有 NPN 與 PNP 的 $I_S$ 相同，$V_T = 26$ mV，$|V_{BEon}| = 0.7$ V，$|V_{CEsat}| = 0.3$ V；Q1～Q4 的 β = 100，Q0、Q5、Q6、Q7 的 β 為無限大；VCC = 17 V，R0 = 30 kΩ，R1 = R2 = 20 kΩ，R3 = R4 = 15 kΩ；Q5、Q6、Q7 的 Early voltage $V_A = 130$ V，其餘 BJT 的 $V_A$ 為無限大。）\n承第 13 題，在維持所有 BJTs 都操作在主動區（active region）的條件下，此放大器可容許的最低輸出電壓 = ____ V（四捨五入取至小數點後第一位）。",
+    "blanks": [
+      "11.0"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-13.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-15",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "（第 13–16 題電路：見圖 13。所有 NPN 與 PNP 的 $I_S$ 相同，$V_T = 26$ mV，$|V_{BEon}| = 0.7$ V，$|V_{CEsat}| = 0.3$ V；Q1～Q4 的 β = 100，Q0、Q5、Q6、Q7 的 β 為無限大；VCC = 17 V，R0 = 30 kΩ，R1 = R2 = 20 kΩ，R3 = R4 = 15 kΩ；Q5、Q6、Q7 的 Early voltage $V_A = 130$ V，其餘 BJT 的 $V_A$ 為無限大。）\n承第 13 題，令此放大器的直流共模輸入電壓 = 6 V，求此放大器的單端輸出交流小訊號差動增益（differential gain）$v_o/v_{id}$ = ____ kV/V（請標正負號，四捨五入取整數，1 kV/V = 1000 V/V）。",
+    "blanks": [
+      "+5"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-13.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-16",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "（第 13–16 題電路：見圖 13。所有 NPN 與 PNP 的 $I_S$ 相同，$V_T = 26$ mV，$|V_{BEon}| = 0.7$ V，$|V_{CEsat}| = 0.3$ V；Q1～Q4 的 β = 100，Q0、Q5、Q6、Q7 的 β 為無限大；VCC = 17 V，R0 = 30 kΩ，R1 = R2 = 20 kΩ，R3 = R4 = 15 kΩ；Q5、Q6、Q7 的 Early voltage $V_A = 130$ V，其餘 BJT 的 $V_A$ 為無限大。）\n承第 15 題，求此放大器的交流小訊號共模增益 $v_o/v_{icm}$ = ____ μV/V（請標正負號，四捨五入取整數，1 μV/V = $10^{-6}$ V/V）。",
+    "blanks": [
+      "+1312"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-13.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-17",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "（第 17–20 題：圖 17.1 為單端輸出、單級 CMOS 運算放大器，轉導 $G_M = 0.5$ mA/V、輸出電阻 $R_O = 200$ kΩ、負載電容 2 pF、電壓增益 40 dB；圖 17.2 把它接成單位增益緩衝器，作為參考電壓的驅動器。）\n圖 17.1，$|V_{OUT}/V_{IN}|$ 的 0 dB 的角頻率（unit-gain frequency, rad/sec）= ____ Grad/second（答案計算到小數點第二位，G = $10^9$）。",
+    "blanks": [
+      "0.25"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-17.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-18",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "（第 17–20 題：圖 17.1 為單端輸出、單級 CMOS 運算放大器，轉導 $G_M = 0.5$ mA/V、輸出電阻 $R_O = 200$ kΩ、負載電容 2 pF、電壓增益 40 dB；圖 17.2 把它接成單位增益緩衝器，作為參考電壓的驅動器。）\n承第 17 題，圖 17.2 在 $V_{OUT}$ 極低頻的小訊號輸出電阻 = ____ kΩ（忽略電容，答案計算到整數位，k = $10^3$）。",
+    "blanks": [
+      "2"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-17.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-19",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "（第 17–20 題：圖 17.1 為單端輸出、單級 CMOS 運算放大器，轉導 $G_M = 0.5$ mA/V、輸出電阻 $R_O = 200$ kΩ、負載電容 2 pF、電壓增益 40 dB；圖 17.2 把它接成單位增益緩衝器，作為參考電壓的驅動器。）\n承第 18 題，圖 17.2 初始值 $V_{IN} = 0.9$ V。在時間 t = 0⁺，$V_{IN}$ 瞬間從 0.9 V 變化到 1.0 V。輸出的步階反應（step response）可以表達為 $Delta V_{OUT}(t) = Delta V_{IN}(t)cdot[1 - exp(-t/\tau)]$。計算時間常數 τ（time constant）= ____ nSecond（計算到整數位，n = $10^{-9}$）。",
+    "blanks": [
+      "4"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-17.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcuee-20",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "（第 17–20 題：圖 17.1 為單端輸出、單級 CMOS 運算放大器，轉導 $G_M = 0.5$ mA/V、輸出電阻 $R_O = 200$ kΩ、負載電容 2 pF、電壓增益 40 dB；圖 17.2 把它接成單位增益緩衝器，作為參考電壓的驅動器。）\n承第 19 題，圖 17.2 $V_{OUT}(t = infty)$ 的理想值最終為 1.0 V。運算放大器的有限增益造成 $V_{OUT}$ 實際電壓與理想值 1.0 V 有 ____ mV 誤差（答案計算到整數位，m = $10^{-3}$）。",
+    "blanks": [
+      "10"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuee-17.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電路學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucircuit-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "The output of the circuit in Fig. 1 is $V_o = -k_1V_1 + k_2V_2$; (a) find $k_1$ and $k_2$ in terms of $R_1$, $R_2$, $R_3$ and $R_4$; (b) if $k_1 = 5$, $k_2 = 3$, $R_1 = 1$ kΩ, and $R_3 = 1$ kΩ, find $R_2$ and $R_4$.",
+    "blanks": [
+      "(a) $k_1 = \\frac{R_2}{R_1}$，$k_2 = \\left(1 + \\frac{R_2}{R_1}\\right)\\frac{R_4}{R_3 + R_4}$；(b) $R_2 = 5$ kΩ，$R_4 = 1$ kΩ"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcucircuit-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電路學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucircuit-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Use superposition to find $V_o$ in the circuit shown in Fig. 2.",
+    "blanks": [
+      "$V_o = \\frac{16}{7} + 3.6 \\approx 5.89$ V"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcucircuit-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電路學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucircuit-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 18,
+    "question": "For the circuit shown in Fig. 3,\n(a) Derive the time-domain expressions for $v_1(t)$ and $v_2(t)$. (6%)\n(b) Determine $v_1(0^+)$, $v_2(0^+)$, $v_1(\\infty)$, and $v_2(\\infty)$. (8%)\n(c) Verify your results using the initial-value and final-value theorems. (4%)",
+    "blanks": [
+      "$v_1 = 15 - \\frac{50}{3}e^{-t/2} + \\frac53e^{-2t}$ V，$v_2 = 15 - \\frac{125}{6}e^{-t/2} + \\frac{25}{3}e^{-2t}$ V（t > 0）；$v_1(0^+) = 0$，$v_2(0^+) = 2.5$ V，$v_1(\\infty) = v_2(\\infty) = 15$ V。"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcucircuit-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電路學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucircuit-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 12,
+    "question": "For the following periodic waveforms shown in Fig. 4,\n(a) Express the amplitude of the n-th harmonic for the waveform of (a). (4%)\n(b) Express the amplitude of the n-th harmonic for the waveform of (b). (8%)",
+    "blanks": [
+      "(a) $\\frac{4V}{n\\pi}$（n 為奇數），偶次為 0；(b) $\\frac{4V}{n\\pi}\\cos\\frac{n\\alpha}{2}$（n 為奇數），偶次為 0。"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcucircuit-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電路學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucircuit-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Consider three parallel-connected single phase AC loads: load #1, 250 VA, power factor (pf) = 0.50 lagging; load #2, 180 W, pf = 0.80 leading; load #3, 300 VA, 100 var (inductive). Calculate the average power P and the reactive power Q for each load and the total apparent power of these three loads.",
+    "blanks": [
+      "#1：P = 125 W、Q = 216.5 var；#2：P = 180 W、Q = −135 var；#3：P = 282.8 W、Q = 100 var；總視在功率 ≈ 615.2 VA"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電路學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucircuit-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "As shown in Fig. 5, a three-phase, 339.4 V, ABC system has an unbalanced Δ-connected load, with $Z_{AB} = 10\\angle0°$ Ω, $Z_{BC} = 10\\angle30°$ Ω, and $Z_{CA} = 15\\angle-30°$ Ω. The three-phase voltage sources $V_{AB}$, $V_{BC}$, and $V_{CA}$ contain three sinusoidal voltage sources with voltages of the same magnitude and the same frequency but a 120°-phase shift with respect to one another. Obtain the phase currents $I_A$, $I_B$, and $I_C$.",
+    "blanks": [
+      "取 $V_{AB} = 339.4\\angle0°$：$I_A \\approx 54.7\\angle-11.9°$ A，$I_B \\approx 65.6\\angle-165°$ A，$I_C \\approx 29.9\\angle70.9°$ A"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcucircuit-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電路學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucircuit-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Given a Buck-boost converter shown in Fig. 6 and controlled with PWM, which is operated in discontinuous conduction mode, derive its input-to-output voltage transfer ratio ($V_o/V_i$) in terms of duty ratios $d_1$ and $d_2$, where $d_1$ and $d_2$ are the on-times of active switch ($S_1$) and diode ($D_1$), respectively, with volt-second balance principle.",
+    "blanks": [
+      "$\\frac{V_o}{V_i} = \\frac{d_1}{d_2}$（$V_o$ 依圖示極性為正）"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcucircuit-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電路學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucircuit-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "A boost-boost converter is shown in Fig. 7 and controlled with PWM. When it is operated in continuous conduction mode and with a duty ratio of d,\n(a) determine the voltage stresses ($V_{ds}$ and $V_d$) imposed on the active switch ($S_{12}$) and diodes ($D_1$ and $D_2$), (7%), and\n(b) determine the input-to-output voltage transfer ratio ($V_o/V_i$) in terms of d with volt-second balance principle. (3%)",
+    "blanks": [
+      "$V_{C1} = \\frac{V_i}{1-d}$，$V_o = \\frac{V_i}{(1-d)^2}$；$V_{ds} = V_o = \\frac{V_i}{(1-d)^2}$，$V_{D1} = V_{C1} = \\frac{V_i}{1-d}$，$V_{D2} = V_o = \\frac{V_i}{(1-d)^2}$；$\\frac{V_o}{V_i} = \\frac{1}{(1-d)^2}$"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcucircuit-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-01",
+    "question": "If $\\mathbf A = r\\cos\\phi\\,\\hat{\\mathbf r} + \\sin\\phi\\,\\hat{\\boldsymbol\\phi}$, evaluate $\\nabla\\cdot(\\nabla\\times\\mathbf A)$ for r > 0.",
+    "options": [
+      "0",
+      "1",
+      "r",
+      "None of the above."
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-02",
+    "question": "An isolated two-wire transmission line in free space consists of two long, parallel conductors, each of radius b, separated by a center-to-center distance D, where D ≫ b. A potential difference $V_0$ is applied between the two wires, and the surface charge on each conductor may be approximated as uniformly distributed. Find the magnitude of the electrostatic force per unit length between the wires.",
+    "options": [
+      "$\\dfrac{\\pi\\epsilon_0V_0^2}{2(D/b)}$",
+      "$\\dfrac{\\pi\\epsilon_0V_0^2}{2(D/b)^2}$",
+      "$\\dfrac{\\pi\\epsilon_0V_0^2}{2D[\\ln(D/b)]}$",
+      "$\\dfrac{\\pi\\epsilon_0V_0^2}{2D[\\ln(D/b)]^2}$"
+    ],
+    "answerIndex": 3,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuem-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-03",
+    "question": "Two infinitely extended conducting planes physically meet at the origin and form a wedge of opening angle 45°. Although they touch geometrically, the two planes are electrically insulated from each other so that each can be maintained at an independent constant potential. One plane is held at potential 0, and the other is held at potential $V_0$. Determine the electrostatic potential at a point P located inside the wedge at angular position 15° (for any r > 0).",
+    "options": [
+      "$\\frac{V_0}{\\sqrt3}$",
+      "$\\frac{V_0}{3}$",
+      "$\\frac{V_0}{\\sqrt3r}$",
+      "$\\frac{V_0}{3r}$"
+    ],
+    "answerIndex": 1,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuem-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-04",
+    "question": "A DC voltage $V_0$ is applied across a cylindrical capacitor of length L. The inner conductor has radius $r_1$, and the outer conductor has radius $r_3$. The space between the conductors is filled with two different lossy dielectric materials. In the region $r_1 < r < r_2$, the material has permittivity $\\epsilon_1$ and conductivity $\\sigma_1$. In the region $r_2 < r < r_3$, the material has permittivity $\\epsilon_2$ and conductivity $\\sigma_2$. Assuming steady-state conditions and cylindrical symmetry, determine the current density throughout the region $r_1 < r < r_3$.",
+    "options": [
+      "$\\dfrac{V_0}{r\\left[\\frac{1}{\\sigma_1}\\ln\\frac{r_3}{r_2} + \\frac{1}{\\sigma_2}\\ln\\frac{r_2}{r_1}\\right]}\\hat r$",
+      "$\\dfrac{V_0}{r\\left[\\frac{1}{\\sigma_1}\\ln\\frac{r_3}{r_2} - \\frac{1}{\\sigma_2}\\ln\\frac{r_2}{r_1}\\right]}\\hat r$",
+      "$\\dfrac{V_0}{r\\left[\\frac{1}{\\sigma_1}\\ln\\frac{r_2}{r_1} + \\frac{1}{\\sigma_2}\\ln\\frac{r_3}{r_2}\\right]}\\hat r$",
+      "$\\dfrac{V_0}{r\\left[\\frac{1}{\\sigma_1}\\ln\\frac{r_2}{r_1} - \\frac{1}{\\sigma_2}\\ln\\frac{r_3}{r_2}\\right]}\\hat r$"
+    ],
+    "answerIndex": 2,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuem-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-05",
+    "question": "Which of the following statements about the hysteresis curve below is correct?",
+    "options": [
+      "The magnetization behavior of a magnetic material depends only on the externally applied magnetic field.",
+      "At point (1), the magnetic material is fully de-magnetized.",
+      "At point (2), residual magnetic field is left in the magnetic material even without the presence of external magnetic field.",
+      "None of the above is correct."
+    ],
+    "answerIndex": 2,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuem-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-06",
+    "question": "An infinitely long, straight conducting wire with a circular cross section of radius b carries a steady current I that is flowing upward (along the $\\hat z$ direction). Which of the following statements is correct?",
+    "options": [
+      "Viewing from the top the magnetic field B is circulating clockwise around the wire.",
+      "Inside the wire, the magnitude of the magnetic field |B| at a point of interest scales linearly with the distance of that point away from the center of the wire.",
+      "Outside the wire, the magnitude of the magnetic field |B| at a given point decreases with the square of its distance from the center of the wire.",
+      "None of the above is correct."
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-07",
+    "question": "A metal bar slides over a pair of conducting rails in a uniform magnetic field $\\mathbf B = B_0\\hat z$ with a constant velocity u. A load with resistance of R is connected to nodes 1 and 2. Which of the following statements is correct?",
+    "options": [
+      "Each electron in the moving bar experiences a unit force that has a magnitude of $|u|B_0$ and is pointing in the −y direction.",
+      "Before connecting the load, an open-circuit voltage $V_0 = -|u|B_0h$ is generated.",
+      "After connecting the load, the current will flow counterclockwise.",
+      "None of the above."
+    ],
+    "answerIndex": 1,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuem-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-08",
+    "question": "Which of the following equations describes charge conservation?",
+    "options": [
+      "$\\nabla\\times\\mathbf E = -\\frac{\\partial\\mathbf B}{\\partial t}$",
+      "$\\nabla\\cdot\\mathbf D = \\rho$",
+      "$\\nabla\\times\\mathbf H = \\mathbf J + \\frac{\\partial\\mathbf D}{\\partial t}$",
+      "$\\nabla\\cdot\\mathbf J = -\\frac{\\partial\\rho}{\\partial t}$"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-09",
+    "question": "For electromagnetic waves propagating in conductors, we can derive the modified wave equation:\n$$\\nabla^2\\mathbf E - \\mu\\epsilon\\frac{\\partial^2\\mathbf E}{\\partial t^2} - \\mu\\sigma\\frac{\\partial\\mathbf E}{\\partial t} = 0$$\nConsider a monochromatic plane wave as $\\mathbf E = \\mathbf E_0e^{i(kz-\\omega t)}$, where the wave number k is a complex number. Please derive the expression for the wave number k.",
+    "options": [
+      "$\\omega\\sqrt{\\mu\\epsilon}\\left(1 + \\frac{i\\sigma}{\\omega\\epsilon}\\right)^{1/2}$",
+      "$i\\omega\\sqrt{\\mu\\epsilon}\\left(1 + \\frac{\\sigma}{\\omega\\epsilon}\\right)$",
+      "$\\omega\\sqrt{\\mu\\epsilon}\\left(1 + \\frac{\\omega\\epsilon}{i\\sigma}\\right)^{1/2}$",
+      "None of the above."
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-10",
+    "question": "For plane electromagnetic waves propagating in vacuum, which one of the following descriptions is incorrect? Here k is the wave vector, and S is the Poynting vector.",
+    "options": [
+      "$\\mathbf k\\perp\\mathbf E$",
+      "$\\mathbf S\\perp\\mathbf k$",
+      "$\\mathbf E\\perp\\mathbf H$",
+      "None of the above."
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-11",
+    "question": "Consider a plane electromagnetic wave propagating in vacuum. The electric field is given by $\\mathbf E = \\mathbf E_0e^{i(kz-\\omega t)}$. The Poynting vector is labeled by S. The intrinsic impedance η (also called wave impedance) is 377 Ω. The time-averaged Poynting vector ⟨S⟩ is 1 W/m². Please calculate $E_0$, i.e., the amplitude of the electric field. Please choose the closest answer.",
+    "options": [
+      "54.2 V/m",
+      "377 V/m",
+      "19.4 V/m",
+      "27.5 V/m"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-12",
+    "question": "Consider a plane electromagnetic wave expressed by its phasor form of $\\mathbf E = \\mathbf E_0e^{i(k_xx+k_yy+k_zz)}$. The expression should satisfy the Helmholtz equation: $\\nabla^2\\mathbf E + \\omega^2\\mu\\epsilon\\mathbf E = 0$. As a result, which one of the following relations must be true?",
+    "options": [
+      "$k_x + k_y + k_z = \\omega\\sqrt{\\mu\\epsilon}$",
+      "$k_x^2 + k_y^2 + k_z^2 = \\omega^2\\sqrt{\\mu\\epsilon}$",
+      "$k_x^2 + k_y^2 + k_z^2 = \\omega^2\\mu\\epsilon$",
+      "None of the above."
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-13",
+    "question": "What is the short-circuit impedance measured at the input terminals of an infinitely long transmission line with the parameters of (R = $45\\times10^{-3}$ Ω/m, L = $27\\times10^{-8}$ H/m, G = $5\\times10^{-5}$ S/m, C = $3\\times10^{-10}$ F/m) at 5 GHz?",
+    "options": [
+      "30 Ω",
+      "50 Ω",
+      "75 Ω",
+      "None of the above."
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-14",
+    "question": "An 1-GHz voltage source ($V_s$) is applied to a short-circuit quarter-wavelength lossless transmission line as the figure shown below. The characteristic impedance of the transmission line is 20 Ω. Please evaluate the current of $I_x$.",
+    "options": [
+      "0.25 A",
+      "0.25∠90° A",
+      "0.25∠270° A",
+      "None of the above."
+    ],
+    "answerIndex": 2,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuem-14.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-15",
+    "question": "Please select the closest dB value of the reflection coefficient of a 75-Ω resistive load in a 50-Ω system $Z_0$.",
+    "options": [
+      "−6.9 dB",
+      "−13.9 dB",
+      "−1.39 dB",
+      "None of the above."
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-16",
+    "question": "A 5-V dc voltage with 25-Ω source resistance is applied at t=0 to the input terminal of a 25-Ω terminated lossless coaxial of 30m length as the figure below. The initial condition of voltage and current of the cable are 0 V and 0 A. The dielectric constant ($\\epsilon_r$) of the insulating material in the cable is 4, and the characteristic impedance of the cable ($Z_0$) is 50 Ω. Please select the closest voltage value at $V_L$ at 1 s.",
+    "options": [
+      "5 V",
+      "2.5 V",
+      "7.5 V",
+      "None of the above."
+    ],
+    "answerIndex": 1,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuem-16.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-17",
+    "question": "A guided TE mode of frequency 15 GHz is excited and propagates in metallic waveguide filled with polyethylene, of which $\\epsilon_r = 2.25$. The waveguide is designed with dimensions a = 2 cm (x axis) and b = 1 cm (y axis). If the x component of its electric field is given by\n$$E_x = -50\\cos(50\\pi x)\\sin(100\\pi y)e^{-j\\beta z}\\ \\text{V/m}$$\nWhich of the following statements is NOT correct?",
+    "options": [
+      "The mode number is $TE_{11}$.",
+      "The guide wavelength is $1.33\\times10^{-2}$ m.",
+      "The cutoff frequency is smaller than 12 GHz.",
+      "$E_z$ is zero."
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-18",
+    "question": "Which of the following modes is the dominant mode in an air-filled metallic rectangular resonator for a > b > d? where a, b, and d are the dimensions in the x-, y-, and z-directions in respective, and the mode number are m, n, and p accordingly. Hint: Here we choose z-axis as the reference \"the longitudinal direction\" to define TE modes ($E_z = 0$) and TM modes ($H_z = 0$).",
+    "options": [
+      "$TM_{110}$",
+      "$TM_{101}$",
+      "$TE_{101}$",
+      "$TE_{011}$"
+    ],
+    "answerIndex": 0,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuem-18.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-19",
+    "question": "A parallel-plate waveguide made of perfectly conducting plates spaced 3 cm apart by polyethylene, $\\epsilon_r = 2.25$, is operated at frequency of 12 GHz. Without considering the fringing effect on edges, which of the following supported modes has faster group velocity than others:",
+    "options": [
+      "$TE_3$",
+      "$TM_2$",
+      "$TE_1$",
+      "TEM"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電磁學（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuem-20",
+    "question": "An engineer intends to design a cubic cavity with side lengths a = b = d = 25 mm. To achieve the highest possible Q factor, he is evaluating three candidate materials—copper, aluminum, and silver—with electrical conductivities of σ = $5.8\\times10^7$ S/m, σ = $3.5\\times10^7$ S/m, σ = $6.2\\times10^7$ S/m, respectively. Which material should be chosen when only conductivity is considered:",
+    "options": [
+      "Copper",
+      "Aluminum",
+      "Silver",
+      "All have the same Q factor."
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "訊號與系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuss-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Consider a linear time invariant (LTI) system with impulse response $h(t) = 2e^{-t}u(t) - 2te^{-t}u(t)$. If the input of the system is $x(t) = \\delta(t) - 2e^{-3t}u(t)$, find the output y(t). Note that δ(t) is the unit impulse function, and u(t) is the unit step function.",
+    "blanks": [
+      "$y(t) = \\left(3e^{-3t} - e^{-t}\\right)u(t)$"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "訊號與系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuss-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A particular LTI system is described by the difference equation\n$$y[n] + \\frac12y[n-1] = x[n] - 2x[n-1],$$\nwhere x[n] is the input and y[n] is the corresponding output.\n(a) (5%) Find the impulse response of this system.\n(b) (10%) Sketch the magnitude and the phase of the frequency response of the system.",
+    "blanks": [
+      "(a) $h[n] = 5\\left(-\\frac12\\right)^nu[n] - 4\\delta[n]$；(b) $|H|$ 由 ω = 0 的 2/3 單調增加到 ω = π 的 6（高通）；相位由 ω = 0⁺ 的 π 單調降到 ω = π 的 0（奇對稱）。"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "訊號與系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuss-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 8,
+    "question": "Consider a causal, discrete-time LTI filter with an impulse response h[n] that has only two non-zero coefficients, $b_0$ and $b_1$, at time indices n = 0 and n = 1, respectively. Given that $b_0 > 0$, determine $b_0$ and $b_1$ based on the following two conditions:\n(i) The frequency response $H(e^{j\\omega})$ satisfies $H(e^{j\\pi}) = 1$.\n(ii) When the input signal is zero-mean, unit-variance white Gaussian noise, the average output power is 5 (Note: The average output power is given by $\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}|H(e^{j\\omega})|^2d\\omega$)",
+    "blanks": [
+      "$b_0 = 2$，$b_1 = 1$"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "訊號與系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuss-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 7,
+    "question": "Let x(t) be a real-valued causal signal with Fourier transform X(jω). It is known that\n$$\\mathcal F^{-1}\\{\\Re[X(j\\omega)]\\} = e^{-2|t|},$$\nwhere $\\mathcal F^{-1}$ and ℜ represent the inverse Fourier transform and the real-part operation, respectively. Determine x(t).",
+    "blanks": [
+      "$x(t) = 2e^{-2t}u(t)$"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "訊號與系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuss-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Consider a continuous-time LTI system with frequency response $H(j\\omega) = \\frac{K}{\\alpha - \\omega^2}$, where K and α are unknown real constants. The input signal x(t) is a periodic square wave of period T = 2π:\n$$x(t) = \\begin{cases}+1, & 0 < t < \\pi,\\\\ -1, & -\\pi < t < 0,\\end{cases}$$\nThe observed steady-state output y(t) is approximately $y(t) = 4\\sin t - \\frac43\\sin3t$ by ignoring higher frequency components.\n(a) (4%) Determine Fourier series coefficients of x(t)\n(b) (6%) Determine K and α associated with H(jω).\n(c) (5%) Find the constant-coefficient linear differential equation best describing this system.",
+    "blanks": [
+      "(a) $a_k = \\frac{2}{jk\\pi}$（k 奇數），k 偶數（含 0）為 0，即 $x = \\sum_{k\\text{ 奇}}\\frac{4}{k\\pi}\\sin kt$；(b) α = 5，K = 4π；(c) $\\frac{d^2y}{dt^2} + 5y(t) = 4\\pi x(t)$"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "訊號與系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuss-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 5,
+    "question": "Given $x(t) = u(t+2) - u(t-4)$, where u(t) is the unit-step function, consider the signal\n$$y(t) = \\frac{du(t)}{dt} * x(-2t-3),$$\nwhere \"*\" denotes convolution. Suppose there is a system taking x(t) as its input and producing the output y(t) defined above. Is this system linear? Is it time-invariant?",
+    "blanks": [
+      "線性；非時不變（時變）"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "訊號與系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuss-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "A continuous-time signal\n$$x_c(t) = \\cos(2\\pi\\cdot1000\\,t) + \\cos(2\\pi\\cdot9000\\,t)$$\nis sampled at a rate $f_s = 6000$ Hz (sampling period T = 1/6000). The resulting discrete-time sequence is $x[n] = x_c(nT)$. The sequence is passed through a discrete-time LTI system described by the difference equation\n$$y[n] - \\frac12y[n-1] = x[n],$$\nand finally converted back to a continuous-time signal $y_c(t)$ using an ideal low-pass (sinc) reconstruction filter with cutoff π/T.\n(a) (5%) Determine whether each of the two continuous-time sinusoidal components in $x_c(t)$ satisfies the Nyquist condition.\n(b) (10%) Determine the final reconstructed output signal $y_c(t)$.",
+    "blanks": [
+      "(a) 1000 Hz 滿足；9000 Hz 不滿足（混疊到 3000 Hz）；(b) $y_c(t) = \\frac{2}{\\sqrt3}\\cos\\left(2\\pi\\cdot1000t - \\frac\\pi6\\right) + \\frac23\\cos(2\\pi\\cdot3000t)$"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "訊號與系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuss-08",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Sendra and Smith designed an analog causal linear-time-invariant (LTI) circuit in a signals-and-systems fashion. The circuit was represented by the following block diagram, including an integrator and a differentiator.\n(a) (5%) Find the transfer function of this causal LTI circuit H(s). Note that the transfer function should include the region of convergence (ROC)\n(b) (5%) Sendra and Smith will try to use an electronic design automation (EDA) tool to design and implement this LTI circuit. However, this EDA tool only has built-in integrator modules and lacks differentiator modules. Redraw a new block diagram that enables Sendra and Smith to utilize this EDA tool for this circuit design.",
+    "blanks": [
+      "(a) $H(s) = \\frac{s}{(s+1)(s+\\frac13)} = \\frac{s}{s^2 + \\frac43s + \\frac13}$，ROC：Re{s} > −1/3；(b) 用兩個積分器的直接型：$v = x - \\frac43q_1 - \\frac13q_2$，$q_1 = \\int v$，$q_2 = \\int q_1$，$y = q_1$。"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuss-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "訊號與系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuss-09",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "Oppenheim wants to implement a digital recursive infinite impulse response (IIR) reverberator (i.e., echo generator), whose input and output relationship is described by the following linear constant coefficient difference equation (LCCDE).\n$$y[n] = ay[n-D] + x[n],$$\nwhere y[n] is the output, x[n] is the input, D represents the discrete time (DT) delay, and a is the attenuation coefficient. Note that 0 < a < 1.\nThis IIR reverberator is also known as a \"comb reverberator\" because its magnitude response is similar to a comb. Given that this reverberator is a stable system, please try to answer the following questions.\n(a) (7%) Find the poles and zeros of its system function, and draw its pole-zero plot. When drawing its pole-zero plot, please indicate the unit circle and assume a = 0.7 and D = 3.\n(b) (8%) The comb-like magnitude response of this comb reverberator indicates that it can be used to suppress the vocal part and retain (or magnify) the drum beat signal of a song. Assume the beat signal can be approximated as a DT impulse train and the beat interval (i.e., impulse interval) of the song is T, determine the value of a and D of this reverberator so that the vocal part of the song can be suppressed maximally while the beat signal can be kept.",
+    "blanks": [
+      "(a) $H(z) = \\frac{z^D}{z^D - a}$：D 個零點在原點，D 個極點在 $a^{1/D}e^{j2\\pi k/D}$；a = 0.7、D = 3 時極點在半徑 0.888、角度 0°、±120°，三重零點在原點；(b) D = T，a 取接近 1（但小於 1）。"
+    ],
+    "explanation": ""
   }
 ]
