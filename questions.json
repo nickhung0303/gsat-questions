@@ -372168,5 +372168,2336 @@
       "(a) $g(x) = 1 + x^2 + x^3$；(b) 列為 1011000、0101100、0010110、0001011；(c) G′ 列為 1000101、0100111、0010110、0001011；(d) 正確碼字 [1, 0, 0, 1, 1, 1, 0]。"
     ],
     "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-01",
+    "type": "single",
+    "points": 2,
+    "question": "Crystalline silicon has a diamond structure whose lattice constant is 5.43 angstrom. What is the volume density of silicon atoms?",
+    "options": [
+      "$6\\times10^{22}$ cm⁻³",
+      "$5\\times10^{22}$ cm⁻³",
+      "$1\\times10^{23}$ cm⁻³",
+      "$2.5\\times10^{22}$ cm⁻³"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-02",
+    "type": "single",
+    "points": 2,
+    "question": "Which of the following statements about light is true?",
+    "options": [
+      "Light has no mass but it has momentum.",
+      "The energy of a photon is equal to h/λ where h is Planck's constant and λ is the wavelength of light.",
+      "Light has no momentum so it has no mass.",
+      "Increasing light power means increasing the frequency of light."
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-03",
+    "type": "single",
+    "points": 2,
+    "question": "The E-k diagram for a particular allowed energy band is shown below. At which point does the particle have a positive effective mass and move in the negative direction?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answerIndex": 1,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcusse-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-04",
+    "type": "single",
+    "points": 2,
+    "question": "Consider silicon at 300 K for the following two doping conditions: (1) $N_A = N_D = 10^{17}$ cm⁻³, (2) $N_A = N_D = 10^{19}$ cm⁻³. Assume complete ionization of the dopants. Which statement below is false?",
+    "options": [
+      "The electron and hole concentrations for both conditions are the same.",
+      "$p = n = n_i$ for both conditions",
+      "The Fermi level locates near the middle of energy bandgap for both conditions.",
+      "The conductivities for both conditions are the same."
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-05",
+    "type": "single",
+    "points": 2,
+    "question": "Suppose that $n_i$ for silicon at T = 300 K is $1.5\\times10^{10}$ cm⁻³. What is the equilibrium minority carrier concentration in a compensated silicon where $N_D = 5\\times10^{15}$ cm⁻³ and $N_A = 2\\times10^{15}$ cm⁻³ at T = 300 K?",
+    "options": [
+      "$n_o = 5\\times10^{15}$ cm⁻³",
+      "$n_o = 7.5\\times10^4$ cm⁻³",
+      "$p_o = 7.5\\times10^4$ cm⁻³",
+      "$p_o = 3\\times10^{15}$ cm⁻³"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-06",
+    "type": "single",
+    "points": 2,
+    "question": "The E-k diagram of two valence bands is shown below. Which of the following statements is true?",
+    "options": [
+      "The holes in A band have a higher mobility.",
+      "The holes in B band have a smaller effective mass.",
+      "The energy of the holes in B band is higher.",
+      "The holes in both bands have negative effective masses."
+    ],
+    "answerIndex": 0,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcusse-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-07",
+    "type": "single",
+    "points": 2,
+    "question": "Consider a GaAs sample at T = 300 K. It is N-type doped with $N_D = 10^{16}$ cm⁻³. At this doping concentration and at T = 300 K, the electron mobility is 8500 cm²/V-s and the hole mobility is 400 cm²/V-s. If an electric field of 10 V/cm is applied in this sample, what is the induced drift current density?",
+    "options": [
+      "272 A/cm²",
+      "6.4 A/cm²",
+      "136 A/cm²",
+      "13.6 A/cm²"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-08",
+    "type": "single",
+    "points": 2,
+    "question": "The Einstein relation talks about the relation between carrier mobility, μ, and carrier diffusion constant, D. Which of the following equations is correct? (q = $1.6\\times10^{-19}$ C)",
+    "options": [
+      "$D_n/\\mu_n = q/kT$",
+      "$D_p/\\mu_p = kT/q$",
+      "$D_p/\\mu_n = kT/q$",
+      "$D_n/\\mu_p = q/kT$"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-09",
+    "type": "single",
+    "points": 2,
+    "question": "Suppose that four resistors are made of the semiconductors listed below, respectively. Which one may exhibit negative differential resistance under high applied voltage in its measured I-V curve?",
+    "options": [
+      "Si",
+      "InN",
+      "GaAs",
+      "Ge"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-10",
+    "type": "single",
+    "points": 2,
+    "question": "Suppose that the doping profile in a semiconductor material is linearly graded. In equilibrium, which of the items listed below should not be graded?",
+    "options": [
+      "$E_c$",
+      "$E_{Fi}$",
+      "$E_v$",
+      "$E_F$"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-11",
+    "type": "single",
+    "points": 2,
+    "question": "In a uniform N-type semiconductor, the behavior of excess carrier concentrations follows the ambipolar transport equation in which the ambipolar diffusion coefficient, D′, and the ambipolar mobility, μ′, are included. Under low-level injection condition, which one of the following statements about the relations between these two ambipolar parameters and the actual parameters of carriers is true?",
+    "options": [
+      "$D' = D_p$ and $\\mu' = -\\mu_p$",
+      "$D' = D_n$ and $\\mu' = -\\mu_n$",
+      "$D' = D_p$ and $\\mu' = -\\mu_n$",
+      "$D' = D_n$ and $\\mu' = -\\mu_p$"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-12",
+    "type": "single",
+    "points": 2,
+    "question": "For GaAs, the effective mass of electrons is smaller than the effective mass of holes. At room temperature, where is the energy location of the Fermi level in an intrinsic GaAs?",
+    "options": [
+      "Right at the middle of the energy bandgap",
+      "In the energy bandgap and closer to the valence band",
+      "In the energy bandgap and closer to the conduction band",
+      "Right at the valance band edge"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-13",
+    "type": "single",
+    "points": 2,
+    "question": "Which of the following sequence best fit in to the blanks in the following statement?\n\"A __(1)__ diodes have a __(2)__ breakdown voltage, as compare to that of a __(3)__ diode. Its breakdown current is caused by band-to-band __(4)__ in its __(5)__ pn junctions.\"",
+    "options": [
+      "Zener, higher, Avalanche, tunneling, heavily-doped",
+      "Avalanche, higher, tunneling, multiplications, lightly-doped",
+      "Zener, lower, Avalanche, tunneling, heavily-doped",
+      "Tunneling, lower, Avalanche, tunneling, lightly-doped"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-14",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 14–16, consider two n+/p diodes with the same cross-sectional area and the same n+ doping of $10^{19}$ cm⁻³. D1 has a p-region doping of $10^{17}$ cm⁻³; D2 has a p-region doping of $10^{16}$ cm⁻³.\nUnder the same forward-bias current $I_{D0}$, which is correct?",
+    "options": [
+      "D1 has larger capacitance",
+      "D2 has a larger built-in potential",
+      "Voltage across diode is higher in D1.",
+      "Hole current/Total current > 50% for both diodes"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-15",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 14–16, consider two n+/p diodes with the same cross-sectional area and the same n+ doping of $10^{19}$ cm⁻³. D1 has a p-region doping of $10^{17}$ cm⁻³; D2 has a p-region doping of $10^{16}$ cm⁻³.\nFollowing question 14, which is the primary component of $I_{D0}$?",
+    "options": [
+      "Electron diffusion current in the p-region",
+      "Hole drift current in the depletion region",
+      "Generation current in n+ regions",
+      "Recombination current in the depletion region"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-16",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 14–16, consider two n+/p diodes with the same cross-sectional area and the same n+ doping of $10^{19}$ cm⁻³. D1 has a p-region doping of $10^{17}$ cm⁻³; D2 has a p-region doping of $10^{16}$ cm⁻³.\nUnder the same reverse-bias voltage, which is correct?",
+    "options": [
+      "Depletion capacitance is higher D1",
+      "Generation rate is higher in D2",
+      "Depletion width is higher in D1",
+      "Peak electric field in higher in D2"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-17",
+    "type": "single",
+    "points": 2,
+    "question": "In a photodiode with lightly-doped pn junction, $I_{PH}$ is measured by the reverse-bias current in response to light? Which does <b>NOT</b> contribute to $I_{PH}$?",
+    "options": [
+      "Recombination current",
+      "Generation current",
+      "Diffusion current",
+      "Band-to-band tunneling current"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-18",
+    "type": "single",
+    "points": 2,
+    "question": "Which statement is <b>INCORRECT</b> in describing the diode quality factor, n?",
+    "options": [
+      "n is typically higher at low current regime",
+      "n increases when generation-recombination rate increase in the depletion region",
+      "For n = 1, diode current increases 10X with 60mV increase in diode voltage",
+      "Ranging between 0-2"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-19",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 19–21, consider a Si based pnp transistor with the two p-regions and one n-region of the same width; emitter doping of $2\times10^{19}$ cm⁻³; base doping of $10^{17}$ cm⁻³ and collector doping of $10^{16}$ cm⁻³. The mobility of electrons is 2X of that of holes.\nIf the BJT is in forward-active mode, which is closest estimate of the emitter injection efficiency?",
+    "options": [
+      "0.5",
+      "0.99",
+      "1.2",
+      "2.5"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-20",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 19–21, consider a Si based pnp transistor with the two p-regions and one n-region of the same width; emitter doping of $2\times10^{19}$ cm⁻³; base doping of $10^{17}$ cm⁻³ and collector doping of $10^{16}$ cm⁻³. The mobility of electrons is 2X of that of holes.\nThe base transport efficiency, $\\alpha_T$, can be increased by?",
+    "options": [
+      "Reducing base width",
+      "Lowing collector doping level",
+      "Increasing recombination center in emitter",
+      "Change the emitter to SiGe"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-21",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 19–21, consider a Si based pnp transistor with the two p-regions and one n-region of the same width; emitter doping of $2\times10^{19}$ cm⁻³; base doping of $10^{17}$ cm⁻³ and collector doping of $10^{16}$ cm⁻³. The mobility of electrons is 2X of that of holes.\nLet $\\alpha_T = 0.95$, which is closest estimate of its common-emitter current gain?",
+    "options": [
+      "1",
+      "20",
+      "50",
+      "200"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-22",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 22–27, the energy band of a MOS structure is shown below (Metal | SiO₂ | Si; in Si, $E_F$ lies just below $E_c$ and the bands are flat; the metal Fermi level lies below the Si Fermi level).\nThe device is in",
+    "options": [
+      "Inversion",
+      "Depletion",
+      "Flat Band",
+      "Accumulation"
+    ],
+    "answerIndex": 2,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcusse-22.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-23",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 22–27, the energy band of a MOS structure is shown below (Metal | SiO₂ | Si; in Si, $E_F$ lies just below $E_c$ and the bands are flat; the metal Fermi level lies below the Si Fermi level).\nThe flat band voltage is",
+    "options": [
+      "$V_{FB} > 0$",
+      "$V_{FB} = 0$",
+      "$V_{FB} < 0$",
+      "Cannot decide"
+    ],
+    "answerIndex": 0,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcusse-22.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-24",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 22–27, the energy band of a MOS structure is shown below (Metal | SiO₂ | Si; in Si, $E_F$ lies just below $E_c$ and the bands are flat; the metal Fermi level lies below the Si Fermi level).\nWhich one of the following statements is true?",
+    "options": [
+      "When $V_G$ is increased, the depletion region width will increase",
+      "When $V_G$ is increased, the electron density at the SiO₂/Si interface will increase",
+      "When $V_G$ is increased, the $E_{ox}$ will reduce",
+      "$V_G$ needs to increase in order to get into the Inversion region"
+    ],
+    "answerIndex": 1,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcusse-22.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-25",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 22–27, the energy band of a MOS structure is shown below (Metal | SiO₂ | Si; in Si, $E_F$ lies just below $E_c$ and the bands are flat; the metal Fermi level lies below the Si Fermi level).\nWhich one of the following could be the high-frequency CV curve of this MOS structure?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answerIndex": 3,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcusse-25.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-26",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 22–27, the energy band of a MOS structure is shown below (Metal | SiO₂ | Si; in Si, $E_F$ lies just below $E_c$ and the bands are flat; the metal Fermi level lies below the Si Fermi level).\nIf the oxide thickness is changed, which one of the following will change?",
+    "options": [
+      "$C_{\\max}$",
+      "$C_{\\min}$",
+      "Both $C_{\\max}$ and $C_{\\min}$",
+      "None of $C_{\\max}$ and $C_{\\min}$"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-27",
+    "type": "single",
+    "points": 2,
+    "question": "For Questions 22–27, the energy band of a MOS structure is shown below (Metal | SiO₂ | Si; in Si, $E_F$ lies just below $E_c$ and the bands are flat; the metal Fermi level lies below the Si Fermi level).\nIf the doping concentration of Si is changed, which one of the following will change?",
+    "options": [
+      "$C_{\\max}$",
+      "$C_{\\min}$",
+      "Both $C_{\\max}$ and $C_{\\min}$",
+      "None of $C_{\\max}$ and $C_{\\min}$"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-28",
+    "type": "single",
+    "points": 2,
+    "question": "Drain current in the saturation is not constant for an nMOSFET in the measurement. What might be the mechanism behind this?",
+    "options": [
+      "velocity saturation due to a high electric field",
+      "high-K dielectric as the gate oxide",
+      "channel length modulation",
+      "body effect"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-29",
+    "type": "single",
+    "points": 2,
+    "question": "Which one of the following is the best way to precisely double the drain current for an nMOSFET?",
+    "options": [
+      "reduce the oxide thickness by half",
+      "increase the gate voltage by two times",
+      "reduce the channel length by half",
+      "increase the channel width by two times"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-30",
+    "type": "single",
+    "points": 2,
+    "question": "The inversion layer of an n-channel enhancement mode MOSFET is shown in the following figure. Which one of the following best describes the status of this MOSFET?",
+    "options": [
+      "pinch-off, $V_D = V_{D,sat}$",
+      "post pinch-off, $V_D = V_{D,sat}$",
+      "channel inversion with $V_D = 0$",
+      "channel inversion with $0 < V_D < V_{D,sat}$"
+    ],
+    "answerIndex": 2,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcusse-30.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-31",
+    "type": "multiple",
+    "points": 4,
+    "question": "Suppose that a beam of monochromatic light illuminates the surface of an intrinsic silicon wafer, the light beam spot size is smaller than the wafer area, and the photon energy of this light is larger than the energy bandgap value of silicon. Now, if the optical power of this monochromatic light is doubled, which of the following items will change accordingly?",
+    "options": [
+      "The frequency of the light",
+      "The number of excited electrons per unit time",
+      "The energy gained by each excited electron",
+      "The number of created holes per unit time",
+      "The power of reflected light at the wafer surface"
+    ],
+    "answerIndices": [
+      1,
+      3,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-32",
+    "type": "multiple",
+    "points": 4,
+    "question": "Which of the following items will increase the tunneling probability of a free electron traveling toward a rectangular potential barrier with a width of W and a barrier height of V? Suppose that the energy of the electron, E, is smaller than V.",
+    "options": [
+      "Increasing W",
+      "Increasing V",
+      "Making E closer to V",
+      "Reducing W",
+      "Making E larger than V"
+    ],
+    "answerIndices": [
+      2,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-33",
+    "type": "multiple",
+    "points": 4,
+    "question": "For Questions 33–34, consider a lightly-doped pn junction with $N_D = N_A$. The mobility of electrons is 2X of that of holes.\nFor the diode in reserve-bias voltage of $-V_R$, which of the followings are correct?",
+    "options": [
+      "Depletion width to the n-region and p-region is the same",
+      "Band-to-band tunneling current determines its breakdown current",
+      "Maximum electric field occurs at the edges of the depletion region under reversed bias.",
+      "Diode leakage current is independent of temperature.",
+      "Depletion capacitance of the diode decrease with increasing $V_R$"
+    ],
+    "answerIndices": [
+      0,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-34",
+    "type": "multiple",
+    "points": 4,
+    "question": "For Questions 33–34, consider a lightly-doped pn junction with $N_D = N_A$. The mobility of electrons is 2X of that of holes.\nThis diode is biased with a forward bias current of $I_{D0}$, which are correct?",
+    "options": [
+      "Voltage across diode increase exponentially with $I_{D0}$",
+      "Diffusion current in the p-region is 2X higher than that in the n-region.",
+      "Built-in potential of this diode increases with raising $I_{D0}$",
+      "Diffusion capacitance is proportional to $I_{D0}$",
+      "Depletion capacitance is zero"
+    ],
+    "answerIndices": [
+      1,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-35",
+    "type": "multiple",
+    "points": 4,
+    "question": "Consider a pn junction, with a build-in voltage $V_{bi} = 0.8$ V @ T = 300K. Under a reverse-bias voltage, $V_R = -2.4$ V, its depletion capacitance, $C_{dep} = 6$ fF, the peak electric field in the depletion region, $E_{\\max} = 0.4$ MV/cm. Which of the following <b>CANNOT</b> be correct?",
+    "options": [
+      "$C_{dep} = 12$ fF at zero bias.",
+      "$C_{dep} = 4$ fF at $V_R = -6.4$ V.",
+      "The potential difference across its depletion region > 5V, at $V_R = -1$ V.",
+      "$E_{\\max} = 0.5$ MV/cm, at $V_R = -1$ V.",
+      "Depletion width at zero bias > 0.1 μm."
+    ],
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-36",
+    "type": "multiple",
+    "points": 4,
+    "question": "For the npn Transistor, its base-region doping level increases while all the other parameters remain the same. Which of the following is expected to decrease?",
+    "options": [
+      "Common-emitter current gain",
+      "BVCEO (breakdown voltage between emitter and collect with base is floating)",
+      "Base transit time",
+      "Emitter injection efficiency",
+      "Base resistance"
+    ],
+    "answerIndices": [
+      0,
+      3,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-37",
+    "type": "multiple",
+    "points": 4,
+    "question": "Consider an n+ Si gate nMOSFET on a Si substrate with Tox = 10 nm at 300K. Which of the following factors will reduce its on/off current ratio at a given operation condition?",
+    "options": [
+      "Increase temperature",
+      "Increase oxide thickness",
+      "Increase body doping concentration",
+      "Use a high-K dielectric",
+      "Use a p+ Si gate"
+    ],
+    "answerIndices": [
+      0,
+      1
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-38",
+    "type": "multiple",
+    "points": 4,
+    "question": "Which of the following factors will decrease the inversion layer charge density at a given $V_G$ greater than $V_{th}$?",
+    "options": [
+      "Increase temperature",
+      "Increase oxide thickness",
+      "Increase body doping concentration",
+      "Increase channel width",
+      "Use a p+ Si gate"
+    ],
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-39",
+    "type": "multiple",
+    "points": 4,
+    "question": "Suppose a $V_G$ greater than $V_{th}$ is applied. Which of the following factors will decrease the electric field in the oxide?",
+    "options": [
+      "Increase temperature",
+      "Increase oxide thickness",
+      "Apply 0.2 V to the body electrode.",
+      "Increase channel width",
+      "Use a p+ Si gate"
+    ],
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "固態電子元件（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcusse-40",
+    "type": "multiple",
+    "points": 4,
+    "question": "When a $V_G$ smaller than Vth is applied to a p-type MOS capacitor, which is originally flat band at equilibrium, which of the following items will be affected?",
+    "options": [
+      "Surface potential $\\varphi_s$",
+      "Depletion region width $W_d$",
+      "Intrinsic carrier density $n_i$",
+      "Oxide electric field $E_{ox}$",
+      "$\\phi_F = E_i - E_F$ in the bulk"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-01",
+    "type": "single",
+    "question": "Consider a particle in a 2D rectangular box. Let the box widths be L and 2L, respectively, in the x- and y-dimensions. Which of the following expressions is the correct first excited state energy? (h = Planck constant, m = particle mass)",
+    "options": [
+      "$\\frac{h^2}{8mL^2}$",
+      "$\\frac{h^2}{16mL^2}$",
+      "$\\frac{h^2}{4mL^2}$",
+      "$\\frac{h^2}{2mL^2}$",
+      "$\\frac{h^2}{32mL^2}$"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-02",
+    "type": "single",
+    "question": "Consider the EM wave mode with wave vector k and frequency f, in a cavity of temperature T. The average number of photons in the mode, in the limit where $k_BT \\gg hf$, is given by ($k_B$ = Boltzmann constant, h = Planck constant)",
+    "options": [
+      "$\\left[\\frac{k_BT}{hf}\\right]^2$",
+      "$\\frac{1}{\\exp(k_BT/hf) - 1}$",
+      "$\\frac{k_BT}{hf}$",
+      "$\\exp(-hf/k_BT)$",
+      "$\\frac{1}{\\exp(hf/k_BT) + 1}$"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-03",
+    "type": "single",
+    "question": "A muon has a mean lifetime of $2.20\\times10^{-6}$ s at rest. If it travels at a speed of 0.99c, how far can it travel before decaying? Given that the light velocity $c = 3\\times10^8$ m/s.",
+    "options": [
+      "65 m",
+      "653 m",
+      "4632 m",
+      "6534 m",
+      "92 m"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-04",
+    "type": "single",
+    "question": "A beam of ultraviolet light with wavelength 250 nm shines on a metal surface and ejects photoelectrons with a maximum speed of 0.004c. Which of the following statements is correct? Given that the light velocity $c = 3\\times10^8$ m/s, the Planck's constant $h = 6.626\\times10^{-34}$ J·s, the elementary positive charge $q = 1.6\\times10^{-19}$ C, and the electron mass $m_e = 9.11\\times10^{-31}$ kg.",
+    "options": [
+      "The work function of the metal is 0.87 eV.",
+      "A wavelength larger than 1.45 μm can eject electrons from this metal.",
+      "The photon energy is 4.10 eV.",
+      "The threshold frequency is about $1.2\\times10^{15}$ Hz.",
+      "The kinetic energy of the photoelectron is $6.56\\times10^{-19}$ eV."
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-05",
+    "type": "single",
+    "question": "Find the correct description:",
+    "options": [
+      "The photon energy of light from the Paschen series (transitions from n ≥ 4 to n = 3) of the hydrogen atom is sufficient to induce the photoelectric effect in silver (work function ≈ 4.7 eV).",
+      "For n = 4, the radius of the hydrogen atom in the Bohr model is $4a_0$, where $a_0$ is the Bohr radius.",
+      "The Balmer series, corresponding to electronic transitions from any higher level (n ≥ 3) to n = 2, mainly lies in the visible region of hydrogen's atomic spectrum.",
+      "Rutherford's scattering experiment suggested that the positive and negative charges are uniformly distributed throughout the atom.",
+      "In the Bohr model, electrons continuously lose energy while orbiting the nucleus and eventually spiral into it."
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-06",
+    "type": "single",
+    "question": "Johnny just found a box containing multiple wafers (thickness: 380 μm). On the label attached to the box, he found that the wafers are made of different materials: InP, GaP, GaAs, Ge, and Si, respectively. His advisor asked him to sort them. He randomly picked up one of them and discovered that it allows visible light to pass through under ambient light. Which wafer could it be?",
+    "options": [
+      "InP (bandgap ≈ 1.27 eV)",
+      "GaP (bandgap ≈ 2.26 eV)",
+      "GaAs (bandgap ≈ 1.42 eV)",
+      "Ge (bandgap ≈ 0.66 eV)",
+      "Si (bandgap ≈ 1.12 eV)"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-07",
+    "type": "single",
+    "question": "Which of the following statements about free particles is correct?",
+    "options": [
+      "Based on the Einstein-de Broglie relation, the particle speed can be determined by the ratio of the de Broglie angular frequency to the wavenumber.",
+      "Wave-particle duality becomes apparent when the particle dimension is comparable to its matter-wave wavelength.",
+      "The Schrödinger equation can be used to describe particles at small length scales while accounting for the effects of special relativity.",
+      "For free particles, both the uncertainties in momentum and position are finite, and their product has a lower bound that satisfies Heisenberg's uncertainty relation.",
+      "In the Schrödinger equation, the product of the group and phase velocities does not exceed the speed of light, since the speed of information propagation cannot be greater than the speed of light."
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-08",
+    "type": "single",
+    "question": "Which of the following statements correctly describes quantum particles under time-independent, externally applied potentials?",
+    "options": [
+      "For a particle in a box, the wavefunction forms standing waves whose energy is proportional to the sum of the squares of the numbers of antinodes.",
+      "For particles in one-dimensional space, the wavefunction is always real rather than complex as long as the potential is finite.",
+      "For a harmonic oscillator, the energy difference between successive quantum states depends on the number of nodes in the wavefunction.",
+      "In the tunneling effect, particles experience a Dirac delta potential, and the tunneling probability is zero because the potential becomes infinite at a specific point.",
+      "If the potential is finite but discontinuous at some points, the derivative of the wavefunction may or may not be smooth, depending on the functional form of the potential."
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-09",
+    "type": "single",
+    "question": "Light with a wavelength of 434 nm is observed from a hydrogen discharge lamp. Which initial energy level (higher level) most likely produced this emission, assuming the electron transitions to a lower level?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-10",
+    "type": "single",
+    "question": "Assuming the human body temperature is approximately 37 °C, which of the following wavelengths is closest to the peak wavelength of its thermal radiation?",
+    "options": [
+      "9.0 μm",
+      "9.4 μm",
+      "9.8 μm",
+      "10.2 μm",
+      "10.6 μm"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-11",
+    "type": "multiple",
+    "question": "Which of the following statements are correct?",
+    "options": [
+      "In both blackbody radiation and the photoelectric effect, the assumption of energy quantization plays a crucial role; however, in Rutherford scattering, quantization is not a necessary assumption.",
+      "The photoelectric effect and blackbody radiation both rely on Planck's quantization hypothesis, but only the photoelectric effect requires the use of photon momentum to explain the observed phenomena.",
+      "In the photoelectric effect, increasing the intensity of the incident light increases the maximum kinetic energy of the emitted electrons.",
+      "In Rutherford scattering, the interaction between an α-particle and the atomic nucleus is primarily governed by a short-range force.",
+      "As the energy of the incident α-particles increases, the probability distribution of scattering angles shifts toward smaller deflection angles."
+    ],
+    "answerIndices": [
+      0,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-12",
+    "type": "multiple",
+    "question": "Which of the following statements are correct?",
+    "options": [
+      "In the classical limit, high temperature or low density, both Bose–Einstein and Fermi–Dirac statistics approach the Maxwell-Boltzmann distribution.",
+      "Helium-4 atoms obey Fermi-Dirac statistics.",
+      "Photons obey Bose-Einstein statistics and have a chemical potential equal to zero.",
+      "Bose-Einstein statistics are commonly used to describe phonons in semiconductors because phonons are integer-spin quasiparticles and their number is not conserved.",
+      "In heavily doped semiconductors, if the carrier concentration approaches or exceeds the effective density of states, electrons or holes can no longer be described by Maxwell–Boltzmann statistics and must instead be treated using Fermi-Dirac statistics."
+    ],
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-13",
+    "type": "multiple",
+    "question": "Which three of the following statements correctly describe the hydrogen atom, the harmonic oscillator, and the particle in a box in quantum mechanics?",
+    "options": [
+      "The energy quantization of a harmonic oscillator obtained from the Schrödinger equation reduces exactly to Planck's quantization formula; however, Max Planck did not provide a physical interpretation for this quantization.",
+      "For a particle in a two-dimensional box, the numbers of ground and first excited states are identical as long as the box is square.",
+      "For a harmonic oscillator, the ground-state energy satisfies the lower bound imposed by the Heisenberg uncertainty principle because its wavefunction is Gaussian.",
+      "For the hydrogen atom, the principal quantum number specifies the total energy and the number of quantum states, while the spatial symmetry of the wavefunction must be further determined by the orbital and magnetic quantum numbers.",
+      "In all three types of potentials, the wavefunction must vanish at infinity if the particles form a bound state under the influence of these potentials."
+    ],
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-14",
+    "type": "multiple",
+    "question": "Which three of the following statements are correct?",
+    "options": [
+      "The Einstein model for calculating the specific heat of solids does not account for the polarization of lattice vibrations, and its predictions are consistent with experimental results at low temperatures.",
+      "In both the photoelectric effect and blackbody radiation, the number of photons is quantized and is not conserved.",
+      "The cosmic microwave background radiation can be approximated as blackbody radiation in order to estimate the temperature of the universe.",
+      "For quantum tunneling, the tunneling probability is always 100% as long as the particle's kinetic energy is greater than the potential barrier, which reduces to the classical result.",
+      "In the hydrogen atom, the orbital quantum number is related not only to the rotational kinetic energy but also to the number of radial nodes in the wavefunction."
+    ],
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-15",
+    "type": "multiple",
+    "question": "Now, we have two electrons whose orbital angular momentum quantum numbers are 1 and 3, respectively. Choose the correct answers.",
+    "options": [
+      "The possible TOTAL angular momentum quantum number J can be 1",
+      "The possible ORBITAL angular momentum quantum number L can be 1",
+      "The possible SPIN angular momentum quantum number S can be 1",
+      "The possible MAGNETIC quantum number of total angular momentum $m_j$ can be $\\frac12$",
+      "The possible spin multiplicities for this two-electron system are singlet and triplet."
+    ],
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-16",
+    "type": "multiple",
+    "question": "We usually need to use the concept of \"effective mass\" to analyze and predict the properties of electronic and optoelectronic devices. It can be calculated by $\\frac{1}{m^*} = \\frac{1}{\\hbar^2}\\frac{\\partial^2E(k)}{\\partial k^2}$, where m* is the effective mass, and E(k) is the energy of the carrier as a function of the wave vector k. The effective mass of carriers in a material can be measured using the cyclotron resonance method. In short, this method is performed by applying a magnetic field to the material and irradiating it with electromagnetic waves, assuming that the absorption frequency of the sample matches the cyclotron frequency of the carriers in the magnetic field. Hint: You may start the derivation from the classical equation of motion of a charged particle in a magnetic field. The magnetic force is qvB, where q is the carrier charge, v is its velocity, and B is the magnitude of the magnetic field, and it provides the centripetal force for circular motion ($F = \\frac{m^*v^2}{r}$). Please choose the correct answer.",
+    "options": [
+      "The idea of effective mass is only needed for semiconductors. For metals, the free electron model is sufficient.",
+      "Effective mass can be less than $m_e$, where $m_e$ is the mass of an electron.",
+      "The effective mass is determined by the curvature of the energy band E(k).",
+      "When the magnetic field is 0.15 T and the absorption frequency = $2.1\\times10^{10}$ Hz, the effective mass of an electron is 0.3 $m_e$.",
+      "If the absorption frequency is $1.4\\times10^{10}$ Hz and the radius is $3.4\\times10^{-7}$ m, the velocity of the electron should be $3\\times10^4$ m/s."
+    ],
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-17",
+    "type": "multiple",
+    "question": "A beam of neutrons is traveling at a speed of v = 800 m/s and is directed through a single slit of width a = 1.0 μm. Given the Planck's constant $h = 6.626\\times10^{-34}$ J·s and the neutrons have mass $m_n = 1.675\\times10^{-27}$ kg. Consider the neutrons as free quantum particles and their wave-like behavior. Which of the following statements are correct?",
+    "options": [
+      "The de Broglie wavelength of the neutrons is approximately $4.945\\times10^{-10}$ m.",
+      "The first minimum of the diffraction pattern on a screen far away from the slit occurs at an angle θ given by $\\sin\\theta = \\lambda/a$.",
+      "The phase velocity of the neutron wave is greater than the speed of particles.",
+      "The group velocity of the neutron wave packet is equal to the speed of the particles.",
+      "The uncertainty in the neutron's transverse momentum due to the slit is approximately $6.63\\times10^{-28}$ kg·m/s."
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-18",
+    "type": "multiple",
+    "question": "Which of the following statements are correct?",
+    "options": [
+      "According to the Bragg's law, when monochromatic X-rays of wavelength λ = 0.154 nm are incident on the crystal with lattice spacing d = 0.5 nm, the first-order diffraction angle θ is approximately 18°.",
+      "A spectrometer on Earth with a detection limit of 0.5 nm can be used to detect the difference between classical and relativistic Doppler's shifts of a star moving toward Earth at a speed of $6\\times10^6$ m/s and emitting light at a wavelength of 500 nm.",
+      "For a free particle in one dimension with the time-dependent Schrödinger wave function $\\psi(x,t) = Ae^{i(kx-\\omega t)}$, the probability density is independent of time.",
+      "In the Compton scattering, a photon scattered by a free electron will generally emerge with a longer wavelength if it is deflected through a larger angle.",
+      "A particle whose wave function is a perfect plane wave has a precisely defined momentum."
+    ],
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-19",
+    "type": "multiple",
+    "question": "Consider 2 quantum, spin-1/2, non-interacting electrons in a 1D box. Let the box width = L. Let n = quantum number of the one-electron energy eigenstate with, for example, n = 0 for the ground state, n = 1 for the 1st excited state, and so on. Denote the two-electron state by $(n_1, n_2)$, where $n_1$ and $n_2$ are the quantum numbers of the one-electron states occupied. Which of the following statements are correct, regarding the two-electron state?",
+    "options": [
+      "The ground state is given by $(n_1 = 0, n_2 = 0)$.",
+      "The first excited state is given by $(n_1 = 0, n_2 = 1)$.",
+      "The two spins in the state $(n_1 = 0, n_2 = 0)$ are anti-parallel.",
+      "The two spins in the state $(n_1 = 0, n_2 = 1)$ can be either parallel or anti-parallel.",
+      "The two spins in the state $(n_1 = 1, n_2 = 1)$ can be either parallel or anti-parallel."
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大電機類）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "id": "115-grad-tcueemp-20",
+    "type": "multiple",
+    "question": "Which of the following statements are wrong, for a particle totally confined in a 1D asymmetric, piecewise constant potential V(x).",
+    "options": [
+      "The ground state wave function is even in parity.",
+      "The probability vanishes at infinity.",
+      "The first excited state is odd in parity.",
+      "The quantization leads to discrete energy levels.",
+      "The ground state is non-degenerate."
+    ],
+    "answerIndices": [
+      0,
+      2
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "控制系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuctrl-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Consider the following RLC circuit (Figure 1),\n(a) (6%) Please calculate the transfer function $\\frac{V_O(s)}{V_I(s)}$.\n(b) (6%) Define the state variables $v_C$ and $i_L$, input and output variables to be $v_i$ and $v_o$, respectively, please find the state space representation (in terms of $x_1 \\equiv v_C$, $x_2 \\equiv i_L$, $y \\equiv v_o$, and $u \\equiv v_i$).\n(c) (6%) Let R = L = C = 1. Is the system controllable? Observable?\n(d) (6%) Let R = L = C = 1, one utilizes the linear state feedback control $u = -k(x_1 + x_2)$ to stabilize the system, please find the stability condition of the closed-loop system.\n(e) (6%) Please calculate the natural frequency and damping ratio of the corresponding closed-loop system for k = 2.",
+    "blanks": [
+      "(a) $\\frac{V_o}{V_i} = \\frac{s^2RLC + sL}{s^2RLC + 2sL + R}$；(b) $\\dot x_1 = -\\frac{2}{RC}x_1 + \\frac1Cx_2 + \\frac{1}{RC}u$，$\\dot x_2 = -\\frac1Lx_1 + \\frac1Lu$，$y = -x_1 + u$；(c) 不可控、可觀測；(d) $k > -\\frac12$；(e) $\\omega_n = \\sqrt5$ rad/s，$\\zeta = 3/\\sqrt5 \\approx 1.34$（極點 −1、−5）。"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuctrl-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "控制系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuctrl-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Consider a unit feedback system with open-loop transfer function as $G(s) = \\frac{K}{(s+2)(s+3)(s^2+2s+5)}$. Please sketch the corresponding root locus plot for K > 0. Note: (2% for each term) The following terms should be identified for the root loci if there exists — poles, zeros, number of separate root loci, intersection of asymptotes, asymptotes, root loci on the real axis, angle of departure, intersection on the imaginary axis, breakaway points, and the corresponding values of K.",
+    "blanks": [
+      "極點 −2、−3、−1 ± j2，無零點；4 支根軌跡；漸近線交點 −1.75、角度 ±45°、±135°；實軸上 [−3, −2]；從 −1 + j2 出發角 −18.4°；與虛軸交於 ±j2.30（K ≈ 53.1）；分離點 s ≈ −2.56（K ≈ 1.59）。"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "控制系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuctrl-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 24,
+    "question": "Consider the feedback system in Figure 2, where K > 0 is a constant gain. For K = 1, the closed-loop system is stable. The Nyquist plot (for K = 1) and its enlarged views are shown in Figure 3, where the Nyquist path is in the clockwise direction. Note that in the bottom-left corner of Figure 3, the small circle centered at (−1, 0) with radius 0.1288 is tangent to the Nyquist plot at −0.8939 ± 0.073j.\n(a) (4%) What are the gain margin and the phase margin of this system?\n(b) (4%) Let r be the unit impulse. Then, what is the value of y(0)?\n(c) (6%) Let r = cos(ωt). The steady-state error $e_{ss}$ is also a sinusoidal function with the same frequency ω, i.e. $e_{ss} = A\\cos(\\omega t + \\phi)$, where A and φ are the magnitude and the phase of $e_{ss}$, respectively. Note that A and φ depend on ω. Find ω such that A is maximum, and find this maximal A.\n(d) (6%) Find the ranges of K such that the closed-loop system is stable.\n(e) (4%) Find the values of K such that the closed-loop system has pure imaginary poles. What are these pure imaginary poles?",
+    "blanks": [
+      "(a) GM = 1/0.851 ≈ 1.175（≈ 1.40 dB），PM ≈ 10.3°；(b) y(0) = 0；(c) ω = 6.019 rad/s，$A_{\\max} = 1/0.1288 \\approx 7.76$；(d) 0 < K < 1.175 或 K > 16.03；(e) K ≈ 1.175 時 ±j6.366，K ≈ 16.03 時 ±j11.639。"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuctrl-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" /><img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuctrl-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "控制系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcuctrl-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 26,
+    "question": "Consider the feedback system in Figure 4, where $G(s) = \\frac{1}{s(s+1)}$ and $C(s) = K_P + \\frac{K_I}{s}$, $K_P, K_I \\ge 0$.\n(a) (8%) Show that if $K_P = K_I > 0$, the closed-loop system always has a pair of pure imaginary poles.\n(b) (8%) Let $K_I = 0$ and $K_P > 0$. Find the gain crossover frequency and the phase margin of the system in terms of $K_P$. What is the phase margin when $K_P = 1$?\n(c) (10%) Find $K_P$ and $K_I$ such that the phase margin is at least 60°.",
+    "blanks": [
+      "(a) 特徵式 $(s+1)(s^2 + K) = 0$，極點 ±j√K；(b) $\\omega_c = \\sqrt{\\frac{\\sqrt{1+4K_P^2} - 1}{2}}$，PM $= \\tan^{-1}(1/\\omega_c)$，$K_P = 1$ 時 ω_c ≈ 0.786 rad/s、PM ≈ 51.8°；(c) 例如 $K_I = 0$、$0 < K_P \\le \\frac23$，或 $K_P = 0.4$、$K_I = 0.02$（PM ≈ 62°）。"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuctrl-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-01",
+    "type": "single",
+    "question": "Given a two-dimensional array A[5][4] (5 rows and 4 columns), assuming it is stored in a \"row-major\" manner and each element occupies 2 bytes, if the address of A[0][0] is 1000, what is the address of A[2][3]?",
+    "options": [
+      "1018",
+      "1022",
+      "1024",
+      "1011"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-02",
+    "type": "single",
+    "question": "What are the main disadvantages of storing a sparse matrix using a general two-dimensional array?",
+    "options": [
+      "Access speed is too slow",
+      "The code is too complex",
+      "Wasting a lot of memory space",
+      "Matrix multiplication cannot be performed"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-03",
+    "type": "single",
+    "question": "The time complexity of multiplying two n * n matrices using the standard three-loop algorithm is:",
+    "options": [
+      "O(n)",
+      "O(n²)",
+      "O(n³)",
+      "O(2ⁿ)"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-04",
+    "type": "single",
+    "question": "If we use an array A[0...N-1] to implement a circular queue, and use the variables front and rear, If the condition for a queue to be \"empty\" is front == rear, what is the condition for a queue to be \"full\"? (To distinguish between empty and full, one space is usually sacrificed.)",
+    "options": [
+      "(rear + 1) mod (N+1) == front",
+      "(front + 1) mod (N-1) == rear",
+      "(rear + 1) mod N == front",
+      "(front + 1) mod N == rear"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-05",
+    "type": "single",
+    "question": "Which of the following situations would lead to Stack Overflow?",
+    "options": [
+      "Try popping data from an empty stack.",
+      "The recursion is too deep and there is no convergence condition.",
+      "The front of the circular queue caught up with the rear",
+      "The number of nodes in the implementation of linked sequences is too small."
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-06",
+    "type": "single",
+    "question": "Given an input sequence of 1, 2, 3 (pushed into the stack in that order), which of the following is \"not possible\" the order in which the elements are popped out?",
+    "options": [
+      "3, 2, 1",
+      "1, 2, 3",
+      "2, 3, 1",
+      "3, 1, 2"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-07",
+    "type": "single",
+    "question": "How do we use a stack structure when evaluating postfix expressions (e.g., 3 4 + 5 * 7 / 2-)?",
+    "options": [
+      "When encountering an operand, push; when encountering an operator, pop two numbers. Perform the operation on the two numbers and then push the result.",
+      "When encountering an operator, use Push; when encountering an operand, use Pop.",
+      "Push all operands and operators encountered, and then calculate again at the end.",
+      "This requires using columns, not stacks."
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-08",
+    "type": "single",
+    "question": "If a series of distinct numbers of length n are pushed onto a stack in sequence, and can be popped at any time during the process (as long as the stack is not empty), how many different valid permutations can be generated?",
+    "options": [
+      "$\\frac1n\\binom{2n}{n+1}$",
+      "$2^n$",
+      "$\\frac{1}{n+1}\\binom{2n}{n}$",
+      "(n+1)!"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-09",
+    "type": "single",
+    "question": "Given a \"Perfect Binary Tree\" (i.e., every level is full), with a height of h (total number of nodes n ≈ $2^{h+1}$), compare the worst-case space complexity of using a stack for depth-first search (DFS) versus using a queue for breadth-first search (BFS).",
+    "options": [
+      "Depth-first search (DFS) is relatively memory-intensive because of its deep recursion depth.",
+      "BFS is relatively memory-intensive because a queue needs to store all the leaf nodes at the lowest level.",
+      "Both consume roughly the same amount of memory O(n).",
+      "Both consume roughly the same amount of memory O(log n)"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-10",
+    "type": "single",
+    "question": "Inserting a node named \"new\" after a node named \"p\" in a doubly linked list (assuming p is not the last node), which of the following four lines of code is in the correct order?\n1. new->next = p->next;\n2. p->next->prev = new;\n3. p->next = new;\n4. new->prev = p;",
+    "options": [
+      "1 -> 3 -> 2 -> 4",
+      "3 -> 4 -> 1 -> 2",
+      "1 -> 2 -> 4 -> 3",
+      "3 -> 1 -> 4 -> 2"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-11",
+    "type": "single",
+    "question": "To detect whether a cycle exists in a singly linked list, the most famous Floyd's Cycle Detection Algorithm (the tortoise and the rabbit algorithm) uses two metrics. Assume the distance from the beginning of the linked list to the start of the cycle is A, and the length of the cycle is L. Assume the rabbit's speed is twice that of the tortoise. When the tortoise and rabbit meet, assume the tortoise has traveled a distance B within the cycle. What is the total distance the rabbit has traveled at this point?",
+    "options": [
+      "A + B",
+      "2(A + B)",
+      "A + B + L",
+      "2A + B"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-12",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "question": "If we change the rabbit's speed to \"3 steps each time\" and the tortoise's speed to \"1 step each time\", can this algorithm still detect the cycle?\n(A) No, the rabbit might jump over the tortoise to reach NULL.\n(B) Maybe, check if L is a multiple of B.\n(C) Maybe, check if L is a multiple of 2.\n(D) Perhaps, check if L+A-B and 2 are coprime.",
+    "blanks": [
+      "可以，一定會相遇（各選項都不完全正確）"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-13",
+    "type": "single",
+    "question": "Skip List is a probabilistic data structure based on linked lists. What is its main purpose in addressing the shortcomings of standard linked lists?",
+    "options": [
+      "Solving the problem of slow insertion",
+      "Solving the problem of not being able to perform fast searches",
+      "Solving the problem of excessive memory usage",
+      "Solving the problem of being unable to traverse in reverse"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-14",
+    "type": "single",
+    "question": "What would be the effect of using the standard \"3-Way Partitioning Quick Sort (Dutch National Flag problem)\" on an array containing a large number of duplicate keys?",
+    "options": [
+      "Efficiency became very poor, close to O(n²)",
+      "Extremely efficient, close to O(n)",
+      "lead to Stack Overflow",
+      "No significant difference"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-15",
+    "type": "single",
+    "question": "If writing to memory (Write/Swap) is very expensive (e.g., Flash Memory), we want to minimize the number of writes. Which of the following algorithms guarantees the fewest number of writes?",
+    "options": [
+      "Selection Sort",
+      "Cycle Sort",
+      "Heap Sort",
+      "Quick Sort"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-16",
+    "type": "single",
+    "question": "What problems can arise from linear probing?",
+    "options": [
+      "Primary Clustering",
+      "Memory leak",
+      "Unable to delete data",
+      "Need to perform recursive function call"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-17",
+    "type": "single",
+    "question": "If the pre-order of a binary tree is A B D E C F and the in-order is D B E A F C, what is its post-order?",
+    "options": [
+      "D E B F C A",
+      "D E B C F A",
+      "E D B F C A",
+      "Not Unique"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-18",
+    "type": "single",
+    "question": "Regarding the comparison between Red-Black Trees and AVL Trees, which of the following statements is correct?",
+    "options": [
+      "AVL trees have more lenient balance conditions than red-black trees, so they can be taller.",
+      "Red-black trees guarantee that the longest path from the root to a leaf is no more than twice the length of the shortest path.",
+      "In scenarios with a large number of lookups, red-black trees are faster than AVL trees.",
+      "In scenarios involving numerous insertions and deletions, AVL trees outperform red-black trees."
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-19",
+    "type": "single",
+    "question": "2-3 Tree is a special type of B-Tree. What conditions must all its leaf nodes satisfy?",
+    "options": [
+      "In the Same level",
+      "It must contain 3 key-value pairs.",
+      "In different level only l and l+1.",
+      "Must be filled from left to right"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-20",
+    "type": "single",
+    "question": "Which of the following comparisons between BST and Heap is incorrect?",
+    "options": [
+      "In-order traversal of a BST is ordered, while that of a Heap is not.",
+      "The time complexity of searching for any value in the Heap is O(log n).",
+      "A heap is a complete binary tree, while a BST is not.",
+      "Heaps are typically implemented using arrays, while BSTs are typically implemented using pointers."
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-21",
+    "type": "single",
+    "question": "Suppose that we have a Binary Search Tree (BST) consisting of nodes, where each node stores a unique integer between 1 and 1000. Which of the following sequences could be a VALID sequence of nodes examined when searching for the number 101?",
+    "options": [
+      "80, 252, 90, 130, 110, 100, 120, 101",
+      "252, 130, 120, 110, 100, 90, 80, 101",
+      "80, 90, 252, 110, 130, 120, 100, 101",
+      "80, 252, 90, 100, 130, 120, 110, 101",
+      "252, 130, 110, 80, 90, 100, 120, 101"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-22",
+    "type": "single",
+    "question": "Height: Assume that the height of a tree node is the number of edges on the longest path from the node to a leaf. A leaf node will have a height of 0.\nBalance: The balance of a binary tree node is defined as the left child node's height minus the right child node's height. The balance of a leaf node is 0 (since the height of a NULL child node is defined as -1).\nWhat is the height of the root of a Binary Search Tree (BST) after inserting 5, 3, 9, 2, 4, 7, 1, 6, 10, 8? The tree is empty initially",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-23",
+    "type": "single",
+    "question": "What is the balance of the root of a Binary Search Tree (BST) after inserting 5, 3, 9, 2, 4, 7, 1, 6, 10, 8? The tree is empty initially",
+    "options": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-24",
+    "type": "single",
+    "question": "If you want to find the top 100 students by scanning a list of scores, which of the following data structures will offer the best computational time?",
+    "options": [
+      "min-heap sized 100",
+      "max-heap sized 100",
+      "balanced binary search tree such as AVL-tree with 100 nodes",
+      "sorted linked list sized 100",
+      "sorted array sized 100"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-25",
+    "type": "single",
+    "question": "To find the top 100 words by appearance frequency in a book, which of the following data structures will offer the best computational time for counting the word frequency?",
+    "options": [
+      "list of linked lists",
+      "queue",
+      "tree",
+      "array",
+      "hash table"
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-26",
+    "type": "single",
+    "question": "Which of the following traversal methods takes a Breadth-First search (BFS) approach?",
+    "options": [
+      "pre-order traversal",
+      "in-order traversal",
+      "post-order traversal",
+      "level-order traversal",
+      "None of the above"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-27",
+    "type": "single",
+    "question": "Which of the following arrays in NOT a valid Max-Heap or Min-Heap?",
+    "options": [
+      "int A[]={10,7,9,4,1};",
+      "int A[]={16,14,9,2,4,1,8,3};",
+      "int A[]={25,20,24,10,15,20,8,5};",
+      "int A[]={50,45,30,15,20,10};",
+      "int A[]={3,6,4,10,7,9};"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-28",
+    "type": "single",
+    "question": "（第 28–30 題依下列 C 程式作答：對 A[] = {4,1,3,2,16,9,10,14,8,7} 執行 build_heap，max_heapify 每被呼叫一次 counter 加 1。）\nWhat does the for-loop between Lines 28 and 29 print?",
+    "options": [
+      "4,1,3,2,16,9,10,14,8,7,",
+      "16,14,10,8,7,9,3,2,4,1,",
+      "1,2,3,4,7,8,9,10,14,16,",
+      "16,14,10,8,7,3,9,1,4,2,",
+      "16,14,10,9,8,7,4,3,2,1,"
+    ],
+    "answerIndex": 1,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-28.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-29",
+    "type": "single",
+    "question": "（第 28–30 題依下列 C 程式作答：對 A[] = {4,1,3,2,16,9,10,14,8,7} 執行 build_heap，max_heapify 每被呼叫一次 counter 加 1。）\nWhat does the code at Line 31 print? Counter: ____",
+    "options": [
+      "6",
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "answerIndex": 2,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-28.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-30",
+    "type": "single",
+    "question": "（第 28–30 題依下列 C 程式作答：對 A[] = {4,1,3,2,16,9,10,14,8,7} 執行 build_heap，max_heapify 每被呼叫一次 counter 加 1。）\nWhat is the computational complexity of build_heap()?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n²)",
+      "O(n³)",
+      "O(n^{1/2})"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-31",
+    "type": "single",
+    "question": "Given a graph G(V,E) where vertices V={A,B,C,D,E,F} and Edges E={(_,_),(_,_),…}. (X,Y) represents a directed edge from vertex X to vertex Y. Which of the following E does NOT form a Directed Acyclic Graph (DAG)?",
+    "options": [
+      "E={(D,E),(B,D),(C,E),(A,B),(B,C),(E,A)}",
+      "E={(A,B),(B,C),(C,D),(D,E),(B,D),(C,E)}",
+      "E={(B,A),(A,C),(B,D),(C,E),(D,F),(E,F)}",
+      "E={(E,C),(C,D),(B,F),(E,B),(D,B),(A,E)}",
+      "E={(A,B),(B,C),(C,E),(E,F),(B,D),(D,E)}"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-32",
+    "type": "single",
+    "question": "The adjacency-matrix representation of a graph G=(V, E) assumes that the vertices are numbered 1, 2, …, |V|. (See the adjacency matrix below.) Which of the following descriptions is WRONG or the least accurate?",
+    "options": [
+      "E={(1,2),(1,4),(2,5),(3,5),(4,2),(5,4)}",
+      "The graph is a directed acyclic graph",
+      "The graph has 5 vertices",
+      "The graph has 6 edges",
+      "There is no path that can go from vertex 1 to vertex 3"
+    ],
+    "answerIndex": 1,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-32.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-33",
+    "type": "single",
+    "question": "In graph theory an undirected graph has two kinds of incidence matrices: unoriented and oriented. (See the figure for the graph, its unoriented incidence matrix, and the definition of the oriented incidence matrix.) Check the following oriented incidence matrices of the given graph with ANY chosen edge direction. Which of the following matrix B with the multiplication: BBᵀ (T: transpose) will generate a result that is different from the others?",
+    "options": [
+      "$\\begin{bmatrix}1&1&1&0\\\\-1&0&0&0\\\\0&-1&0&1\\\\0&0&-1&-1\\end{bmatrix}$",
+      "$\\begin{bmatrix}-1&1&1&0\\\\1&0&0&0\\\\0&-1&0&1\\\\0&0&-1&-1\\end{bmatrix}$",
+      "$\\begin{bmatrix}1&-1&1&0\\\\-1&0&0&0\\\\0&1&0&-1\\\\0&0&-1&1\\end{bmatrix}$",
+      "$\\begin{bmatrix}-1&-1&-1&0\\\\1&0&0&0\\\\0&1&0&-1\\\\0&0&1&1\\end{bmatrix}$",
+      "All of the above generate the same results"
+    ],
+    "answerIndex": 4,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-33.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-34",
+    "type": "single",
+    "question": "The following is an oriented incidence matrix with another orientation setting:\n$$B = \\begin{bmatrix}1&-1&-1&0\\\\-1&0&0&0\\\\0&1&0&-1\\\\0&0&1&1\\end{bmatrix}$$\nWhat is the result of the multiplication: BBᵀ (T: transpose)",
+    "options": [
+      "$\\begin{bmatrix}3&-1&-1&-1\\\\-1&1&0&0\\\\-1&0&2&1\\\\-1&0&1&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}3&-1&-1&-1\\\\-1&1&0&0\\\\-1&0&2&-1\\\\-1&0&-1&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}3&-1&-1&-1\\\\-1&2&0&0\\\\-1&1&1&1\\\\-1&0&1&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}3&-1&-1&-1\\\\-1&2&0&0\\\\-1&0&1&-1\\\\-1&0&-1&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}3&1&1&0\\\\1&1&-1&0\\\\1&-1&2&-1\\\\0&0&-1&2\\end{bmatrix}$"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-35",
+    "type": "single",
+    "question": "Let matrices A and D represent the Adjacency and Degree matrices of un undirected graph (n vertices, m edges) with no self-loops. Let B be an oriented incidence matrix of the same undirected graph. What is the relationship of A, B, and D. (D is the diagonal matrix of vertex degree (n × n), where the entries $d_{i,i}$ is the degree of vertex i, the number of edges incident to it.)",
+    "options": [
+      "B = D − A",
+      "$B^TB = A - D$",
+      "$B^TB = D - A$",
+      "$BB^T = 2D - A$",
+      "$BB^T = D - A$"
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-36",
+    "type": "single",
+    "question": "Which of the following C functions/macros are valid codes to swap two int variables?",
+    "options": [
+      "M1 and M2 only",
+      "F3 only",
+      "M2 and F3",
+      "M1, M2, and F3",
+      "All"
+    ],
+    "answerIndex": 3,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-36.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-37",
+    "type": "single",
+    "question": "A magic square is an n × n matrix of the integers from 1 to n² such that the sum of each row and column and the two major diagonals is the same. Coxeter's rule for odd n: 1. Put a one in the middle box of the top row. 2. Go up and left assigning numbers in increasing order to empty boxes (wrap around when leaving the square). 3. If a box is occupied, go down instead of up and continue. Fill the blank i=____; with correct code at the location annotated by //3.3 (see the code below).",
+    "options": [
+      "n",
+      "row",
+      "column",
+      "count",
+      "i%n"
+    ],
+    "answerIndex": 1,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-37.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-38",
+    "type": "single",
+    "question": "Given a set of n elements (n ≥ 1), the following code prints out all possible permutations of this set. What will the code print?",
+    "options": [
+      "00,11,abc,11,22,acb,22,00,01,11,bac,11,22,bca,22,10,02,11,cba,11,22,cab,22,20,",
+      "00,12,abc,21,11,acb,11,00,01,12,bac,21,11,bca,11,10,02,12,cba,21,11,cab,11,20,",
+      "00,01,abc,10,12,acb,21,00,01,01,bac,10,12,bca,21,10,02,01,cba,10,12,cab,21,20,",
+      "00,11,abc,11,12,acb,21,00,01,11,bac,11,12,bca,21,10,02,11,cba,11,12,cab,21,20,",
+      "00,11,abc,11,12,acb,21,00,10,11,bac,11,12,bca,21,01,20,11,cba,11,12,cab,21,02,"
+    ],
+    "answerIndex": 3,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-38.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-39",
+    "type": "single",
+    "question": "The following piece of code is a version of Insertion Sort Algorithm that works on data stored in an array. Which description given in (A) to (E) is WRONG or the least accurate statement?",
+    "options": [
+      "It is in-place.",
+      "It is stable.",
+      "Computation complexity is O(n²)",
+      "The number of comparisons can be reduced with binary search.",
+      "The sequential search of insertion locations can be improved if a linked list is implemented."
+    ],
+    "answerIndex": 4,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-39.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-40",
+    "type": "single",
+    "question": "The following piece of code is a version of Insertion Sort Algorithm that used a linked list to store the sorted data. Fill in the two blank areas on Lines 14 and 20 to make the insert() function maintain the list as a sorted list in ascending order. Nodes with equal values (val) must be ordered according to their insertion time (the earlier ones are placed before the later ones).",
+    "options": [
+      "Line 14: >, Line 20: <=",
+      "Line 14: >, Line 20: <",
+      "Line 14: <, Line 20: <=",
+      "Line 14: <, Line 20: >=",
+      "Line 14: >=, Line 20: <"
+    ],
+    "answerIndex": 0,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-40.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-41",
+    "type": "single",
+    "question": "（第 41–42 題依下列 C 程式作答。）\nWhat is the output of the code on Line 30?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 4,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-41.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-42",
+    "type": "single",
+    "question": "（第 41–42 題依下列 C 程式作答。）\nWhat is the output of the code on Line 31?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1",
+      "larger than 4"
+    ],
+    "answerIndex": 2,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-41.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-43",
+    "type": "single",
+    "question": "The memmove function is declared in the <string.h> header file in C. It copies count bytes from the src memory to the dest memory area, safely handling cases where the source and destination regions overlap. The following code provides fast Insertion operation using both Binary Search and memmove. Which of the following statements is the least accurate?",
+    "options": [
+      "It is stable.",
+      "It is in-place.",
+      "Computation complexity is O(n log n)",
+      "Binary search has O(log n) computational complexity",
+      "The insertion operation in an array using memmove can be as efficient as that of a linked list, provided there is optimized hardware support."
+    ],
+    "answerIndex": 2,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-43.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-44",
+    "type": "single",
+    "question": "Given the following pseudo code of Quicksort algorithm, which of the following statement is the least accurate?",
+    "options": [
+      "It is stable.",
+      "It is in-place.",
+      "Its worst time performance is O(n²).",
+      "The output of Quicksort() is a non-decreasing sorted sequence.",
+      "The variable x is usually called the pivot."
+    ],
+    "answerIndex": 0,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuds-44.png\" alt=\"題目附圖\" style=\"width:100%;max-width:460px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-45",
+    "type": "single",
+    "question": "How many different insertion sequences of the key values using the hash function h(k) = k mod 10 and linear probing will result in the hash table shown below? (Table: 2: 42, 3: 23, 4: 34, 5: 52, 6: 46, 7: 33; other slots empty.)",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-46",
+    "type": "single",
+    "question": "We have implemented a method to perform basic string compression using the counts of repeated characters. For example, the string \"aaabbbbccccc\" would be \"a3b4c5\". Which of the following strings will have the best compression ratio, which length(compressed_string)/length(original_string) is the smallest.",
+    "options": [
+      "0001100001111101100110111101111 1",
+      "aaahhhhhheeeeeeeeiiiiiioooooo",
+      "99911111886666666666666666688888",
+      "&&&&&&&&%%%%%%%%$$$###########",
+      "Implementedamethodtoperformbasic"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-47",
+    "type": "single",
+    "question": "In a doubly linked list, the number of pointers affected for an insertion will be?",
+    "options": [
+      "5",
+      "4",
+      "0",
+      "1",
+      "It depends on the insertion location"
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-48",
+    "type": "single",
+    "question": "What is the time complexity to reverse a string?",
+    "options": [
+      "O(n²)",
+      "O(n)",
+      "O(log n)",
+      "O(1)",
+      "O(n log n)"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-49",
+    "type": "single",
+    "question": "Given an array of integers and a target value, return the indices of the two numbers that add up to the target. What type of data structures allows to deduce a brute-force O(n²) solution down to O(n) time complexity.",
+    "options": [
+      "Array",
+      "linked list",
+      "Heap",
+      "Hashing",
+      "Tree"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "資料結構（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 2,
+    "id": "115-grad-tcuds-50",
+    "type": "single",
+    "question": "The following pseudo code is a simple algorithm to generate a permutation of n items. Please fill in the BLANK area in Line 6 with a correct formula such that i <= j < n.\nfunction Uniform(m): return a random integer between 0 and m-1;\nfunction Permutation(A,n): for i = 0 to n-2: j = i + Uniform(____); SWAP(A[i],A[j])",
+    "options": [
+      "n",
+      "n-i",
+      "i",
+      "n-1",
+      "n/2"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
   }
 ]
