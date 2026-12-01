@@ -380897,5 +380897,405 @@
       4
     ],
     "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-01",
+    "question": "In the vector space $R^4$, what is the dimension of the subspace spanned by the set {(1,0,1,0), (1,2,0,3), (0,−1,−4,1), (2,1,−3,4), (2,3,5,2)}?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-02",
+    "question": "Let $T: P_5(R) \\to R^8$ be linear, where $P_5(R)$ is the vector space consisting of all polynomials with real-valued coefficients and having degree less than or equal to five. If we know that the rank of T is 2, then what is the nullity of T?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-03",
+    "question": "Let $A, B \\in M_{n\\times n}(F)$. Which of the following statements is incorrect?",
+    "options": [
+      "rank(AB) ≤ rank(A).",
+      "rank(AB) ≤ rank(B).",
+      "det(AB) = det(A)·det(B).",
+      "If det(AB) ≠ 0, then both A and B are invertible.",
+      "If det(AB) = 0, then both A and B are not invertible."
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-04",
+    "question": "Let $A \\in M_{n\\times n}(F)$ and let $A^t$ be the transpose of A. Which of the following statements is incorrect?",
+    "options": [
+      "A and Aᵗ have the same determinant.",
+      "A and Aᵗ have the same characteristic polynomial.",
+      "A and Aᵗ have the same eigenvalues.",
+      "A and Aᵗ have the same eigenvectors.",
+      "A and Aᵗ have the same diagonalizability, i.e., A is diagonalizable if and only if Aᵗ is diagonalizable."
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-05",
+    "question": "Consider the vector space $R^2$ endowed with the standard inner product. Let u = (2, 6) be a vector in $R^2$ and let W = {(x, y): y = 4x} be a subspace of $R^2$. Which of the following is the orthogonal projection of the vector u on the subspace W?",
+    "options": [
+      "(24/17, 96/17)",
+      "(26/17, 104/17)",
+      "(7/19, 28/19)",
+      "(11/19, 44/19)",
+      "(26/23, 104/23)"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-06",
+    "question": "A vector space is spanned by {1, cos(t), sin(t)} for −π ≤ t ≤ π. If a vector $v = a\\cdot1 + b\\cdot\\sin(t) + c\\cdot\\cos(t)$ is the closest vector in this vector space to a continuous function f(t) = t for −π ≤ t ≤ π, what is this closest vector v? You may need the following integral: $\\int te^{it}dt = -i(t + i)e^{it} + C$.",
+    "options": [
+      "v = 1 + 2sin(t) − 2cos(t)",
+      "v = 1 − 2cos(t)",
+      "v = 2sin(t)",
+      "v = 1 + 2sin(t)",
+      "v = −2cos(t)"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-07",
+    "question": "For a 5×5 matrix: $A(t) = \\begin{pmatrix}7&1&-2&0&0\\\\-1&2&1&0&0\\\\4&3&2&3&4\\\\2&2&2\\sin t&2&2\\\\2&1&0&1&2\\end{pmatrix}$, which value of t will make both det(A(t)) and $\\frac{d}{dt}\\det(A(t))$ equal 0?",
+    "options": [
+      "0",
+      "π/6",
+      "π/2",
+      "3π/4",
+      "π"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-08",
+    "question": "A quadratic equation is described as: $x^2 + 8xy + 7y^2 = 225$. Which of the following statement is incorrect?",
+    "options": [
+      "This quadratic curve is an ellipse.",
+      "The curve is centered at the origin.",
+      "One of the principal axis is $\\frac{1}{\\sqrt5}(2x - y)$",
+      "The other principal axis is $\\frac{1}{\\sqrt5}(x + 2y)$",
+      "The shortest distance from this quadratic curve to the origin is 5."
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-09",
+    "question": "Let T be a linear operator in $\\mathbf C^2$ and is defined by T(a, b) = (3a + (2 + i)b, (2 − i)a + 7b). What kind of operator is T? I. Normal, II. Self-adjoint, III. Unitary, IV. Orthogonal.",
+    "options": [
+      "I only",
+      "I and II",
+      "I, II, III",
+      "I, II, III, IV",
+      "None of them"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-10",
+    "question": "For a linear equation system: x + 2y + z = 4, x − y + 2z = −11, x + 5y = 19, which of the following statement is incorrect?",
+    "options": [
+      "The system is consistent.",
+      "(−6, 5, 0) is one of the solutions.",
+      "The corresponding homogeneous system has more than one solution.",
+      "(−10, 2, 6) is a spanning vector to form the subspace generated by the solutions of the corresponding homogeneous system.",
+      "(−6, 5, 0) is the minimal solution."
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-11",
+    "question": "Which of the following complex functions is analytic in the complex z-plane, in the open disk defined by |z| < 1?",
+    "options": [
+      "1/z",
+      "z^{1/2}",
+      "cot(z)",
+      "e^z",
+      "None of the above"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-12",
+    "question": "Which of the following statements is WRONG about an analytic function f(z) in an open, simply connected domain D? C below refers to a simple path in D going from the complex number 'a' to the complex number 'b'.",
+    "options": [
+      "If a = b, the line integral of f(z) along C vanishes.",
+      "The line integral of f(z) along C depends only on 'a' and 'b'.",
+      "The function given by f′(z) + f″(z) is analytic in D, too.",
+      "f′(z)/f(z) integrated along C is given by ln(f(b)) − ln(f(a)).",
+      "f′(z) + f″(z) integrated along C is given by f(b) + f′(b) − f(a) − f′(a)."
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-13",
+    "question": "Which of the following power series is NOT an analytic function in the open disk |z| < 1, in the complex z-plane?",
+    "options": [
+      "The geometric series given by 1 + z + z² + ….",
+      "The derived series 1 + 2z + 3z² + …. obtained from the above geometric series.",
+      "The integrated series z + z²/2 + z³/3 + …. obtained from the above geometric series.",
+      "1 + z + … + zⁿ/n! + …",
+      "The geometric series given by 1 + 2z + (2z)² + …."
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-14",
+    "question": "Which of the statements is WRONG about sin(iz), where z = x + iy?",
+    "options": [
+      "sin(iz) = i sinh(z).",
+      "sin(iz) is periodic in x.",
+      "sin(iz) is analytic in the open disk |z| < 1.",
+      "sin(iz) is an entire function.",
+      "sin(iz) = (e^{−z} − e^{z})/(2i)."
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-15",
+    "question": "Let f(z) = entire function with a nonvanishing value at z = 0, and g(z) = f(z)/z². Which of the statements is CORRECT about g(z)?",
+    "options": [
+      "g(z) has a simple pole at z = 0.",
+      "g(z) has a residue given by f(0) at z = 0.",
+      "When g(z) is expanded into a Taylor series about z₀ = 2i, it has a radius of convergence = 2.",
+      "g(z) has a residue given by f′(1) at z = 1.",
+      "None of the above."
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-16",
+    "question": "Find the solution to $\\frac{dy}{dx} + 3y = e^{-x}x^2$. (Note that all c's are constants)",
+    "options": [
+      "$ce^{-x} + \\frac14(2x^2 - 2x + 1)e^{-3x}$",
+      "$ce^{-x} + \\frac14(2x^2 + 2x - 1)e^{-3x}$",
+      "$ce^{-3x} + \\frac14(2x^2 + 2x + 1)e^{-x}$",
+      "$ce^{-3x} + \\frac14(2x^2 - 2x + 1)e^{-x}$",
+      "$ce^{-3x} + \\frac14(2x^2 - 2x - 1)e^{-x}$"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-17",
+    "question": "Find the solution to $\\frac{d^2y}{dx^2} + \\frac{dy}{dx} + y = \\sin x$",
+    "options": [
+      "$e^{-x/2}(c_1\\cos\\sqrt3x + c_2\\sin\\sqrt3x) - \\sin x$",
+      "$e^{-x/2}(c_1\\cos\\frac{\\sqrt3}{2}x + c_2\\sin\\frac{\\sqrt3}{2}x) - \\cos x$",
+      "$e^{-x/2}(c_1\\cos\\sqrt3x - c_2\\sin\\sqrt3x) + \\sin x$",
+      "$e^{-x/2}(c_1\\cos\\frac{\\sqrt3}{2}x + c_2\\sin\\frac{\\sqrt3}{2}x) + \\cos x$",
+      "$e^{-x/2}(c_1\\cos\\frac{\\sqrt3}{2}x - c_2\\sin\\frac{\\sqrt3}{2}x) + \\sin x$"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-18",
+    "question": "Find the solution to $x^2\\frac{d^2y}{dx^2} + y = 3x^2$, for x > 0.",
+    "options": [
+      "$y = -x^2 + \\sqrt x[c_1\\cos(\\frac{\\sqrt3}{2}\\ln x) + c_2\\sin(\\frac{\\sqrt3}{2}\\ln x)]$",
+      "$y = 2x^2 - \\sqrt x[c_1\\cos(\\frac{\\sqrt3}{2}\\ln x) + c_2\\sin(\\frac{\\sqrt3}{2}\\ln x)]$",
+      "$y = x^2 - \\sqrt x[c_1\\cos(\\frac{\\sqrt3}{2}\\ln x) + c_2\\sin(\\frac{\\sqrt3}{2}\\ln x)]$",
+      "$y = -x^2 + \\sqrt x[c_1\\cos(\\frac{\\sqrt3}{2}\\ln x) - c_2\\sin(\\frac{\\sqrt3}{2}\\ln x)]$",
+      "$y = 2x^2 + \\sqrt x[c_1\\cos(\\frac{\\sqrt3}{2}\\ln x) - c_2\\sin(\\frac{\\sqrt3}{2}\\ln x)]$"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-19",
+    "question": "Let f(t) = t − [t], where [t] is the largest integer that is not larger than t. Find the Laplace transform of f(t).",
+    "options": [
+      "$\\frac{1 - e^{-s}(1+s)}{s^2(1 - e^{-s})}$",
+      "$\\frac{1 + e^{-s}(1+s)}{s^2(1 - e^{-s})}$",
+      "$\\frac{1 - e^{-s}(1+s)}{s(1 - e^{-s})}$",
+      "$\\frac{1 + e^{-s}(1-s)}{s^2(1 - e^{-s})}$",
+      "$\\frac{1 - e^{-s}(1-s)}{s(1 - e^{-s})}$"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 114,
+    "subject": "工程數學A（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "single",
+    "id": "114-grad-tcumatha-20",
+    "question": "Find the inverse Laplace transform of $\\frac{1}{s^3 + 1}$",
+    "options": [
+      "$\\frac13e^{-t} + \\frac13e^{t/2}\\cos(\\frac{\\sqrt3t}{2}) + \\frac{\\sqrt3}{3}e^{t/2}\\sin(\\frac{\\sqrt3t}{2})$",
+      "$\\frac13e^{-t} - \\frac13e^{t/2}\\cos(\\frac{\\sqrt3t}{2}) + \\frac{\\sqrt3}{3}e^{t/2}\\sin(\\frac{\\sqrt3t}{2})$",
+      "$\\frac13e^{-t} - \\frac13e^{t/2}\\cos(\\frac{\\sqrt3t}{2}) - \\frac{\\sqrt3}{3}e^{t/2}\\sin(\\frac{\\sqrt3t}{2})$",
+      "$-\\frac13e^{-t} - \\frac13e^{t/2}\\cos(\\frac{\\sqrt3t}{2}) + \\frac{\\sqrt3}{3}e^{t/2}\\sin(\\frac{\\sqrt3t}{2})$",
+      "$-\\frac13e^{-t} + \\frac13e^{t/2}\\cos(\\frac{\\sqrt3t}{2}) - \\frac{\\sqrt3}{3}e^{t/2}\\sin(\\frac{\\sqrt3t}{2})$"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
   }
 ]
