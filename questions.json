@@ -379974,5 +379974,928 @@
       4
     ],
     "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "應用數學（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "id": "115-grad-tcuphymath-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "[Matrix] Consider the matrices $A = \\begin{pmatrix}5&-2\\\\-2&2\\end{pmatrix}$, $B = \\begin{pmatrix}3&2&1\\\\2&3&1\\\\1&1&4\\end{pmatrix}$.\n(a) Find the eigenvalues of A [5 points].\n(b) Find the normalized eigenvectors of A [5 points].\n(c) Find the determinant of B [5 points].\n(d) Find the inverse of B [10 points].",
+    "blanks": [
+      "(a) λ = 1, 6；(b) λ=1：$\\frac{1}{\\sqrt5}(1,2)^T$，λ=6：$\\frac{1}{\\sqrt5}(2,-1)^T$；(c) det B = 18；(d) $B^{-1} = \\frac{1}{18}\\begin{pmatrix}11&-7&-1\\\\-7&11&-1\\\\-1&-1&5\\end{pmatrix}$"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "應用數學（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "id": "115-grad-tcuphymath-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "[Vector Analysis and Curvilinear Coordinates]\n(a) For the function $\\phi = xy^3 + xz$ at the point (2, 1, −1), find its rate of change with distance in the direction $\\hat e_x + 3\\hat e_y + 2\\hat e_z$ [5 points].\n(b) Given a vector field $\\vec V = yz\\,\\hat e_x - y\\,\\hat e_y + xz^2\\,\\hat e_z$.\ni. Find the curl of $\\vec V$ in Cartesian coordinates (x, y, z) [5 points].\nii. Express $\\vec V$ in cylindrical coordinates (r, θ, z). (x = r cosθ, y = r sinθ, z = z) [5 points].\niii. Find the divergence of $\\vec V$ in cylindrical coordinates (r, θ, z) [5 points].",
+    "blanks": [
+      "(a) $\\frac{22}{\\sqrt{14}} \\approx 5.88$；(b) i. $\\nabla\\times\\vec V = (y - z^2)\\hat e_y - z\\hat e_z$；ii. $V_r = rz\\sin\\theta\\cos\\theta - r\\sin^2\\theta$，$V_\\theta = -rz\\sin^2\\theta - r\\sin\\theta\\cos\\theta$，$V_z = rz^2\\cos\\theta$；iii. $\\nabla\\cdot\\vec V = 2rz\\cos\\theta - 1$"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "應用數學（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "id": "115-grad-tcuphymath-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "[Second-Order Linear ODE] Solve the differential equation $\\frac{d^2y}{dx^2} + \\frac{dy}{dx} - 2y = e^x$.",
+    "blanks": [
+      "$y = C_1e^x + C_2e^{-2x} + \\frac13xe^x$"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "應用數學（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "id": "115-grad-tcuphymath-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Take elements from the set of functions $\\{x^n: -1 \\le x \\le 1, n = 0,1,2,3,4,\\dots\\}$ to construct orthonormalized polynomials from n = 0 to n = 3. Express the polynomials as $\\sqrt{(2n+1)/2}\\,f_n(x)$, where $f_n(x) = a_nx^n + a_{n-1}x^{n-1} + a_{n-2}x^{n-2}\\cdots + a_0$. (Hint: Applying, for example, Gram-Schmidt orthogonalization procedures.)",
+    "blanks": [
+      "$f_0 = 1$，$f_1 = x$，$f_2 = \\frac12(3x^2 - 1)$，$f_3 = \\frac12(5x^3 - 3x)$（即 Legendre 多項式）"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "應用數學（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "id": "115-grad-tcuphymath-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 20,
+    "question": "Calculate the triple integral $f(\\mathbf r) = \\int\\frac{d^3k}{(2\\pi)^3}\\frac{e^{i\\mathbf k\\cdot\\mathbf r}}{k^2 + k_0^2}$, where $\\mathbf k\\cdot\\mathbf r$ is the inner product between the two vectors and $i = \\sqrt{-1}$.\n(a) Use the spherical coordinates (k, θ, φ) and a contour integral for k [15 points].\n(b) What is $(-\\nabla^2 + k_0^2)f(\\mathbf r)$ [5 points]?",
+    "blanks": [
+      "(a) $f(\\mathbf r) = \\frac{e^{-k_0r}}{4\\pi r}$（$k_0 > 0$，Yukawa 位勢）；(b) $(-\\nabla^2 + k_0^2)f = \\delta^3(\\mathbf r)$"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-01",
+    "question": "The figure represents the total acceleration a of a particle moving clockwise in a circle of radius 2.50 m at a certain instant of time. For that instant, what is the speed v of the particle? (a = 15.0 m/s², 30° from the radius)",
+    "options": [
+      "5.70 m/s",
+      "7.50 m/s",
+      "6.90 m/s",
+      "8.20 m/s",
+      "9.30 m/s"
+    ],
+    "answerIndex": 0,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuphyg-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:200px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-02",
+    "question": "Calculate the average power needed to spin a uniform, solid disk of mass 4.40 kg and radius 0.70 m from rest to 10.0 rad/s in 2.30 s.",
+    "options": [
+      "9.2 W",
+      "23.4 W",
+      "14.0 W",
+      "12.0 W",
+      "16.4 W"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-03",
+    "question": "Tarzan (M kg) tries to cross a river by swinging from a vine as shown in the figure. The vine is L meter long, and his speed at the bottom of the swing is V m/s. And Tarzan knows that the vine has a breaking strength of S Newton. Find the maximum V that Tarzan would not fall in the river.",
+    "options": [
+      "$[(S - Mg)M/L]^{1/2}$",
+      "$(SL/M)^{1/2}$",
+      "$[2(S - Mg)L/M]^{1/2}$",
+      "$(2SL/M)^{1/2}$",
+      "$[(S - Mg)L/M]^{1/2}$"
+    ],
+    "answerIndex": 4,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuphyg-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:160px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-04",
+    "question": "A bead slides without friction around a loop-the-loop shown in the figure. The bead is released from a height h = 3.50R. How large is the normal force on the bead at the top point A if its mass is 10.0 g?",
+    "options": [
+      "0.098 N",
+      "0.980 N",
+      "1.960 N",
+      "0.294 N",
+      "0.196 N"
+    ],
+    "answerIndex": 4,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuphyg-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-05",
+    "question": "The sound level at a distance of 2.0 m from a source is 120 dB. At what distance is the sound level 100 dB?",
+    "options": [
+      "40 m",
+      "30 m",
+      "20 m",
+      "10 m",
+      "5 m"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-06",
+    "question": "A transverse wave on a string is described by the wave function y = 0.15 sin(0.8x − 50t), where x and y are in meters and t is in seconds. The mass per unit length of this string is 24.0 g/m. Determine the power transmitted to the wave.",
+    "options": [
+      "42.18 W",
+      "21.09 W",
+      "63.27 W",
+      "84.36 W",
+      "2.11 W"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-07",
+    "question": "The figure illustrates that a particle of mass m slides without friction inside a hemispherical bowl of radius R. If the particle starts from rest with a small displacement from equilibrium, it moves in simple harmonic motion with an oscillating angular frequency ω. Find the corresponding period T.",
+    "options": [
+      "$\\sqrt{g/R}$",
+      "$2\\pi\\sqrt{g/R}$",
+      "$2\\pi\\sqrt{2R/g}$",
+      "$2\\pi\\sqrt{R/g}$",
+      "$2\\pi\\sqrt{R/2g}$"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-08",
+    "question": "A large storage tank shown in the figure, open at the top and filled with water, develops a very small hole in its side at a point y₁ (m) below the water level. The rate of flow from the leak is found to be W (m³/s). Determine the diameter of the hole.",
+    "options": [
+      "$(4W/\\pi)^{1/2}\\times(2gy_1)^{1/4}$",
+      "$(4W/\\pi)^{1/2}\\times(2gy_1)^{-1/4}$",
+      "$(W/\\pi)^{1/2}\\times(2gy_1)^{-1/4}$",
+      "$(4W/\\pi)\\times(2gy_1)^{-1/4}$",
+      "$(4W/\\pi)^{1/2}\\times(gy_1)^{-1/4}$"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-09",
+    "question": "A particular heat engine has a mechanical power output of 2.50 kW and an efficiency of 25.0%. The engine expels 8.00 × 10³ J of exhaust energy in each cycle. Find the time interval for each cycle.",
+    "options": [
+      "0.533 s",
+      "5.330 s",
+      "0.266 s",
+      "2.660 s",
+      "1.066 s"
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-10",
+    "question": "As shown in the figure, a 0.10 mole sample of H₂ gas is contained in the left side of the container, which has equal volumes left and right. The right side is evacuated. When the valve is opened, the gas streams into the right side. What is the entropy change of the gas? (hint: ln(2) = 0.69314, R = 8.314 J/mole·K)",
+    "options": [
+      "5.76 J/K",
+      "57.6 J/K",
+      "2.88 J/K",
+      "0.576 J/K",
+      "0.288 J/K"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-11",
+    "question": "When the switch in the circuit is closed at t=0, what is the time constant for the circuit to reach steady state? Each of the three resistors has resistance R, and each of the three capacitors has capacitance C. The internal resistance of the battery is negligible.",
+    "options": [
+      "RC",
+      "9RC",
+      "RC/9",
+      "R/C",
+      "none of those answers"
+    ],
+    "answerIndex": 1,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuphyg-11.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-12",
+    "question": "A particle with charge q1 = −40.0 nC is located on the x-axis at x = 0.0. A second particle, with charge q2 = −20.0 nC, is located on the x axis at x = 0.5 m. Is there a point at a finite distance where the electric potential due to these two charges is zero?",
+    "options": [
+      "Yes; it is to the left of x = 0.0 along x axis.",
+      "Yes; it is between x = 0.0 and x = 0.5 m along x axis.",
+      "Yes; it is to the right of x = 0.5 m along x axis.",
+      "Yes; but not along the x axis",
+      "No."
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-13",
+    "question": "A parallel-plate capacitor is charged and then disconnected from the battery. The plate separation is then reduced to half its original value. By what factor does the stored energy in the capacitor change?",
+    "options": [
+      "It remains the same.",
+      "It is doubled.",
+      "It decreases by a factor of 2.",
+      "It increases by a factor of 4.",
+      "It decreases by a factor of 4"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-14",
+    "question": "A charged particle moves through a uniform magnetic field. Which of the following statements about the magnetic force on the particle is true?",
+    "options": [
+      "It exerts a force on the particle parallel to the field.",
+      "It exerts a force on the particle along the direction of its motion.",
+      "It increases the kinetic energy of the particle.",
+      "It changes the momentum of the particle.",
+      "None of the above."
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-15",
+    "question": "A light ray travels from medium 1 into medium 2, and then into medium 3, as shown in the figure. Which of the following correctly represents the magnitudes of the relative index of refraction, n1, n2, n3?",
+    "options": [
+      "n3 > n1 > n2",
+      "n3 > n2 > n1",
+      "n2 > n3 > n1",
+      "n1 > n3 > n2",
+      "none of the above."
+    ],
+    "answerIndex": 4,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuphyg-15.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-16",
+    "question": "A plane electromagnetic wave in vacuum propagates in the +x direction with frequency f = 900 MHz. The magnetic field oscillates perpendicular to x with amplitude $B_0 = 2.0$ μT. What is the expression for electrical field E(x, t)? (Use c = $3\\times10^8$ m/s).",
+    "options": [
+      "$6.67\\times10^{-14}\\cos(18.85x - 5.65\\times10^9t)$",
+      "$600\\cos(18.85x - 5.65\\times10^9t)$",
+      "$6.67\\times10^{-1}\\cos(0.33x - 5.65\\times10^9t)$",
+      "$600\\cos(0.33x - 5.65\\times10^9t)$"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-17",
+    "question": "A bar magnet is held vertically above a circular conducting loop lying in the horizontal plane, as shown in the figure. The south pole of the magnet faces the loop. The magnet is then released and allowed to fall freely toward the loop. As viewed from above, which statement correctly describes the direction of the induced current in the loop?",
+    "options": [
+      "It is always counterclockwise.",
+      "It is always clockwise.",
+      "It is counterclockwise as the magnet falls toward the loop, and then clockwise after it has passed through the loop.",
+      "It is clockwise as the magnet falls toward the loop, and then counterclockwise after it has passed through the loop.",
+      "There is no induced current."
+    ],
+    "answerIndex": 3,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuphyg-17.png\" alt=\"題目附圖\" style=\"width:100%;max-width:240px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-18",
+    "question": "The RC circuit shown in the figure (R = 100 Ω, C = 10 μF) is called a low-pass filter because it passes low-frequency AC signals with less attenuation than high-frequency signals. The frequency at which the voltage ratio A = v_out/v_in drops to 1/√2 of its maximum value is known as cutoff frequency. What is the cutoff frequency of this circuit?",
+    "options": [
+      "159.2 Hz",
+      "1 kHz",
+      "6.28 kHz",
+      "1.59 MHz",
+      "10 MHz"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-19",
+    "question": "A radio-wave transmitter and a receiver are separated by a horizontal distance d = 60.0 m. Both antennas are located at a height h = 40.0 m above the ground, as shown in the figure. The receiver detects two signals: one travels directly from the transmitter, and the other is reflected from the ground. Assume the ground is perfectly level and that a 180° phase shift occurs upon reflection. What is the longest wavelength that results in destructive interference at the receiver?",
+    "options": [
+      "20.0 m",
+      "26.7 m",
+      "40 m",
+      "80 m",
+      "160 m"
+    ],
+    "answerIndex": 2,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuphyg-19.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "普通物理（台聯大）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "type": "single",
+    "id": "115-grad-tcuphyg-20",
+    "question": "A square coil consists of N = 10 closely wrapped turns and has side length a = 0.50 m. The coil is hinged along the y-axis, and its plane makes an angle θ = 60.0° with the x-axis, as shown in the figure. The current in the coil is I = 1.50 A in the direction indicated, and the coil is placed in a uniform magnetic field B = 0.40 T directed along the positive x-axis. What is the torque exerted on the coil by the magnetic field, and what is its direction when viewed from above (looking down along the +y-axis)?",
+    "options": [
+      "0.75 N·m, clockwise",
+      "0.75 N·m, counter-clockwise",
+      "1.3 N·m, clockwise",
+      "1.3 N·m counter-clockwise",
+      "None of the above"
+    ],
+    "answerIndex": 0,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcuphyg-20.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-01",
+    "type": "single",
+    "question": "（c 為光速，ħ 為約化普朗克常數）Let S and S′ be two inertial frames of reference. S′ moves relative to S with velocity v in the z-direction. In S, two events occur at the same location with a time separation of 4 s. What is the spatial distance of these two events in S′, given that they occur with a time separation of 5 s in that frame?",
+    "options": [
+      "1c s",
+      "2c s",
+      "2.42c s",
+      "3c s",
+      "4c s"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-02",
+    "type": "single",
+    "question": "Two particles, each of mass m, move directly toward one another at a speed of v = 0.866c. After the head-on collision, all that remains is a new particle of mass M. What is the mass of this new particle? (At v = 0.866c, √(1 − v²/c²) = 0.5).",
+    "options": [
+      "M = 2.0m",
+      "M = 4.0m",
+      "M = m",
+      "M = 1.5m",
+      "M = 5.0m"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-03",
+    "type": "single",
+    "question": "The momentum of a photon is 2.000 MeV/c. What is its total energy?",
+    "options": [
+      "2.000 MeV",
+      "2.200 MeV",
+      "4.000 MeV",
+      "0.970 MeV",
+      "3.100 MeV"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-04",
+    "type": "single",
+    "question": "Certain surface waves in a fluid travel with phase velocity $v_p = \\sqrt{b/\\lambda}$, where b is a constant and λ is the wavelength. Find the group velocity of a packet of surface waves, in terms of the phase velocity $v_p$.",
+    "options": [
+      "$v_p$",
+      "$3v_p/2$",
+      "$3v_p/4$",
+      "$2v_p$",
+      "$5v_p/2$"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-05",
+    "type": "single",
+    "question": "Including the electron spin, what is the degeneracy of the n = 5 energy level of hydrogen?",
+    "options": [
+      "25",
+      "16",
+      "24",
+      "50",
+      "60"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-06",
+    "type": "single",
+    "question": "In a certain region of space, a particle of mass m is described by the wave function $\\psi(x) = Cxe^{-bx}$ where C and b are real constants. The potential V(x) in this region is proportional to 1/x, with no constant term. By substituting this into the time-independent Schrödinger equation, find the energy of the particle, assuming the energy is constant throughout the region and independent of x.",
+    "options": [
+      "$\\hbar^2b^2/m$",
+      "$-\\hbar^2b^2/m$",
+      "$\\hbar^2b/m$",
+      "$-\\hbar^2b^2/2m$",
+      "$\\hbar b/2m$"
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-07",
+    "type": "single",
+    "question": "Which of the following physical quantities has the same dimension as the Planck constant?",
+    "options": [
+      "momentum",
+      "angular momentum",
+      "energy",
+      "power",
+      "photon frequency"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-08",
+    "type": "single",
+    "question": "Which of the following physical quantities has the same dimension as $\\sqrt{\\hbar(m\\omega)^{-1}}$? (m: mass, ω: angular frequency)",
+    "options": [
+      "momentum",
+      "time",
+      "energy",
+      "speed",
+      "distance"
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-09",
+    "type": "single",
+    "question": "A particle of mass m is subject to a one-dimensional attractive delta potential given by $V(x) = -\\alpha\\delta(x)$, where α > 0. This potential supports exactly one bound state. Determine the energy eigenvalue E and the normalized eigenfunction ψ(x) for this state. We define $\\kappa = \\sqrt{-2mE}/\\hbar$.",
+    "options": [
+      "$E = -m\\alpha^2/2\\hbar^2$；$\\psi(x) = \\sqrt\\kappa e^{-\\kappa|x|}$",
+      "$E = -m\\alpha^2/2\\hbar^2$；$\\psi(x) = \\sqrt\\kappa e^{\\kappa|x|}$",
+      "$E = -m\\alpha^2/2\\hbar^2$；$\\psi(x) = \\sqrt\\kappa e^{-\\kappa x^2}$",
+      "$E = +m\\alpha^2/2\\hbar^2$；$\\psi(x) = \\sqrt\\kappa e^{-\\kappa x^2}$",
+      "$E = -\\hbar^2/2m\\alpha^2$；$\\psi(x) = \\sqrt\\kappa e^{+\\kappa|x|}$"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-10",
+    "type": "single",
+    "question": "In quantum mechanics, which of the following pairs of operators share simultaneous eigenstates?",
+    "options": [
+      "Position along the x-axis (x̂) and linear momentum along the x-axis (p̂ₓ).",
+      "The x-component of angular momentum (L̂ₓ) and the y-component of angular momentum (L̂ᵧ).",
+      "Position along the x-axis (x̂) and the z-component of angular momentum (L̂_z).",
+      "The squared magnitude of orbital angular momentum (L̂²) and the z-component of orbital angular momentum (L̂_z).",
+      "The x-component of spin angular momentum (Ŝₓ) and the z-component of spin angular momentum (Ŝ_z)."
+    ],
+    "answerIndex": 3,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-11",
+    "type": "single",
+    "question": "Consider a quantum particle in a one-dimensional infinite square well with potential V(x) = 0 for −L < x < L and V(x) = ∞ for |x| ≥ L. The particle has an initial wave function $\\psi(x, t=0) = \\frac{1}{\\sqrt3}\\psi_1(x) + \\sqrt{\\frac23}\\psi_2(x)$, where ψ₁ and ψ₂ are the ground state and the first excited state with eigenenergies E₁ and E₂. ψ₁,₂ are real functions. What are the probability density and the expectation value of energy ⟨H⟩ at later times t > 0?",
+    "options": [
+      "$\\langle H\\rangle = \\frac13E_1 + \\frac23E_2$；$|\\Psi|^2 = \\frac13\\psi_1^2 + \\frac23\\psi_2^2 + \\frac{2\\sqrt2}{3}\\psi_1\\psi_2\\cos\\frac{(E_2-E_1)t}{\\hbar}$",
+      "$\\langle H\\rangle = \\frac12(E_1 + E_2)$；$|\\Psi|^2 = \\frac13\\psi_1^2 + \\frac23\\psi_2^2 + \\psi_1\\psi_2\\cos\\frac{(E_2-E_1)t}{\\hbar}$",
+      "$\\langle H\\rangle = \\frac13E_1 + \\frac23E_2$；$|\\Psi|^2 = \\frac13\\psi_1^2 + \\frac23\\psi_2^2$",
+      "$\\langle H\\rangle = \\frac13E_1 + \\frac23E_2\\cos t$；$|\\Psi|^2 = \\frac13\\psi_1^2 + \\frac23\\psi_2^2 + \\frac{\\sqrt2}{3}\\psi_1\\psi_2\\cos\\frac{(E_2-E_1)t}{\\hbar}$",
+      "$\\langle H\\rangle = E_1 + \\sqrt2E_2$；$|\\Psi|^2 = \\psi_1^2 + 2\\psi_2^2 + 2\\sqrt2\\psi_1\\psi_2\\cos\\frac{(E_2-E_1)t}{\\hbar}$"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-12",
+    "type": "single",
+    "question": "The Pauli-X matrix is $\\hat\\sigma_x = \\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$. Find the expectation value $\\langle\\hat\\sigma_x\\rangle$ in the spin state $|\\psi\\rangle = \\alpha_+\\begin{pmatrix}1\\\\0\\end{pmatrix} + \\alpha_-\\begin{pmatrix}0\\\\1\\end{pmatrix}$, where α₊ and α₋ are complex numbers.",
+    "options": [
+      "0",
+      "$2\\,\\mathrm{Re}(\\alpha_+^*\\alpha_-)$",
+      "$2\\,\\mathrm{Im}(\\alpha_+^*\\alpha_-)$",
+      "$|\\alpha_+|^2 - |\\alpha_-|^2$",
+      "$|\\alpha_+|^2 + |\\alpha_-|^2$"
+    ],
+    "answerIndex": 1,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-13",
+    "type": "single",
+    "question": "Consider a free electron gas in d spatial dimensions. Let n be the electron number density. Which of the following correctly describes the dependence of the Fermi energy E_F on the density n?",
+    "options": [
+      "$E_F \\propto n^{2/d}$",
+      "$E_F \\propto n^{d/2}$",
+      "$E_F \\propto n$",
+      "$E_F \\propto n^2$",
+      "$E_F \\propto n^{1/d}$"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-14",
+    "type": "single",
+    "question": "Consider a spinless particle in a three-dimensional isotropic simple harmonic oscillator potential. The particle is in an energy eigenstate with eigenenergy $E = \\left(99 + \\frac32\\right)\\hbar\\omega$. What is the degeneracy of this energy level?",
+    "options": [
+      "2500",
+      "5151",
+      "10100",
+      "100",
+      "5050"
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-15",
+    "type": "single",
+    "question": "The total wavefunction of two electrons is written as a product of a spatial part $\\psi(\\vec r_1, \\vec r_2)$ and a spin part $\\chi_{spin}(s_1, s_2)$. Which of the following combinations correctly describes the symmetry of the spatial and spin parts specifically for the ground state of helium?",
+    "options": [
+      "Spatial part is symmetric; Spin part is antisymmetric.",
+      "Spatial part is symmetric; Spin part is symmetric.",
+      "Spatial part is antisymmetric; Spin part is symmetric.",
+      "Spatial part is antisymmetric; Spin part is antisymmetric.",
+      "The Pauli principle forbids two electrons from occupying the same 1s spatial orbital, regardless of spin state."
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-16",
+    "type": "single",
+    "question": "Which of the following mathematical expressions correctly represents Planck's formula for the energy density per unit frequency ρ(ω) of a blackbody at absolute temperature T?",
+    "options": [
+      "$\\frac{\\hbar\\omega^3}{\\pi^2c^3}\\frac{1}{e^{\\hbar\\omega/k_BT} - 1}$",
+      "$\\frac{\\hbar\\omega^3}{\\pi^2c^3}k_BT$",
+      "$\\frac{\\hbar\\omega^3}{\\pi^2c^3}e^{-\\hbar\\omega/k_BT}$",
+      "$\\frac{\\hbar\\omega^3}{\\pi^2c^3}\\frac{1}{e^{\\hbar\\omega/k_BT} + 1}$",
+      "$\\frac{\\hbar\\omega}{e^{\\hbar\\omega/k_BT} - 1}$"
+    ],
+    "answerIndex": 0,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-17",
+    "type": "multiple",
+    "question": "A harmonic oscillator with charge q is initially in an eigenstate |n⟩. It is subjected to a time-dependent electric field $\\mathcal E(t)$ along the x-axis, resulting in the perturbing Hamiltonian $\\hat H'(t) = -q\\mathcal E(t)\\hat x$. Based on the properties of the position operator x̂, which of the following transitions are allowed in first-order perturbation theory?",
+    "options": [
+      "n → n+1",
+      "n → n−1",
+      "n → n+2",
+      "n → n−2",
+      "n → n"
+    ],
+    "answerIndices": [
+      0,
+      1
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-18",
+    "type": "multiple",
+    "question": "In a Compton scattering experiment, the spectrum of scattered X-rays displays two distinct peaks: a modified peak at wavelength λ′ and an unmodified peak at the incident wavelength λ. The Compton shift is defined as Δλ = λ′ − λ. Which of the following statements regarding this experiment are correct?",
+    "options": [
+      "The modified peak is due to scattering from loosely bound electrons.",
+      "The Compton shift Δλ is independent of the wavelength λ of the incident X-ray.",
+      "The Compton shift Δλ is always smaller than or equal to zero (Δλ ≤ 0).",
+      "The Compton shift Δλ depends strongly on the atomic number Z of the target material.",
+      "The Compton shift Δλ varies with the scattering angle θ."
+    ],
+    "answerIndices": [
+      0,
+      1,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-19",
+    "type": "multiple",
+    "question": "A Light Emitting Diode (LED) is a p-n junction diode that emits light when activated. Which of the following statements correctly describe the physics and operation of a standard LED?",
+    "options": [
+      "The device must be forward-biased to function properly.",
+      "The wavelength (color) of the emitted light is primarily determined by the band gap energy (E_g) of the semiconductor material.",
+      "The emission process relies on the spontaneous recombination of electron-hole pairs.",
+      "Indirect band gap semiconductors, such as pure Silicon (Si) or Germanium (Ge), are the most efficient materials for manufacturing visible light LEDs.",
+      "The intensity of the emitted light decreases as the forward current increases."
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "近代物理（台聯大物理類）",
+    "school": "台聯大",
+    "examGroup": "物理類",
+    "points": 5,
+    "id": "115-grad-tcuphymp-20",
+    "type": "multiple",
+    "question": "Which of the following statements regarding the Stern-Gerlach experiment are correct?",
+    "options": [
+      "A non-uniform magnetic field (field gradient) is essential to exert a net force on the particles.",
+      "The experiment results in a continuous distribution of particles on the detector, as predicted by classical mechanics.",
+      "The experiment provides direct evidence for the quantization of angular momentum (spin).",
+      "A beam of neutral silver atoms in their ground state sent through a Stern-Gerlach apparatus will split into two discrete beams.",
+      "Silver atoms were ideal for the Stern-Gerlach experiment because they possess a single, unpaired valence electron."
+    ],
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": ""
   }
 ]
