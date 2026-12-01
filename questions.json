@@ -371378,5 +371378,795 @@
       "(a) $|\\vec D_{air}| = |\\vec D_{material}| = 1$ μC/m²；$|\\vec E_{air}| > |\\vec E_{material}|$（一般固體 εr > 1）；(b) $|\\vec H_{air}| = |\\vec H_{material}| = 0.1$ A/m；$|\\vec B_{material}| > |\\vec B_{air}|$（鐵磁材料 μr ≫ 1）"
     ],
     "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-01",
+    "question": "Let X and Y be discrete random variables with joint probability mass function (PMF)\n$$P_{XY}(x,y) = \\begin{cases}\\dfrac{xy}{a}, & |x+y| \\le 2,\\ 0 \\le y \\le 2,\\ x \\le 0\\\\ 0, & \\text{else}\\end{cases}$$\nWhich of following statements is/are false?",
+    "options": [
+      "a = −9",
+      "$P(Y=1) = \\frac13$",
+      "$E[Y] = \\frac53$",
+      "$\\mathrm{Var}(Y) = \\frac29$",
+      "None of the above"
+    ],
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-02",
+    "question": "The random variable X is selected at random from the interval $[0, \\frac12]$; the random variable Y is then selected at random from the interval [0, 2X]. Which of following statements is/are false?",
+    "options": [
+      "$f_{Y|X}(y|x) = \\frac{1}{2x},\\ 0 \\le y \\le 2x \\le 1$",
+      "E[Y|X] = 2X",
+      "X and Y are dependent",
+      "$f_Y(y) = \\frac16\\ln\\frac2y,\\ 0 \\le y \\le 1$",
+      "None of the above"
+    ],
+    "answerIndices": [
+      1,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-03",
+    "question": "Let X be a random variable with probability density function (PDF) $f_X(x) = ce^{-|x|},\\ |x| \\ge 1$ and $Y = X^2$. Which of following statements is/are false?",
+    "options": [
+      "$c = \\frac{e^1}{2}$",
+      "E[Y] = 5",
+      "Var(X) = 5",
+      "$f_Y(y) = \\frac{1}{2\\sqrt y}e^{1-\\sqrt y},\\ y \\ge 0$",
+      "None of the above"
+    ],
+    "answerIndices": [
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-04",
+    "question": "X and Y are two continuous random variables with a joint probability density function that is <b>uniform over a triangular region</b> whose vertices are (−2, 0), (2, 0) and (0, 1). Find $P(-1 \\le x \\le 1 \\mid Y = \\frac34)$.",
+    "options": [
+      "1",
+      "0.5",
+      "0.25",
+      "0.75",
+      "None of the above"
+    ],
+    "answerIndices": [
+      0
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-05",
+    "question": "X and Y are two independent continuous random variables with joint probability density function $f_{XY}(x,y) = 12xy(1-x),\\ 0 \\le x \\le 1,\\ 0 \\le y \\le 1$. Which of following statements is/are false?",
+    "options": [
+      "X and Y are independent",
+      "$f_Y(y) = 2y,\\ 0 \\le y \\le 1$",
+      "$P\\left(Y \\le \\frac14 \\,\\middle|\\, X > \\frac14\\right) = \\frac{1}{16}$",
+      "$E[Y|X] = \\frac13$",
+      "None of the above"
+    ],
+    "answerIndices": [
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-06",
+    "question": "The joint PDF of two random variables X and Y is\n$$f_{X,Y}(x,y) = \\begin{cases}c\\cdot xy, & \\text{if } 0\\le x\\le1 \\text{ and } 0\\le y\\le1,\\\\ 0, & \\text{otherwise,}\\end{cases}$$\nwhere c is a constant. Which of the following statements are true?",
+    "options": [
+      "$c = \\frac14$.",
+      "The conditional PDF of X given $Y = \\frac12$ is $f_{X|Y}(x|\\frac12) = 2x$ for $0 \\le x \\le 1$.",
+      "$E[Y|X \\le 0.5] = \\frac23$.",
+      "$P(Y \\ge X) = \\frac13$.",
+      "None of the above is true."
+    ],
+    "answerIndices": [
+      1,
+      2
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-07",
+    "question": "Let X and Y be jointly Gaussian (i.e., bivariate normal) random variables with E[X] = 2, E[Y] = −2, Var(X) = 2, Var(Y) = 1, and E[X|Y] = 2. Which of the following statements are true?",
+    "options": [
+      "E[XY|X = 1] = −4.",
+      "$E[(X+Y)^2] \\le E[(X+Y-4)^2]$.",
+      "The correlation coefficient of X + 2Y and X − Y is $\\frac{\\sqrt2}{6}$.",
+      "The moment generating function of U = X − Y is denoted by $M_U(s)$. Then, $M_U(2) = e^{12}$.",
+      "None of the above is true."
+    ],
+    "answerIndices": [
+      1
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-08",
+    "question": "Let X be a continuous random variable uniformly distributed in (0, 1]. Another random variable Y is defined by\n$$Y = \\begin{cases}0, & \\text{if } \\frac1X \\ge 3,\\\\ 1, & \\text{if } \\frac1X < 3.\\end{cases}$$\nWhich of the following statements are true?",
+    "options": [
+      "$E[Y] = \\frac23$.",
+      "$\\mathrm{Var}(Y) = \\frac23$.",
+      "$E[X|Y=1] = \\frac23$.",
+      "$E[XY] = \\frac23$.",
+      "None of the above is true."
+    ],
+    "answerIndices": [
+      0,
+      2
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-09",
+    "question": "A radio receiver employs two antennas to receive noisy versions of a signal X. The desired transmitted signal X is an unknown Gaussian random variable with zero mean and variance 2. The signals received at the first and second antenna are respectively given by\n$$Y_1 = X + N_1 \\quad\\text{and}\\quad Y_2 = X + N_2,$$\nwhere $N_1$ and $N_2$ are zero-mean and unit-variance Gaussian random variables. Assume that X, $N_1$ and $N_2$ are statistically independent. The received signals from both antennas are used to estimate X via the estimator $\\hat X = bY_1 + cY_2$. The pair of values b and c that minimizes the mean-squared error $E[(X - bY_1 - cY_2)^2]$ is given by",
+    "options": [
+      "$(b,c) = (-\\frac15, -\\frac15)$.",
+      "$(b,c) = (\\frac15, \\frac15)$.",
+      "$(b,c) = (-\\frac25, -\\frac25)$.",
+      "$(b,c) = (\\frac25, \\frac25)$.",
+      "None of the above"
+    ],
+    "answerIndices": [
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-10",
+    "question": "Let $X_1, X_2, \\dots$ be independent continuous random variables that are uniformly distributed over [−1, 1]. Let $S_n = X_1 + X_2 + \\cdots + X_n$. Which of the following statements are true?",
+    "options": [
+      "The sequence of random variables $Z_n = (X_n)^n$, n = 1, 2, …, converges to 0 in probability.",
+      "$E[X_1 | X_1 + X_2 = 1] = \\frac12$.",
+      "Let the moment generating function of $S_n$ be denoted by $M_{S_n}(s)$. Then, we have $M_{S_n}(1) = \\left(\\frac{e^2 - e^{-2}}{2}\\right)^n$.",
+      "The probability $P(S_{100} \\le 10)$ can be approximated by $F(\\sqrt3)$ using the Central Limit Theorem, where $F(\\cdot)$ is the CDF of a standard Gaussian random variable.",
+      "None of the above is true."
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-11",
+    "question": "Let $\\mathbf A = \\begin{bmatrix}1&2&4&1\\\\1&1&3&2\\\\2&3&7&3\\\\4&5&13&7\\end{bmatrix}$. Which of the following statements is/are true?",
+    "options": [
+      "The dimension of the null space of A is 2.",
+      "The dimension of the row space of A is 3.",
+      "The dimension of the column space of A is 3.",
+      "If B is a nonsingular 4 × 4 matrix, then the dimension of the null space of BA is 2.",
+      "None of the above"
+    ],
+    "answerIndices": [
+      0,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-12",
+    "question": "Let $R_n[\\,]$ denote the vector space of polynomials with real number coefficients, and n denotes the largest degree. Which of the following linear transformations is/are isomorphisms?",
+    "options": [
+      "$T: R^3 \\to R_2[x]$ defined by $T(a_1,a_2,a_3) = a_1 + (a_1+a_2)x + (a_1+a_2+a_3)x^2$",
+      "$T: R^3 \\to R_2[x]$ defined by $T(a_1,a_2,a_3) = a_1 + (a_1+a_2)x$",
+      "$T: R^3 \\to R^4$ defined by $T(a_1,a_2,a_3) = (a_1+a_2,\\ a_2+a_3,\\ a_1+a_3,\\ a_1+a_2+a_3)$",
+      "$T: R^3 \\to R^3$ defined by $T(a_1,a_2,a_3) = (a_1+a_2+a_3,\\ a_1+a_2,\\ a_1+a_2)$",
+      "None of the above"
+    ],
+    "answerIndices": [
+      0
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-13",
+    "question": "Which of the following statements is/are true?",
+    "options": [
+      "If $\\mathbf A \\in R^{n\\times n}$ and $\\mathbf B \\in R^{n\\times n}$, then $\\det(\\mathbf A + \\mathbf B) = \\det(\\mathbf A) + \\det(\\mathbf B)$.",
+      "If A is a real matrix, then there is no square matrix A such that $\\det(\\mathbf{AA}^T) = -1$.",
+      "If A is a 5 × 5 real matrix and $\\mathbf A^T = -\\mathbf A$, then det(A) = 0.",
+      "If $\\mathbf A = \\begin{bmatrix}1&2&4&8\\\\1&3&9&27\\\\1&5&25&125\\\\1&7&49&343\\end{bmatrix}$, then $\\det(\\mathbf A^T) = 240$.",
+      "None of the above"
+    ],
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-14",
+    "question": "Suppose A is a 3 × 3 matrix with eigenvalues 1, 2, 3. Which of the following statements is/are true?",
+    "options": [
+      "The eigenvalues of $2\\mathbf A^{-1} + \\mathbf I$ are 3, 2, and 5/3.",
+      "$\\det(\\mathbf A + \\mathbf I) = 6$.",
+      "$\\det(2\\mathbf{AA}^T) = 288$.",
+      "$\\mathrm{rank}(\\mathbf A^3) = 3$.",
+      "None of the above"
+    ],
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-15",
+    "question": "Which of the following statements is/are true?",
+    "options": [
+      "The sum of two eigenvectors of a matrix is also an eigenvector of the matrix.",
+      "A symmetric matrix can't be similar to a nonsymmetric matrix.",
+      "Similar matrices always have the same eigenvectors.",
+      "All eigenvalues of a real symmetric matrix are real and distinct.",
+      "None of the above"
+    ],
+    "answerIndices": [
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-16",
+    "question": "A set of 3-digit hexadecimal numbers out of all n-digit hexadecimal numbers, e.g. $\\mathrm{CA3} = 12\\times16^2 + 16^1 + 3\\times16^0 = (3235)_{10}$. Note that ACF + 3B2 = E71 and FCF + FA3 = 1F72. Multiplication is also defined in the usual way, e.g. $9\\times\\mathrm B = (99)_{10}$. Which of the following is/are true?",
+    "options": [
+      "The set is a subspace of all n-digit hexadecimal.",
+      "The set is not a subspace of all n-digit hexadecimal because it does not include the \"0\" vector.",
+      "The set is not a subspace because multiplication is undefined.",
+      "The set is a subspace of $\\mathbb R^3$.",
+      "None of the above is true."
+    ],
+    "answerIndices": [
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-17",
+    "question": "Suppose $\\mathbf A = \\begin{bmatrix}1&-5&-1&-2\\\\-4&2&4&-7\\end{bmatrix}$ and $\\mathbf B = \\begin{bmatrix}1&1&2&-2\\\\-1&5&4&-1\\end{bmatrix}$ belong to the inner product space S. Which of the following is/are true?",
+    "options": [
+      "$S = \\mathbb R^{2\\times4}$.",
+      "A and B are linear independent of each other.",
+      "dim(S) is unknown.",
+      "dim(S) = 2.",
+      "None of the above is true."
+    ],
+    "answerIndices": [
+      1,
+      2
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-18",
+    "question": "Suppose $\\mathbf A = \\begin{bmatrix}1&1\\\\1&0\\\\1&1\\end{bmatrix} = \\begin{bmatrix}\\frac{1}{\\sqrt3}&\\frac{1}{\\sqrt6}&-\\frac{1}{\\sqrt2}\\\\ \\frac{1}{\\sqrt3}&-\\frac{2}{\\sqrt6}&0\\\\ \\frac{1}{\\sqrt3}&\\frac{1}{\\sqrt6}&\\frac{1}{\\sqrt2}\\end{bmatrix}\\begin{bmatrix}\\sqrt3&\\frac{2}{\\sqrt3}\\\\0&\\frac{2}{\\sqrt6}\\\\0&0\\end{bmatrix} = \\mathbf{XY}$, then",
+    "options": [
+      "X is not an orthonormal factor of A because it has 3 columns.",
+      "$\\mathrm{null}(\\mathbf A^T) = \\begin{bmatrix}-\\frac{1}{\\sqrt2}\\\\0\\\\\\frac{1}{\\sqrt2}\\end{bmatrix}$.",
+      "col(Y) = col(A).",
+      "Linear combination of the columns of X can be used to compute the column vectors of A.",
+      "None of the above is true."
+    ],
+    "answerIndices": [
+      1,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-19",
+    "question": "Suppose you are given the least squares problem\n$$\\min_{\\theta_1,\\theta_2}\\|\\mathbf X - (\\theta_1\\mathbf A_1 + \\theta_2\\mathbf A_2)\\|_F^2,\\quad\\text{where } \\|\\mathbf A\\|_F^2 = \\mathrm{tr}(\\mathbf A^T\\mathbf A) = \\textstyle\\sum_{i,j}|a_{i,j}|^2.$$\nWhich of the following is/are true?",
+    "options": [
+      "The orthogonality relationships that can be used to solve the problem are $\\mathrm{tr}\\left((\\mathbf X - (\\theta_1\\mathbf A_1 + \\theta_2\\mathbf A_2))^T\\mathbf A_1\\right) = 0$ and $\\mathrm{tr}\\left((\\mathbf X - (\\theta_1\\mathbf A_1 + \\theta_2\\mathbf A_2))^T\\mathbf A_2\\right) = 0$.",
+      "The orthogonality relationships that can be used to solve the problem is $(\\mathbf X - (\\theta_1\\mathbf A_1 + \\theta_2\\mathbf A_2))^T\\mathbf A_1 = \\mathbf 0$ and $(\\mathbf X - (\\theta_1\\mathbf A_1 + \\theta_2\\mathbf A_2))^T\\mathbf A_2 = \\mathbf 0$.",
+      "The orthogonality relationships that can be used to solve the problem is $\\mathrm{tr}\\left((\\mathbf X - (\\theta_1\\mathbf A_1 + \\theta_2\\mathbf A_2))^T\\mathbf X\\right) = 0$ and $\\mathrm{tr}\\left(\\mathbf X^T(\\mathbf X - (\\theta_1\\mathbf A_1 + \\theta_2\\mathbf A_2))\\right) = 0$.",
+      "The orthogonality relationships that can be used to solve the problem is $\\mathrm{tr}\\left(\\mathbf A_1^T(\\mathbf X - (\\theta_1\\mathbf A_1 + \\theta_2\\mathbf A_2))\\right) = 0$ and $\\mathrm{tr}\\left(\\mathbf A_2^T(\\mathbf X - (\\theta_1\\mathbf A_1 + \\theta_2\\mathbf A_2))\\right) = 0$.",
+      "None of the above is true."
+    ],
+    "answerIndices": [
+      0,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學B（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "points": 5,
+    "type": "multiple",
+    "id": "115-grad-tcumathb-20",
+    "question": "What is/are the value(s) of $b_1$ that minimizes $\\int_0^{2\\pi}(b_1\\sin x - y(x))^2dx$?",
+    "options": [
+      "$\\dfrac{\\int_0^{2\\pi}y(x)\\,dx}{\\int_0^{2\\pi}\\sin^2x\\,dx}$.",
+      "$\\dfrac{\\int_0^{2\\pi}y(x)\\sin x\\,dx}{\\int_0^{2\\pi}\\sin^2x\\,dx}$.",
+      "0.",
+      "$\\dfrac{\\int_0^{2\\pi}y(x)\\sin x\\,dx}{\\int_0^{2\\pi}\\sin^2x\\,dx}\\sin x$.",
+      "None of the above is true."
+    ],
+    "answerIndices": [
+      1
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學C（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcumathc-01",
+    "type": "multiple",
+    "points": 5,
+    "question": "Which of the following sets are bases for the vector space $R^3$? [Multiple Answers]",
+    "options": [
+      "$\\{(1,0,-1), (2,5,1), (0,-4,3)\\}$",
+      "$\\{(2,-4,1), (0,3,-1), (6,0,-1)\\}$",
+      "$\\{(1,2,-1), (1,0,2), (2,1,1)\\}$",
+      "$\\{(-1,3,1), (2,-4,-3), (1,-1,-2)\\}$",
+      "$\\{(1,-3,-2), (-3,1,3), (-2,-10,-2)\\}$"
+    ],
+    "answerIndices": [
+      0,
+      2
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學C（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcumathc-02",
+    "type": "multiple",
+    "points": 5,
+    "question": "Let V and W be vector spaces over the same field F and let $T: V \\to W$ be linear. Which of the following statements are false? [Multiple Answers]",
+    "options": [
+      "T is one-to-one if and only if $N(T) = \\{\\mathbf 0\\}$, where $\\mathbf 0$ is the zero vector in V.",
+      "T is onto if and only if R(T) = V.",
+      "If both V and W are finite-dimensional and T is one-to-one, then dim(V) ≥ dim(W).",
+      "If both V and W are finite-dimensional and T is onto, then dim(V) ≥ dim(W).",
+      "If V is finite-dimensional, then dim(V) = nullity(T) + rank(T)."
+    ],
+    "answerIndices": [
+      1,
+      2
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學C（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcumathc-03",
+    "type": "multiple",
+    "points": 5,
+    "question": "Let $A \\in M_{m\\times n}(F)$, where $M_{m\\times n}(F)$ is the vector space consisting of all m × n matrices with entries from a field F. Which of the following statements are true? [Multiple Answers]",
+    "options": [
+      "rank(A) is the maximum number of linearly independent rows of A.",
+      "rank(A) is the maximum number of linearly independent columns of A.",
+      "$\\mathrm{rank}(A^t) \\ne \\mathrm{rank}(A)$, where $A^t$ is the transpose of A.",
+      "If B can be obtained from A by performing a finite number of elementary operations, then rank(B) = rank(A).",
+      "If $\\mathbf b = (b_1, b_2, \\cdots, b_m) \\in F^m$, then the system $A\\mathbf x = \\mathbf b$ of m equations in n unknowns $x_1, x_2, \\cdots, x_n$, where $\\mathbf x = (x_1, x_2, \\cdots, x_n)$, is consistent if and only if $\\mathrm{rank}([A|\\mathbf b]) = \\mathrm{rank}(A) + 1$."
+    ],
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學C（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcumathc-04",
+    "type": "single",
+    "points": 5,
+    "question": "Let $A = \\begin{pmatrix}1&2&3&1&1\\\\1&4&0&1&2\\\\1&2&-3&0&1\\\\1&0&0&0&0\\end{pmatrix}$. What is the rank of A?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 2,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學C（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcumathc-05",
+    "type": "multiple",
+    "points": 5,
+    "question": "Let $A, B \\in M_{n\\times n}(F)$. Which of the following statements are false [Multiple Answers]",
+    "options": [
+      "$\\det(A^t) = \\det(A)$",
+      "$\\det(AB) = \\det(BA)$.",
+      "$\\det(AB) = \\det(A)\\cdot\\det(B)$.",
+      "A is invertible if and only if det(A) = 0.",
+      "If A is invertible and is upper triangular, then $A^{-1}$ is lower triangular."
+    ],
+    "answerIndices": [
+      3,
+      4
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學C（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcumathc-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 10,
+    "question": "Let $\\mathcal V$ be an inner product space, and let $\\mathcal W$ be a finite-dimensional subspace of $\\mathcal V$. If $\\mathbf x \\notin \\mathcal W$, prove that there exists $\\mathbf y \\in \\mathcal V$ such that $\\mathbf y \\in \\mathcal W^\\perp$, but $\\langle\\mathbf x, \\mathbf y\\rangle \\ne 0$.",
+    "blanks": [
+      "取 $\\mathbf y = \\mathbf x - \\mathrm{proj}_{\\mathcal W}\\mathbf x$，則 $\\mathbf y \\in \\mathcal W^\\perp$、$\\mathbf y \\ne \\mathbf 0$，且 $\\langle\\mathbf x, \\mathbf y\\rangle = \\|\\mathbf y\\|^2 \\ne 0$。"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學C（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcumathc-07",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 15,
+    "question": "For the matrix\n$$\\mathbf M = \\begin{bmatrix}5&4&3\\\\-1&0&-3\\\\1&-2&1\\end{bmatrix},$$\n(i) (10%) Find the <i>Eigenvalues</i> and <i>Eigenvectors</i> for M.\n(ii) (5%) Show that there exists a matrix J, which is similar to the matrix M in the <i>Jordan form</i>, i.e., $\\mathbf J = \\mathbf Q^{-1}\\mathbf M\\mathbf Q$.",
+    "blanks": [
+      "(i) λ = −2：$(-1,1,1)^T$；λ = 4（二重根）：只有一個獨立特徵向量 $(1,-1,1)^T$。(ii) $\\mathbf Q = \\begin{bmatrix}-1&1&1\\\\1&-1&0\\\\1&1&0\\end{bmatrix}$，$\\mathbf J = \\begin{bmatrix}-2&0&0\\\\0&4&1\\\\0&0&4\\end{bmatrix}$。"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學C（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcumathc-08",
+    "type": "single",
+    "points": 10,
+    "question": "Find the solution to\n$$y'(t) + 4\\int_0^t y(u)\\cos[2(t-u)]\\,du - 1 = 0,\\qquad y(0) = 0.$$",
+    "options": [
+      "$y(t) = \\frac12t^3 + 5t$.",
+      "$y(t) = \\frac23t^3 + t$.",
+      "$y(t) = \\frac{t^3}{2} + \\frac{\\sqrt2}{8}\\sin(2\\sqrt2t)$.",
+      "$y(t) = \\frac23t^3 + t + \\frac{\\sqrt2}{8}\\sin(2\\sqrt2t)$.",
+      "$y(t) = \\frac t2 + \\frac{\\sqrt2}{8}\\sin(2\\sqrt2t)$."
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學C（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcumathc-09",
+    "type": "single",
+    "points": 15,
+    "question": "Let $a, b, c, d \\in \\mathcal R$ be constants and consider the differential equation\n$$t^2\\frac{dx}{dt} + (at + b)x = ct + d,$$\nwhere b ≠ 0. For a positive integer n, a solution is called an nth-order polynomial solution if it is an nth-order polynomial of t containing a nonzero nth-order term. Find the necessary and sufficient condition for the equation to have no nth-order polynomial solution for any positive integer n ($n \\in \\mathcal N$), and express the condition with a, b, c, and d.",
+    "options": [
+      "$-a \\notin \\mathcal N$ and $bc + nd = 0$.",
+      "$a = -n$ and $bc + nd \\ne 0$.",
+      "$-a \\notin \\mathcal N$ or $bc + nd \\ne 0$.",
+      "$a = -n$ or $bc + nd \\ne 0$.",
+      "$-a \\notin \\mathcal N$ or $bc = ad$."
+    ],
+    "answerIndex": 4,
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "工程數學C（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcumathc-10",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 25,
+    "question": "For the following two problems, suppose that the equation\n$$x\\frac{\\partial w}{\\partial x} + \\frac{\\partial w}{\\partial t} = xt,$$\nhas the conditions: w(x, 0) = 0 if x ≥ 0, w(0, t) = 0 if t ≥ 0.\n(i) (12%) Please solve this equation for w(x, t) by using <i>Separating Variables</i>.\n(ii) (13%) Please solve this equation for w(x, t) by using <i>Laplace transforms</i>.",
+    "blanks": [
+      "$w(x,t) = x\\left(t - 1 + e^{-t}\\right)$"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "通訊系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucomm-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "Consider a double sideband-suppressed carrier (DSB-SC) modulated wave $s(t) = A_cm(t)\\cos(2\\pi f_ct)$ resulting from the message signal m(t) and carrier $A_c\\cos(2\\pi f_ct)$. A coherent detector as shown below is used to demodulate s(t). (The local oscillator output is $A_c'\\cos(2\\pi f_ct + \\phi)$.)\nThere is a phase error φ in the local oscillator, where −π < φ < π. The spectrum M(f) of the message signal m(t) is nonzero only for |f| < W, and $f_c > W$. The frequency response of the low-pass filter is H(f) = 1 for |f| ≤ W and H(f) = 0 for |f| > W.\n(a) (6 pt) Find the product modulator output v(t), expressed in terms of m(t). Also plot the magnitude spectrum |V(f)| of v(t). For illustration, assume M(f) = 1 − |f|/W for |f| ≤ W and M(f) = 0 for |f| > W.\n(b) (4 pt) Find the low-pass filter output $v_o(t)$, expressed in terms of m(t).\n(c) (4 pt) What value(s) of φ can give the maximum average power of $v_o(t)$? What value(s) of φ can give the minimum average power of $v_o(t)$?",
+    "blanks": [
+      "(a) $v(t) = \\frac{A_cA_c'}{2}m(t)[\\cos\\phi + \\cos(4\\pi f_ct + \\phi)]$；(b) $v_o(t) = \\frac{A_cA_c'}{2}\\cos\\phi\\,m(t)$；(c) φ = 0 時最大，φ = ±π/2 時最小（為 0）。"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-tcucomm-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "通訊系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucomm-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 19,
+    "question": "Suppose the Fourier transform P(f) of a pulse p(t) satisfies the <i>Nyquist criterion</i>\n$$\\sum_{n=-\\infty}^{\\infty}P\\left(f - \\frac{n}{T_b}\\right) = T_b,$$\nwhere $T_b > 0$ is the bit duration.\n(a) (4 pt) Find $p(mT_b)$ for all integers m.\n(b) (5 pt) Let W be the bandwidth of P(f) such that P(f) is zero for |f| > W. Find the minimum bandwidth W such that the Nyquist criterion is satisfied. Also specify the spectrum $P_{\\text{opt}}(f)$ that achieves the minimum bandwidth W.\n(c) (5 pt) Prove that the raised cosine spectrum $P_{\\text{rc}}(f)$ satisfies the Nyquist criterion, where\n$$P_{\\text{rc}}(f) = \\begin{cases}\\frac{T_b}{2}[1 + \\cos(\\pi T_bf)], & |f| < 1/T_b\\\\ 0, & |f| \\ge 1/T_b\\end{cases}.$$\n(d) (5 pt) Find the corresponding time-domain pulse $p_{\\text{rc}}(t)$.",
+    "blanks": [
+      "(a) p(0) = 1，$p(mT_b) = 0$（m ≠ 0）；(b) $W_{\\min} = \\frac{1}{2T_b}$，$P_{\\text{opt}}(f) = T_b$（|f| < 1/(2T_b)），其餘為 0；(d) $p_{\\text{rc}}(t) = \\dfrac{\\mathrm{sinc}(2t/T_b)}{1 - 4t^2/T_b^2}$。"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "通訊系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucomm-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 19,
+    "question": "Consider the modulation scheme with signals $S_i(t) = A_i\\cos(\\omega_ct + B_i)$, 0 ≤ t ≤ T, i = 1, 2, …, 8, where $B_i = \\frac\\pi4(i-1)$ and\n$$A_i = \\begin{cases}r_1, & \\text{when } i \\text{ is odd}\\\\ r_2, & \\text{when } i \\text{ is even}\\end{cases},\\qquad r_1 \\le r_2.$$\n(a) (6 pt) Assume that the eight signals are transmitted with equal probability over an AWGN channel with zero-mean noise and a power spectral density of $\\frac{N_0}{2}$. Design an optimal coherent detector that minimizes the symbol error probability. Then, plot the corresponding signal constellation points along with the optimal decision regions.\n(b) (7 pt) Determine the value of $\\frac{r_2}{r_1}$ that minimizes the symbol error probability under a fixed average energy constraint.\n(c) (6 pt) Based on the result in (b), use the pairwise error probability to approximate the average symbol error probability as a function of $r_1$ and $N_0$. (Hint: use the Q(·) function or the erfc(·) function to express the error probability, also applied to Problem 4 below.)",
+    "blanks": [
+      "(a) 用 cos、sin 兩個相關器投影後做最小距離（ML）判決，決策區為星座點的 Voronoi 區域；(b) $\\frac{r_2}{r_1} = \\frac{\\sqrt2 + \\sqrt6}{2} \\approx 1.93$；(c) $P_s \\approx 3Q\\!\\left(\\frac{r_1}{\\sqrt{N_0}}\\right)$（$r_1$ 取訊號空間半徑）。"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "通訊系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucomm-04",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 14,
+    "question": "Consider a communication system employing M-ary FSK signaling, where the m-th transmitted waveform is given by $s_m(t) = \\sqrt{\\frac{2E_s}{T}}\\cos(2\\pi f_mt)$, 0 ≤ t ≤ T, m = 1, 2, …, M with M = 16 and a frequency spacing of $\\Delta f = \\frac1T$. A coherent receiver is assumed. The signals propagate through an AWGN channel with zero-mean noise and a power spectral density of $\\frac{N_0}{2}$.\n(a) (9 pt) Please provide a detailed derivation of the closed-form expression for the union bound of the symbol error probability.\n(b) (5 pt) If $\\frac{E_s}{N_0} = 4$, please determine the value of the union bound of symbol error probability and approximate the bit error probability.",
+    "blanks": [
+      "(a) $P_s \\le (M-1)Q\\!\\left(\\sqrt{E_s/N_0}\\right)$；(b) $P_s \\le 15Q(2) \\approx 0.341$，$P_b \\approx \\frac{8}{15}P_s \\le 8Q(2) \\approx 0.182$。"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "通訊系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucomm-05",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 17,
+    "question": "Let S = {A, B, C, D} be the sample space of a random experiment with probability p(A) = 1/2, p(B) = 1/4, p(C) = 1/8, and p(D) = 1/8. We can represent the outcomes (symbols) A, B, C, D using binary digits. For example, assign A = 00, B = 01, C = 10, D = 11; we say that 00, 01, 10, and 11 are the binary codewords of the symbols A, B, C, D.\n(a) (3 pt) What is the average number of \"0\" used to denote the symbols A, B, C, D in the above problem statement?\n(b) (5 pt) If we can reassign binary codewords to denote A, B, C, D, what is the smallest average number of bits that can be used to denote the symbols A, B, C, D?\n(c) (5 pt) Give an assignment that can achieve the result obtained in Subproblem (b). The codeword should be instantaneously decodable, that is, no codeword is a prefix of another codeword.\n(d) (4 pt) What is the average number of \"0\" that appears in the codeword sequence for the codeword assignment in Subproblem (c)?",
+    "blanks": [
+      "(a) 1.375 個；(b) 1.75 bits；(c) A = 0、B = 10、C = 110、D = 111；(d) 每個符號平均 0.875 個「0」（佔全部位元的一半）。"
+    ],
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "通訊系統（台聯大）",
+    "school": "台聯大",
+    "examGroup": "電機類",
+    "id": "115-grad-tcucomm-06",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 17,
+    "question": "Let F = {0, 1} be binary field, and let $h(x) = 1 + X^2 + X^3 + X^4$ be a polynomial over F.\n(a) (4 pt) Find a polynomial g(x) such that $g(x)h(x) = X^7 + 1$.\n(b) (3 pt) Use the polynomial g(x) in Subproblem (a) to make a generator matrix G for a linear (n, k) code with n = 7 and k = 4. What is the G matrix?\n(c) (5 pt) Derive from G to obtain a generator matrix G′ in systematic form, so that with G′ as the encoder, data bits appear in the first 4 bits of the codeword. What is the G′ matrix?\n(d) (5 pt) Suppose v = [1, 0, 0, 0, 1, 1, 0] is the received word, which has one bit in error. What is the correct codeword?",
+    "blanks": [
+      "(a) $g(x) = 1 + x^2 + x^3$；(b) 列為 1011000、0101100、0010110、0001011；(c) G′ 列為 1000101、0100111、0010110、0001011；(d) 正確碼字 [1, 0, 0, 1, 1, 1, 0]。"
+    ],
+    "explanation": ""
   }
 ]
