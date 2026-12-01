@@ -52616,7 +52616,7 @@
     "year": 114,
     "subject": "數學A",
     "points": 5,
-    "question": "1. 不透明袋中有藍、綠色球各若干顆，且球上皆有 1 或 2 的編號，其顆數如下表：1 號：藍 2、綠 4；2 號：藍 3、綠 $k$。例如標有 1 號的藍色球有 2 顆。從此袋中隨機抽取一球（每顆球被抽到的機率相等），若已知抽到藍色球的事件與抽到 1 號球的事件互相獨立，試問 $k$ 值為何？",
+    "question": "1. 不透明袋中有藍、綠色球各若干顆，且球上皆有 1 或 2 的編號，其顆數如下表，例如標有 1 號的藍色球有 2 顆。從此袋中隨機抽取一球（每顆球被抽到的機率相等），若已知抽到藍色球的事件與抽到 1 號球的事件互相獨立，試問 $k$ 值為何？",
     "options": [
       "2",
       "3",
@@ -52625,6 +52625,7 @@
       "6"
     ],
     "answerIndex": 4,
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/114-gsat-mathA-01.png\" alt=\"球的顆數表（藍、綠；1 號、2 號）\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": "【獨立：$P(A \\cap B) = P(A)P(B)$】\n總球數 $9 + k$。藍球 5 顆、1 號球 6 顆、1 號藍球 2 顆：\n$$\\frac{2}{9+k} = \\frac{5}{9+k}\\cdot\\frac{6}{9+k} \\implies 2(9+k) = 30 \\implies k = 6$$\n\n故選 (E)"
   },
   {
