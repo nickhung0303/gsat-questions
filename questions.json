@@ -52729,11 +52729,11 @@
     "subject": "數學A",
     "type": "multiple",
     "points": 5,
-    "question": "7. 已知數列 $\\langle a_n\\rangle$ 滿足 $3a_{n+1} = a_n + n$（對任意正整數 $n$ 都成立）且 $a_1 = 2$。令數列 $\\langle b_n\\rangle$ 滿足 $b_n = a_n - \\dfrac n2 + \\dfrac34$。試選出正確的選項。",
+    "question": "7. 已知數列 $<a_n>$ 滿足 $3a_{n+1} = a_n + n$（對任意正整數 $n$ 都成立）且 $a_1 = 2$。令數列 $<b_n>$ 滿足 $b_n = a_n - \\dfrac n2 + \\dfrac34$。試選出正確的選項。",
     "options": [
       "$a_2 = 2$",
       "$b_2 = \\dfrac34$",
-      "數列 $\\langle b_n\\rangle$ 是公比為 $\\dfrac23$ 的等比數列",
+      "數列 $<b_n>$ 是公比為 $\\dfrac23$ 的等比數列",
       "對於任意正整數 $n$，$3^n a_n$ 皆為正整數",
       "$b_{10} < 10^{-4}$"
     ],
@@ -54273,7 +54273,7 @@
     "options": [
       "$p_{n+1} > p_n$",
       "$p_3 = 0.3$",
-      "$\\langle p_n\\rangle$ 為等差數列",
+      "$<p_n>$ 為等差數列",
       "玩此遊戲兩次以上，第一次未中獎且第二次中獎的機率等於 $p_2 - p_1$",
       "玩此遊戲 $n$ 次且 $n \\ge 2$ 時，至少中獎 2 次的機率等於 $2p_n$"
     ],
@@ -54956,7 +54956,7 @@
     "year": 111,
     "subject": "數學A",
     "points": 5,
-    "question": "4. 設等差數列 $\\langle a_n\\rangle$ 之首項 $a_1$ 與公差 $d$ 皆為正數，且 $\\log a_1, \\log a_3, \\log a_6$ 依序也成等差數列。試選出數列 $\\log a_1, \\log a_3, \\log a_6$ 的公差。",
+    "question": "4. 設等差數列 $<a_n>$ 之首項 $a_1$ 與公差 $d$ 皆為正數，且 $\\log a_1, \\log a_3, \\log a_6$ 依序也成等差數列。試選出數列 $\\log a_1, \\log a_3, \\log a_6$ 的公差。",
     "options": [
       "$\\log d$",
       "$\\log\\dfrac23$",
@@ -223900,7 +223900,7 @@
       "$a_1 = 75$",
       "第 $n$ 次稀釋完，B 瓶的含糖量為 $50 - \\dfrac12a_n$ 公克",
       "$a_{n+1} = \\dfrac12a_n + \\dfrac12\\left(100 - \\dfrac12a_n\\right)$",
-      "可找到實數 $c$ 滿足數列 $\\langle a_n - c\\rangle$ 為公比是 $\\dfrac14$ 的等比數列",
+      "可找到實數 $c$ 滿足數列 $<a_n - c>$ 為公比是 $\\dfrac14$ 的等比數列",
       "第 100 次稀釋完，A 瓶的含糖量小於 60 公克"
     ],
     "answerIndices": [
@@ -224833,12 +224833,12 @@
     "subject": "數學甲",
     "type": "multiple",
     "points": 8,
-    "question": "5. 有一實數數列 $\\langle a_n\\rangle$，其中 $a_n = \\cos\\left(n\\pi - \\dfrac{\\pi}{6}\\right)$，$n$ 為正整數。試選出正確的選項。",
+    "question": "5. 有一實數數列 $<a_n>$，其中 $a_n = \\cos\\left(n\\pi - \\dfrac{\\pi}{6}\\right)$，$n$ 為正整數。試選出正確的選項。",
     "options": [
       "$a_1 = -\\dfrac12$",
       "$a_2 = a_3$",
       "$a_4 = a_{24}$",
-      "$\\langle a_n\\rangle$ 為收斂數列，且 $\\displaystyle\\lim_{n\\to\\infty}a_n < 1$",
+      "$<a_n>$ 為收斂數列，且 $\\displaystyle\\lim_{n\\to\\infty}a_n < 1$",
       "$\\displaystyle\\sum_{n=1}^{\\infty}(a_n)^n = 3 - 2\\sqrt3$"
     ],
     "answerIndices": [
@@ -225590,14 +225590,14 @@
       "若 $\\alpha = 1$ 且 $\\beta = \\dfrac{3\\pi}{7}$，則 $x_{10} = x_3$",
       "若 $y_3 = 0$，則 $y_6 = 0$",
       "若 $x_3 = 1$，則 $x_6 = 1$",
-      "若數列 $\\langle y_n\\rangle$ 收斂，則 $\\alpha \\le 1$",
-      "若數列 $\\langle x_n\\rangle$ 收斂，則數列 $\\langle y_n\\rangle$ 也收斂"
+      "若數列 $<y_n>$ 收斂，則 $\\alpha \\le 1$",
+      "若數列 $<x_n>$ 收斂，則數列 $<y_n>$ 也收斂"
     ],
     "answerIndices": [
       1,
       4
     ],
-    "explanation": "$x_n = \\alpha^n\\cos n\\beta$，$y_n = \\alpha^n\\sin n\\beta$。\n• (A) 錯誤：$x_{10} = \\cos\\dfrac{30\\pi}{7} = \\cos\\dfrac{2\\pi}{7}$，$x_3 = \\cos\\dfrac{9\\pi}{7} = \\cos\\dfrac{5\\pi}{7}$，不相等。\n• (B) 正確：$\\sin3\\beta = 0 \\Rightarrow \\sin6\\beta = 2\\sin3\\beta\\cos3\\beta = 0$。\n• (C) 錯誤：$x_6 = \\alpha^6(2\\cos^23\\beta - 1) = 2x_3^2 - \\alpha^6 = 2 - \\alpha^6$，$\\alpha \\ne 1$ 時不等於 1（例如 $z^3 = 1 + i$）。\n• (D) 錯誤：$z = 2$ 時 $y_n = 0$ 收斂，但 $\\alpha = 2$。\n• (E) 正確：$\\alpha < 1$ 時兩數列都收斂到 0；$\\alpha \\ge 1$ 時 $\\langle x_n\\rangle$ 收斂只能 $\\alpha = 1$ 且 $\\beta = 0$（此時 $y_n = 0$）；其他情形 $\\cos n\\beta$ 不會趨近定值，$x_n$ 發散。\n\n故選 (B)(E)"
+    "explanation": "$x_n = \\alpha^n\\cos n\\beta$，$y_n = \\alpha^n\\sin n\\beta$。\n• (A) 錯誤：$x_{10} = \\cos\\dfrac{30\\pi}{7} = \\cos\\dfrac{2\\pi}{7}$，$x_3 = \\cos\\dfrac{9\\pi}{7} = \\cos\\dfrac{5\\pi}{7}$，不相等。\n• (B) 正確：$\\sin3\\beta = 0 \\Rightarrow \\sin6\\beta = 2\\sin3\\beta\\cos3\\beta = 0$。\n• (C) 錯誤：$x_6 = \\alpha^6(2\\cos^23\\beta - 1) = 2x_3^2 - \\alpha^6 = 2 - \\alpha^6$，$\\alpha \\ne 1$ 時不等於 1（例如 $z^3 = 1 + i$）。\n• (D) 錯誤：$z = 2$ 時 $y_n = 0$ 收斂，但 $\\alpha = 2$。\n• (E) 正確：$\\alpha < 1$ 時兩數列都收斂到 0；$\\alpha \\ge 1$ 時 $<x_n>$ 收斂只能 $\\alpha = 1$ 且 $\\beta = 0$（此時 $y_n = 0$）；其他情形 $\\cos n\\beta$ 不會趨近定值，$x_n$ 發散。\n\n故選 (B)(E)"
   },
   {
     "id": "113-ast-ma-09",
@@ -226241,11 +226241,11 @@
     "subject": "數學甲",
     "type": "multiple",
     "points": 8,
-    "question": "8. 假設兩數列 $\\langle a_n\\rangle$、$\\langle b_n\\rangle$，對所有正整數 $n$ 都滿足 $b_n + \\dfrac{4n - 1}{n} < a_n < 3b_n$。已知 $\\displaystyle\\lim_{n\\to\\infty}a_n = 6$，試選出正確的選項。",
+    "question": "8. 假設兩數列 $<a_n>$、$<b_n>$，對所有正整數 $n$ 都滿足 $b_n + \\dfrac{4n - 1}{n} < a_n < 3b_n$。已知 $\\displaystyle\\lim_{n\\to\\infty}a_n = 6$，試選出正確的選項。",
     "options": [
       "$b_n < 6 - \\dfrac{4n - 1}{n}$",
       "$b_n > \\dfrac{4n - 1}{2n}$",
-      "數列 $\\langle b_n\\rangle$ 有可能發散",
+      "數列 $<b_n>$ 有可能發散",
       "$a_{10000} < 6.1$",
       "$a_{10000} > 5.9$"
     ],
@@ -226902,11 +226902,11 @@
     "subject": "數學乙",
     "type": "multiple",
     "points": 8,
-    "question": "6. 已知實數數列 $\\langle a_n\\rangle$ 滿足 $a_1 = 1$，$a_{n+1} = \\dfrac{2n + 1}{2n - 1}a_n$，$n$ 為正整數。試選出正確的選項。",
+    "question": "6. 已知實數數列 $<a_n>$ 滿足 $a_1 = 1$，$a_{n+1} = \\dfrac{2n + 1}{2n - 1}a_n$，$n$ 為正整數。試選出正確的選項。",
     "options": [
       "$a_2 = 3$",
       "$a_4 = 9$",
-      "$\\langle a_n\\rangle$ 為等比數列",
+      "$<a_n>$ 為等比數列",
       "$\\displaystyle\\sum_{n=1}^{20}a_n = 400$",
       "$\\displaystyle\\lim_{n\\to\\infty}\\frac{a_n}{n} = 2$"
     ],
@@ -228367,7 +228367,7 @@
     "subject": "數學乙",
     "type": "fill",
     "selfGrade": true,
-    "question": "【非選擇題二】等比數列 $\\langle a_n\\rangle$ 的前三項可表為 $a_1 = x^2 + x + 3$、$a_2 = 2x + 2$、$a_3 = x + 2$，其中 $x$ 為實數。試回答下列問題。\n(1) 試求 $x$ 的所有可能值。（6 分）",
+    "question": "【非選擇題二】等比數列 $<a_n>$ 的前三項可表為 $a_1 = x^2 + x + 3$、$a_2 = 2x + 2$、$a_3 = x + 2$，其中 $x$ 為實數。試回答下列問題。\n(1) 試求 $x$ 的所有可能值。（6 分）",
     "points": 6,
     "blanks": [
       "$x = 2$、$\\dfrac{-1 + \\sqrt5}{2}$、$\\dfrac{-1 - \\sqrt5}{2}$"
@@ -228384,7 +228384,7 @@
     "subject": "數學乙",
     "type": "fill",
     "selfGrade": true,
-    "question": "【非選擇題二】等比數列 $\\langle a_n\\rangle$ 的前三項可表為 $a_1 = x^2 + x + 3$、$a_2 = 2x + 2$、$a_3 = x + 2$，其中 $x$ 為實數。試回答下列問題。\n(2) 已知數列 $\\langle a_n\\rangle$ 的每一項都是有理數，試求 $x$ 的值及所對應的公比。（4 分）",
+    "question": "【非選擇題二】等比數列 $<a_n>$ 的前三項可表為 $a_1 = x^2 + x + 3$、$a_2 = 2x + 2$、$a_3 = x + 2$，其中 $x$ 為實數。試回答下列問題。\n(2) 已知數列 $<a_n>$ 的每一項都是有理數，試求 $x$ 的值及所對應的公比。（4 分）",
     "points": 4,
     "blanks": [
       "x = 2",
@@ -228403,7 +228403,7 @@
     "subject": "數學乙",
     "type": "fill",
     "selfGrade": true,
-    "question": "【非選擇題二】等比數列 $\\langle a_n\\rangle$ 的前三項可表為 $a_1 = x^2 + x + 3$、$a_2 = 2x + 2$、$a_3 = x + 2$，其中 $x$ 為實數。試回答下列問題。\n(3) 已知數列 $\\langle a_n\\rangle$ 並不是每一項都是有理數，試求 $x$ 的值及所對應的公比。（5 分）",
+    "question": "【非選擇題二】等比數列 $<a_n>$ 的前三項可表為 $a_1 = x^2 + x + 3$、$a_2 = 2x + 2$、$a_3 = x + 2$，其中 $x$ 為實數。試回答下列問題。\n(3) 已知數列 $<a_n>$ 並不是每一項都是有理數，試求 $x$ 的值及所對應的公比。（5 分）",
     "points": 5,
     "blanks": [
       "$x = \\dfrac{-1 + \\sqrt5}{2}$，公比 $\\dfrac{1 + \\sqrt5}{4}$",
@@ -228515,7 +228515,7 @@
     "subject": "數學甲",
     "type": "multiple",
     "points": 8,
-    "question": "6. 設 $\\langle a_n\\rangle$、$\\langle b_n\\rangle$ 為兩實數數列，且對所有的正整數 $n$，$a_n < b_n^2 < a_{n+1}$ 均成立。若已知 $\\displaystyle\\lim_{n\\to\\infty}a_n = 4$，試選出正確的選項。",
+    "question": "6. 設 $<a_n>$、$<b_n>$ 為兩實數數列，且對所有的正整數 $n$，$a_n < b_n^2 < a_{n+1}$ 均成立。若已知 $\\displaystyle\\lim_{n\\to\\infty}a_n = 4$，試選出正確的選項。",
     "options": [
       "對所有的正整數 $n$，$a_n > 3$ 均成立",
       "存在正整數 $n$，使得 $a_{n+1} > 4$",
@@ -228527,7 +228527,7 @@
       2,
       3
     ],
-    "explanation": "由條件 $a_n < a_{n+1}$，$\\langle a_n\\rangle$ 嚴格遞增且趨近 4，所以每一項都小於 4。\n• (A) 錯誤：前幾項可以很小，例如 $a_1 = 0$。\n• (B) 錯誤：遞增數列的每項都小於極限 4。\n• (C) 正確：$b_n^2 < a_{n+1} < b_{n+1}^2$。\n• (D) 正確：夾擠定理。\n• (E) 錯誤：例如 $b_n = (-1)^n\\sqrt{c_n}$ 正負交替，$b_n$ 沒有極限。\n\n故選 (C)(D)"
+    "explanation": "由條件 $a_n < a_{n+1}$，$<a_n>$ 嚴格遞增且趨近 4，所以每一項都小於 4。\n• (A) 錯誤：前幾項可以很小，例如 $a_1 = 0$。\n• (B) 錯誤：遞增數列的每項都小於極限 4。\n• (C) 正確：$b_n^2 < a_{n+1} < b_{n+1}^2$。\n• (D) 正確：夾擠定理。\n• (E) 錯誤：例如 $b_n = (-1)^n\\sqrt{c_n}$ 正負交替，$b_n$ 沒有極限。\n\n故選 (C)(D)"
   },
   {
     "id": "108-ast-ma-07",
@@ -229513,7 +229513,7 @@
     "subject": "數學乙",
     "type": "multiple",
     "points": 8,
-    "question": "4. 已知數列 $\\langle a_n\\rangle$、$\\langle b_n\\rangle$、$\\langle c_n\\rangle$、$\\langle d_n\\rangle$、$\\langle e_n\\rangle$ 定義如下：$a_n = (-1)^n$；$b_n = a_n + a_{n+1}$；$c_n = \\left(\\dfrac{-\\sqrt{10}}{3}\\right)^n$；$d_n = \\dfrac13c_n$；$e_n = \\dfrac{1}{c_n}$；其中 $n = 1, 2, 3, \\cdots$。下列選項中，試選出會收斂的無窮級數。",
+    "question": "4. 已知數列 $<a_n>$、$<b_n>$、$<c_n>$、$<d_n>$、$<e_n>$ 定義如下：$a_n = (-1)^n$；$b_n = a_n + a_{n+1}$；$c_n = \\left(\\dfrac{-\\sqrt{10}}{3}\\right)^n$；$d_n = \\dfrac13c_n$；$e_n = \\dfrac{1}{c_n}$；其中 $n = 1, 2, 3, \\cdots$。下列選項中，試選出會收斂的無窮級數。",
     "options": [
       "$\\displaystyle\\sum_{n=1}^{\\infty}a_n$",
       "$\\displaystyle\\sum_{n=1}^{\\infty}b_n$",
@@ -230011,7 +230011,7 @@
     "subject": "數學",
     "type": "fill",
     "points": 5,
-    "question": "A. 遞迴數列 $\\langle a_n\\rangle$ 滿足 $a_n = a_{n-1} + f(n - 2)$，其中 $n \\ge 2$ 且 $f(x)$ 為二次多項式。若 $a_1 = 1, a_2 = 2, a_3 = 5, a_4 = 12$，則 $a_5 =$ ⑭⑮。",
+    "question": "A. 遞迴數列 $<a_n>$ 滿足 $a_n = a_{n-1} + f(n - 2)$，其中 $n \\ge 2$ 且 $f(x)$ 為二次多項式。若 $a_1 = 1, a_2 = 2, a_3 = 5, a_4 = 12$，則 $a_5 =$ ⑭⑮。",
     "blanks": [
       "2",
       "5"
@@ -230829,7 +230829,7 @@
     "year": 105,
     "subject": "數學",
     "points": 5,
-    "question": "6. 設 $\\langle a_n\\rangle$ 為一等比數列。已知前十項的和為 $\\displaystyle\\sum_{k=1}^{10}a_k = 80$，前五個奇數項的和為 $a_1 + a_3 + a_5 + a_7 + a_9 = 120$，請選出首項 $a_1$ 的正確範圍。",
+    "question": "6. 設 $<a_n>$ 為一等比數列。已知前十項的和為 $\\displaystyle\\sum_{k=1}^{10}a_k = 80$，前五個奇數項的和為 $a_1 + a_3 + a_5 + a_7 + a_9 = 120$，請選出首項 $a_1$ 的正確範圍。",
     "options": [
       "$a_1 < 80$",
       "$80 \\le a_1 < 90$",
@@ -231268,7 +231268,7 @@
     "options": [
       "$c_1 = \\dfrac52$",
       "$c_2 > c_1$",
-      "數列 $\\langle c_{n+1} - c_n\\rangle$ 是一個等比數列",
+      "數列 $<c_{n+1} - c_n>$ 是一個等比數列",
       "$\\displaystyle\\lim_{n\\to\\infty}c_n = 2$",
       "$c_{1000} > 2$"
     ],
@@ -231679,7 +231679,7 @@
     "subject": "數學乙",
     "type": "fill",
     "points": 6,
-    "question": "C. 設 $\\langle a_n\\rangle$ 為一等差數列。已知 $a_2 + a_4 + a_6 = 186$，$a_3 + a_7 = 110$。令 $s_n = a_1 + a_2 + \\cdots + a_n$。則極限 $\\displaystyle\\lim_{n\\to\\infty}\\frac{s_n}{n^2} = \\dfrac{⑯⑰}{⑱}$。（請化為最簡分數）",
+    "question": "C. 設 $<a_n>$ 為一等差數列。已知 $a_2 + a_4 + a_6 = 186$，$a_3 + a_7 = 110$。令 $s_n = a_1 + a_2 + \\cdots + a_n$。則極限 $\\displaystyle\\lim_{n\\to\\infty}\\frac{s_n}{n^2} = \\dfrac{⑯⑰}{⑱}$。（請化為最簡分數）",
     "blanks": [
       "-",
       "7",
@@ -232466,7 +232466,7 @@
     "subject": "數學甲",
     "type": "fill",
     "selfGrade": true,
-    "question": "【非選擇題二】設無窮數列 $\\langle a_n\\rangle$ 符合 $a_0 = 0$ 且當 $n \\ge 1$ 時，$a_n$ 滿足 $a_n - a_{n-1} = \\left(\\dfrac15\\right)^n$（當 $n$ 為偶數），$a_n - a_{n-1} = \\left(\\dfrac15\\right)^n - \\left(\\dfrac13\\right)^n$（當 $n$ 為奇數）。試回答下列問題。\n(1) 將 $a_6$ 寫成兩個等比級數的差，其中一個有 6 項，另一個有 3 項。（2 分）",
+    "question": "【非選擇題二】設無窮數列 $<a_n>$ 符合 $a_0 = 0$ 且當 $n \\ge 1$ 時，$a_n$ 滿足 $a_n - a_{n-1} = \\left(\\dfrac15\\right)^n$（當 $n$ 為偶數），$a_n - a_{n-1} = \\left(\\dfrac15\\right)^n - \\left(\\dfrac13\\right)^n$（當 $n$ 為奇數）。試回答下列問題。\n(1) 將 $a_6$ 寫成兩個等比級數的差，其中一個有 6 項，另一個有 3 項。（2 分）",
     "points": 2,
     "blanks": [
       "$a_6 = \\displaystyle\\sum_{k=1}^{6}\\left(\\frac15\\right)^k - \\left[\\frac13 + \\left(\\frac13\\right)^3 + \\left(\\frac13\\right)^5\\right]$"
@@ -232483,7 +232483,7 @@
     "subject": "數學甲",
     "type": "fill",
     "selfGrade": true,
-    "question": "【非選擇題二】設無窮數列 $\\langle a_n\\rangle$ 符合 $a_0 = 0$ 且當 $n \\ge 1$ 時，$a_n$ 滿足 $a_n - a_{n-1} = \\left(\\dfrac15\\right)^n$（當 $n$ 為偶數），$a_n - a_{n-1} = \\left(\\dfrac15\\right)^n - \\left(\\dfrac13\\right)^n$（當 $n$ 為奇數）。試回答下列問題。\n(2) 求 $\\displaystyle\\lim_{n\\to\\infty}a_{2n}$ 的值。（3 分）",
+    "question": "【非選擇題二】設無窮數列 $<a_n>$ 符合 $a_0 = 0$ 且當 $n \\ge 1$ 時，$a_n$ 滿足 $a_n - a_{n-1} = \\left(\\dfrac15\\right)^n$（當 $n$ 為偶數），$a_n - a_{n-1} = \\left(\\dfrac15\\right)^n - \\left(\\dfrac13\\right)^n$（當 $n$ 為奇數）。試回答下列問題。\n(2) 求 $\\displaystyle\\lim_{n\\to\\infty}a_{2n}$ 的值。（3 分）",
     "points": 3,
     "blanks": [
       "$-\\dfrac18$"
@@ -232500,7 +232500,7 @@
     "subject": "數學甲",
     "type": "fill",
     "selfGrade": true,
-    "question": "【非選擇題二】設無窮數列 $\\langle a_n\\rangle$ 符合 $a_0 = 0$ 且當 $n \\ge 1$ 時，$a_n$ 滿足 $a_n - a_{n-1} = \\left(\\dfrac15\\right)^n$（當 $n$ 為偶數），$a_n - a_{n-1} = \\left(\\dfrac15\\right)^n - \\left(\\dfrac13\\right)^n$（當 $n$ 為奇數）。試回答下列問題。\n(3) 證明：當 $n \\ge 0$ 時 $a_{2n+2} - a_{2n} < 0$。並依此說明對於所有正整數 $n$，不等式 $-\\dfrac18 \\le a_{2n} < 0$ 恆成立。（8 分）",
+    "question": "【非選擇題二】設無窮數列 $<a_n>$ 符合 $a_0 = 0$ 且當 $n \\ge 1$ 時，$a_n$ 滿足 $a_n - a_{n-1} = \\left(\\dfrac15\\right)^n$（當 $n$ 為偶數），$a_n - a_{n-1} = \\left(\\dfrac15\\right)^n - \\left(\\dfrac13\\right)^n$（當 $n$ 為奇數）。試回答下列問題。\n(3) 證明：當 $n \\ge 0$ 時 $a_{2n+2} - a_{2n} < 0$。並依此說明對於所有正整數 $n$，不等式 $-\\dfrac18 \\le a_{2n} < 0$ 恆成立。（8 分）",
     "points": 8,
     "blanks": [
       "$a_{2n+2} - a_{2n} = \\dfrac{6}{25}\\left(\\dfrac15\\right)^{2n} - \\dfrac13\\left(\\dfrac13\\right)^{2n} < 0$，數列遞減趨近 $-\\dfrac18$"
@@ -234015,7 +234015,7 @@
     "subject": "數學",
     "type": "multiple",
     "points": 5,
-    "question": "12. 設實數組成的數列 $\\langle a_n\\rangle$ 是公比為 $-0.8$ 的等比數列，實數組成的數列 $\\langle b_n\\rangle$ 是首項為 10 的等差數列。已知 $a_9 > b_9$ 且 $a_{10} > b_{10}$。請選出正確的選項。",
+    "question": "12. 設實數組成的數列 $<a_n>$ 是公比為 $-0.8$ 的等比數列，實數組成的數列 $<b_n>$ 是首項為 10 的等差數列。已知 $a_9 > b_9$ 且 $a_{10} > b_{10}$。請選出正確的選項。",
     "options": [
       "$a_9\\times a_{10} < 0$",
       "$b_{10} > 0$",
@@ -234027,7 +234027,7 @@
       0,
       2
     ],
-    "explanation": "• (A) 正確：公比為負，相鄰兩項異號。\n• (B) 錯誤：$a_9, a_{10}$ 有一個為負，對應的 $b$ 更小、為負；$b_1 = 10 > 0$ 而之後出現負值，$\\langle b_n\\rangle$ 遞減，所以 $b_{10} < 0$。\n• (C) 正確：由 (B) 公差為負。\n• (D) 錯誤：例如 $a_9 = -1$、$a_{10} = 0.8$，公差 $-2$（$b_9 = -6$、$b_{10} = -8$）滿足條件，但 $a_9 < a_{10}$。\n• (E) 錯誤：例如 $a_9 = 10$（$a_{10} = -8$、$a_8 = -12.5$），公差 $-3$（$b_8 = -11$、$b_9 = -14$、$b_{10} = -17$）滿足條件，但 $a_8 < b_8$。\n\n故選 (A)(C)"
+    "explanation": "• (A) 正確：公比為負，相鄰兩項異號。\n• (B) 錯誤：$a_9, a_{10}$ 有一個為負，對應的 $b$ 更小、為負；$b_1 = 10 > 0$ 而之後出現負值，$<b_n>$ 遞減，所以 $b_{10} < 0$。\n• (C) 正確：由 (B) 公差為負。\n• (D) 錯誤：例如 $a_9 = -1$、$a_{10} = 0.8$，公差 $-2$（$b_9 = -6$、$b_{10} = -8$）滿足條件，但 $a_9 < a_{10}$。\n• (E) 錯誤：例如 $a_9 = 10$（$a_{10} = -8$、$a_8 = -12.5$），公差 $-3$（$b_8 = -11$、$b_9 = -14$、$b_{10} = -17$）滿足條件，但 $a_8 < b_8$。\n\n故選 (A)(C)"
   },
   {
     "id": "102-gsat-math-A",
@@ -235497,7 +235497,7 @@
     "subject": "數學甲",
     "type": "fill",
     "selfGrade": true,
-    "question": "【非選擇題一】設 $f$ 為一實係數多項式函數。\n(1) 設 $\\langle a_n\\rangle$ 為一數列，其中 $a_n = \\dfrac{f(n)}{n^4}$。若 $\\displaystyle\\lim_{n\\to\\infty}a_n = 5$，試求 $f$ 的次數與最高次項係數。（3 分）",
+    "question": "【非選擇題一】設 $f$ 為一實係數多項式函數。\n(1) 設 $<a_n>$ 為一數列，其中 $a_n = \\dfrac{f(n)}{n^4}$。若 $\\displaystyle\\lim_{n\\to\\infty}a_n = 5$，試求 $f$ 的次數與最高次項係數。（3 分）",
     "points": 3,
     "blanks": [
       "4 次，最高次項係數 5"
@@ -242575,7 +242575,7 @@
     "subject": "數學乙",
     "type": "fill",
     "points": 9,
-    "question": "E. 一實驗室培養兩種菌，令 $\\langle a_n\\rangle$ 和 $\\langle b_n\\rangle$ 分別代表兩種培養菌在時間點 $n$ 的數量，彼此有如下的關係：$a_{n+1} = 2(a_n + b_n)$，$b_{n+1} = 2b_n$（$n = 0, 1, 2, \\cdots$）。若二階方陣 $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ 滿足 $\\begin{bmatrix} a_{n+3} \\\\ b_{n+3} \\end{bmatrix} = A\\begin{bmatrix} a_n \\\\ b_n \\end{bmatrix}$（其中 $n = 0, 1, 2, \\cdots$），則 $a =$ ⑰，$b =$ ⑱⑲，$c =$ ⑳，$d =$ ㉑。",
+    "question": "E. 一實驗室培養兩種菌，令 $<a_n>$ 和 $<b_n>$ 分別代表兩種培養菌在時間點 $n$ 的數量，彼此有如下的關係：$a_{n+1} = 2(a_n + b_n)$，$b_{n+1} = 2b_n$（$n = 0, 1, 2, \\cdots$）。若二階方陣 $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ 滿足 $\\begin{bmatrix} a_{n+3} \\\\ b_{n+3} \\end{bmatrix} = A\\begin{bmatrix} a_n \\\\ b_n \\end{bmatrix}$（其中 $n = 0, 1, 2, \\cdots$），則 $a =$ ⑰，$b =$ ⑱⑲，$c =$ ⑳，$d =$ ㉑。",
     "blanks": [
       "8",
       "2",
@@ -244941,7 +244941,7 @@
     "subject": "數學乙",
     "type": "fill",
     "points": 6,
-    "question": "B. 若數列 $\\langle a_n\\rangle$ 滿足 $a_1 = \\dfrac17$，$a_2 = \\dfrac37$ 及 $a_{n+1} = \\dfrac72a_n(1 - a_n)$（$n \\ge 1$），則 $a_{101} - a_{100} = \\dfrac{⑫}{⑬}$。",
+    "question": "B. 若數列 $<a_n>$ 滿足 $a_1 = \\dfrac17$，$a_2 = \\dfrac37$ 及 $a_{n+1} = \\dfrac72a_n(1 - a_n)$（$n \\ge 1$），則 $a_{101} - a_{100} = \\dfrac{⑫}{⑬}$。",
     "blanks": [
       "3",
       "7"
@@ -246294,7 +246294,7 @@
     "subject": "數學乙",
     "type": "fill",
     "selfGrade": true,
-    "question": "【非選擇題三】設數列 $\\langle a_n\\rangle$ 的第 $n$ 項 $a_n$ 為 $a_n = \\dfrac{1 + \\sqrt{8n - 7}}2$（$n \\ge 1$）。\n(1) 依序列出 $a_2$、$a_3$、$a_4$、$a_5$、$a_6$、$a_7$ 的值。（6 分）",
+    "question": "【非選擇題三】設數列 $<a_n>$ 的第 $n$ 項 $a_n$ 為 $a_n = \\dfrac{1 + \\sqrt{8n - 7}}2$（$n \\ge 1$）。\n(1) 依序列出 $a_2$、$a_3$、$a_4$、$a_5$、$a_6$、$a_7$ 的值。（6 分）",
     "points": 6,
     "blanks": [
       "$2, \\dfrac{1 + \\sqrt{17}}2, 3, \\dfrac{1 + \\sqrt{33}}2, \\dfrac{1 + \\sqrt{41}}2, 4$"
@@ -246311,7 +246311,7 @@
     "subject": "數學乙",
     "type": "fill",
     "selfGrade": true,
-    "question": "【非選擇題三】設數列 $\\langle a_n\\rangle$ 的第 $n$ 項 $a_n$ 為 $a_n = \\dfrac{1 + \\sqrt{8n - 7}}2$（$n \\ge 1$）。\n(2) 設 $k$ 為一正整數，試說明 $k^2 - k$ 必為偶數。（4 分）",
+    "question": "【非選擇題三】設數列 $<a_n>$ 的第 $n$ 項 $a_n$ 為 $a_n = \\dfrac{1 + \\sqrt{8n - 7}}2$（$n \\ge 1$）。\n(2) 設 $k$ 為一正整數，試說明 $k^2 - k$ 必為偶數。（4 分）",
     "points": 4,
     "blanks": [
       "$k^2 - k = k(k - 1)$ 是連續兩整數之積"
@@ -246328,7 +246328,7 @@
     "subject": "數學乙",
     "type": "fill",
     "selfGrade": true,
-    "question": "【非選擇題三】設數列 $\\langle a_n\\rangle$ 的第 $n$ 項 $a_n$ 為 $a_n = \\dfrac{1 + \\sqrt{8n - 7}}2$（$n \\ge 1$）。\n(3) 設 $k$ 為一正整數，試證明在數列 $\\langle a_n\\rangle$ 中，可以找到一個項 $a_m$ 使 $a_m = k$。（6 分）",
+    "question": "【非選擇題三】設數列 $<a_n>$ 的第 $n$ 項 $a_n$ 為 $a_n = \\dfrac{1 + \\sqrt{8n - 7}}2$（$n \\ge 1$）。\n(3) 設 $k$ 為一正整數，試證明在數列 $<a_n>$ 中，可以找到一個項 $a_m$ 使 $a_m = k$。（6 分）",
     "points": 6,
     "blanks": [
       "取 $m = \\dfrac{k^2 - k}2 + 1$"
@@ -286117,7 +286117,7 @@
     "subject": "數學",
     "type": "fill",
     "points": 5,
-    "question": "F. 在等比數列 $\\langle a_n \\rangle$ 中，$a_1 = 1$，$a_4 = 2 - \\sqrt5$，$a_{n+2} = a_{n+1} + a_n$，$n \\ge 1$，則 $\\langle a_n \\rangle$ 的公比 $= \\dfrac{㉑\\ ㉒\\sqrt5}{㉓}$（㉒ 填正負號）。",
+    "question": "F. 在等比數列 $<a_n>$ 中，$a_1 = 1$，$a_4 = 2 - \\sqrt5$，$a_{n+2} = a_{n+1} + a_n$，$n \\ge 1$，則 $<a_n>$ 的公比 $= \\dfrac{㉑\\ ㉒\\sqrt5}{㉓}$（㉒ 填正負號）。",
     "blanks": [
       "1",
       "-",
