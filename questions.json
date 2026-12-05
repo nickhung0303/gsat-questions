@@ -360729,7 +360729,7 @@
     "question": "As shown in Fig. 1, the op amp has $V_{OS}=4 \\text{ mV}$ and the output saturation voltages of $\\pm 12 \\text{ V}$. Consider a Miller integrator with a time constant of $1 \\text{ ms}$ and $R=20 \\text{ k}\\Omega$.\n\n(a) Assume that, when the power supply is turned on, the capacitor voltage is zero, how long does it take for the amplifier to saturate (neglected $R_F$)? (4%)\n(b) Select the largest possible value for a feedback resistor $R_F$ so that at least $\\pm 10 \\text{ V}$ of output signal swing remains available. (4%)\n(c) What is the corner frequency of the resulting single-time constant (STC) network? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $t = \\boxed{3\\text{ s}}$；(b) $R_F = \\boxed{9.98\\text{ M}\\Omega}$；(c) $f_C = \\boxed{0.319\\text{ Hz}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360750,7 +360750,7 @@
     "question": "The op amp in the precision rectifier circuit of Fig. 2 (a) is ideal with output saturation levels of $\\pm 13 \\text{ V}$. Assume that when conducting the diode exhibits a constant voltage drop of $0.7 \\text{ V}$.\n\n(a) $V_I=+3 \\text{ V}$, find $V_O$ and $V_A$ ? (4%)\n(b) $V_I=-1 \\text{ V}$, find $V_O$ and $V_A$ ? (4%)\n(c) Find the average output voltage obtained when $V_I$ is a symmetrical square wave of $1 \\text{-kHz}$ frequency, $5 \\text{-V}$ amplitude, and zero average as shown in Fig. 2(b) (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $V_O = \\boxed{6\\text{ V}}$，$V_A = \\boxed{6.7\\text{ V}}$；(b) $V_O = \\boxed{0\\text{ V}}$，$V_A = \\boxed{-13\\text{ V}}$；(c) $\\overline{V_O} = \\boxed{5\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360771,7 +360771,7 @@
     "question": "As shown in Fig. 3, an IC CG amplifier is fed from a signal source with $R_{sig}=r_o/2$, where $r_o$ is the MOSFET output resistance. It has a current-source load with an output resistance equal to $r_o$. The MOSFET is operated at $I_D=100 \\mu A$ and has $g_m=1.5 \\text{ mA/V}$, $V_A=10 \\text{ V}$, $C_{gs}=0.2 \\text{ pF}$, $C_{gd}=15 \\text{ fF}$, $C_{db}=20 \\text{ fF}$, and $C_L=30 \\text{ fF}$ (neglected body effect).\n\n(a) Determine the input resistance, $R_{in}$ (4%)\n(b) Find the output resistance, $R_{out}$ (4%)\n(c) Find the midband gain, $A = V_o/V_{sig}$ (4%)\n(d) Find the upper 3-dB frequency, $f_H$, using the method of open-circuit time constant (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $R_{in} = \\boxed{1.32\\text{ k}\\Omega}$；(b) $R_{out} = \\boxed{7.65\\text{ M}\\Omega}$；(c) $\\frac{V_o}{V_{sig}} = \\boxed{1.95\\text{ V/V}}$；(d) $f_H = \\boxed{23.8\\text{ MHz}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360792,7 +360792,7 @@
     "question": "Considering the multi-stage amplifier with feedback as shown in Fig. 4, if all three MOSFETs are biased to operate at $g_m=4 \\text{ mA/V}$. You may neglect their $r_o$'s (channel-length modulation effect).\n\n(a) Select a value for $R_F$ that results in a closed-loop gain that is ideally 10 V/V (3%)\n(b) Determine the loop gain, $A\\beta$ (4%), and hence the value of closed-loop gain, $A_f$ (3%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $R_F = \\boxed{900\\ \\Omega}$；(b) $A\\beta = \\boxed{31.4}$，$\\frac{V_o}{V_s} = \\boxed{9.69\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360813,7 +360813,7 @@
     "question": "An internally compensated op amplifier has a dc open-loop gain of $10^6$ V/V and an ac open-loop gain of 40 dB at 10 kHz. Please estimate its 3-dB frequency (3%) and its gain-bandwidth product (3%).",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$f_{3dB} = \\boxed{1\\text{ Hz}}$，GBP $= \\boxed{1\\text{ MHz}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360833,7 +360833,7 @@
     "question": "An op amplifier having 106 dB gain at dc and a single-pole frequency response with unity-gain frequency $f_t = 2 \\text{ MHz}$ is used to design a non-inverting amplifier with nominal dc gain of 100. Please find the 3-dB frequency of the resulting amplifier. (5%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$f_{3dB} = \\boxed{20\\text{ kHz}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360853,7 +360853,7 @@
     "question": "For the circuit shown in Fig. 5, assuming that the op amplifier saturates at $\\pm 12 \\text{ V}$ and the diodes have a constant 0.7V drop when conducting.\n\n(a) Sketch and label the $v_o-v_i$ transfer characteristic. (6%)\n(b) What is the maximum diode current? (3%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) 反相遲滯比較器：$v_O = \\pm 0.7$ V，$V_{TH} = \\boxed{+0.1\\text{ V}}$，$V_{TL} = \\boxed{-0.1\\text{ V}}$（$v_I > 0.1$ V 輸出 −0.7 V，$v_I < -0.1$ V 輸出 +0.7 V）；(b) $I_{D,\\max} = \\boxed{1.12\\text{ mA}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360874,7 +360874,7 @@
     "question": "For the output stage circuit shown in Fig. 6, $V_{CC}=15\\text{V}, V_{CEsat}=0.2\\text{V}, V_{BE}=0.7\\text{V}$ (constant), and $\\beta$ is very high.\n\n(a) Find the value of R that will establish a bias current sufficiently large to allow the largest possible output signal swing for $R_L = 1 \\text{ k}\\Omega$. (4%)\n(b) Determine the resulting output signal range (2%) and the minimum/maximum current for $Q_1$ (2%).\n(c) If the output voltage is an 8V-peak sinusoid, find (1) the power delivered to the load (2%); (2) the average power drawn from the supplies (2%); (3) the power-conversion efficiency (ignore the loss in $Q_3$ and R). (2%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $R = \\boxed{0.966\\text{ k}\\Omega}$；(b) $v_O$：$\\boxed{-14.8\\text{ V}}$～$\\boxed{+14.8\\text{ V}}$，$i_{C1}$：$\\boxed{0}$～$\\boxed{29.6\\text{ mA}}$；(c) $P_L = \\boxed{32\\text{ mW}}$，$P_S = \\boxed{444\\text{ mW}}$，$\\eta = \\boxed{7.2\\%}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360895,7 +360895,7 @@
     "question": "For a second-order bandpass filter with center frequency of $10^5 \\text{ rad/sec}$, a center-frequency gain of 10, and a 3-dB bandwidth of $10^3 \\text{ rad/sec}$. Please derive and write down its s-domain transfer function. (6%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_i} = \\boxed{\\frac{10^4s}{s^2 + 10^3s + 10^{10}}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360915,7 +360915,7 @@
     "question": "Consider the circuit of Fig. 7. Break the loop at node X and find the resulting loop gain.\n(a) Find the possible frequency of oscillation. (5%)\n(b) Find the minimum value of $R_f/R$ required for oscillation. (5%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$L(s) = -\\frac{R_f/R}{(sRC)^3 + 6(sRC)^2 + 10sRC + 4}$；(a) $\\omega_0 = \\boxed{\\frac{\\sqrt{10}}{RC}}$（$f_0 = \\frac{0.503}{RC}$）；(b) $\\frac{R_f}{R} \\ge \\boxed{56}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361362,7 +361362,7 @@
     "question": "Consider an inverting amplifier with a nominal gain of 1000 constructed from an op amp with an input offset voltage of 4 mV and with output saturation levels of $\\pm 12 \\text{ V}$ which is shown in Fig. 1.\n\n(a) What is the dc offset voltage at the output ? (4%)\n(b) What (approximately) is the peak sine-wave signal that can be applied at the input without output clipping ? (4%)\n(c) If $R_1 = 1 \\text{ k}\\Omega$ and $R_2 = 1 \\text{ M}\\Omega$, find the value of the coupling capacitor C that will ensure that the gain will be greater than 57 dB down to 100 Hz ? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $V_{O,dc} = \\boxed{4\\text{ mV}}$；(b) $V_{i,peak} \\approx \\boxed{12\\text{ mV}}$；(c) $C \\ge \\boxed{1.59\\ \\mu\\text{F}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361383,7 +361383,7 @@
     "question": "For the bridge-rectifier circuit of Fig. 2, use the constant-voltage-drop diode model with $V_D=0.7 \\text{ V}$. Consider $V_s=12\\text{-V (rms)}$ sinusoid and $R=100 \\text{ }\\Omega$.\n\n(a) Find the average (or dc component) of the output voltage ? (4%)\n(b) Find the peak diode current ? (4%)\n(c) Find the peak inverse voltage (PIV) of diode $D_3$ ?(4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $V_{O,avg} = \\boxed{9.44\\text{ V}}$（近似式 9.4 V）；(b) $I_{D,peak} = \\boxed{156\\text{ mA}}$；(c) $PIV = \\boxed{16.3\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361404,7 +361404,7 @@
     "question": "A MOSFET differential amplifier shown in Fig. 3 is biased with a current source $I=400 \\mu\\text{A}$. The transistors have $W/L=16$, $k_n=400 \\mu\\text{A/V}^2$, $V_A=20\\text{ V}$. $C_{gs}=40\\text{ fF}$, $C_{gd}=5\\text{ fF}$, and $C_{db}=5\\text{ fF}$. The drain resistors are $10\\text{ k}\\Omega$ each. Also, there is a $100\\text{-fF}$ capacitive load between each drain and ground.\n\n(a) Find the transconductance, $g_m$ (4%)\n(b) Find the differential gain, $A_d$ (4%)\n(c) If the input signal source has a small resistance $R_{sig}$ and thus the frequency response is determined primarily by the output pole, estimate the 3-dB frequency $f_H$. (4%)\n(d) If, in a different situation, the amplifier is fed symmetrically with a signal source of $40\\text{ k}\\Omega$ resistance (i.e., $20\\text{ k}\\Omega$ in series with each gate terminal), use the open-circuit time-constants method to estimate $f_H$ (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $g_m = \\boxed{1.6\\text{ mA/V}}$；(b) $\\frac{V_{od}}{V_{id}} = \\boxed{14.5\\text{ V/V}}$；(c) $f_H = \\boxed{159\\text{ MHz}}$；(d) $f_H = \\boxed{47.4\\text{ MHz}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361425,7 +361425,7 @@
     "question": "The current-mirror-loaded differential amplifier in Fig. 4 has a feedback network consisting of the voltage divider ($R_1$ and $R_2$), with $R_1+R_2=1\\text{ M}\\Omega$ and the bias current of $I=200 \\mu\\text{A}$. The devices are sized to operate at $|V_{OV}|=|V_{GS}-V_{TH}|=0.2\\text{ V}$. For all devices, $|V_A|=10\\text{ V}$. The input signal source has a zero dc component.\n\n(a) Find the open-loop gain of A (3%) according to the loop gain $A\\beta$\n(b) Find the feedback factor $\\beta$ (3%), the values of $R_1$ and $R_2$ that result in a closed-loop gain of exactly 5 V/V (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $A = \\boxed{47.6\\text{ V/V}}$；(b) $\\beta = \\boxed{0.179}$，$R_1 = \\boxed{821\\text{ k}\\Omega}$，$R_2 = \\boxed{179\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361446,7 +361446,7 @@
     "question": "For the circuit shown in Fig. 5, assuming the operational amplifier is ideal with +12V and -12V output saturation levels.\n\n(a) What are the name and function of this circuit? (4%)\n(b) Sketch and label the $V_o-V_i$ transfer characteristic of this circuit. (3%)\n(c) For a 200mV-amplitude sine-wave input with zero average, draw and label the waveform of $V_o$? (3%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\boxed{\\text{反相施密特觸發器（遲滯比較器）}}$；(b) $V_{TH} = \\boxed{+0.12\\text{ V}}$，$V_{TL} = \\boxed{-0.12\\text{ V}}$，輸出 $\\pm 12$ V；(c) $V_o$ 為 $\\boxed{\\pm 12\\text{ V 方波}}$，在 $v_i$ 上升過 0.12 V（相位 36.9°）時變 −12 V、下降過 −0.12 V（216.9°）時變 +12 V"
     ],
     "blankLabels": [
       "參考答案"
@@ -361467,7 +361467,7 @@
     "question": "For the circuit schematic of a 2-stage CMOS operational amplifier shown in Fig. 6, assuming $V_{DD}=1.5\\text{V}$, $-V_{SS}=-1.5\\text{V}$, $V_{tn}=|V_{tp}|=0.5\\text{V}$, and all transistors are operated with overdrive voltage of 0.2V magnitude.\n\n(a) Find its input common-mode range. (3%)\n(b) Find its allowed range for $V_o$. (3%)\n(c) What is the function of capacitor $C_C$? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\boxed{-1.3\\text{ V}} \\le V_{ICM} \\le \\boxed{0.6\\text{ V}}$；(b) $\\boxed{-1.3\\text{ V}} \\le V_o \\le \\boxed{1.3\\text{ V}}$；(c) $C_C$ 為 $\\boxed{\\text{米勒頻率補償電容}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361488,7 +361488,7 @@
     "question": "An amplifier has the following voltage transfer function:\n\n$$A(s) = \\frac{10000}{(1+\\frac{s}{10^2})(1+\\frac{s}{10^6})}$$\n\n(a) Draw the asymptotic Bode plots of A (magnitude and phase). (6%)\n(b) If this amplifier is connected with unity negative feedback (i.e., $\\beta=1$), find the resulted phase margin. (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) 低頻 80 dB，$\\omega = 10^2$ 起 −20 dB/dec、$10^6$ 起 −40 dB/dec；相位 0° → −90° → −180°；(b) $PM = \\boxed{51.8^\\circ}$（漸近線估計 45°）"
     ],
     "blankLabels": [
       "參考答案"
@@ -361508,7 +361508,7 @@
     "question": "For the circuit shown in Fig. 7, assuming the diodes ($D_1$ and $D_2$) have the same junction area as the transistors ($Q_N$ and $Q_P$), $V_{CC}=12\\text{V}$, $I_{BIAS}=1 \\text{ mA}$, $R_L=100\\Omega$, $\\beta_N=50$, and $|V_{CEsat}|=0.2\\text{V}$.\n\n(a) What are the name and function of this circuit? (4%)\n(b) What is the quiescent current (i.e, at $V_o = 0\\text{V}$) of $Q_N$ and $Q_P$? (4%)\n(c) What are the largest possible positive and negative output signal levels? (4%)\n(d) To achieve a positive peak output level equals to the negative peak level, what value of $I_{BIAS}$ is required? (4%)\n(e) For the $I_{BIAS}$ value found in (d), what does the quiescent current become? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\boxed{\\text{AB 類推挽輸出級}}$；(b) $I_Q = \\boxed{0.98\\text{ mA}}$；(c) $V_{o,\\max} = \\boxed{5.1\\text{ V}}$，$V_{o,\\min} = \\boxed{-11.8\\text{ V}}$；(d) $I_{BIAS} = \\boxed{2.31\\text{ mA}}$；(e) $I_Q = \\boxed{2.27\\text{ mA}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361944,7 +361944,7 @@
     "question": "The circuit of Fig. 1 is used to create an ac-coupled noninverting amplifier with a gain of 100 V/V using resistor $R_2$ of $100 \\text{ k}\\Omega$.\n\n(a) What values of $R_1$ and $R_3$ should be used? (4%)\n(b) For break frequency due to $C_1$ at $100 \\text{ Hz}$, and that due to $C_2$ at $10 \\text{ Hz}$, what values of $C_1$ and $C_2$ are needed? (8%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $R_1 = \\boxed{1.01\\text{ k}\\Omega}$，$R_3 = \\boxed{100\\text{ k}\\Omega}$；(b) $C_1 = \\boxed{1.58\\ \\mu\\text{F}}$，$C_2 = \\boxed{0.159\\ \\mu\\text{F}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361965,7 +361965,7 @@
     "question": "Consider an operational rectifier as shown in Fig. 2 with $R=1 \\text{ k}\\Omega$. Assume that the op amp is ideal and that its output saturates at $\\pm 12 \\text{ V}$. The diode has a $0.7\\text{-V}$ drop at $1\\text{-mA}$ current. Find the voltages ($V_A$ and $V_O$) that result at the rectifier output ($V_O$) and at the opamp output ($V_A$) under the conditions:\n\n(a) $V_I=10\\text{mV}$ (4%)\n(b) $V_I=1\\text{V}$ (4%)\n(c) $V_I=-1\\text{V}$ (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $V_O = \\boxed{10\\text{ mV}}$，$V_A = \\boxed{0.595\\text{ V}}$；(b) $V_O = \\boxed{1\\text{ V}}$，$V_A = \\boxed{1.7\\text{ V}}$；(c) $V_O = \\boxed{0\\text{ V}}$，$V_A = \\boxed{-12\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361986,7 +361986,7 @@
     "question": "The CMOS cascade differential amplifier of Fig. 3 is fabricated in a $0.18\\text{-}\\mu\\text{m}$ technology for which $\\mu_n C_{ox}=4\\mu_p C_{ox}=400 \\mu\\text{A/V}^2$, $|V_t|=0.5\\text{ V}$, and $|V_A'|=10 \\text{ V/}\\mu\\text{m}$. Assume the bias current $I=100\\mu\\text{A}$, and all transistors have a channel length twice the minimum length and are operating at $|V_{ov}|=|V_{GS}-V_t|=0.2\\text{ V}$.\n\n(a) Find $W/L$ for each of $Q_1$ to $Q_4$ (4%)\n(b) Find $W/L$ for each of $Q_5$ to $Q_8$ (4%)\n(c) Determine the differential voltage gain $A_d(=v_{od}/v_{id})$ (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $Q_1$～$Q_4$：$\\frac{W}{L} = \\boxed{6.25}$；(b) $Q_5$～$Q_8$：$\\frac{W}{L} = \\boxed{25}$；(c) $\\frac{V_{od}}{V_{id}} = \\boxed{648\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362007,7 +362007,7 @@
     "question": "As shown in Fig. 4, all the MOS transistors in the feedback are sized to operate at $|V_{OV}|=|V_{GS}-V_t|=0.2\\text{ V}$. For all transistors, $|V_t|=0.4\\text{ V}$ and early voltage $= |V_A| = |1/\\lambda| = 20\\text{ V}$.\n\n(a) Find the closed-loop gain of $A_f (= I_o/V_s)$. (4%)\n(b) Find the output impedance, $R_{out}$. (5%)\n(c) If the voltage at the source of $Q_5$ is taken as the output ($V_o$), find the voltage gain ($V_o/V_s$) using the value of $I_o/V_s$ obtained in (a). (5%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\frac{I_o}{V_s} = \\boxed{0.099\\text{ mA/V}}$；(b) $R_{out} = \\boxed{202\\text{ M}\\Omega}$；(c) $\\frac{V_o}{V_s} = \\boxed{0.99\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362028,7 +362028,7 @@
     "question": "Explanatory questions:\n\n(a) Draw and explain the circuit diagram of a basic Wien-bridge oscillator. (5%)\n(b) A student mistakenly configures a Sallen and Key filter as shown in Fig. 5. Explain why this is not a useful circuit. (5%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) 運放非反相放大（增益 $1 + \\frac{R_f}{R_i}$）＋串聯 RC／並聯 RC 回授網路；$f_0 = \\boxed{\\frac{1}{2\\pi RC}}$，起振需 $\\frac{R_f}{R_i} \\ge \\boxed{2}$；(b) $C_1$ 兩端電壓相同而 $\\boxed{\\text{無作用}}$，電路退化成一階 RC 低通加緩衝器"
     ],
     "blankLabels": [
       "參考答案"
@@ -362049,7 +362049,7 @@
     "question": "Consider a three-pole feedback amplifier with a loop gain function given by\n\n$$T(f) = \\frac{1000}{\\left(1+j\\frac{f}{10^4}\\right)\\left(1+j\\frac{f}{10^6}\\right)\\left(1+j\\frac{f}{10^8}\\right)}$$\n\n(a) Please draw the Bode plot of this amplifier. (5%)\n(b) Insert an additional dominant pole (assuming all original poles do not change) such that the resulting phase margin is at least 45 degrees. (5%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) 低頻 60 dB；$10^4$、$10^6$、$10^8$ Hz 起依序 −20、−40、−60 dB/dec；未補償時 PM 約 16°；(b) 主極點 $f_D \\le \\boxed{13.7\\text{ Hz}}$（簡化估算取 10 Hz）"
     ],
     "blankLabels": [
       "參考答案"
@@ -362069,7 +362069,7 @@
     "question": "Consider the circuit shown in Fig. 6. Assume the saturated output voltages of op-amp are $\\pm 10\\text{ V}$.\n\n(a) Find $R_x$ such that the frequency of oscillation is $500\\text{ Hz}$ when the potentiometer is connected to point A. (5%)\n(b) Using the result of (a), determine the oscillator frequency when the potentiometer is connected to point B. (5%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $R_x = \\boxed{62.1\\text{ k}\\Omega}$；(b) $f = \\boxed{1.16\\text{ kHz}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362090,7 +362090,7 @@
     "question": "For the op-amp circuit shown in Fig. 7, assume transistor parameters of $|V_T|=0.5\\text{ V}$ (all transistors), $K_n'(= \\mu_n C_{ox}) = 100 \\mu\\text{A/V}^2$, $K_p'(= \\mu_p C_{ox}) = 40 \\mu\\text{A/V}^2$, and circuit parameters of $V^+ = 5\\text{ V}$, $V^- = -5\\text{ V}$, $R_{set} = 225 \\text{ k}\\Omega$ and $C_1 = 2\\text{ pF}$. Given that the width-to-length ratios of transistor $M_3/M_4 = 6.25$ and all other transistors have the same $W/L$ ratios of $12.5$.\n\n(a) Determine the dc bias currents of the input (i.e. $M_1/M_2$) and second (i.e. $M_7$) stages. (4%)\n(b) Assume $\\lambda (= 1/V_A) = 0.02 \\text{ V}^{-1}$ for all transistors, find the small-signal voltage gains of the input and second stages, and the overall voltage gain of the op-amp. (5%)\n(c) Calculate the slew rate of this op-amp. (3%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $I_{D1} = I_{D2} = \\boxed{20.2\\ \\mu\\text{A}}$，$I_{D7} = \\boxed{40.4\\ \\mu\\text{A}}$；(b) 第一級 $\\boxed{176\\text{ V/V}}$，第二級 $\\boxed{-197\\text{ V/V}}$，總增益大小 $\\boxed{3.46 \\times 10^4\\text{ V/V}}$；(c) $SR = \\boxed{20.2\\text{ V}/\\mu\\text{s}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362111,7 +362111,7 @@
     "question": "Consider the switched-capacitor circuit shown in Fig. 8.\n\n(a) If the clock frequency is $f_c=100\\text{ kHz}$ and $C=1.2\\text{ pF}$, what is the value of the simulated resistance? (4%)\n(b) A $50\\text{ M}\\Omega$ resistor is to be simulated using a clock frequency of $f_c=50\\text{ kHz}$. What is the required value of capacitor? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $R_{eq} = \\boxed{8.33\\text{ M}\\Omega}$；(b) $C = \\boxed{0.4\\text{ pF}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362558,7 +362558,7 @@
     "question": "Consider the folded-cascode amplifier of Fig. 1 for the following case: $V_{DD}=1.8\\text{ V}$, $\\mu_p C_{ox}=1/4 \\mu_n C_{ox}$, and $V_{tn} = -V_{tp} = 0.5\\text{ V}$. To operate $Q_1$ and $Q_2$ at equal bias currents $I$, $I_1=2I$ and $I_2=I$. While current source $I_1$ is implemented using the simple circuit and current source $I_2$ is realized using a cascoded circuit. The transistor $W/L$ ratios are selected so that each operates at an overdrive voltage of $0.2\\text{ V}$. (20%)\n\n(a) What must the relationship of $(W/L)_2$ to $(W/L)_1$ be? (4%)\n(b) What is the minimum dc voltage required across current source $I_1$ for proper operation? If a $0.1\\text{-V}$ peak-to-peak signal swing is to be allowed at the drain of $Q_1$, what is the highest dc bias voltage that can be used at that node? (4%)\n(c) What is the value of $V_{SG}$ of $Q_2$, and hence what is the largest value to which $V_{G2}$ can be set? (4%)\n(d) What is the minimum dc voltage required across current-source $I_2$ for proper operation? (4%)\n(e) Given the results of (c) and (d), what is the allowable range of signal swing at the output? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\left(\\frac{W}{L}\\right)_2 = \\boxed{4\\left(\\frac{W}{L}\\right)_1}$；(b) $\\boxed{0.2\\text{ V}}$，最高直流偏壓 $\\boxed{1.55\\text{ V}}$；(c) $V_{SG2} = \\boxed{0.7\\text{ V}}$，$V_{G2,\\max} = \\boxed{0.85\\text{ V}}$；(d) $\\boxed{0.4\\text{ V}}$；(e) $\\boxed{0.4\\text{ V}} \\le v_O \\le \\boxed{1.35\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362579,7 +362579,7 @@
     "question": "Consider the integrated-circuit CS amplifier in Fig. 2 for the case $I_{BIAS}=100 \\mu\\text{A}$, $Q_2$ and $Q_3$ are matched, and $R_{sig}= 200 \\text{ k}\\Omega$. For $Q_1$: $\\mu_n C_{ox}=90 \\mu\\text{A/V}^2$, $|V_A|=12.8 \\text{ V}$, $W/L=100 \\mu\\text{m}/1.0 \\mu\\text{m}$, $C_{gs}=0.2 \\text{ pF}$, $C_{gd}=0.015 \\text{ pF}$. For $Q_2$: $|V_A|=19.2 \\text{ V}$. Neglecting the effect of the capacitance inevitably present at the output node. (14%)\n\n(a) Find the low-frequency gain (5%)\n(b) Find the 3-dB frequency $f_H$ (5%)\n(c) Find the frequency of the zero $f_z$ (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\frac{V_o}{V_{sig}} = \\boxed{-103\\text{ V/V}}$；(b) $f_H = \\boxed{451\\text{ kHz}}$；(c) $f_Z = \\boxed{14.2\\text{ GHz}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362600,7 +362600,7 @@
     "question": "Fig. 3 shows the feedback circuit with the case $g_{m1}=g_{m2}=2\\text{ mA/V}$, $R_{sig}=200\\text{ k}\\Omega$, $R_{D1}=R_{D2}=10\\text{ k}\\Omega$, $R_1=1\\text{ k}\\Omega$, and $R_2=9\\text{ k}\\Omega$. For simplicity, neglect $r_o$ of each of $Q_1$ and $Q_2$. (16%)\n\n(a) Find the loop gain $\\beta A$ (4%)\n(b) Find the voltage gain $V_o/V_s$ (4%)\n(c) Find the input resistance $R_{in}$ (4%)\n(d) Find the output resistance $R_{out}$. (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $A\\beta = \\boxed{7.14}$；(b) $\\frac{V_o}{V_s} = \\boxed{8.77\\text{ V/V}}$；(c) $R_{in} = \\boxed{\\infty}$；(d) $R_{out} = \\boxed{614\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362621,7 +362621,7 @@
     "question": "For the Class AB output stage shown in Fig. 4, we know that $Q_3$ and $Q_4$ are the major power BJTs which deliver current to load resistance $R_L$. Please give your answer and brief explanation for the following questions: (15%)\n\n(a) In addition to provide two $V_{BE}$ voltage drop for biasing the $Q_3$ and $Q_4$ like the conventional diode-connected biasing circuit does, what is the major advantage of the input stage which consists of $Q_1, Q_2, R_1$ and $R_2$? (5%)\n(b) What is the major purpose of the last stage which consists of $Q_5, Q_6, R_3$ and $R_4$? (5%)\n(c) What is the major purpose of the resistors $R_5$ and $R_6$? (5%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $Q_1$、$Q_2$ 射極隨耦器提供 $\\boxed{\\text{高輸入電阻（緩衝）}}$，偏壓 $2V_{BE}$ 隨溫度追蹤且不需前級提供大基極電流；(b) $Q_5$、$Q_6$ 為 $\\boxed{\\text{輸出電流擴充（複合功率級）}}$；(c) $R_5$、$R_6$ 為 $\\boxed{\\text{射極退化電阻，穩定靜態電流、防止熱跑脫}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362642,7 +362642,7 @@
     "question": "Fig. 5 shows a three-stage feedback amplifier: (20%)\n\n$A_1$ has an $82\\text{-k}\\Omega$ differential input resistance, a $20\\text{-V/V}$ open-circuit differential voltage gain, and a $3.2\\text{-k}\\Omega$ output resistance.\n\n$A_2$ has a $5\\text{-k}\\Omega$ input resistance, a $20\\text{-mA/V}$ short-circuit transconductance, and a $20\\text{-k}\\Omega$ output resistance.\n\n$A_3$ has a $20\\text{-k}\\Omega$ input resistance, unity open-circuit voltage gain, and a $1\\text{-k}\\Omega$ output resistance.\n\nThe feedback amplifier feeds a $1\\text{-k}\\Omega$ load resistance and is fed by a signal source with a $9\\text{-k}\\Omega$ resistance.\n\n(a) If $R_1 = 20\\text{ k}\\Omega$, find the value of $R_2$ that results in a closed-loop gain $V_o/V_s$ that is ideally $5\\text{V/V}$. (4%)\n(b) Find the feedback amplifier's input resistance $R_{in}$. (4%)\n(c) Find the feedback amplifier's output resistance $R_{out}$. (4%)\n(d) If the high-frequency response if the open-loop gain $A$ is dominated by a pole at $100\\text{Hz}$, what is the upper $3\\text{-dB}$ frequency of the closed-loop gain? (4%)\n(e) If for some reason, $A_1$ drops to half its nominal value, what is the percentage change in the closed-loop gain $A_f$? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $R_2 = \\boxed{80\\text{ k}\\Omega}$；(b) $R_{in} = \\boxed{20\\text{ M}\\Omega}$；(c) $R_{out} = \\boxed{2.67\\ \\Omega}$；(d) $f_H = \\boxed{18.7\\text{ kHz}}$；(e) $\\boxed{-0.53\\%}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362663,7 +362663,7 @@
     "question": "Please analysis and design an oscillator which uses a bistable circuit. (15%)\n\n(a) Fig. 6 shows a square waveform generator. The positive and negative saturation levels of the op-amp used in the bistable circuit are $L_+$ and $L_-$, respectively. The trigger levels are $V_+$ and $V_-$. If $V_{\\pm} = \\beta L_{\\pm}$, derive a relationship between the oscillator period and the time-constant $\\tau = RC$. (5%)\n(b) Follow 6(a), how to modify the circuit of Fig. 6 to generate a triangular waveform. You are allowed to use one more op amp. (5%)\n(c) Based on the conditions of 6(a), please derive a relationship between the oscillator period and the $RC$ for the circuit you design in 6(b). (5%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $T = \\boxed{RC\\ln\\left[\\frac{L_+ - \\beta L_-}{L_+(1 - \\beta)} \\cdot \\frac{L_- - \\beta L_+}{L_-(1 - \\beta)}\\right]}$（$L_\\pm = \\pm L$ 時 $2RC\\ln\\frac{1 + \\beta}{1 - \\beta}$）；(b) 以 $\\boxed{\\text{積分器取代 RC}}$，與非反相雙穩態電路串成迴路；(c) $T = \\boxed{\\beta RC\\frac{(L_+ - L_-)^2}{L_+|L_-|}}$（對稱時 $4\\beta RC$）"
     ],
     "blankLabels": [
       "參考答案"
@@ -363297,7 +363297,7 @@
     "question": "Fig. 1 shows the inverting amplifier with an ideal opamp with an input resistance of $100\\text{ k}\\Omega$. Use this circuit to design an inverting amplifier with a gain that can be varied from $-1\\text{ V/V}$ to $-100\\text{ V/V}$ using the $100\\text{-k}\\Omega$ potentiometer $R_4$. Assume that for practical reasons it is required no to use resistors greater than $1\\text{ M}\\Omega$.\n\n(a) Derive an expression for the closed-loop gain $v_o/v_i$ of the circuit. (4%)\n(b) Find the required values, $R_2$ and $R_3$. (8%)\n(c) What voltage gain results when the potentiometer is set exactly at its middle value (note: $x=0.5$)? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\frac{V_o}{V_i} = \\boxed{-\\frac{R_2}{R_1}\\left[1 + \\frac{(1 - x)R_4}{R_2} + \\frac{(1 - x)R_4}{R_3 + xR_4}\\right]}$；(b) $R_2 = \\boxed{100\\text{ k}\\Omega}$，$R_3 = \\boxed{1.02\\text{ k}\\Omega}$；(c) $\\frac{V_o}{V_i} = \\boxed{-2.48\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -363318,7 +363318,7 @@
     "question": "A CS amplifier is shown in Fig. 2 with $g_m=5\\text{ mA/V}$, $C_{gs}=5\\text{ pF}$, $C_{gd}=1\\text{ pF}$, $C_L=5\\text{ pF}$, $R_{sig}=10\\text{ k}\\Omega$, and $R_L=10\\text{ k}\\Omega$.\n\n(a) Find effective high-frequency time constant $\\tau_H$ and the 3-dB frequency $f_H$? (8%)\n(b) What is the percentage of $\\tau_H$ that is caused by the interaction of $R_{sig}$ with the effective input capacitance? (4%)\n(c) To what value must $R_{sig}$ be lowered in order to double $f_H$? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\tau_H = \\boxed{620\\text{ ns}}$，$f_H = \\boxed{257\\text{ kHz}}$；(b) $\\boxed{90.3\\%}$；(c) $R_{sig} = \\boxed{4.46\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -363339,7 +363339,7 @@
     "question": "The feedback transresistance amplifier in Fig. 3 utilizes two identical MOSFETs biased by ideal current sources $I=0.4 \\text{ mA}$. The MOSFETs are sized to operate at overdrive voltage $V_{ov}=V_{GS}-V_{tn}=0.2\\text{V}$ and have threshold voltage $V_{tn}=0.5 \\text{ V}$ and Early voltage $V_A=16 \\text{ V}$. The feedback resistance $R_F=10 \\text{ k}\\Omega$. The open loop gain and closed loop gain are $A$ and $A_f$, respectively, and the feedback factor is $\\beta$.\n\n(a) What is $\\beta$? (2%)\n(b) Provide the A circuit and derive an expression for A in terms of $g_{m1}, r_{o1}, g_{m2}, r_{o2}$ and $R_F$. (4%)\n(c) Find the values of $A$ and $A_f \\equiv V_o/I_s$ for the component values given. (4%)\n(d) Find the expression and values of $R_{in}$ and $R_{out}$. (8%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\beta = -\\frac{1}{R_F} = \\boxed{-0.1\\text{ mA/V}}$；(b) $A = -\\frac{g_{m1}r_{o1}R_F \\cdot g_{m2}(R_F \\parallel r_{o2})}{1 + g_{m2}(R_F \\parallel r_{o2})}$；(c) $A = \\boxed{-1552\\text{ k}\\Omega}$，$\\frac{V_o}{I_s} = \\boxed{-9.94\\text{ k}\\Omega}$；(d) $R_{in} = \\frac{R_F}{1 + A\\beta} = \\boxed{64\\ \\Omega}$，$R_{out} = \\frac{\\frac{1}{g_{m2}} \\parallel r_{o2} \\parallel R_F}{1 + A\\beta} = \\boxed{1.55\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -363790,7 +363790,7 @@
     "question": "Fig. 1 shows an op amp connected in a closed loop with gain of $+100$ utilizing a feedback resistor of $1 \\text{ M}\\Omega$.\n\n(a) If the input bias current is $300 \\text{ nA}$, what output voltage results with the input grounded? (4%)\n(b) If the input offset is $\\pm 3 \\text{ mV}$ and the input bias current is $300 \\text{ nA}$, what is the largest possible output voltage that can be observed with the input grounded? (4%)\n(c) If bias-current compensation is used, what is the value of the required resistor to be placed in series with the positive input lead? If the offset current is no more than one-tenth the bias current ($I_{OS} = 30 \\text{ nA}$), what is the resulting output offset voltage due to offset current alone? (8%)\n(d) With bias-current compensation as in (c) in place, what is the largest dc voltage at the output due to the combined effect of offset voltage and offset current? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\boxed{0.3\\text{ V}}$；(b) $\\boxed{0.6\\text{ V}}$；(c) $R_3 = \\boxed{10\\text{ k}\\Omega}$，$\\boxed{30\\text{ mV}}$；(d) $\\boxed{0.33\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -363811,7 +363811,7 @@
     "question": "The two-stage CMOS op amp in Fig. 2 is fabricated in a 0.18-$\\mu$m technology with $V_{tn} = -V_{tp} = 0.6$ V. If each of $Q_1, Q_2, Q_3$, and $Q_4$ is conducting a drain current of $100 \\text{ } \\mu \\text{A}$ and each of $Q_6$ and $Q_7$ is conducting a current of $200 \\text{ } \\mu \\text{A}$. Assume that all transistors operate at $0.2\\text{-V}$ overdrive voltages ($V_{ov} = V_{GS} - V_{tn} = 0.2$ V).\n\n(a) Find the input common-mode voltage. (4%)\n(b) Find the allowable range of the output voltage. (4%)\n(c) With $v_A = v_{id}/2$ and $v_B = -v_{id}/2$, find the voltage gain $v_o/v_{id}$. Assume an Early voltage of $10$ V. (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\boxed{0.1\\text{ V}} \\le V_{ICM} \\le \\boxed{0.7\\text{ V}}$；(b) $\\boxed{-0.7\\text{ V}} \\le v_O \\le \\boxed{0.7\\text{ V}}$；(c) $\\frac{V_o}{V_{id}} = \\boxed{-2500\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -363832,7 +363832,7 @@
     "question": "Fig. 3 shows a shunt-shunt feedback amplifier. The MOSFETs have threshold voltage $V_{tn}=0.6$ V, Early voltage $V_A=20$ V, and $\\mu_n C_{ox}=200$ $\\mu$A/V$^2$. The power supply voltage $V_{DD}=3.3$ V, and $R_L=2$ k$\\Omega$. The coupling capacitor $C_C$ can be assumed to be very large.\n\n(a) Perform a dc design to meet the following specifications: $I_{D1}=100$ $\\mu$A, $I_{D2}=1$ mA, $I_{R2,R1}=10$ $\\mu$A, overdrive voltage $V_{ov1,2}=V_{GS1,2}-V_{tn}=0.2$ V. Neglect the Early effect. Specify the values required for $R_1$ and $R_2$ (4%)\n(b) Find the value of $R_s$ that results in $V_o/V_s$ being ideally -6 V/V (2%)\n(c) Find the values of open-loop gain $A$, input resistance $R_i$, and output resistance $R_o$ from open-loop circuit (6%)\n(d) Find the value obtained for $V_o/V_s$ (2%)\n(e) Find $R_{in}$ and $R_{out}$ in Fig. 3 (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $R_1 = \\boxed{80\\text{ k}\\Omega}$，$R_2 = \\boxed{118\\text{ k}\\Omega}$；(b) $R_s = \\boxed{19.7\\text{ k}\\Omega}$；(c) $A = \\boxed{-2.64\\times10^3\\text{ k}\\Omega}$，$R_i = \\boxed{13.9\\text{ k}\\Omega}$，$R_o = \\boxed{94.7\\ \\Omega}$；(d) $\\boxed{-5.74\\text{ V/V}}$；(e) $R_{in} = \\boxed{615\\ \\Omega}$，$R_{out} = \\boxed{4.06\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -363853,7 +363853,7 @@
     "question": "Consider the circuit of Fig. 4. Given the op amps have saturation voltages of $\\pm 10$ V and $C=0.01$ $\\mu$F, $R_1=20$ k$\\Omega$, $R_2=10$ k$\\Omega$.\n\n(a) Sketch and label the waveforms (peak amplitude required) of $v_{o1}$ and $v_o$. (8%)\n(b) Find the value of $R_3$ such that the resulted waveform frequency equals 1 kHz. (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $v_{o1}$ 為 $\\boxed{\\pm10\\text{ V}}$ 方波，$v_o$ 為峰值 $\\boxed{\\pm5\\text{ V}}$ 三角波；(b) $R_3 = \\boxed{50\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -363874,7 +363874,7 @@
     "question": "The CMOS output stage of Fig. 5 is designed to operate at $I_Q=1$ mA with $I_{BIAS}=0.1$ mA. Assume that $Q_1$ and $Q_2$ are matched and $Q_N$ and $Q_P$ are matched, and each transistor operates at an overdrive voltage of 0.15 V in the quiescent state. Let $\\mu_n C_{ox}=250$ $\\mu$A/V$^2$, $\\mu_p C_{ox}=100$ $\\mu$A/V$^2$, $V_{tn}=-V_{tp}=0.45$ V, and $V_{DD}=V_{SS}=2.5$ V.\n\n(a) What kind of this output stage is (Hint: Class A, B, AB, C)? (3%)\n(b) Specify the (W/L) ratio for $Q_1, Q_2, Q_N$, and $Q_P$. (8%)\n(c) In the quiescent state with $v_o=0$ V, what must $v_i$ be? (4%)\n(d) If this output stage is required to supply a maximum load of 10 mA to $R_L$, find the maximum allowable output voltage (assume that $I_{BIAS}$ needs a minimum of 0.2 V to operate properly). (5%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\boxed{\\text{AB 類}}$；(b) $\\left(\\frac{W}{L}\\right)_1 = \\boxed{35.6}$，$\\left(\\frac{W}{L}\\right)_2 = \\boxed{88.9}$，$\\left(\\frac{W}{L}\\right)_N = \\boxed{356}$，$\\left(\\frac{W}{L}\\right)_P = \\boxed{889}$；(c) $v_I = \\boxed{-0.6\\text{ V}}$；(d) $\\boxed{1.38\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -363895,7 +363895,7 @@
     "question": "For the filter circuit shown in Fig. 6, assuming the transconductance amplifiers are ideal.\n\n(a) Derive the transfer function: $\\frac{V_o(s)}{V_i(s)}$ (3%)\n(b) Based on (a), find the values of $G_{m1}$ and $G_{m2}$ to achieve a low-pass filter with a pole frequency of 20 MHz and a DC gain of 10. Given $C=2$ pF. (6%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\frac{V_o}{V_i} = \\boxed{-\\frac{G_{m1}}{G_{m2} + sC}}$；(b) $G_{m2} = \\boxed{0.251\\text{ mA/V}}$，$G_{m1} = \\boxed{2.51\\text{ mA/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -363916,7 +363916,7 @@
     "question": "For the $2^{\\text{nd}}$ order filter circuit shown in Fig. 7, assuming the op amps are ideal. Given $C_1=C_2=10 \\text{ nF}$, $R_3=14.14 \\text{ k}\\Omega$, and $R_4=7.07 \\text{ k}\\Omega$. Please find out the following filter's characteristics:\n\n(a) High-frequency gain (3%)\n(b) $\\omega_0$ (pole frequency, unit: rad/sec) (3%)\n(c) $Q$ (pole quality factor) (3%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\boxed{1}$；(b) $\\omega_0 = \\boxed{10^4\\text{ rad/s}}$；(c) $Q = \\boxed{0.707}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -364563,7 +364563,7 @@
     "question": "Fig. 2 considers the use of an op amp with unity-gain frequency of 20 MHz ($f_t = 20$ MHz), slew rate of 10 V/$\\mu$s ($SR = 10$ V/$\\mu$s), and $V_{o_{max}} = 10$V in the design of a noninverting amplifier with a nominal gain of 10. Assume $V_{in} = V_i \\sin 2\\pi ft$.\n\n(a) If $V_i = 0.5$ V, what is the maximum frequency ($f_{max}$) before the output distorts? (4%)\n(b) If $f = 200$ kHz, what is the maximum value of $V_i$ ($V_{i_{max}}$) before the output distorts? (4%)\n(c) If $V_i = 0.5$ mV, what is the useful frequency range of operation ($f_{3dB}$)? (4%)\n(d) If $f = 50$ kHz, what is the useful input voltage range ($V_i$)? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $f_{\\max} = \\boxed{318\\text{ kHz}}$；(b) $V_{i\\max} = \\boxed{0.796\\text{ V}}$；(c) $f_{3dB} = \\boxed{2\\text{ MHz}}$；(d) $V_i \\le \\boxed{1\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -364584,7 +364584,7 @@
     "question": "The feedback amplifier of Fig. 3 consists of a common-gate amplifier formed by $Q_1$ and $R_D$, and a feedback circuit formed by the capacitive divider ($C_1$ and $C_2$) and the common-source transistor $Q_f$. Neglect $r_o$ and the loading effect of $C_1$ and $C_2$ on the basic amplifier. Assume $g_m = 5$ mA/V, $R_D = 10$ k$\\Omega$, $C_1 = 0.9$ pF and $C_2 = 0.1$ pF, and $g_{mf} = 2$ mA/V.\n\n(a) Find the voltage gain $A_f = V_o/I_s$ (4%)\n(b) Find the input resistance ($R_{in}$) and output resistance ($R_{out}$) (10%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $A_f = \\boxed{0.526\\text{ k}\\Omega}$；(b) $R_{in} = \\boxed{10.5\\ \\Omega}$，$R_{out} = \\boxed{526\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -364605,7 +364605,7 @@
     "question": "The MOSFET in the circuit of Fig. 4 has threshold voltage $V_{tn} = 0.8$ V, $k_n = \\mu_n C_{ox}(W/L) = 5$ mA/V$^2$, $R_G = 10$ M$\\Omega$, and Early voltage $V_A = 40$ V.\n\n(a) Find the values of $R_S$ and $R_D$, so that $I_D = 0.4$ mA, the largest possible value for $R_D$ is used while a maximum signal swing at the drain of $\\pm 0.8$ V is possible. Neglect the Early effect. (4%)\n(b) Find the value of transconductance ($g_m$) and output resistance ($r_o$) of $Q_1$ at the bias point. (4%)\n(c) If the terminal $Z$ is grounded, terminal $X$ is connected to a signal source having a resistance of $1$ M$\\Omega$, and terminal $Y$ is connected to a load resistance of $10$ k$\\Omega$, find the voltage gain from signal source to load. (4%)\n(d) If terminal $Y$ is grounded, find the voltage gain from $X$ to $Z$ with $Z$ open-circuited. What is the output resistance of the source follower? (4%)\n(e) If terminal $X$ is grounded and terminal $Z$ is connected to a current source delivering a signal current of $50 \\mu$A, and having a resistance of $100$ k$\\Omega$, find the voltage signal that can be measured at $Y$. For simplicity, neglect the effect of $r_o$. (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $R_S = \\boxed{9.5\\text{ k}\\Omega}$，$R_D = \\boxed{12.5\\text{ k}\\Omega}$；(b) $g_m = \\boxed{2\\text{ mA/V}}$，$r_o = \\boxed{100\\text{ k}\\Omega}$；(c) $\\boxed{-9.57\\text{ V/V}}$；(d) $\\boxed{0.946\\text{ V/V}}$，$\\boxed{473\\ \\Omega}$；(e) $\\boxed{0.591\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -365660,7 +365660,7 @@
     "question": "Fig. 1 uses an ideal op amp to design a differentiation circuit for which the time constant is $10^{-3}$ s using a 10-nF capacitor. (16%)\n\n(a) What is the value of resistor (R)? (4%)\n(b) What are the gains and phase shifts found for this circuit at one-tenth and 10 times the unity-gain frequency? (4%)\n(c) A series input resistor is added to limit the gain magnitude at high frequencies to 100 V/V. What is the associated 3-dB frequency? (4%)\n(d) What gain and phase shift result at 10 times the unity-gain frequency? (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $R = \\boxed{100\\text{ k}\\Omega}$；(b) $0.1\\,\\omega_u$：$\\boxed{0.1\\text{ V/V}}$、$\\boxed{-90^\\circ}$；$10\\,\\omega_u$：$\\boxed{10\\text{ V/V}}$、$\\boxed{-90^\\circ}$；(c) $\\boxed{10^5\\text{ rad/s}}$（$\\boxed{15.9\\text{ kHz}}$）；(d) $\\boxed{9.95\\text{ V/V}}$、$\\boxed{-95.7^\\circ}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -365681,7 +365681,7 @@
     "question": "In the common-gate amplifier circuit of Fig. 2, $Q_2$ and $Q_3$ are matched. $K'_n(W/L)_n= K'_p(W/L)_p= 4 \\text{ mA/V}^2$, and all transistors have threshold voltage $|V_t|=0.8 \\text{ V}$ and Early voltage $|V_A|=20 \\text{ V}$. The signal $v_{sig}$ is a small sinusoidal signal with no dc component. (20%)\n\n(a) Neglecting the effect of $V_A$, find the required value of $V_{BIAS}$. (4%)\n(b) Find the values of $g_{m1}$ and $r_o$ for all transistors. (4%)\n(c) Find the input resistance ($R_{in}$). (4%)\n(d) Find the output resistance ($R_{out}$). (4%)\n(e) Calculate the voltage gains $v_o/v_i$ and $v_o/v_{sig}$. (4%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $V_{BIAS} = \\boxed{1.03\\text{ V}}$；(b) $g_{m1} = \\boxed{0.894\\text{ mA/V}}$，$r_o = \\boxed{200\\text{ k}\\Omega}$；(c) $R_{in} = \\boxed{2.22\\text{ k}\\Omega}$；(d) $R_{out} = \\boxed{209\\text{ k}\\Omega}$；(e) $\\frac{V_o}{V_i} = \\boxed{89.9\\text{ V/V}}$，$\\frac{V_o}{V_{sig}} = \\boxed{88.0\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -365702,7 +365702,7 @@
     "question": "The feedback current amplifier in Fig. 3 utilizes two identical NMOS transistors sized so that at $I_D=0.2$ mA they operate at $V_{OV}=(V_{GS}-V_t)=0.2$ V. Both devices have threshold voltage $V_t=0.5$ V and Early voltage $V_A=10$ V. (14%)\n\n(a) Find the voltage gain $A_f = I_o/I_s$. (4%)\n(b) Find the input resistance ($R_{in}$) and output resistance ($R_{out}$). (10%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $A_f = \\frac{I_o}{I_s} = \\boxed{-4.95\\text{ A/A}}$；(b) $R_{in} = \\boxed{165\\ \\Omega}$，$R_{out} = \\boxed{35.3\\text{ M}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -365723,7 +365723,7 @@
     "question": "The op amp in the circuit of Fig. 4 has an open-loop gain of $10^6$ and a single-pole rolloff with $\\omega_{3dB} = 100$ rad/s. Please find the close-loop transfer function, including its zero and poles. (10%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_s} = \\frac{10^8(s + 1000)}{s^2 + 1100s + 1.000001\\times10^{11}}$；零點 $\\boxed{-10^3\\text{ rad/s}}$；極點 $\\boxed{-550 \\pm j3.16\\times10^5\\text{ rad/s}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -365744,7 +365744,7 @@
     "question": "Figs. 5(a) and (b) show two types of oscillators, and the configuration in Fig. 5(b) is the most commonly used configuration nowadays. Please answer the following questions. (20%)\n\n(a) Describe the Barkhausen criterion. (4%)\n(b) Draw the small signal model and derive the loop gain of Fig. 5(a). (6%)\n(c) According to the results in (b), prove that the oscillation frequency $\\omega_0 = \\frac{1}{\\sqrt{L \\frac{C_1 C_2}{C_1 + C_2}}}$. (4%)\n(d) What is the role of inverter with feedback resistor $R_F$ in Fig. 5(b)? (6%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $L(j\\omega_0) = A\\beta = 1$（大小 1、相位 $0^\\circ$）；(b) $L(s) = \\frac{g_ms^2LC_1}{s^3LC_1C_2 + s^2LC_1/R + s(C_1 + C_2) + 1/R}$，$R = R_L \\parallel r_e$；(c) $\\omega_0 = \\boxed{\\frac{1}{\\sqrt{L\\frac{C_1C_2}{C_1 + C_2}}}}$；(d) $R_F$ 把反相器偏壓在 $V_{DD}/2$ 的高增益線性區，作為反相放大器提供增益與 $180^\\circ$"
     ],
     "blankLabels": [
       "參考答案"
@@ -365765,7 +365765,7 @@
     "question": "The BJTs in the circuits of Fig. 6 have $\\beta_P=20, \\beta_N=200, |V_{BE}|=0.6\\text{V}$ and $|V_A|=100\\text{V}$. (20%)\n\n(a) Please find the value of $I_C$ in Fig. 6(a). (7%)\n(b) Please find the value of $V_C$ in Fig. 6(b). (7%)\n(c) Please find the value of $R_{in}$ in Fig. 6(b). (6%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $I_C = \\boxed{1.86\\text{ mA}}$；(b) $V_C = \\boxed{-6.89\\text{ V}}$；(c) $R_{in} = \\boxed{125\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -366732,7 +366732,7 @@
     "question": "The common-source (CS) amplifier in Fig. 1 is biased to operate at $g_m = 5 \\text{ mA/V}$, and has the following component values: $R_{\\text{sig}} = 100 \\text{ k}\\Omega$, $R_{G1} = 47 \\text{ M}\\Omega$, $R_{G2} = 10 \\text{ M}\\Omega$, $C_{C1} = 0.01 \\text{ }\\mu\\text{F}$, $R_S = 2 \\text{ k}\\Omega$, $C_S = 10 \\text{ }\\mu\\text{F}$, $R_D = 4.7 \\text{ k}\\Omega$, $R_L = 10 \\text{ k}\\Omega$, and $C_{C2} = 1 \\text{ }\\mu\\text{F}$. Neglect $r_o$ and find:\n\n(a) Gain ($A_M = V_o/V_{\\text{sig}}$)\n(b) Input pole ($f_{P1}$)\n(c) Source pole ($f_{P2}$)\n(d) Source zero ($f_Z$)\n(e) Output pole ($f_{P3}$)\n(f) $-3\\text{dB}$ frequency ($f_L$)\n\n(30%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\boxed{-15.8\\text{ V/V}}$；(b) $f_{P1} = \\boxed{1.91\\text{ Hz}}$；(c) $f_{P2} = \\boxed{87.5\\text{ Hz}}$；(d) $f_Z = \\boxed{7.96\\text{ Hz}}$；(e) $f_{P3} = \\boxed{10.8\\text{ Hz}}$；(f) $f_L \\approx \\boxed{88\\text{ Hz}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -366753,7 +366753,7 @@
     "question": "The circuit in Fig. 2 utilizes a voltage amplifier with gain $\\mu$ in a shunt-shunt feedback topology with a feedback network composed of resistor $R_F=20 \\text{ k}\\Omega$, input resistor $R_S=2 \\text{ k}\\Omega$, and load resistor $R_L=\\infty$.\n\n(a) If the amplifier $\\mu$ has a DC gain of $10^3 \\text{ V/V}$, an input resistance $R_{id}=100 \\text{ k}\\Omega$, and an output resistance $r_o=2 \\text{ k}\\Omega$, find the actual $V_o/V_s$ realized. Also, find $R_{in}$ and $R_{out}$. (15%)\n(b) If the amplifier $\\mu$ has an upper -3dB frequency of $1 \\text{ kHz}$ and a uniform -20-dB/decade gain rolloff, what is the 3-dB frequency of the gain $|V_o/V_s|$. (5%)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\frac{V_o}{V_s} = \\boxed{-9.88\\text{ V/V}}$，$R_{in} = \\boxed{22.0\\ \\Omega}$，$R_{out} = \\boxed{22.1\\ \\Omega}$；(b) $\\boxed{82.2\\text{ kHz}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -366774,7 +366774,7 @@
     "question": "Please design a two-stage CMOS op amp, as shown in Fig. 3, for obtaining a dc gain of 4000 V/V. Assume that the available fabrication technology is of the 0.5-$\\mu$m type for which $V_{tn} = |V_{tp}| = 0.5\\text{ V}$, $k_n' = 200\\text{ }\\mu\\text{A/V}^2$, $k_p' = 80\\text{ }\\mu\\text{A/V}^2$, $V_{An}' = |V_{Ap}'| = 20\\text{ V/}\\mu\\text{m}$, and $V_{DD} = |V_{SS}| = 1.65\\text{ V}$. To achieve a reasonable dc gain per stage, use $L = 1\\text{ }\\mu\\text{m}$ for all devices. Also, for simplicity, operate all devices at the same $|V_{ov}|$, in the range of 0.2 V to 0.4 V. The current is given to be $I = 200\\text{ }\\mu\\text{A}$ and $I_{D6} = 500\\text{ }\\mu\\text{A}$, and $C_c$ is 1.8 pF. Please give the values realized for the following parameters (4% each):\n\n(a) input common-mode range,\n(b) maximum possible range of the output swing,\n(c) output resistance $R_o$,\n(d) common-mode rejection ratio (CMRR),\n(e) power-supply rejection ratio PSRR+,\n(f) power-supply rejection ratio PSRR-,\n(g) slew rate (SR),\n(h) unit-gain frequency ($f_t$).",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) $\\boxed{-1.33\\text{ V}} \\le V_{ICM} \\le \\boxed{0.52\\text{ V}}$；(b) $\\boxed{-1.33\\text{ V}} \\le v_O \\le \\boxed{1.33\\text{ V}}$；(c) $R_o = \\boxed{20\\text{ k}\\Omega}$；(d) $\\boxed{8000}$（$\\boxed{78\\text{ dB}}$）；(e) $PSRR^+ \\to \\boxed{\\infty}$（理想匹配）；(f) $PSRR^- = \\boxed{8000}$（78 dB）；(g) $\\boxed{111\\text{ V/}\\mu\\text{s}}$；(h) $f_t = \\boxed{55.9\\text{ MHz}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -366795,13 +366795,76 @@
     "question": "For the quadrature oscillator shown in Fig. 4, please briefly answer the questions (a)-(f), (3% each)\n\n(a) What is the function of the circuit enclosed in the dash-circle line 1?\n(b) What is the function of the circuit enclosed in the dash-circle line 2?\n(c) What is the function of the circuit enclosed in the dash-circle line 3?\n(d) Which value of $R_f$ should we use for maintaining the oscillation?\n(e) Follow 4(d), what is the oscillation frequency $\\omega_0$?\n(f) What is the phase difference of the sinusoidal signals of $v_{o1}$ and $v_{o2}$?",
     "options": [],
     "blanks": [
-      "見詳解"
+      "(a) 反相（米勒）積分器；(b) 非反相積分器；(c) 二極體限幅器，穩定振幅；(d) $R_f = \\boxed{2R}$（實務略小於 $2R$ 以確保起振）；(e) $\\omega_0 = \\boxed{\\frac{1}{RC}}$；(f) $\\boxed{90^\\circ}$（$v_{O2}$ 落後 $v_{O1}$）"
     ],
     "blankLabels": [
       "參考答案"
     ],
     "selfGrade": true,
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/114-grad-nckuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:560px;height:auto;border-radius:8px;background:#ffffff;display:block;margin:6px 0;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（成大）",
+    "school": "成大",
+    "examGroup": "電機所甲組",
+    "id": "115-grad-nckuee-01",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 40,
+    "question": "Design the circuit in Fig. 1 to obtain a dc voltage of $+0.1$ V at each of the drains of $Q_1$ and $Q_2$ when $V_{G1} = V_{G2} = 0$ V. Operate all transistors at $V_{GS} - V_{tn} = V_{OV} = 0.15$ V and assume that for the process technology in which the circuit is fabricated, $V_{tn} = 0.4$ V and $\\mu_nC_{ox} = 400\\ \\mu\\text{A/V}^2$. Neglect channel-length modulation.\n\n(a) Determine the values of $R$ and $R_D$. (10%)\n(b) Find the $W/L$ ratios of $Q_1$, $Q_2$, $Q_3$, and $Q_4$. (20%)\n(c) What is the input common-mode voltage range for your design? (10%)",
+    "blanks": [
+      "(a) $R = \\boxed{12.5\\text{ k}\\Omega}$，$R_D = \\boxed{4\\text{ k}\\Omega}$；(b) $\\left(\\frac{W}{L}\\right)_{1,2} = \\boxed{44.4}$，$\\left(\\frac{W}{L}\\right)_3 = \\boxed{88.9}$，$\\left(\\frac{W}{L}\\right)_4 = \\boxed{22.2}$；(c) $\\boxed{-0.2\\text{ V}} \\le V_{ICM} \\le \\boxed{0.5\\text{ V}}$"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-nckuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（成大）",
+    "school": "成大",
+    "examGroup": "電機所甲組",
+    "id": "115-grad-nckuee-02",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "Consider the circuit of Fig. 2 for the case: $I = 200\\ \\mu\\text{A}$ and $V_{GS} - V_{tn} = V_{OV} = 0.2$ V, $R_{sig} = 100\\text{ k}\\Omega$, $R_D = 50\\text{ k}\\Omega$, $C_{gs} = 4$ pF, and $C_{gd} = 0.5$ pF.\n\n(a) Find the dc gain. (10%)\n(b) Find the high-frequency poles ($f_{p1}$ and $f_{p2}$). (10%)\n(c) Find the estimated $-3$ dB frequency ($f_H$). (10%)",
+    "blanks": [
+      "(a) $\\frac{V_o}{V_{sig}} = \\boxed{25\\text{ V/V}}$；(b) $f_{p1} = \\boxed{637\\text{ kHz}}$，$f_{p2} = \\boxed{6.37\\text{ MHz}}$；(c) $f_H \\approx \\boxed{633\\text{ kHz}}$"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-nckuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
+    "explanation": ""
+  },
+  {
+    "examType": "研究所",
+    "year": 115,
+    "subject": "電子學（成大）",
+    "school": "成大",
+    "examGroup": "電機所甲組",
+    "id": "115-grad-nckuee-03",
+    "type": "fill",
+    "options": [],
+    "selfGrade": true,
+    "blankLabels": [
+      "參考答案"
+    ],
+    "points": 30,
+    "question": "The feedback current amplifier in Fig. 3 can be thought of as a \"super\" common gate (CG) transistor. Note that rather than connecting the gate of $Q_2$ to the signal ground, an amplifier is placed between the source and gate. $g_{m2} = 1$ mA/V and $r_{o2} = 50\\text{ k}\\Omega$ are the transconductance and output resistance of transistor $Q_2$, respectively.\n\n(a) If $\\mu$ is infinite, what is the signal voltage at the input terminal ($V_{in}$)? What is the input resistance ($R_{in}$)? What is the current gain $I_o/I_i$? (3%)\n(b) For finite $\\mu = 1000$, but assuming that the input resistance ($R_{id}$) of the amplifier is infinite, find the values and derive expressions for $A$, $R_i$, and $R_o$ of the open-loop gain ($A$) circuit. (9%)\n(c) What is the value of the feedback factor $\\beta$? (3%)\n(d) Find $A\\beta$ and $A_f$. If $\\mu$ is infinite, what is the value of $A_f$? (9%)\n(e) Find $R_{in}$ and $R_{out}$. (6%)",
+    "blanks": [
+      "(a) $V_{in} = \\boxed{0}$，$R_{in} = \\boxed{0}$，$\\frac{I_o}{I_i} = \\boxed{1}$；(b) $A = R_s\\left[(1 + \\mu)g_{m2} + \\frac{1}{r_{o2}}\\right] = \\boxed{1.0\\times10^4\\text{ A/A}}$，$R_i = R_s = \\boxed{10\\text{ k}\\Omega}$，$R_o = r_{o2} = \\boxed{50\\text{ k}\\Omega}$；(c) $\\beta = \\boxed{1}$；(d) $A\\beta = \\boxed{1.0\\times10^4}$，$A_f = \\boxed{0.9999\\text{ A/A}}$，$\\mu \\to \\infty$ 時 $A_f = \\boxed{1}$；(e) $R_{in} = \\boxed{1.0\\ \\Omega}$，$R_{out} = \\boxed{501\\text{ M}\\Omega}$"
+    ],
+    "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/115-grad-nckuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
   },
   {
@@ -375510,7 +375573,7 @@
     "points": 14,
     "question": "Fig. 1 shows a circuit that performs the high-pass transfer function.\n(1) Derive the transfer function of this circuit and identify its high-frequency gain and 3-dB frequency. (4%)\n(2) Determine the values of $R_1$, $R_2$, and C to obtain a high-frequency input resistance of 10 k$\\Omega$, a high-frequency gain of 40 dB, and a 3-dB frequency of 1000 Hz. (6%)\n(3) At what frequency does the magnitude of the transfer function reduce to unity? (4%)",
     "blanks": [
-      "(1) $T = -\\dfrac{R_2}{R_1}\\cdot\\dfrac{s}{s + 1/CR_1}$，高頻增益 $-R_2/R_1$，$\\omega_{3dB} = 1/CR_1$；(2) $R_1 = 10\\,\\text{k}\\Omega$，$R_2 = 1\\,\\text{M}\\Omega$，$C \\approx 15.9$ nF；(3) 約 10 Hz"
+      "(1) $\\frac{V_o}{V_i} = \\boxed{-\\frac{R_2}{R_1} \\cdot \\frac{s}{s + 1/(CR_1)}}$，高頻增益 $\\boxed{-\\frac{R_2}{R_1}}$，$\\omega_{3dB} = \\boxed{\\frac{1}{CR_1}}$；(2) $R_1 = \\boxed{10\\text{ k}\\Omega}$，$R_2 = \\boxed{1\\text{ M}\\Omega}$，$C = \\boxed{15.9\\text{ nF}}$；(3) $f = \\boxed{10\\text{ Hz}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nckuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375531,7 +375594,7 @@
     "points": 12,
     "question": "It is required to design the active-loaded differential MOS amplifier of Fig. 2 to obtain a differential gain of 50 V/V. The technology available provides $\\mu_nC_{ox} = 4\\mu_pC_{ox} = 400\\,\\mu\\text{A/V}^2$, $|V_t| = 0.5$ V, and $|V_A'| = 20$ V/µm (channel length modulation effect) and $V_{DD} = V_{SS} = 1$V. Use a bias current $I = 200\\,\\mu$A and operate all devices at $|V_{OV}| = 0.2$V (overdrive voltage).\n(1) Find the W/L ratios of the four transistors ($Q_1$, $Q_2$, $Q_3$, and $Q_4$). (4%)\n(2) Specify the channel length required of all transistors. (4%)\n(3) If I is delivered by a simple NMOS current source operated at the same $V_{OV}$, for $V_{CM} = 0$, what is the allowable range of $v_O$? (4%)",
     "blanks": [
-      "(1) $Q_1, Q_2$：$W/L = 12.5$；$Q_3, Q_4$：$W/L = 50$；(2) $L = 0.5\\,\\mu$m；(3) $-0.5\\ \\text{V} \\le v_O \\le 0.8$ V"
+      "(1) $Q_1$、$Q_2$：$\\frac{W}{L} = \\boxed{12.5}$；$Q_3$、$Q_4$：$\\frac{W}{L} = \\boxed{50}$；(2) $L = \\boxed{0.5\\ \\mu\\text{m}}$；(3) $\\boxed{-0.5\\text{ V}} \\le v_O \\le \\boxed{0.8\\text{ V}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nckuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:320px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375552,7 +375615,7 @@
     "points": 8,
     "question": "The open-loop gain of an amplifier has break frequencies at $f_{p1} = 100$ kHz, $f_{p2} = 200$ kHz, and $f_{p3} = 1$ MHz. The low-frequency (or DC) gain is $A_o = 800$, and the feedback factor is $\\beta = 0.5$. Please calculate\n(1) The gain crossover frequency. (4%)\n(2) The phase margin. (4%)",
     "blanks": [
-      "(1) 約 1.92 MHz；(2) 約 $-53.5°$（相位裕度為負，閉迴路不穩定）"
+      "(1) $f_c = \\boxed{1.92\\text{ MHz}}$；(2) $PM = \\boxed{-53.5^\\circ}$（負相位裕度，閉迴路不穩定）"
     ],
     "explanation": ""
   },
@@ -375572,7 +375635,7 @@
     "points": 6,
     "question": "An amplifier with open-loop voltage gain of $10^4$ and poles at $10^3$ Hz, $10^5$ Hz, and $10^6$ Hz is to be compensated by the addition of a dominant pole to operate stably with a closed-loop gain of 30 dB with a $45^\\circ$ phase margin, what new pole frequency should be used? (6%)",
     "blanks": [
-      "約 3～4 Hz（簡化估算 3.2 Hz；精確數值約 4.3 Hz）"
+      "新增主極點 $f_D = \\boxed{4.3\\text{ Hz}}$（簡化估算約 3.2 Hz）"
     ],
     "explanation": ""
   },
@@ -375592,7 +375655,7 @@
     "points": 12,
     "question": "(1) A second-order filter has the transfer function\n$$T(S) = \\frac{1}{S^2 + (10 + \\alpha)S + 25}$$\nFind the range of $\\alpha$ for which the filter can operate stably? (4%)\n(2) What type of this filter can be realized as the following transfer function? Explain why? (8%)\n$$T(S) = \\frac{S(S^2 + 0.01)(S^2 + 4)}{(S^2 + 0.8S + 0.52)(S^2 + 0.56S + 0.18)(S^2 + 0.56S + 0.86)}$$",
     "blanks": [
-      "(1) $\\alpha > -10$；(2) 6 階帶通濾波器（橢圓型，在 $\\omega = 0.1$、2 rad/s 有傳輸零點）"
+      "(1) $\\boxed{\\alpha > -10}$；(2) $\\boxed{\\text{六階帶通濾波器（橢圓型）}}$，傳輸零點在 $\\omega = 0$、$0.1$、$2$ rad/s"
     ],
     "explanation": ""
   },
@@ -375612,7 +375675,7 @@
     "points": 15,
     "question": "A waveform generator circuit is shown in Fig. 6. If the op amps have saturation voltages of ± 10 V, given C = 0.01 mF, $R_1 = 10\\,\\text{k}\\Omega$, $R_2 = 20\\,\\text{k}\\Omega$, and R = 50 k$\\Omega$.\n(1) Sketch and label the waveforms $v_1$ and $v_2$. (10%)\n(2) Determine the frequency of waveform $v_1$. (5%)",
     "blanks": [
-      "(1) $v_2$：±10 V 方波；$v_1$：±5 V 三角波（與 $v_2$ 反相斜率）；(2) $f = \\dfrac{R_2}{4R_1RC}$ = 1 Hz（若 C 為 0.01 µF 則為 1 kHz）"
+      "(1) $v_2$：$\\boxed{\\pm 10\\text{ V 方波}}$；$v_1$：$\\boxed{\\pm 5\\text{ V 三角波}}$（$v_2 = +10$ V 時 $v_1$ 下降、$v_2 = -10$ V 時上升）；(2) $f = \\boxed{1\\text{ Hz}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nckuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:480px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375633,7 +375696,7 @@
     "points": 18,
     "question": "Consider the circuit shown in Fig. 7 with parameters of $v_I = 5\\times\\sin(\\omega t)$ volts where $\\omega = 2000\\pi$ radians/sec, $C_1 = C_2 = 1\\,\\mu$F and uncharged initially, the cut-in voltage of both diodes $V_\\gamma$ while the forward diode resistance $r_f = 0\\,\\Omega$, reverse breakdown voltage = 100 V, saturation current = $2.5\\times 10^{-9}$ A.\n(1) What are the maximum and minimum voltage of $v_O$ when $V_\\gamma = 0$ for Fig. 7(a)? (4%)\n(2) Assume $V_\\gamma = 0$ for Fig. 7(a). Sketch waveforms of $v_{C1}$ and $v_O$ along with $v_I$ starting from $t = 0$ sec to 3 ms. (10%)\n(3) Assume $V_\\gamma = 0.7$ V for Fig. 7(b). What are the maximum and minimum voltage of $v_O$? (4%)",
     "blanks": [
-      "(1) 最大 0 V、最小 $-10$ V；(2) 0～0.25 ms：$v_{C1} = v_I$、$v_O = 0$；之後 $v_{C1} = 5$ V 固定，$v_O = 5\\sin\\omega t - 5$；(3) 穩態 $v_O \\approx 8.6$ V（由 0 V 充到 8.6 V）"
+      "(1) $v_{O,\\max} = \\boxed{0\\text{ V}}$，$v_{O,\\min} = \\boxed{-10\\text{ V}}$；(2) $0$～$0.25$ ms：$v_{C1} = v_I$、$v_O = 0$；之後 $v_{C1} = \\boxed{5\\text{ V}}$，$v_O = \\boxed{5\\sin\\omega t - 5\\text{ V}}$；(3) 穩態 $v_O = \\boxed{8.6\\text{ V}}$（由 0 V 逐週期充到 8.6 V，最大 8.6 V、最小 0 V）"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nckuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375654,7 +375717,7 @@
     "points": 15,
     "question": "Consider the circuit shown in Fig. 8 with parameters of $V_{DD} = 5$ V, $\\mu_nC_{ox} = 40\\,\\mu\\text{A/V}^2$, and $\\mu_pC_{ox} = 20\\,\\mu\\text{A/V}^2$, $V_{tn} = |V_{tp}| = 1$V, $(W/L)_{Q1} = (W/L)_{Q3} = 2\\,\\mu\\text{m}/1\\,\\mu\\text{m}$, $(W/L)_{Q2} = (W/L)_{Q4} = 4\\times(W/L)_{Q1}$, $(W/L)_{Q5} = (W/L)_{Q6} = (W/L)_{Q7} = (W/L)_{Q8}$.\nNote that $B$ and $\\bar B$ are outputs while Set, Reset, and Clk are inputs. Clk is the clock signal. Set and Reset are complementary signals, i.e., when Set = $V_{DD}$, Reset = 0; vice versa.\n(1) Determine the minimum W/L for both $Q_5$ and $Q_6$ required to ensure that the two back-to-back inverters of the circuit will switch at half of $V_{DD}$ when inputs Set and Clk are $V_{DD}$. (7%)\n(2) Find the minimum W/L for both $Q_5$ and $Q_6$ such that switching is achieved when inputs Set and Clk are half of $V_{DD}$. (8%)",
     "blanks": [
-      "(1) $W/L \\ge 8$；(2) $W/L \\ge 49$（約 48.9）"
+      "(1) $\\left(\\frac{W}{L}\\right)_{5,6} \\ge \\boxed{8}$；(2) $\\left(\\frac{W}{L}\\right)_{5,6} \\ge \\boxed{48.9}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/103-grad-nckuee-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375675,7 +375738,7 @@
     "points": 10,
     "question": "In the circuit shown in Fig. 1, both diodes are identical, conducting 10 mA at 0.7 V and 100 mA at 0.8 V. For $V_O = 80$ mV, find the value of R. Given the thermal voltage $V_T = 25$ mV. (10%)",
     "blanks": [
-      "$R \\approx 58.5\\,\\Omega$"
+      "$R = \\boxed{58.5\\ \\Omega}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nckuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375696,7 +375759,7 @@
     "points": 13,
     "question": "In the circuit shown in Fig. 2, $v_{sig}$ is a small sinewave signal with zero average. Given the transistor $\\beta = 100$, $r_o = 200\\,\\text{k}\\Omega$, and $R_C = 20\\,\\text{k}\\Omega$.\n(a) Find $R_E$ for a dc emitter current of 0.5 mA. (5%)\n(b) Find the (small-signal) voltage gain. (8%)",
     "blanks": [
-      "(a) $R_E \\approx 28.6\\,\\text{k}\\Omega$；(b) $v_o/v_{sig} \\approx -126$"
+      "(a) $R_E = \\boxed{28.6\\text{ k}\\Omega}$；(b) $\\frac{V_o}{V_{sig}} = \\boxed{-126\\text{ V/V}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nckuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375717,7 +375780,7 @@
     "points": 10,
     "question": "In the circuit shown in Fig. 3, the two transistors have equal lengths ($L_1 = L_2$) but widths related by $W_2/W_1 = 5$. Design the circuit to obtain $I_O = 0.5$ mA. Let $k_n'(W/L)_1 = 0.8\\,\\text{mA/V}^2$, $V_t = 1$ V, and $\\lambda = 0$.\n(a) Find the required value of R. (5%)\n(b) What is the lowest possible $V_O$ while $Q_2$ remains in the saturation region? (5%)",
     "blanks": [
-      "(a) $R = 85\\,\\text{k}\\Omega$；(b) $V_{O,\\min} = -4.5$ V"
+      "(a) $R = \\boxed{85\\text{ k}\\Omega}$；(b) $V_{O,\\min} = \\boxed{-4.5\\text{ V}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nckuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375738,7 +375801,7 @@
     "points": 13,
     "question": "Fig. 4 show a series-shunt amplifier in which the three MOSFETs are sized to operate at $|V_{OV}| = 0.2$ V. Let $|V_t| = 0.5$ V, $|V_A| = 20$ V, I = 0.1 mA, $R_1 = 2\\,\\text{k}\\Omega$, and $R_2 = 18\\,\\text{k}\\Omega$. The current sources utilize single transistors and thus have output resistances equal to $r_o$.\n(a) Calculate the overall open-loop voltage gain A. (4%)\n(b) Find feedback factor $\\beta$. (3%)\n(c) Find closed-loop gain $A_f = V_o/V_s$. (3%)\n(d) Find the output resistance $R_{out}$. (3%)",
     "blanks": [
-      "(a) $A \\approx 4.9\\times 10^3$ V/V；(b) $\\beta = 0.1$；(c) $A_f \\approx 9.98$；(d) $R_{out} \\approx 1.9\\,\\Omega$"
+      "(a) $A = \\boxed{4.95 \\times 10^3\\text{ V/V}}$；(b) $\\beta = \\boxed{0.1}$；(c) $\\frac{V_o}{V_s} = \\boxed{9.98\\text{ V/V}}$；(d) $R_{out} = \\boxed{1.9\\ \\Omega}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nckuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375759,7 +375822,7 @@
     "points": 10,
     "question": "For the cascoded gain stage in Fig. 5, let $2I = 26\\,\\mu$A; $\\mu_nC_{ox} = 20\\,\\mu\\text{A/V}^2$; $\\mu_pC_{ox} = 10\\,\\mu\\text{A/V}^2$; $|V_t| = 1$V; $|V_A| = 26$V; W/L for $Q_1$, $Q_2$, $Q_{1C}$, and $Q_{2C} = 130/8$; W/L for $Q_{3C}$ and $Q_{4C} = 65/8$; and W/L = 8/8 for $Q_3$ and $Q_4$.\n(a) Find output impedance, $R_o$ (5%)\n(b) Find voltage gain, $A = V_o/(V_{in}^+ - V_{in}^-)$ (5%)",
     "blanks": [
-      "(a) $R_o \\approx 130\\,\\text{M}\\Omega$；(b) $|A| \\approx 8.45\\times 10^3$ V/V（依圖中 ± 標示為 $-8450$）"
+      "(a) $R_o = \\boxed{130\\text{ M}\\Omega}$；(b) $\\frac{V_o}{V_{in}^+ - V_{in}^-} = \\boxed{-8450\\text{ V/V}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nckuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:280px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375780,7 +375843,7 @@
     "points": 10,
     "question": "The NMOS transistor in the discrete CS amplifier circuit of Fig. 6 is biased to have $g_m = 1$ mA/V, Find the three poles ($\\omega_{p1}$, $\\omega_{p2}$, $\\omega_{p3}$) relative to 0.01µF, 0.1 µF, 10 µF and the gain ($A_M$) in the transfer function of\n$$\\frac{V_o}{V_{sig}} = A_M\\left(\\frac{s}{s + \\omega_{P1}}\\right)\\left(\\frac{s}{s + \\omega_{P2}}\\right)\\left(\\frac{s}{s + \\omega_{P3}}\\right)\\quad \\text{where } \\omega_{P_i} = 2\\pi f_i$$\n(10%)",
     "blanks": [
-      "$\\omega_{P1}$（0.01 µF）$\\approx 12.3$ rad/s，$\\omega_{P2}$（0.1 µF）$\\approx 667$ rad/s，$\\omega_{P3}$（10 µF）$= 150$ rad/s；$A_M \\approx -3.29$ V/V"
+      "$\\omega_{P1} = \\boxed{12.3\\text{ rad/s}}$（0.01 μF），$\\omega_{P2} = \\boxed{667\\text{ rad/s}}$（0.1 μF），$\\omega_{P3} = \\boxed{150\\text{ rad/s}}$（10 μF）；$A_M = \\boxed{-3.29\\text{ V/V}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nckuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375801,7 +375864,7 @@
     "points": 6,
     "question": "For the circuit shown in Fig. 7, assuming the threshold voltages of all transistors to be equal in magnitude and $k_1 = k_2$, $k_3 = k_4 = 16k_1$. (Note that $k = \\frac12\\mu_{ox}\\frac WL$). Find the required value of $I_1$ to yield a bias current in $Q_3$ and $Q_4$ of 1.6 mA. (6%)",
     "blanks": [
-      "$I_1 = 0.1$ mA"
+      "$I_1 = \\boxed{0.1\\text{ mA}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nckuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:220px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375822,7 +375885,7 @@
     "points": 12,
     "question": "For the circuit shown in Fig. 8, assuming that the op amplifier is ideal.\n(a) Derive the expression of voltage transfer ratio $\\dfrac{v_o}{v_s}$ as a function of $\\omega$. (4%)\n(b) Sketch the magnitude Bode plot to scale. (4%)\n(c) For design requirements of DC gain=2 and cutoff frequency= 500Hz, find the values of $R_2$ and C, assume $R_1 = 1\\,\\text{k}\\Omega$. (4%)",
     "blanks": [
-      "(a) $\\dfrac{v_o}{v_s} = -\\dfrac{R_2/R_1}{1 + j\\omega R_2C}$；(b) $20\\log(R_2/R_1)$ 平坦，$\\omega = 1/R_2C$ 後 $-20$ dB/dec；(c) $R_2 = 2\\,\\text{k}\\Omega$，$C \\approx 0.159\\,\\mu$F"
+      "(a) $\\frac{V_o}{V_s} = \\boxed{-\\frac{R_2/R_1}{1 + j\\omega R_2C}}$；(b) 低頻平坦 $20\\log\\frac{R_2}{R_1}$ dB，$\\omega > \\frac{1}{R_2C}$ 後 $\\boxed{-20\\text{ dB/dec}}$；(c) $R_2 = \\boxed{2\\text{ k}\\Omega}$，$C = \\boxed{0.159\\ \\mu\\text{F}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nckuee-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375843,7 +375906,7 @@
     "points": 8,
     "question": "Consider the circuit illustrated in Fig. 9.\n(a) Find the minimum value of $R_2/R_1$ required for oscillation. (4%)\n(b) Find the frequency of oscillation. (4%)",
     "blanks": [
-      "(a) $R_2/R_1 = 2$；(b) $f_0 = \\dfrac{1}{2\\pi RC}$"
+      "(a) $\\frac{R_2}{R_1} = \\boxed{2}$；(b) $f_0 = \\boxed{\\frac{1}{2\\pi RC}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nckuee-09.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375864,7 +375927,7 @@
     "points": 8,
     "question": "Fig. 10 shows a circuit that performs signal generation.\n(a) Draw the waveforms of $v$ and $v_o$. (4%)\n(b) What is its frequency of oscillation? (4%)",
     "blanks": [
-      "(a) $v_o$ 為方波，$v$ 為在兩個門檻間指數充放電的波形；(b) 以輸出 ±12 V 計，門檻 ±4.29 V，$f \\approx 398$ Hz"
+      "(a) $v_O$ 為方波，$v$ 在兩門檻間指數充放電；(b)（以輸出 ±12 V 計）門檻 $\\pm 4.29$ V，$f = \\boxed{398\\text{ Hz}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/104-grad-nckuee-10.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375885,7 +375948,7 @@
     "points": 10,
     "question": "An ideal 9V Zener diode with zero incremental resistance is used in Fig. 1 for achieving voltage regulation.\n(a) What is maximum load current $I_L$ that can be drawn from the regulator if it is to maintain a regulated output? (5%)\n(b) What is the minimum value of $R_L$ that can be used and still have a regulated output voltage? (5%)",
     "blanks": [
-      "(a) $I_{L,\\max} = 1.4$ mA；(b) $R_{L,\\min} \\approx 6.43\\,\\text{k}\\Omega$"
+      "(a) $I_{L,\\max} = \\boxed{1.4\\text{ mA}}$；(b) $R_{L,\\min} = \\boxed{6.43\\text{ k}\\Omega}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:340px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375906,7 +375969,7 @@
     "points": 15,
     "question": "Consider the amplifier circuit shown in Fig. 2, assume the transistor has $\\beta = 100$, $V_{BEQ} = 0.7$V, and $V_A$ (Early voltage) = 100 V.\n(a) Find the dc bias current $I_{CQ}$. (4%)\n(b) Calculate the overall (mid-band) voltage gain $v_o/v_{sig}$, assume that $C_1$–$C_3$ are all shorted (8%)\n(c) What are the functions of capacitors $C_1$, $C_2$, and $C_3$? (3%)",
     "blanks": [
-      "(a) $I_{CQ} \\approx 1.92$ mA；(b) $v_o/v_{sig} \\approx -8.1$（以 $R_C = 2.2\\,\\text{k}\\Omega$ 計；圖上 22 kΩ 會使電晶體飽和）；(c) $C_1$、$C_2$ 耦合（隔直流），$C_3$ 射極旁路"
+      "（以 $R_C = 2.2$ kΩ 計）(a) $I_{CQ} = \\boxed{1.92\\text{ mA}}$；(b) $\\frac{V_o}{V_{sig}} = \\boxed{-8.1\\text{ V/V}}$；(c) $C_1$、$C_2$ 為 $\\boxed{\\text{耦合電容}}$（隔直流、傳交流），$C_3$ 為 $\\boxed{\\text{射極旁路電容}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375927,7 +375990,7 @@
     "points": 10,
     "question": "Consider the single amplifier biquad filter shown in Fig. 3, assume ideal operational amplifier is used.\n(a) Please derive the transfer function, $V_O(s)/V_i(s)$, and find out its $\\omega_0$ and Q. (6%)\n(b) To realize a low-pass filter with $f_0 = 4$ KHz and maximally flat response, find the required values for $C_1$ and $C_2$, if $R_1 = R_2 = 10$ K$\\Omega$. (4%)",
     "blanks": [
-      "(a) $T = \\dfrac{1}{s^2R_1R_2C_1C_2 + sC_2(R_1 + R_2) + 1}$，$\\omega_0 = \\dfrac{1}{\\sqrt{R_1R_2C_1C_2}}$，$Q = \\dfrac{\\sqrt{R_1R_2C_1C_2}}{C_2(R_1 + R_2)}$；(b) $C_1 \\approx 5.63$ nF，$C_2 \\approx 2.81$ nF"
+      "(a) $\\frac{V_o}{V_i} = \\boxed{\\frac{1}{s^2R_1R_2C_1C_2 + sC_2(R_1 + R_2) + 1}}$，$\\omega_0 = \\boxed{\\frac{1}{\\sqrt{R_1R_2C_1C_2}}}$，$Q = \\boxed{\\frac{\\sqrt{R_1R_2C_1C_2}}{C_2(R_1 + R_2)}}$；(b) $C_1 = \\boxed{5.63\\text{ nF}}$，$C_2 = \\boxed{2.81\\text{ nF}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:420px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375948,7 +376011,7 @@
     "points": 10,
     "question": "Consider the circuit shown in Fig. 4, assume ideal operational amplifier is used.\n(a) Please analysis and draw $v_o$-$v_i$ transfer curve. (5%)\n(b) For a triangular input waveform, please draw the corresponding output voltage waveform (correct scale required). (5%)",
     "blanks": [
-      "(a) $v_I > 0$：$v_O = -5v_I$；$v_I < 0$：$v_O = 0$；(b) 輸入在正半週時輸出為峰值 $-5$ V 的倒三角，負半週輸出 0"
+      "(a) $v_I > 0$：$v_O = \\boxed{-5v_I}$；$v_I < 0$：$v_O = \\boxed{0}$；(b) 輸入正半段輸出為峰值 $\\boxed{-5\\text{ V}}$ 的倒三角波，負半段輸出 $\\boxed{0\\text{ V}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:480px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -375969,7 +376032,7 @@
     "points": 5,
     "question": "The maximum junction temperature rating of a certain power transistor is 200°C. For a case temperature of 25°C, the maximum allowed power dissipation is 15W.\n(a) Find the junction-to-case thermal resistance. (2%)\n(b) If this transistor is operated with a case-to-sink thermal resistance of 1°C/W in an ambient temperature of 75°C and with a power dissipation of 5W, find the maximum allowed sink-to-ambient thermal resistance. (3%)",
     "blanks": [
-      "(a) $\\theta_{JC} \\approx 11.7$ °C/W；(b) $\\theta_{SA} \\le 12.3$ °C/W"
+      "(a) $\\theta_{JC} = \\boxed{11.7\\ ^\\circ\\text{C/W}}$；(b) $\\theta_{SA} \\le \\boxed{12.3\\ ^\\circ\\text{C/W}}$"
     ],
     "explanation": ""
   },
@@ -375989,7 +376052,7 @@
     "points": 12,
     "question": "As shown in Fig. 5, the op amp is ideal.\n(a) Find the resistance looking into node 4, $R_4$, in terms of R. (4%)\n(b) Find the current $I_4$ in terms of the input current I. (4%)\n(c) Find the voltage at node 4, that is $V_4$, in terms of (IR) (4%)",
     "blanks": [
-      "(a) $R_4 = R$；(b) $|I_4| = 8I$（電流由節點 4 流入運放輸出端，依圖中箭頭方向 $I_4 = -8I$）；(c) $V_4 = -8IR$"
+      "(a) $R_4 = \\boxed{R}$；(b) $I_4 = \\boxed{-8I}$（大小 8I，實際由節點 4 流入運放輸出端，與圖中箭頭相反）；(c) $V_4 = \\boxed{-8IR}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -376010,7 +376073,7 @@
     "points": 12,
     "question": "Considering the design error because of the gross mismatch in the circuit of Fig.6. Specifically, $Q_2$ has twice the W/L ratio of $Q_1$. If $v_{id}$ is a small sine-wave signal and $k_n = \\mu_nC_{ox}$, find:\n(a) $I_{D1}$ and $I_{D2}$ in terms of I (4%)\n(b) $V_{ov}$ ($= V_{GS} - V_{TH}$) for each of $Q_1$ and $Q_2$ in terms of I, $k_n$, and W/L (4%)\n(c) The differential gain $A_d$ ($= V_{od}/V_{id}$) in terms of $R_D$, I, and $V_{ov}$ (4%)",
     "blanks": [
-      "(a) $I_{D1} = I/3$，$I_{D2} = 2I/3$；(b) 兩管相同 $V_{ov} = \\sqrt{\\dfrac{2I}{3k_n(W/L)}}$；(c) $A_d = \\dfrac{8IR_D}{9V_{ov}}$"
+      "(a) $I_{D1} = \\boxed{\\frac{I}{3}}$，$I_{D2} = \\boxed{\\frac{2I}{3}}$；(b) $V_{ov1} = V_{ov2} = \\boxed{\\sqrt{\\frac{2I}{3k_n(W/L)}}}$；(c) $\\frac{V_{od}}{V_{id}} = \\boxed{\\frac{8IR_D}{9V_{ov}}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -376031,7 +376094,7 @@
     "points": 10,
     "question": "Find the midband gain $A_M$ (5%) and the upper 3-dB frequency $f_H$ (5%) of a CS amplifier (Fig. 7) fed with a signal source having an internal resistance $R_{sig} = 10\\,\\text{k}\\Omega$. The amplifier has $R_G = 4.7\\,\\text{M}\\Omega$, $R_D = R_L = 20\\,\\text{k}\\Omega$, $g_m = 1$mA/V, $r_o = 100\\,\\text{k}\\Omega$, $C_{gs} = 1$ pF, and $C_{gd} = 0.4$ pF.",
     "blanks": [
-      "$A_M \\approx -9.07$ V/V；$f_H \\approx 3.2$ MHz（米勒近似；開路時間常數法約 2.95 MHz）"
+      "$\\frac{V_o}{V_{sig}} = A_M = \\boxed{-9.07\\text{ V/V}}$；$f_H = \\boxed{2.95\\text{ MHz}}$（開路時間常數法；米勒近似 3.17 MHz）"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -376052,7 +376115,7 @@
     "points": 16,
     "question": "Considering the transresistance amplifier with feedback as shown in Fig. 8, if $g_m = 5$ mA/V, $r_o = 50\\,\\text{k}\\Omega$, $R_f = 10\\,\\text{k}\\Omega$, and $R_s = 2\\,\\text{k}\\Omega$\n(a) Find open-loop voltage gain A (4%)\n(b) Find the closed-loop gain $A_f = V_o/I_S$ (4%)\n(c) Find the input resistance $R_{in}$ (4%)\n(d) Find the output resistance $R_{out}$ (4%)",
     "blanks": [
-      "(a) $A \\approx -69.4\\,\\text{k}\\Omega$（轉阻；閘極到汲極電壓增益 $-41.7$ V/V）；(b) $A_f \\approx -8.74\\,\\text{k}\\Omega$；(c) $R_{in} \\approx 235\\,\\Omega$（含 $R_s$ 為 210 Ω）；(d) $R_{out} \\approx 1.05\\,\\text{k}\\Omega$"
+      "(a) $A = \\frac{V_o}{I_s} = \\boxed{-69.4\\text{ k}\\Omega}$（閘極到汲極 $\\frac{V_o}{V_i} = -41.7$ V/V）；(b) $\\frac{V_o}{I_s} = \\boxed{-8.74\\text{ k}\\Omega}$；(c) $R_{in} = \\boxed{234\\ \\Omega}$（含 $R_s$ 為 210 Ω）；(d) $R_{out} = \\boxed{1.05\\text{ k}\\Omega}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/105-grad-nckuee-08.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
