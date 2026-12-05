@@ -388559,7 +388559,7 @@
     "points": 30,
     "question": "Fig. P1 shows a two-stage OP AMP with all transistors using the following parameters: $\\mu_nC_{ox} = 2\\mu_pC_{ox}$ = 200 µA/V², $V_{tn} = -V_{tp}$ = 0.6 V, $|V_A|$ = 20 V, $(W/L)_{M1,M2,M5,M6,M7}$ = 6.25, and $(W/L)_{M3,M4,M8}$ = 12.5. (Note: Transistors $M_1$, $M_2$, and $M_7$ are matched; $M_3$ and $M_4$ are matched; and $M_5$ and $M_6$ are matched. $V_{GSi|i=1\\text{-}8}$, $r_{oi|i=1\\text{-}8}$ and $g_{mi|i=1\\text{-}8}$ stand for dc voltages of gate-source voltage, output resistance, and transconductance of $M_{i|i=1\\text{-}8}$, respectively.)\n(a) Assume that two inputs are grounded and channel length modulation effects are ignored, please calculate $V_{GS1}$, $V_{GS3}$, $V_{GS5}$, and $V_{GS8}$. Then, please identify the input common mode range. (5%)\n(b) Please calculate the overall voltage gain ($v_o/v_{id}$), where $v_{id} = v_I^+ - v_I^-$. (8%)\n(c) Please show that the common mode gain ($A_{cm}$) of the current-mirror loaded differential amplifier is approximately equal to $-1/(2r_{o2}\\times g_{m5})$. (12%)\n(d) Please calculate the CMRR of the current-mirror loaded differential amplifier. (5%)",
     "blanks": [
-      "(a) $V_{GS1} = 1.0$ V，$V_{GS3} = 0.8$ V，$V_{GS5} = -1.0$ V，$V_{GS8} = -1.0$ V；共模範圍 $-1.3\\ \\text{V} \\le V_{CM} \\le 2.1$ V；(b) $|A| = 100\\times 50 = 5000$ V/V；(c) 見詳解；(d) $A_{cm} \\approx -0.01$，CMRR $\\approx 10^4$（80 dB）"
+      "(a) $V_{GS1} = \\boxed{1.0\\text{ V}}$，$V_{GS3} = \\boxed{0.8\\text{ V}}$，$V_{GS5} = \\boxed{-1.0\\text{ V}}$，$V_{GS8} = \\boxed{-1.0\\text{ V}}$；$\\boxed{-1.3\\text{ V}} \\le V_{ICM} \\le \\boxed{2.1\\text{ V}}$；(b) $\\frac{V_o}{V_{id}} = \\boxed{5000\\text{ V/V}}$；(c) $A_{cm} \\approx -\\frac{1}{2g_{m5}r_{o2}}$（推導見解說）；(d) $\\boxed{10^4}$（$\\boxed{80\\text{ dB}}$）"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -388580,7 +388580,7 @@
     "points": 12,
     "question": "Fig. P2 shows an amplifier circuit, in which the transistor $M_1$ has $g_m$ = 2 mA/V, $r_o$ = 20 KΩ, $C_{gs}$ = 40 fF, $C_{gd}$ = 10 fF, and $C_{db}$ = 10 fF. Please use open-circuit time constants method to find the upper-3-dB frequency ($f_H$), also determine the unity-gain frequency.",
     "blanks": [
-      "$A_M = -20$，$\\sum\\tau \\approx 5.2$ ns，$f_H \\approx 30.6$ MHz；單位增益頻率約 $20\\times 30.6 \\approx 612$ MHz"
+      "$\\frac{V_o}{V_{sig}} = -20$ V/V，$\\sum\\tau = 5.3$ ns，$f_H = \\boxed{30.0\\text{ MHz}}$；單位增益頻率 $\\approx \\boxed{600\\text{ MHz}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -388601,7 +388601,7 @@
     "points": 8,
     "question": "Please implement the CMOS realization of the logic function: $Y = (A\\cdot B + C\\cdot D)\\cdot E$.",
     "blanks": [
-      "先做 $\\bar Y = \\overline{(AB + CD)E}$：PDN = [(A 串 B) ∥ (C 串 D)] 串 E；PUN = [(A ∥ B) 串 (C ∥ D)] ∥ E；再接一個反相器得 Y（共 12 顆）"
+      "先做 $\\bar Y = \\overline{(AB + CD)E}$：PDN $= [(A \\text{ 串 } B) \\parallel (C \\text{ 串 } D)]$ 串 $E$，PUN $= [(A \\parallel B) \\text{ 串 } (C \\parallel D)] \\parallel E$；再接反相器得 $Y$，共 $\\boxed{12}$ 顆"
     ],
     "explanation": ""
   },
@@ -388621,7 +388621,7 @@
     "points": 10,
     "question": "For a silicon-based pn diode with cross-sectional area $10^{-4}$ cm², the doping of p-side and n-side are $5\\times 10^{17}/\\text{cm}^3$ and $5\\times 10^{16}/\\text{cm}^3$, respectively. The intrinsic carrier concentration ($n_i$), the thermal voltage ($V_T$) and the dielectric constant at 300K are $1.5\\times 10^{10}\\ \\text{cm}^{-3}$, 25.9 mV and $1.05\\times 10^{-10}$ F/m, respectively.\n(a) To determine the carrier concentrations ($p_p$, $n_p$, $n_n$, $p_n$) on the both sides of pn diode.? (5%)\n(b) What's the built-in potential ($V_0$) over the junction. (5%)",
     "blanks": [
-      "(a) $p_p = 5\\times 10^{17}$、$n_p = 450$、$n_n = 5\\times 10^{16}$、$p_n = 4500\\ \\text{cm}^{-3}$；(b) $V_0 \\approx 0.838$ V"
+      "(a) $p_p = \\boxed{5\\times10^{17}\\text{ cm}^{-3}}$，$n_p = \\boxed{450\\text{ cm}^{-3}}$，$n_n = \\boxed{5\\times10^{16}\\text{ cm}^{-3}}$，$p_n = \\boxed{4500\\text{ cm}^{-3}}$；(b) $V_0 = \\boxed{0.838\\text{ V}}$"
     ],
     "explanation": ""
   },
@@ -388641,7 +388641,7 @@
     "points": 20,
     "question": "Fig. P5 is a feedback transconductance amplifier. All the MOS transistors are operated at $|V_{ov}|$ = 0.2V and with $|V_t|$ = 0.5V and $|V_A|$ = 20V. The values of resistors $R_S$ and $R_F$ are 10 kΩ.\n(a) If the $M_1$ gate is at zero dc voltage. Under negative feedback, what will be the gate voltage at $M_2$? (5%)\n(b) Please approximate the β value of feedback network. (5%)\n(c) Please determine the open-loop gain A. (5%)\n(d) Find the value of $R_{out}$. (5%)",
     "blanks": [
-      "(a) 0 V；(b) $\\beta \\approx R_F = 10\\,\\text{k}\\Omega$；(c) $A \\approx 100\\times\\dfrac{6}{1 + 60} \\approx 9.8$ mA/V；(d) $R_{out} \\approx 2.04\\,\\text{M}\\Omega\\times 99.4 \\approx 203\\,\\text{M}\\Omega$"
+      "(a) $\\boxed{0\\text{ V}}$；(b) $\\beta \\approx R_F = \\boxed{10\\text{ k}\\Omega}$；(c) $A = \\boxed{9.79\\text{ mA/V}}$；(d) $R_{out} = \\boxed{202\\text{ M}\\Omega}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -388662,7 +388662,7 @@
     "points": 20,
     "question": "Fig. P6 is a common-gate amplifier with current-mirror biased, all of the transistors are with $k_n = k_p$ = 5 mA/V², $|V_A|$ = 30 V, and $|V_t|$ = 0.8 V. $R_S$ is 50 Ω and $v_{sig}$ just only plays as ac signal without dc component.\n(a) Estimating $r_o$ for all transistors.? (5%)\n(b) What's the transconductance of $M_1$ with a prediction of over-drive voltage $V_{OV1}$? (5%)\n(c) Finding the values of $R_{in}$? (5%)\n(d) Finding the values of $R_{out}$? (5%)",
     "blanks": [
-      "(a) $r_o = 600\\,\\text{k}\\Omega$；(b) $V_{OV1} \\approx 0.141$ V，$g_{m1} \\approx 0.707$ mA/V；(c) $R_{in} \\approx 2.8\\,\\text{k}\\Omega$；(d) 由 $M_1$ 汲極看入 $R_{out} \\approx 621\\,\\text{k}\\Omega$（並聯負載 $r_{o2}$ 後約 306 kΩ）"
+      "(a) $r_o = \\boxed{600\\text{ k}\\Omega}$；(b) $V_{OV1} = \\boxed{0.141\\text{ V}}$，$g_{m1} = \\boxed{0.707\\text{ mA/V}}$；(c) $R_{in} = \\boxed{2.82\\text{ k}\\Omega}$；(d) $R_{out} = \\boxed{621\\text{ k}\\Omega}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/111-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:380px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -388683,7 +388683,7 @@
     "points": 10,
     "question": "In the following circuit, the transistor Tr. operates with $V_T$ = 0.5 V, $\\mu_nC_{OX}W/2L$ = 0.2 mA/V², and no channel length modulation effect should be considered. Please properly choose (a) (5%) $R_D$ and (b) (5%) $R_{G1}$ to let the mid-band voltage gain become −4 as $V_{DS,q}$ being 2 V.",
     "blanks": [
-      "(a) $R_D \\approx 6.67\\,\\text{k}\\Omega$；(b) $R_{G1} = 150\\,\\text{k}\\Omega$（$V_{OV} = 1.5$ V、$I_D = 0.45$ mA、$V_G = 2$ V）"
+      "(a) $R_D = \\boxed{6.67\\text{ k}\\Omega}$；(b) $R_{G1} = \\boxed{150\\text{ k}\\Omega}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-01.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -388704,7 +388704,7 @@
     "points": 15,
     "question": "For a common-source MOSFET amplifier, the transistor Tr. has $V_T$ = 1V, $\\mu_nC_{OX}W/L$ = 0.2 mA/V², $C_{gs}$ = 3 pF, $C_{gd}$ = 2.5 pF and $V_A$ = 20 V, and no channel length modulation effect should be considered. Both of coupling capacitors ($C_1$ and $C_2$) are large enough to be short circuits at high frequency\n(a) (5%) What is the 3dB bandwidth if $R_i$ = 0\n(b) (5%) Find the 3dB bandwidth if $R_i$ = 10 kΩ.\n(c) (5%) What kind of roles are played by $C_1$ and $C_2$?",
     "blanks": [
-      "偏壓：$I_D \\approx 1.34$ mA，$g_m \\approx 0.73$ mA/V，$r_o \\approx 14.9\\,\\text{k}$，$A_M \\approx -1.29$；(a) 輸出極點 $\\approx 36$ MHz；(b) 約 1.8 MHz（米勒 1.84、開路時間常數 1.75 MHz）；(c) $C_1$ 為輸入耦合電容，$C_2$ 為源極旁路電容"
+      "(a) $\\boxed{31.8\\text{ MHz}}$；(b) $\\boxed{1.75\\text{ MHz}}$；(c) $C_1$ 為輸入耦合電容（隔直流），$C_2$ 為源極旁路電容（交流接地源極）"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-02.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -388725,7 +388725,7 @@
     "points": 25,
     "question": "A MOS differential amplifier with ±1-V supplies and 1 mW maximum quiescent power dissipation to provide the differential voltage gain $A_d$ of which being 10 V/V.\n(a) (5%) What is the required $V_{ov}$ to support the input differential signal $v_{id}$ (= $v_{GS1} - v_{GS2}$) being 0.25 V.\n(b) (5%) What's the transconductance of $Q_1$ and $Q_2$?\n(c) (5%) Please explain the role of $R_D$ and the limitation to choose its value?\n(d) (5%) Assume $k_n'$ = 500 µA/V², to specify the required aspect ratio (W/L) as neglecting the Early effect.\n(e) (5%) Please summarize the effects of $R_{SS}$ happened to differential voltage gain $A_d$ and common-mode voltage gain $A_{CM}$.",
     "blanks": [
-      "I = 0.5 mA；(a) $V_{ov} \\ge \\dfrac{0.25}{\\sqrt2} \\approx 0.177$ V；(b) $g_m \\approx 2.83$ mA/V；(c) $R_D = A_d/g_m \\approx 3.54\\,\\text{k}\\Omega$，受電源餘裕與飽和條件限制；(d) $W/L = 32$；(e) 理想對稱時 $R_{SS}$ 不影響 $A_d$；$A_{CM} \\approx -\\dfrac{R_D}{2R_{SS}}$（單端），$R_{SS}$ 越大共模抑制越好"
+      "(a) $V_{OV} = \\boxed{0.177\\text{ V}}$；(b) $g_m = \\boxed{2.83\\text{ mA/V}}$；(c) $R_D = \\boxed{3.54\\text{ k}\\Omega}$，受電源餘裕與飽和條件限制；(d) $\\frac{W}{L} = \\boxed{32}$；(e) $R_{SS}$ 不影響 $A_d$，$A_{CM} \\approx -\\frac{R_D}{2R_{SS}}$，$R_{SS}$ 越大共模抑制越好"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-03.png\" alt=\"題目附圖\" style=\"width:100%;max-width:300px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -388746,7 +388746,7 @@
     "points": 15,
     "question": "Fig. P4 shows two applications of op amp. Assuming the op amps used in Fig. P4 are ideal, please answer the following questions:\n(1) Find the $I_O$ and $R_O$ indicated in Fig. P4(a). (5%)\n(2) If the op amp used in Fig. P4(b) has offset voltage ($V_{OS}$) of 4 mV, input bias current ($I_B$) of 1 µA, and input offset current ($I_{OS}$) of 0.1 µA, find the largest dc offset voltage at the output. (10%)",
     "blanks": [
-      "(1) $I_O \\approx 93\\,\\mu$A，$R_O = 0$（運放輸出為理想電壓源）；(2) $101\\times 4\\,\\text{mV} + 0.1\\,\\mu\\text{A}\\times 1\\,\\text{M}\\Omega \\approx 0.504$ V"
+      "(1) $I_O = \\boxed{4\\text{ mA}}$，$R_O \\to \\boxed{\\infty}$；(2) $\\boxed{0.504\\text{ V}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-04.png\" alt=\"題目附圖\" style=\"width:100%;max-width:520px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -388767,7 +388767,7 @@
     "points": 20,
     "question": "Fig. P5 shows a feedback amplifier, where transistors $M_1$, $M_2$, and $M_3$ are biased at saturation region with a bias current of 0.2 mA and an overdrive voltage of 0.4 V. Meanwhile, each current source is implemented using single transistor so that contributes an output resistance. Assume that $|V_A|$ = 20 V for all transistors, please find the close-loop gain ($v_o/v_I$).",
     "blanks": [
-      "$\\beta = 0.1$，$A \\approx 1.22\\times 10^3$，$v_o/v_I \\approx 9.92$"
+      "$\\beta = 0.1$，$A = 1.22\\times10^3$，$\\frac{V_o}{V_i} = \\boxed{9.92\\text{ V/V}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-05.png\" alt=\"題目附圖\" style=\"width:100%;max-width:400px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -388788,7 +388788,7 @@
     "points": 8,
     "question": "The CMOS logic gate shown in Fig. P6 drives a load capacitance of 10 fF, where the input waveforms are periodic with a cycle time of 1 ns. Please determine the dynamic power dissipation when the logic gate drives the load capacitance with ignoring the short circuit current.",
     "blanks": [
-      "NOR 閘，輸出每週期充放電一次：$P = fC_LV_{DD}^2 = 10^9\\times 10\\,\\text{fF}\\times 6.25 = 62.5\\,\\mu$W"
+      "NOR 閘，每週期充放電一次：$P = fC_LV_{DD}^2 = \\boxed{62.5\\ \\mu\\text{W}}$"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-06.png\" alt=\"題目附圖\" style=\"width:100%;max-width:360px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
@@ -388809,7 +388809,7 @@
     "points": 7,
     "question": "The CMOS inverter shown in Fig. P7 is fabricated using the following parameters: $V_{TH,n} = |V_{TH,p}|$ = 0.5 V, $2\\mu_pC_{ox} = \\mu_nC_{ox}$ = 100 µA/V², please find the output voltage of $V_Y$.",
     "blanks": [
-      "$V_Y \\approx 1.94$ V（PMOS 三極區，NMOS 截止）"
+      "$V_Y = \\boxed{1.94\\text{ V}}$（PMOS 三極區，NMOS 截止）"
     ],
     "svg": "<img src=\"https://raw.githubusercontent.com/nickhung0303/gsat-questions/main/images/112-grad-ccuee-07.png\" alt=\"題目附圖\" style=\"width:100%;max-width:260px;height:auto;border-radius:8px;background:#ffffff;display:block;\" />",
     "explanation": ""
