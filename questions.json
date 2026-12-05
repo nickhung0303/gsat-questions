@@ -360936,7 +360936,7 @@
     "question": "如下圖所示之電路，運算放大器電壓增益為 8 倍，其餘特性為理想。求輸入阻抗 $R_i$ 為多少 $\\Omega$？",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$R_i = \\boxed{4\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360957,7 +360957,7 @@
     "question": "如下圖所示之電路，運算放大器為理想。求電壓增益 $V_o/V_I$ 為多少？（正負號要對才給分）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_I} = \\boxed{+6\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360978,7 +360978,7 @@
     "question": "如下圖所示之電路，運算放大器為理想。求電壓增益 $v_O/v_I$ 為多少？（正負號要對才給分）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_I} = \\boxed{+11\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -360999,7 +360999,7 @@
     "question": "如下圖所示三個電路，運算放大器的開路增益皆為 1000 倍，輸入端直流偏移 (Input-referred DC offset) 皆為 $V_{OS}$。令 $R_2 = 2R_1$，請比較 $V_{OSA}$、$V_{OSB}$、$V_{OSC}$ 的大小？（答案請將 $V_{OSA}$、$V_{OSB}$、$V_{OSC}$ 由大至小依序排列。）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\boxed{V_{OSB} > V_{OSC} > V_{OSA}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361020,7 +361020,7 @@
     "question": "下圖為精密整流器電路，其中兩個運算放大器 A1 與 A2 為理想，且二極體導通電壓均為 $0.7\\text{ V}$。當輸入電壓 $(V_{in})$ 為 $+6\\text{ V}$ 時，求輸出電壓 $(V_{out})$ 為多少伏特？",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$V_{out} = \\boxed{+6\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361041,7 +361041,7 @@
     "question": "如下圖所示之電路，其中二極體 D 為理想（導通電壓為 $0\\text{ V}$），電容值 C 為無窮大，輸入電壓 $(v_I)$ 為一個介於 $+5\\text{ V}$ 與 $-5\\text{ V}$ 的方波。在穩定狀態下，若輸出電壓 $(v_O)$ 最高與最低值分別為 $V_1$ 與 $V_2$，求 $V_1$ 與 $V_2$ 的平均值，$(V_1+V_2)/2$，為多少伏特？",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_1 + V_2}{2} = \\boxed{-3\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361062,7 +361062,7 @@
     "question": "某教授設計了一個新穎的 MOSFET 元件，此元件的電流與電壓的關係如下：$I_D = \\frac{1}{2}\\mu_n C_{ox} \\frac{W}{L} (V_{GS} - V_{TH})^n$。請以 $I_D$、$n$、$V_{GS}$、$V_{TH}$ 表示此 MOSFET 的轉導值 (transconductance) $g_m$。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$g_m = \\boxed{\\dfrac{nI_D}{V_{GS} - V_{TH}}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361105,7 +361105,7 @@
     "question": "下圖電路中，BJT 的共射極電流增益 ($\\beta$) 為 49，$V_{BE}$ 順向導通電壓 (forward-on voltage) 為 $0.7\\text{ V}$，熱電壓 (thermal voltage, $V_T$) 為 $25\\text{ mV}$。試求輸入阻抗 $R_i$ 為多少？（取小數點以下二位，單位 $\\text{K}\\Omega$）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$R_i = \\boxed{70.45\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361126,7 +361126,7 @@
     "question": "假設運算放大器的開迴路增益為 $A_{open} = 1000$，NMOS/PMOS 電晶體的臨界電壓 $|V_{TH}| = 1\\text{ V}$。求輸入輸出轉換曲線的交叉失真電壓 $V_{dist}$ 為多少？",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$V_{dist} = \\boxed{1.1\\text{ mV}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361147,7 +361147,7 @@
     "question": "下圖電路中，BJT 的共射極電流增益 ($\\beta$) 為 89，$V_{BE}$ 順向導通電壓 (forward-on voltage) 為 $0.7\\text{ V}$，熱電壓 ($V_T$) 為 $25\\text{ mV}$。試計算集極電壓 $V_C$ 值為多少伏特？（取小數點以下二位）。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$V_C = \\boxed{1.48\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361168,7 +361168,7 @@
     "question": "如下圖所示之共閘極電路及其小訊號等效電路，電晶體之轉導值 $g_m = 1\\text{ mA/V}$，$C_{gs} = 1\\text{ pF}$，$C_{gd} = 0.2\\text{ pF}$。若將電流增益 $A_I(s) = \\frac{I_o}{I_i}$ 表示為 $A_I(s) = \\frac{1}{1 + \\frac{s}{\\omega_p}}$ 之形式，則 $\\omega_p$ 為多少？（單位 rad/sec）。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\omega_p = \\boxed{10^9\\text{ rad/s}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361189,7 +361189,7 @@
     "question": "在下圖電路中，所有電晶體均加以適當之偏壓 $V_{Bi}$，使每一電晶體都操作於飽和區同時均無基底效應，且轉導值皆為 $g_m = 1.6\\text{ mA/V}$，電晶體輸出阻抗皆為 $r_o = 5\\text{ K}\\Omega$。求小訊號電壓增益 $v_o/v_i$ 為多少？（正負號要對才給分）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_i} = \\boxed{+0.8\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361210,7 +361210,7 @@
     "question": "在下圖電路中，所有電晶體（含 PMOS 及 NMOS）均加以適當之偏壓 $V_{Bi}$，使每一電晶體都操作於飽和區同時均無基底效應，且轉導值皆為 $g_m = 1.6\\text{ mA/V}$，電晶體輸出阻抗皆為 $r_o = 5\\text{ K}\\Omega$。試求標示於圖上整體電路之輸出阻抗 $R_O$ 值為多少？（需標示正確單位）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$R_O = \\boxed{25\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361231,7 +361231,7 @@
     "question": "在下圖電路中，所有電晶體均加以適當之偏壓 $V_{Bi}$，使每一電晶體都操作於飽和區同時均無基底效應，且轉導值皆為 $g_m = 1.6\\text{ mA/V}$，電晶體輸出阻抗皆為 $r_o = 5\\text{ K}\\Omega$。電路之 $R_1 = 100\\text{ K}\\Omega$，$R_2 = 50\\text{ K}\\Omega$。試求小訊號電壓增益 $v_o/v_i$ 為多少？（正負號要對才給分）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_i} = \\boxed{-2.8\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361252,7 +361252,7 @@
     "question": "如下圖所示之差動放大器電路，電晶體皆工作在飽和區、通道長度 $L$ 為 $0.36\\,\\mu\\text{m}$、$\\lambda = 1/3.6\\,\\text{V}^{-1}$、及 $|V_{ov}| = 0.1\\,\\text{V}$。偏壓電流 $I = 100\\,\\mu\\text{A}$，則差動電壓增益 $|V_{od}/V_{id}|$ 為多少？（不計正負號）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\left|\\frac{V_o}{V_{id}}\\right| = \\boxed{36\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361299,7 +361299,7 @@
     "question": "下圖電路中，$V_{in}$ 為輸入訊號，$V_{out}$ 為輸出訊號。假設電晶體皆工作在飽和區，忽略通道調變效應與基底效應，且轉導值分別為 $g_{m1} = 1\\,\\text{mA/V}$，$g_{m2} = 20\\,\\text{mA/V}$。電路之 $R_S = 200\\,\\text{k}\\Omega$，$C_{in} = \\infty$，及 $R_D = 10\\,\\text{k}\\Omega$。請問輸出阻抗 $R_{out}$ 為多少？",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$R_{out} = \\boxed{0.909\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361320,7 +361320,7 @@
     "question": "如下圖所示之電路，電晶體之轉導 $g_m$ 為無窮大，試問該回授放大器之小訊號電壓增益 $v_o/v_i$ 為多少？（正負號要對才給分）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_i} = \\boxed{+11\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361341,7 +361341,7 @@
     "question": "如下圖所示之電路，假設電晶體皆工作在飽和區，忽略通道調變效應與基底效應，電晶體之轉導 $g_m = 10\\,\\text{mA/V}$。請問該電路的輸出阻抗 $R_{out}$ 為多少？（取小數點以下二位）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$R_{out} = \\boxed{0.18\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361529,7 +361529,7 @@
     "question": "如 Fig. 1 所示之電路，其中 $V_{DD} = 7\\text{V}, V_{SS} = 0\\text{V}, V_B = 5\\text{V}$，其共模輸入（common-mode input）電壓的交流（AC）部分定義為 $v_{icm}$，若題目未說明，則輸入端 $V_{ip}$ 與 $V_{in}$ 的共模輸入電壓的直流（DC）部分為 $2.5\\text{V}$。令所有 N-type MOSFETs (MN0, MN1, MN2, MN3) 有相同的 $\\mu_n C_{ox} \\frac{W}{L} = 100 \\mu\\text{A/V}^2$，且它們的截止電壓（threshold voltage）皆為 $V_{tn} = 1\\text{ V}$，通道長度調變係數（channel-length modulation coefficient）皆為 $\\lambda_n = 0.01\\text{ V}^{-1}$；所有 P-type MOSFETs (MP0, MP1, MP2) 有相同的截止電壓 $V_{tp} = -1\\text{ V}$ 以及相同的通道長度調變係數 $\\lambda_p = 0.01\\text{ V}^{-1}$，另外 MP1 與 MP2 有相同的 $\\mu_p C_{ox} \\frac{W}{L} = 800 \\mu\\text{A/V}^2$，MP0 的 $\\mu_p C_{ox} \\frac{W}{L} = 400 \\mu\\text{A/V}^2$。\n此電路的差動輸出差動模式小訊號增益（differential-output small-signal differential-mode gain）$\\left( A_d = \\frac{v_{op} - v_{on}}{v_{ip} - v_{in}} \\right)$ 的值為 $\\underline{\\hspace{1.5cm}}$ (V/V)。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_{id}} = \\boxed{200\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361550,7 +361550,7 @@
     "question": "承第 1 題，此電路的單端輸出共模小訊號增益 (single-ended output small-signal common-mode gain) 的絕對值 $\\left( |A_{cm}| = \\left| \\frac{v_{op}}{v_{icm}} \\right| \\right)$ 為 $\\underline{\\hspace{1.5cm}}$ (V/V)。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\left|\\frac{V_{op}}{V_{icm}}\\right| = \\boxed{4.96 \\times 10^{-3}\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361570,7 +361570,7 @@
     "question": "承第 1 題，可允許的 $V_{ip}$ 與 $V_{in}$ 的共模輸入電壓的最低值為 $\\underline{\\hspace{1.5cm}}$ (V)，共模輸入電壓低於此最低值時，此電路的差動模式信號增益將急遽降低。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$V_{ICM,\\min} = \\boxed{1\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361590,7 +361590,7 @@
     "question": "承第 1 題，忽略所有 MOSFETs 的通道長度調變效應，當輸入端 $V_{ip}$ 與 $V_{in}$ 的電位差絕對值大於 $\\underline{\\hspace{1.5cm}}$ (V) 時，MP1 或 MP2 會進入截止區 (cutoff region)。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$|V_{ip} - V_{in}| = \\boxed{0.707\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361610,7 +361610,7 @@
     "question": "下圖電路中，所有 BJT 的共射極電流增益($\\beta$)為 100，$g_m = 20\\text{ mA/V}$。請問下圖的輸入阻抗 $R_{in}$ 為何？（忽略 $r_o$）（計算至小數點以下第二位有效數字）（答案單位為 k$\\Omega$）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$R_{in} = \\boxed{928.93\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361631,7 +361631,7 @@
     "question": "下圖為一個 BJT 電晶體的差動對放大器，Q1 和 Q2 為相同的電晶體，假設 $V_T = 25\\text{ mV}$，BJT 的共射極電流增益($\\beta$)為 100，忽略 Early effect。請問下圖的電路因為電阻誤差所產生的輸入偏差電壓（offset voltage ($|V_{OS}|$)）為何？（計算至小數點以下第二位有效數字）（單位：mV）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$|V_{OS}| = \\boxed{2.38\\text{ mV}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361652,7 +361652,7 @@
     "question": "下圖為 BJT 放大器電路，$I_C = 1\\text{ mA}, R_C = R_L = 1\\text{ k}\\Omega, \\beta_1 = \\beta_2 = 49, V_T = 25\\text{ mV}$，假設理想電流源且忽略 Early effect。請計算此電路的小訊號放大增益 ($A_v = |V_{out}/V_{in}|$)。（四捨五入至小數點以下第二位有效數字）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\left|\\frac{V_o}{V_i}\\right| = \\boxed{1.74\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361673,7 +361673,7 @@
     "question": "如下圖所示，兩種電晶體 $\\beta$ 皆為 100，$V_{BEON} = 0.7\\text{V}$，請求出電晶體射極電壓？（四捨五入計算至小數點後第二位有效數字）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$V_E = \\boxed{3.91\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361694,7 +361694,7 @@
     "question": "如下圖小信號共射極放大器所示，忽略 $r_o$，$V_T = 25\\text{mV}$，電晶體 $\\beta = 100$，$I_C = 0.5\\text{mA}$，$R_C = 12\\text{ k}\\Omega$，$R_e = 250\\text{ }\\Omega$，$R_{sig} = 10\\text{ k}\\Omega$，如果輸出端有一負載 $R_L = 12\\text{ k}\\Omega$，請求出小信號電壓增益 ($v_o/v_{sig}$)?（答案取整數）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_s} = \\boxed{-15\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361715,7 +361715,7 @@
     "question": "如下圖放大器所示，小信號源 $v_{sig}$，電晶體 $\\beta = 100$，$V_T = 25\\text{mV}$，$I_B$ 電流可忽略，請求出小信號電壓增益 ($v_o/v_{sig}$)?（四捨五入計算至小數點後第二位有效數字）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_s} = \\boxed{47.62\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361736,7 +361736,7 @@
     "question": "考慮一個正向偏壓的 pn 二極體。初始流過 $1\\text{ mA}$ 的電流，當正向電壓增加 $1.5$ 倍時，電流增加 $10$ 倍。請求出初始施加的偏壓大小為多少？（求到小數點第二位）\n\n（提示：$I_D = I_S \\times e^{\\frac{V_D}{n V_T}}$，Thermal voltage $V_T = 26\\text{ mV}$，$n = 1$）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$V_D = \\boxed{41.56\\text{ mV}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361756,7 +361756,7 @@
     "question": "請求出下圖電路中 $R_1$ 電阻值，使得流過 $R_1$ 電阻的電流是 $0.5\\text{ mA}$，圖中的每一個二極體的 $I_S = 5 \\times 10^{-16}\\text{ A}$，$V_T = 26\\text{ mV}$。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$R_1 = \\boxed{2.87\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361777,7 +361777,7 @@
     "question": "如下圖所示，$R_2 = 2R_1$，兩個二極體都是理想二極體，兩個運算放大器 $A_1$ 和 $A_2$ 也是理想的，當 $V_1$ 為負值時，請求出 $A_v = V_o / V_1$。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_I} = \\boxed{-2}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361798,7 +361798,7 @@
     "question": "下圖電路中的運算放大器（Op-Amp），除了開迴路電壓增益（Open-loop gain, $A$）是有限大小外，其他特性皆為理想，即輸入阻抗為無窮大、輸出阻抗為零、共模增益（Common-mode Gain）為零、輸入補償電壓（Input offset voltage）為零。下圖電路中，當輸入電壓 $v_1$ 為 $4$ 伏特(volts)時，輸出電壓 $v_o$ 的量測顯示為 $4$ 伏特。請問該運算放大器的開迴路電壓增益為多少？ $A = \\underline{\\hspace{1.5cm}}$ V/V。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$A = \\boxed{1001\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361819,7 +361819,7 @@
     "question": "設計一個二極體穩壓電路（Diode voltage regulator），該穩壓電路可以對 $150$ 歐姆 ($\\Omega$) 的負載電阻輸出 $1.5$ 伏特 (volts) 的電壓。我們利用一個 $5$ 伏特的供應電壓、一個電阻 $R$ 和兩顆同款的二極體來完成這個電路。當流經二極體的電流 $I_D$ 為 $1$ 毫安培 (mA) 時，二極體兩端的電壓降 $V_D$ 為 $0.7$ 伏特。請問電阻 $R$ 的大小為何？$R = \\text{? }\\Omega$（以最接近的整數作答）（注意：$I_D = I_S \\times e^{\\frac{V_D}{n V_T}}$，其中 $n = 1, V_T = 0.025 \\text{ volts}$）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$R = \\boxed{201\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361839,7 +361839,7 @@
     "question": "假設下圖電路中的二極體有電流順向導通時，電壓降為 $0.7$ 伏特 (Volts) 且內阻為 $0$。請求出電流 $I$ 與電壓 $V$ 的大小。（兩項同時答對才給分）\n\n$V = \\underline{\\hspace{1.5cm}}$ Volts　$I = \\underline{\\hspace{1.5cm}}$ mA",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$V = \\boxed{1\\text{ V}}$，$I = \\boxed{0.93\\text{ mA}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361860,7 +361860,7 @@
     "question": "如以下電路圖所示，請算出 $v_o / v_{sig}$。此 NMOS 電晶體 $W = 40\\mu\\text{m}, L = 3\\mu\\text{m}, K_n' = 120\\mu\\text{A/V}^2, \\lambda = 0$，忽略 body effect。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_s} = \\boxed{-2.88\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361881,7 +361881,7 @@
     "question": "如以下電路圖所示，$M_1$ 偏壓在飽和區，請算出 $v_o / v_i$。此 NMOS 電晶體 $M_1$，$W_1 = 90\\mu\\text{m}, L_1 = 3\\mu\\text{m}$。NMOS 電晶體 $M_2$，$W_2 = 10\\mu\\text{m}, L_2 = 3\\mu\\text{m}$。$K_n' = 150\\mu\\text{A/V}^2, \\lambda = 0$，忽略 body effect。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_i} = \\boxed{0.75\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361902,7 +361902,7 @@
     "question": "共源級電路如圖，$g_m = 1\\text{ mA/V}, C_{gs} = 1\\text{ pF}, C_{gd} = 0\\text{ pF}$。短路電流增益可表示為 $A_i(s) = \\frac{I_o}{I_i} = \\frac{\\omega_T}{s}$。請寫出 $\\omega_T = ? \\text{ (rad/sec)}$。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\omega_T = \\boxed{10^9\\text{ rad/s}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -361923,7 +361923,7 @@
     "question": "若用 n 型井 p 基板（n-well p-substrate）的 CMOS 技術實現下圖所示的電路，何者電路無意義，無法實現。（答案可複選）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\boxed{\\text{(b)(d)}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362132,7 +362132,7 @@
     "question": "下圖電路中，若運算放大器輸入端有偏移電壓 (offset) $V_{OS} = 5\\text{ mV}$，求輸出偏移電壓 (output offset voltage)。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$V_{O,os} = \\boxed{1.015\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362153,7 +362153,7 @@
     "question": "下圖電路中，假設運算放大器為理想。已知 $V_1 = 1\\text{ V}, V_2 = 2\\text{ V}, R_1 = 10\\text{ k}\\Omega, R_2 = 20\\text{ k}\\Omega, R_3 = 30\\text{ k}\\Omega, R_F = 10\\text{ k}\\Omega$。請計算輸出電壓 $V_{out}$。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$V_{out} = \\boxed{-2\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362174,7 +362174,7 @@
     "question": "下圖電路中，假設 $V_{CC} = 2\\text{ V}, V_T = 0.025\\text{ V}, \\beta_{pnp} = 50, \\beta_{npn} = 100$，兩個電晶體有相同 transconductance $g_{mp} = g_{mn} = 0.02\\text{ }\\Omega^{-1}$。不考慮 Early Effect。請計算電路小訊號增益 $V_{out}/V_{in}$。答案需包含正負號。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_i} = \\boxed{-1.87\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362195,7 +362195,7 @@
     "question": "如果熱電壓 ($V_T$) 為 $25\\text{ mV}$，某 npn 電晶體在集極電流 $i_C = 1\\text{ A}$ 時，順向導通電壓 (forward-on voltage) $v_{BE} = 0.7\\text{ V}$。請問當 $i_C = 200\\text{ mA}$ 時，$v_{BE}$ 會變為多少？",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$v_{BE} = \\boxed{0.660\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362215,7 +362215,7 @@
     "question": "下圖電路中，假設電晶體操作於主動區 (forward active mode)，不考慮 Early Effect，假設 $R_1$ 為 $40 \\text{ k}\\Omega$、$R_2$ 為 $10 \\text{ k}\\Omega$、$R_C$ 為 $10 \\text{ k}\\Omega$。請計算電路輸出阻抗為多少 $\\text{k}\\Omega$。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$R_o = \\boxed{8\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362236,7 +362236,7 @@
     "question": "假設熱電壓 ($V_T$) 為 $25 \\text{ mV}$ 且電流增益 $\\beta$ 為 $99$（即 $\\alpha = 0.99$），忽略 Early Effect，求下圖電路之電壓增益 $V_{out}/V_{sig}$。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_s} = \\boxed{89.1\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362257,7 +362257,7 @@
     "question": "假設熱電壓 ($V_T$) 為 $25 \\text{ mV}$ 且電流增益 $\\beta$ 為 $99$，下圖電路之順向導通電壓 (forward-on voltage) $v_{BE} = 0.7 \\text{ V}$，忽略 Early Effect。求 $V_{in} = 1.6 \\text{ V}$ 時之輸出阻抗 (output resistance) $R_{out}$。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$R_{out} = \\boxed{88.6\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362278,7 +362278,7 @@
     "question": "下圖電路中 $\\mu_n C_{ox} = 20 \\mu\\text{A/V}^2, |V_t| = 1\\text{ V}$，不考慮通道長度調變 (channel-length modulation) 與基體效應 (body effect)。$M_1$ 之 $L_1 = 10 \\mu\\text{m}$ 及 $W_1 = 20 \\mu\\text{m}$，$M_2$ 之 $L_2 = 10 \\mu\\text{m}$ 及 $W_2 = 80 \\mu\\text{m}$，請問輸出電壓 $V_{out}$ 是多少？",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$V_{out} = \\boxed{1.33\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362299,7 +362299,7 @@
     "question": "下圖所示電路中，$R_D = 10\\text{ k}\\Omega, \\mu_n C_{ox} = 50 \\mu\\text{A/V}^2$，不考慮通道長度調變 (channel-length modulation) 與基體效應 (body effect)。如果直流偏壓 $V_G$ 使得 $R_D$ 之兩端點間直流電壓差 $V_{RD} = 1\\text{ V}$，且交流小訊號電壓增益 $A_v = -10\\text{ V/V}$，請問 N-MOSFET 之 $W/L$ 值為多少？",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{W}{L} = \\boxed{100}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362320,7 +362320,7 @@
     "question": "下圖電路中電晶體 $M_1$ 皆操作在飽和區且參數如下：$g_{mb} = 0.2g_m, r_o = 50\\text{ k}\\Omega, g_m = 2\\text{ mA/V}, R_S = R_D = 100\\text{ k}\\Omega$，請求取小訊號增益 $v_{out}/v_{in}$ 值。（需標示正確正負號）",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\frac{V_o}{V_i} = \\boxed{-0.816\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362341,7 +362341,7 @@
     "question": "下圖為一個 $2\\times4$ micro LED 顯示器及其驅動電路，電壓源 $V_{DD}$ 為 $5\\text{ V}$，運算放大器除了有一個 $100\\text{ mV}$ 的偏差電壓，其他特性和理想運算放大器的特性一樣；每一個電晶體的 aspect ratio 標示在表（一）中，電晶體的特性為：$V_{tn}=V_{tp}=1\\text{ V}，\\mu_n C_{ox}=2\\mu_p C_{ox}=20 \\mu\\text{A/V}^2$，micro LED 在順向偏壓的等效電路如圖中所示；NMOS 及 PMOS 電晶體操作在 triode region 的電流方程式分別如下：\n\n• NMOS 電流：$i_{Dn} = \\mu_n C_{ox} (W/L) (v_{GS} - V_{tn}) v_{DS}$\n• PMOS 電流：$i_{Dp} = \\mu_p C_{ox} (W/L) (v_{SG} - V_{tp}) v_{SD}$\n\n忽略電晶體通道長度效應（channel length modulation），請算出流過編號為 D1 的 micro LED 的電流 ($I_{D1}$) 是多少微安 ($\\mu\\text{A}$)?\n\n表（一）電晶體之寬長比 ($W/L$)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$I_{D1} = \\boxed{20\\ \\mu\\text{A}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362362,7 +362362,7 @@
     "question": "接續上一題，求出編號為 D1 的 micro LED 的陽極 (Anode) 電壓 ($V_{A1}$) 是多少?",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$V_{A1} = \\boxed{2.5\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362408,7 +362408,7 @@
     "question": "下圖電路中所有電晶體操作於飽和區，且操作參數如下：$V_{GS}-V_{TH}=200\\text{ mV}、|V_{TH}|=0.5\\text{ V}、g_m = 1\\text{ mA/V}、r_o = 20\\text{ k}\\Omega$，$V_{TH}$ 為電晶體臨界電壓(threshold voltage)。在輸出點電壓 ($V_{out}$) = 0.5 V 時，請求取圖中標示之輸出阻抗 $R_{OUT}$ 值。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$R_{OUT} = \\boxed{440\\text{ k}\\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362429,7 +362429,7 @@
     "question": "下圖電路中，$I_1$ 為理想電流源，$V_{in}$ 為正弦(sinusoidal)訊號。假設 $V_{in}$ 振幅為 $5\\text{ mV}、I_1 = 1\\text{ mA}、R_1 = 1\\text{ k}\\Omega$，二極體電壓與電流關係為 $i_D = I_S \\left( e^{\\frac{v_D}{nV_T}} - 1 \\right)$，$i_D$ 與 $v_D$ 分別為二極體電流與電壓，假設 $V_T = 25\\text{ mV}, n = 2$。用二極體(diode)小訊號模型，請計算輸出電壓振幅 $V_{out}$ 為多少伏特。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$v_{out} = \\boxed{0.238\\text{ mV}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362450,7 +362450,7 @@
     "question": "下圖電路中電晶體皆操作在飽和區且參數如下：$g_m = 1\\text{ mA/V}、r_o = 80\\text{ k}\\Omega、C_{GD} = C_{GS} = 10\\text{ fF}、C_{DB} = C_{SB} = 20\\text{ fF}、R_S = 10\\text{ k}\\Omega、R_D = 40\\text{ k}\\Omega$，請使用米勒定理(Miller effect)求取輸入極點的值。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\omega_{p,in} = \\boxed{3.49 \\times 10^8\\text{ rad/s}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362471,7 +362471,7 @@
     "question": "下圖為一個多級差動放大器，忽略電晶體通道長度效應 (channel length modulation)，每一個電晶體的 aspect ratio 標示在表（二）中，為了設計一個沒有系統偏差 (systematic offset) 的差動放大器，請求出電晶體 M13 的通道寬度 (channel width) 是多少 $\\mu\\text{m}$。\n\n表（二）電晶體之寬長比 ($W/L$)",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$W_{13} = \\boxed{80\\ \\mu\\text{m}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -362516,7 +362516,7 @@
     "question": "下圖電路中電晶體皆操作在飽和區且參數如下：$|V_{GS}-V_{TH}| = 200\\text{ mV}, |V_{TH}| = 0.7\\text{ V}, I_D(M_3) = 10\\mu\\text{A}, R_{D1} = R_{D2} = 100\\text{ k}\\Omega, V_{DD} = 1.8\\text{ V}, V_{TH}$ 為電晶體臨界電壓(threshold voltage)。請求取最大共模輸入電壓範圍(input common-mode range)。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$\\boxed{1.1\\text{ V} \\sim 2\\text{ V}}$（範圍寬 0.9 V）"
     ],
     "blankLabels": [
       "參考答案"
@@ -362537,7 +362537,7 @@
     "question": "下圖電路中，二極體有電流順向導通時，兩端點電壓壓降($V_{D,on}$)為 $1\\text{ V}$ 且內阻為零。假設 $V_{in}=5\\text{ V}$，求流經 $R_1$ 之電流($I_x$)。",
     "options": [],
     "blanks": [
-      "見詳解"
+      "$I_X = \\boxed{1\\text{ mA}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372453,7 +372453,7 @@
     "question": "如下圖所示之電路，若運算放大器為理想。假設在 $t \\le 0$ sec 時，輸入電壓 $V_i = 0$ V，輸出電壓 $V_o = 0$ V；在 $t > 0$ sec 時，輸入電壓 $V_i = 2t^3$ V。請問 $t = 2$ sec 時，輸出電壓 $V_o$ 為多少伏特？",
     "options": [],
     "blanks": [
-      "$V_o = -8$ V"
+      "$V_o = \\boxed{-8\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372474,7 +372474,7 @@
     "question": "如下圖所示之電路，若運算放大器為理想。請問輸出電壓 $V_o$ 為多少伏特？",
     "options": [],
     "blanks": [
-      "$V_o = -26.4$ V"
+      "$V_o = \\boxed{-26.4\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372495,7 +372495,7 @@
     "question": "如下圖所示之電路，電阻值 $R = 1\\,\\text{k}\\Omega$，其中的運算放大器 (Operational Amplifier, OP) 除開路增益為 99 V/V 外，其餘特性皆為理想。令 $V_i = 1$ V，求電壓 $V_o$ (Volts)?（請標正負號並取有效位元至小數點以下第二位。）",
     "options": [],
     "blanks": [
-      "$V_o = +0.99$ V"
+      "$V_o = \\boxed{+0.99\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372516,7 +372516,7 @@
     "question": "下圖中所有二極體均為理想二極體，導通電壓為 0V，導通電阻為 $0\\Omega$。請計算 $v_o$ 為多少伏特？",
     "options": [],
     "blanks": [
-      "$v_o = -1$ V"
+      "$v_o = \\boxed{-1\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372537,7 +372537,7 @@
     "question": "如下電路圖(a)，假設電容值皆為近無窮大，二極體之導通電流 $I_D$ 與其跨壓 $V_D$ 之關係式為 $I_D = I_S\\times\\exp(V_D/V_T)$、且熱電壓 $V_T = 25$ mV，電路之電阻 $R = 30\\,\\Omega$。若該電路之小訊號等效電路可變化為如圖示(b)之 Thevenin 等效電路，試計算等效電路(b)之電阻 $R_{th}$ 應為多少 $\\Omega$？",
     "options": [],
     "blanks": [
-      "$R_{th} = 18\\,\\Omega$"
+      "$R_{th} = \\boxed{18\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372558,7 +372558,7 @@
     "question": "如下圖所示，假設基極電流可忽略，$Q_1$ 與 $Q_2$ 為相同的電晶體。若 $I_1 = 100\\,\\mu$A、$I_2 = 50\\,\\mu$A、$V_T = 26$ mV，試求 $R$ 為多少？",
     "options": [],
     "blanks": [
-      "$R \\approx 180\\,\\Omega$"
+      "$R = \\boxed{180\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372579,7 +372579,7 @@
     "question": "如下圖所示電路，忽略基體效應 (body effect) 以及 channel length modulation ($\\lambda = 0$)。請算出 $V_D$。此 PMOS 電晶體 $W = 100\\,\\mu$m，$L = 3\\,\\mu$m，$\\mu_pC_{ox} = 60\\,\\mu\\text{A/V}^2$，$V_{tp} = -1$ V。",
     "options": [],
     "blanks": [
-      "$V_D = -0.5$ V"
+      "$V_D = \\boxed{-0.5\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372600,7 +372600,7 @@
     "question": "如下圖所示電路，MOS 電晶體的等效電路如圖所示於旁，其 $g_m = 1.6$ mA/V，$g_{mb} = 0.2$ mA/V，$r_o = 5\\,\\text{k}\\Omega$。請算出此用固定電流源偏壓的共汲極 (common drain) 電路之電壓增益 $V_o/V_i$。",
     "options": [],
     "blanks": [
-      "$V_o/V_i = 0.8$"
+      "$\\frac{V_o}{V_i} = \\boxed{0.8\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372621,7 +372621,7 @@
     "question": "已知下圖電晶體偏壓於主動區 (Saturation)，且 $g_m$ 值為 1 mA/V。假設電晶體本身之寄生電容以及 channel length modulation ($\\lambda = 0$) 皆可忽略。試問下圖放大器於遠低於 $-3$ dB 頻寬以下量測之 $C_{in}$ 為何？",
     "options": [],
     "blanks": [
-      "$C_{in} = 220$ fF"
+      "$C_{in} = \\boxed{220\\text{ fF}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372666,7 +372666,7 @@
     "question": "考慮下圖電路，電晶體 $M_1$ 與 $M_2$ 相同，若 $\\mu_nC_{ox} = 10\\,\\text{mA/V}^2$、$V_{TH} = 2$ V，$W = 10\\,\\mu$m，$L = 2\\,\\mu$m，忽略基體效應 (body effect) 以及 channel length modulation ($\\lambda = 0$)。請計算 $V_O$？",
     "options": [],
     "blanks": [
-      "$V_O = 2$ V"
+      "$V_O = \\boxed{2\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372687,7 +372687,7 @@
     "question": "已知下列 BJT 偏壓於主動區，集極 (collector) 電流為 10 mA，$\\beta$ 值為 100，當 $V_{in}$ 輸入 10 mV 小信號時，$V_{out}$ 可量得 500 mV。請問電阻 $R_E$ 為多少？（假設：熱電壓 $V_T = 25$ mV，電晶體 $r_o$ 可忽略）",
     "options": [],
     "blanks": [
-      "$R_E \\approx 17.3\\,\\Omega$"
+      "$R_E = \\boxed{17.3\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372708,7 +372708,7 @@
     "question": "假設下圖 $Q_1/Q_2$、$Q_3/Q_4$ 相互匹配，其中 $Q_1$、$Q_2$、$Q_3$ 與 $Q_4$ 之轉導 ($g_m$) 與輸出電阻 ($r_o$) 分別為 $g_{m1} = g_{m2} = 1$ mA/V、$g_{m3} = g_{m4} = 0.5$ mA/V、$r_{o1} = r_{o2} = 5\\,\\text{k}\\Omega$、$r_{o3} = r_{o4} = 10\\,\\text{k}\\Omega$，又 $R_p = 5\\,\\text{k}\\Omega$。假設此電路之輸入端 ($v_1$ 與 $v_2$) 由差動訊號 (differential signal) 驅動，請問此電路之電路增益 $(v_{o2} - v_{o1})/(v_2 - v_1)$ 之絕對值為多少？",
     "options": [],
     "blanks": [
-      "$2$"
+      "$\\left|\\frac{V_o}{V_{id}}\\right| = \\boxed{2}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372729,7 +372729,7 @@
     "question": "下圖放大器電路中，電晶體 $M_1/M_2/M_3$ 的 W/L 分別為 100/1、1/1、100/1，假設 $M_1$ 的轉導 (transconductance) 為 $g_{m1}$，而 $v_{out}/v_{in}$ 可用 $g_{m1}$ 與 $R_L$ 表示成 $A\\cdot g_{m1}\\cdot R_L/(1 + A\\cdot g_{m1}\\cdot R_L)$，其中 $A$ 為一個整數，請問 $A$ 為多少？",
     "options": [],
     "blanks": [
-      "$A = 101$"
+      "$A = \\boxed{101}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372750,7 +372750,7 @@
     "question": "一回授放大器的開迴路增益函數 (loop gain function, $\\beta A(f)$) 有兩個極點 (pole) 分別為 $f_{P1} = 1$ MHz 以及 $f_{P2} = 100$ MHz，沒有零點 (zero)，且其直流增益大小 $|\\beta A(0)| = 80$ dB。為了使該回授放大器穩定，吾人可以在不影響直流增益，以及 $f_{P1}$ 和 $f_{P2}$ 的情況下引進一主極點 (dominant pole) 使得放大器電路的相位裕度 (phase margin) 為 45 度。請利用 Bode 圖，求出主極點頻率（以 Hz 為單位，請取整數作答）。",
     "options": [],
     "blanks": [
-      "$f_D = 100$ Hz"
+      "$f_D = \\boxed{100\\text{ Hz}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372795,7 +372795,7 @@
     "question": "下圖為 MOS 差動放大器。$V_{DD} = V_{SS} = 2.5$ V、$R_D = 5\\,\\text{k}\\Omega$、$I = 0.2$ mA。圖中電晶體之 $\\mu_nC_{ox}(W/L) = 3\\,\\text{mA/V}^2$、$V_{TH} = 0.7$ V。忽略通道效應、基底效應。電流源 $I$ 最少需要跨壓 0.3 V 以維持正常運作。求 $V_{CM}$ 能使差動放大器維持在飽和區，並使電流源正常運作的最大值。（答案四捨五入取三位有效數字，單位 Volts）",
     "options": [],
     "blanks": [
-      "$V_{CM,\\max} = 2.70$ V"
+      "$V_{CM,\\max} = \\boxed{2.70\\text{ V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372816,7 +372816,7 @@
     "question": "分析下圖之電路。若運算放大器之增益為 20 倍，輸入電阻 $R_i = \\infty$，輸出電阻 $R_o = 0$，試求電壓增益 $V_o/V_i$。",
     "options": [],
     "blanks": [
-      "$V_o/V_i = 10$"
+      "$\\frac{V_o}{V_i} = \\boxed{10\\text{ V/V}}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372837,7 +372837,7 @@
     "question": "分析下圖之電路。假設所有 MOS 皆工作於飽和區且忽略 body effect 與 channel-length modulation ($\\lambda = 0$)。若所有 MOS 之 $g_m = 1$ mA/V，試求輸入電阻 $R_i$。",
     "options": [],
     "blanks": [
-      "$R_i = 250\\,\\Omega$"
+      "$R_i = \\boxed{250\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
@@ -372858,7 +372858,7 @@
     "question": "分析下圖之電路。假設所有 MOS 皆工作於飽和區且忽略 body effect 與 channel-length modulation ($\\lambda = 0$)。若所有 MOS 之 $g_m = 1$ mA/V，試求輸出電阻 $R_o$。",
     "options": [],
     "blanks": [
-      "$R_o = 400\\,\\Omega$"
+      "$R_o = \\boxed{400\\ \\Omega}$"
     ],
     "blankLabels": [
       "參考答案"
